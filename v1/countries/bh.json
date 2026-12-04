@@ -1,7 +1,7 @@
 {
   "code": "BH",
-  "stationCount": 16,
-  "streamCount": 16,
+  "stationCount": 21,
+  "streamCount": 21,
   "stations": [
     {
       "id": "awb_206d1be59da77e899d4a",
@@ -40,7 +40,7 @@
             "BH:beautiful-recitation"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:21:26Z"
+          "lastCheckedAt": "2026-12-01T23:35:55Z"
         }
       ]
     },
@@ -143,7 +143,7 @@
           "stationId": "awb_a50853a5eba0bdb69298",
           "name": "AFN 360 Bahrain",
           "country": "BH",
-          "url": "http://25603.live.streamtheworld.com/AFNE_BHN_SC",
+          "url": "http://27863.live.streamtheworld.com/AFNE_BHN_SC",
           "codec": "mp3",
           "bitrate": 96,
           "protocol": "http",
@@ -155,7 +155,7 @@
             "963c38d2-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:24:11Z"
+          "lastCheckedAt": "2026-12-01T23:32:48Z"
         }
       ]
     },
@@ -192,7 +192,49 @@
             "BH:afn-go-bahrain"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:02:20Z"
+          "lastCheckedAt": "2026-12-02T03:28:19Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_bb4470c251bb9774b209",
+      "name": "Antenna Web Bahrein",
+      "country": "BH",
+      "subdivision": "Bahrain",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "categories": [],
+      "tags": [
+        "bahrain",
+        "bh",
+        "middle-east"
+      ],
+      "homepage": "https://tinyurl.com/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T05:11:19Z",
+      "streams": [
+        {
+          "id": "aws_98d0f8da546319f57441",
+          "stationId": "awb_bb4470c251bb9774b209",
+          "name": "Antenna Web Bahrein",
+          "country": "BH",
+          "url": "https://tinyurl.com/AntennaWebBahrein",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b7e1417f-22ee-4e68-8b31-bfa69dacc295"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T05:11:19Z"
         }
       ]
     },
@@ -235,7 +277,7 @@
             "3e1a2014-d426-4f74-b237-8c109054911e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:17:32Z"
+          "lastCheckedAt": "2026-12-02T03:07:34Z"
         }
       ]
     },
@@ -273,47 +315,49 @@
             "0b300680-fb8d-4a73-a05b-76f669cd8881"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:49:11Z"
+          "lastCheckedAt": "2026-12-02T02:26:07Z"
         }
       ]
     },
     {
-      "id": "awb_794633a2f303ec1f1cc6",
-      "name": "Bahrain Quran 106.1 FM",
+      "id": "awb_417091cdcabafe32d8c1",
+      "name": "BFBS Bahrain",
       "country": "BH",
-      "subdivision": null,
-      "languages": [],
-      "categories": [
-        "religious"
+      "subdivision": "Bahrain",
+      "languages": [
+        "ar",
+        "en"
       ],
+      "categories": [],
       "tags": [
         "bahrain",
-        "quran"
+        "bh",
+        "middle-east"
       ],
-      "homepage": "https://www.mia.gov.bh/media-center/quran-kareem-106-1/?lang=en",
+      "homepage": "https://listen-ssvcbfbs.sharp-stream.com/",
       "favicon": null,
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-04-30T09:15:56Z",
+      "updatedAt": "2026-12-02T05:11:17Z",
       "streams": [
         {
-          "id": "aws_e08547a3c37876664a96",
-          "stationId": "awb_794633a2f303ec1f1cc6",
-          "name": "Bahrain Quran 106.1 FM",
+          "id": "aws_e44e1f06744379a5fdf1",
+          "stationId": "awb_417091cdcabafe32d8c1",
+          "name": "BFBS Bahrain",
           "country": "BH",
-          "url": "https://5c7b683162943.streamlock.net/live/ngrp:radio-106-1_all/playlist.m3u8",
-          "codec": "aac",
-          "bitrate": 1066,
+          "url": "https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs9.aac",
+          "codec": "aac+",
+          "bitrate": 64,
           "protocol": "https",
-          "hls": true,
+          "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "952840ba-f2d8-42ca-9e5f-7e169b880c8c"
+            "12d62fb1-c5b1-4b9a-8420-99073025a6d7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T22:21:46Z"
+          "lastCheckedAt": "2026-12-02T05:11:17Z"
         }
       ]
     },
@@ -338,7 +382,7 @@
           "country": "BH",
           "url": "https://m-aac.cbs.co.kr/mweb_cbs939/_definst_/cbs939.stream/playlist.m3u8",
           "codec": "aac",
-          "bitrate": 98,
+          "bitrate": 97,
           "protocol": "https",
           "hls": true,
           "sources": [
@@ -348,7 +392,7 @@
             "667f8de8-cd59-4016-9f54-e55fb13e2491"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:22:18Z"
+          "lastCheckedAt": "2026-12-02T02:16:49Z"
         }
       ]
     },
@@ -363,16 +407,15 @@
         "kn",
         "ml",
         "ta",
-        "te",
-        "ur"
+        "te"
       ],
       "categories": [],
       "tags": [],
       "homepage": "https://www.livefm.bh/",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-01-15T04:26:23Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-11-17T08:46:47Z",
       "streams": [
         {
           "id": "aws_5a4880bb74d014a19c99",
@@ -388,11 +431,52 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "09cf6598-9899-4ff3-bb90-25bd517b7375",
             "104dc6c9-bfe7-464b-bf4f-e485a921c109"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:08:23Z"
+          "lastCheckedAt": "2026-12-02T11:03:01Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c60169b1e55039e76bdc",
+      "name": "Manama onlayn",
+      "country": "BH",
+      "subdivision": "Bahrain",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "categories": [],
+      "tags": [
+        "bahrain",
+        "bh",
+        "middle-east"
+      ],
+      "homepage": "https://stream1.svrdedicado.org/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstream1.svrdedicado.org&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T05:11:19Z",
+      "streams": [
+        {
+          "id": "aws_8a5e907108e5202aad10",
+          "stationId": "awb_c60169b1e55039e76bdc",
+          "name": "Manama onlayn",
+          "country": "BH",
+          "url": "https://stream1.svrdedicado.org/8370/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a795d87a-6341-425a-bc4c-1ad4cf965065"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T05:11:19Z"
         }
       ]
     },
@@ -407,7 +491,7 @@
       "homepage": "https://www.mc-doualiya.com/",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -421,15 +505,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "58b9b6e3-f638-4467-993c-71e6345435f0",
             "BH:monte-carlo-doualiya"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:56:55Z"
+          "lastCheckedAt": "2026-08-23"
         }
       ]
     },
@@ -464,7 +546,126 @@
             "17bae22b-590b-4ce1-8bee-4a1c66277a60"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:55:06Z"
+          "lastCheckedAt": "2026-12-02T04:52:31Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c897eeaebf1a08375527",
+      "name": "Radio Bahrain 102.3 FM",
+      "country": "BH",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://www.mia.gov.bh/media-center/radio-bahrain-102-3/?lang=en",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-10T04:32:41Z",
+      "streams": [
+        {
+          "id": "aws_27e0fc585894fb4f60a8",
+          "stationId": "awb_c897eeaebf1a08375527",
+          "name": "Radio Bahrain 102.3 FM",
+          "country": "BH",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:radio-102-3_all/playlist.m3u8",
+          "codec": "aac",
+          "bitrate": 280,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "96498d97-63cc-472d-b1b2-16af81082d8b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-30T04:48:45Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_861ff488d1a365ed5a54",
+      "name": "Radio Suno 87.6 FM ( Added By Hari Krishnan )",
+      "country": "BH",
+      "subdivision": null,
+      "languages": [
+        "ml"
+      ],
+      "categories": [],
+      "tags": [
+        "baharin",
+        "fm",
+        "indian",
+        "malayalam"
+      ],
+      "homepage": "https://suno.bh/",
+      "favicon": "https://suno.bh/wp-content/uploads/2024/11/RADIO-SUNO-87.6-logo-01-1.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-17T19:58:48Z",
+      "streams": [
+        {
+          "id": "aws_04f3b29769d289e2ec1d",
+          "stationId": "awb_861ff488d1a365ed5a54",
+          "name": "Radio Suno 87.6 FM ( Added By Hari Krishnan )",
+          "country": "BH",
+          "url": "https://osrnstream.olivesuno.com/suno876.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f9458c14-4db2-40a6-8457-a7607610c829"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T20:11:59Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_294ecc10981c321d196a",
+      "name": "Radio The Voice of Ummah",
+      "country": "BH",
+      "subdivision": "Bahrain",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "categories": [],
+      "tags": [
+        "bahrain",
+        "bh",
+        "middle-east"
+      ],
+      "homepage": "https://mediati.me/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T05:14:31Z",
+      "streams": [
+        {
+          "id": "aws_9e70ebcc80072f84ed5a",
+          "stationId": "awb_294ecc10981c321d196a",
+          "name": "Radio The Voice of Ummah",
+          "country": "BH",
+          "url": "https://mediati.me/radio/8010/radio.mp3?1608014536=",
+          "codec": "mp3",
+          "bitrate": 32,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "736545bc-35bc-4f67-a376-8b88472acc50"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T05:14:32Z"
         }
       ]
     },
@@ -502,7 +703,7 @@
             "b35b9f40-86b2-4686-852c-12190c252e87"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:44:27Z"
+          "lastCheckedAt": "2026-12-02T11:24:34Z"
         }
       ]
     },
@@ -537,7 +738,7 @@
             "c1060a60-4794-42c2-af3f-0f0d8046a8a1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:20:38Z"
+          "lastCheckedAt": "2026-12-02T01:43:01Z"
         }
       ]
     },

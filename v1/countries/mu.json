@@ -1,7 +1,7 @@
 {
   "code": "MU",
-  "stationCount": 15,
-  "streamCount": 15,
+  "stationCount": 18,
+  "streamCount": 18,
   "stations": [
     {
       "id": "awb_9731131122763de748e2",
@@ -41,46 +41,44 @@
       ]
     },
     {
-      "id": "awb_85664162ab88967bdbf5",
-      "name": "MBC Best FM",
+      "id": "awb_fc1b7f1f5395ef6fb3e0",
+      "name": "Hits FM",
       "country": "MU",
-      "subdivision": null,
+      "subdivision": "Mauritius",
       "languages": [
         "en",
         "fr"
       ],
-      "categories": [
-        "pop"
-      ],
+      "categories": [],
       "tags": [
-        "dance",
-        "pop",
-        "top40"
+        "africa",
+        "mauritius",
+        "mu"
       ],
-      "homepage": "https://mbcradio.tv/",
-      "favicon": "https://mbcradio.tv/sites/default/files/favicon.ico",
+      "homepage": "https://zenolive.com/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-15T03:05:57Z",
+      "updatedAt": "2026-12-02T08:38:07Z",
       "streams": [
         {
-          "id": "aws_e2c69e179d601f2cf2fe",
-          "stationId": "awb_85664162ab88967bdbf5",
-          "name": "MBC Best FM",
+          "id": "aws_9d23bae7d99c8036ff07",
+          "stationId": "awb_fc1b7f1f5395ef6fb3e0",
+          "name": "Hits FM",
           "country": "MU",
-          "url": "https://radio.mbconline.xyz/hls/bestfm.m3u8",
-          "codec": "unknown",
-          "bitrate": 0,
+          "url": "https://stream.zenolive.com/8e5h28q71bwtv",
+          "codec": "mp3",
+          "bitrate": 128,
           "protocol": "https",
-          "hls": true,
+          "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "3c1ee308-0937-4a27-84fc-bc53cc36297e"
+            "8e93ea85-4b87-4210-9616-d3dc508693a5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:41:10Z"
+          "lastCheckedAt": "2026-12-02T08:38:07Z"
         }
       ]
     },
@@ -123,7 +121,7 @@
             "adb22f44-ff89-43ae-8406-6632c85298d0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:39:41Z"
+          "lastCheckedAt": "2026-12-02T04:34:10Z"
         }
       ]
     },
@@ -166,7 +164,7 @@
             "e3cea313-4aa9-4ac5-a053-50d7e82326f4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:18:21Z"
+          "lastCheckedAt": "2026-12-02T04:36:37Z"
         }
       ]
     },
@@ -208,50 +206,133 @@
             "cfe17287-cabe-4484-b05a-a935e4444d1c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:39:03Z"
+          "lastCheckedAt": "2026-12-02T01:49:55Z"
         }
       ]
     },
     {
-      "id": "awb_622410828f3435e86ed0",
-      "name": "MBC Taal FM",
+      "id": "awb_ed84b155f5b8d135071a",
+      "name": "MBC RM1",
       "country": "MU",
-      "subdivision": null,
+      "subdivision": "Mauritius",
       "languages": [
         "en",
-        "hi"
+        "fr"
       ],
-      "categories": [
-        "oldies"
-      ],
+      "categories": [],
       "tags": [
-        "indian music",
-        "oldies"
+        "africa",
+        "mauritius",
+        "mu"
       ],
-      "homepage": "https://mbcradio.tv/",
-      "favicon": "https://mbcradio.tv/streaming/img/cover_taalfm.png",
+      "homepage": "https://radio.mbcplay.tv/",
+      "favicon": "https://ui-avatars.com/api/?name=MBC+RM1&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-15T04:22:03Z",
+      "updatedAt": "2026-12-02T08:37:59Z",
       "streams": [
         {
-          "id": "aws_b94c93bd2904a8c4c174",
-          "stationId": "awb_622410828f3435e86ed0",
-          "name": "MBC Taal FM",
+          "id": "aws_10c6d1ff6e5ac87350d1",
+          "stationId": "awb_ed84b155f5b8d135071a",
+          "name": "MBC RM1",
           "country": "MU",
-          "url": "https://radio.mbconline.xyz/hls/tallfm.m3u8",
+          "url": "https://radio.mbcplay.tv/koolfm.m3u8",
           "codec": "unknown",
-          "bitrate": 0,
+          "bitrate": 1280,
           "protocol": "https",
           "hls": true,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "abcd1a7b-8b0a-4bc4-a8c4-4a02352760a6"
+            "02a3f84d-aefc-4c75-aff2-29d901f78135"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:25:44Z"
+          "lastCheckedAt": "2026-12-02T08:37:59Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_cbc8afc16e5c6269c78d",
+      "name": "MBC RM2",
+      "country": "MU",
+      "subdivision": "Mauritius",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "mauritius",
+        "mu"
+      ],
+      "homepage": "https://radio.mbcplay.tv/",
+      "favicon": "https://ui-avatars.com/api/?name=MBC+RM2&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:38:05Z",
+      "streams": [
+        {
+          "id": "aws_4f0f14f5f41d38545c37",
+          "stationId": "awb_cbc8afc16e5c6269c78d",
+          "name": "MBC RM2",
+          "country": "MU",
+          "url": "https://radio.mbcplay.tv/bestfm.m3u8",
+          "codec": "unknown",
+          "bitrate": 1280,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1eaa7758-b1d7-4cbd-81d1-9348974a41cc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:38:06Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_a2ae0f9acc9e399514f9",
+      "name": "NRJ Maurice",
+      "country": "MU",
+      "subdivision": "Mauritius",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "mauritius",
+        "mu"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=NRJ+Maurice&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:40:54Z",
+      "streams": [
+        {
+          "id": "aws_dcd1e9550160f86ee1fe",
+          "stationId": "awb_a2ae0f9acc9e399514f9",
+          "name": "NRJ Maurice",
+          "country": "MU",
+          "url": "https://streaming.nrjaudio.fm/oudbea2h9r57",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4d4f141e-250c-4d7a-8f21-c2c6352fc7a5"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:40:54Z"
         }
       ]
     },
@@ -298,58 +379,7 @@
             "d7c6d471-0e42-4f73-8c2b-4c4203227d0e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:36:38Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_407947f52dc5d33445fb",
-      "name": "OUi Radio Rodrigues",
-      "country": "MU",
-      "subdivision": "Mauritius",
-      "languages": [
-        "en",
-        "fr"
-      ],
-      "categories": [
-        "religious",
-        "talk"
-      ],
-      "tags": [
-        "christian",
-        "christian music",
-        "christian talk",
-        "christian-gospel",
-        "gospel",
-        "island",
-        "mauritius",
-        "rodrigues"
-      ],
-      "homepage": "https://rod.ouiradio.com/",
-      "favicon": "https://rod.ouiradio.com/images/OUi-Radio-Rodrigues-Logo.png",
-      "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-03-31T12:29:01Z",
-      "streams": [
-        {
-          "id": "aws_40ff316ba34beddcd648",
-          "stationId": "awb_407947f52dc5d33445fb",
-          "name": "OUi Radio Rodrigues",
-          "country": "MU",
-          "url": "https://mu1stream.mushost.com:8554/",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "385b3d31-8952-464f-a1f1-a86b68d3c35e",
-            "91be8181-df6c-4874-8f1a-dabd6fdc943e"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:56:56Z"
+          "lastCheckedAt": "2026-12-02T02:09:06Z"
         }
       ]
     },
@@ -393,7 +423,49 @@
             "MU:radio-7-mauritius"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:02:15Z"
+          "lastCheckedAt": "2026-12-02T10:10:53Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_3c258686cddbb8294432",
+      "name": "Radio Moris",
+      "country": "MU",
+      "subdivision": "Mauritius",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "mauritius",
+        "mu"
+      ],
+      "homepage": "https://azc.radiomoris.com/",
+      "favicon": "https://ui-avatars.com/api/?name=Radio+Moris&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:46:56Z",
+      "streams": [
+        {
+          "id": "aws_6e970e972d5cefa34ecc",
+          "stationId": "awb_3c258686cddbb8294432",
+          "name": "Radio Moris",
+          "country": "MU",
+          "url": "https://azc.radiomoris.com:8010/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "043d2ca5-a883-45bb-93ef-4cdc21e7ea89"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:46:57Z"
         }
       ]
     },
@@ -433,7 +505,7 @@
             "MU:radio-one"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:21:33Z"
+          "lastCheckedAt": "2026-12-02T01:37:51Z"
         }
       ]
     },
@@ -473,7 +545,7 @@
             "MU:radio-plus-indiz"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:23:40Z"
+          "lastCheckedAt": "2026-12-02T10:24:06Z"
         }
       ]
     },
@@ -498,7 +570,7 @@
       "favicon": "https://live.radioplus.mu/wp-content/uploads/elementor/thumbs/radioplus-qohb3n7nfwchk09bu0c6dm1hvtjgr7523yeok8btoq.jpg",
       "type": null,
       "sourceCount": 2,
-      "updatedAt": "2026-10-28T02:20:55Z",
+      "updatedAt": "2026-12-02T05:32:58Z",
       "streams": [
         {
           "id": "aws_0ad47e8a02c7b7b67cbb",
@@ -519,7 +591,7 @@
             "MU:radio-plus-mauritius"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T02:20:57Z"
+          "lastCheckedAt": "2026-12-02T05:32:58Z"
         }
       ]
     },
@@ -556,7 +628,7 @@
             "beb06313-7d5c-4627-8360-f14b68e0e83d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:38:46Z"
+          "lastCheckedAt": "2026-12-01T22:34:58Z"
         }
       ]
     },
@@ -567,15 +639,11 @@
       "subdivision": "LE TAMPON",
       "languages": [],
       "categories": [],
-      "tags": [
-        "70",
-        "80",
-        "90"
-      ],
+      "tags": [],
       "homepage": "https://sensuelleradio.com/",
-      "favicon": "https://sensuelleradio.com/favicon.ico",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -589,15 +657,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "464fc4cc-3c6e-4b5d-92a8-9e4646c2f1da",
             "MU:sensuelle-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:52:18Z"
+          "lastCheckedAt": "2026-08-23"
         }
       ]
     },
@@ -636,7 +702,49 @@
             "MU:tamizen"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:20:02Z"
+          "lastCheckedAt": "2026-12-02T03:36:07Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ae8b456df44fd2734f06",
+      "name": "Zero Alpha Radio",
+      "country": "MU",
+      "subdivision": "Mauritius",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "mauritius",
+        "mu"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Zero+Alpha+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:56:58Z",
+      "streams": [
+        {
+          "id": "aws_dac3631a2dc79501ad6f",
+          "stationId": "awb_ae8b456df44fd2734f06",
+          "name": "Zero Alpha Radio",
+          "country": "MU",
+          "url": "https://26343.live.streamtheworld.com/SAM10AAC079_SC",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "88db9fd5-6f86-4811-86cc-00dd1be1dd62"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:56:58Z"
         }
       ]
     }

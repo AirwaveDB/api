@@ -14,18 +14,21 @@
         "rm"
       ],
       "categories": [
-        "news"
+        "news",
+        "pop",
+        "rock"
       ],
       "tags": [
         "infos",
         "music",
-        "news"
+        "news",
+        "pop rock"
       ],
       "homepage": "https://www.radiogrischa.ch/",
       "favicon": "https://www.radiogrischa.ch/themes/custom/grischa/images/logos/RG_Signet.png",
       "type": null,
-      "sourceCount": 3,
-      "updatedAt": "2026-08-24",
+      "sourceCount": 4,
+      "updatedAt": "2026-11-02T14:32:48Z",
       "streams": [
         {
           "id": "aws_ba6e2e867a9048e9fcf2",
@@ -46,7 +49,26 @@
             "db6893f4-cead-4749-83e6-a1b1dfb6f61b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:16:31Z"
+          "lastCheckedAt": "2026-12-02T09:01:24Z"
+        },
+        {
+          "id": "aws_1e5ae8281270f5dce617",
+          "stationId": "awb_7f53c922c48cef9fa00e",
+          "name": "Radio Grischa",
+          "country": "CH",
+          "url": "https://stream.radiogrischa.ch/radiogrischa/mp3_128/h%C3%B6rer",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "09ad3079-bfd3-4832-9689-d2582bf0cdf7"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T15:30:48Z"
         },
         {
           "id": "aws_47c4b470db641e8c5b31",
@@ -65,7 +87,7 @@
             "c00339e8-3742-4f64-83fd-6eb9f19ca5c5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:06:23Z"
+          "lastCheckedAt": "2026-12-02T12:03:29Z"
         }
       ]
     },
@@ -92,7 +114,7 @@
           "country": "CH",
           "url": "http://stream.srg-ssr.ch/srgssr/rr/aac/96",
           "codec": "aac",
-          "bitrate": 88,
+          "bitrate": 96,
           "protocol": "http",
           "hls": false,
           "sources": [
@@ -102,7 +124,7 @@
             "c66c41ff-f431-43df-853c-599c4d050cd4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:47:13Z"
+          "lastCheckedAt": "2026-12-02T07:27:42Z"
         }
       ]
     },
@@ -144,7 +166,7 @@
             "9608933a-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:29:56Z"
+          "lastCheckedAt": "2026-12-02T04:50:21Z"
         }
       ]
     },
@@ -183,7 +205,7 @@
           "country": "CH",
           "url": "https://stream.srg-ssr.ch/m/rr/aacp_32",
           "codec": "aac",
-          "bitrate": 88,
+          "bitrate": 96,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -193,7 +215,7 @@
             "ec7a3be1-40d0-4625-acdf-889237fcc4d9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:02:53Z"
+          "lastCheckedAt": "2026-12-02T06:20:29Z"
         }
       ]
     }

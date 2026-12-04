@@ -1,7 +1,7 @@
 {
   "code": "BW",
-  "stationCount": 6,
-  "streamCount": 6,
+  "stationCount": 9,
+  "streamCount": 9,
   "stations": [
     {
       "id": "awb_f8d0dd21f79067520007",
@@ -41,6 +41,48 @@
       ]
     },
     {
+      "id": "awb_2ab3b465f6dd2e9bf5c9",
+      "name": "Antenna Web Gaborone",
+      "country": "BW",
+      "subdivision": "Botswana",
+      "languages": [
+        "en",
+        "tn"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "botswana",
+        "bw"
+      ],
+      "homepage": "https://tinyurl.com/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:20:24Z",
+      "streams": [
+        {
+          "id": "aws_733259287c486efa45a6",
+          "stationId": "awb_2ab3b465f6dd2e9bf5c9",
+          "name": "Antenna Web Gaborone",
+          "country": "BW",
+          "url": "https://tinyurl.com/AntennaWebGaborone",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a3e9a601-4db7-4cdd-89ba-f44e2f4b70e0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:20:24Z"
+        }
+      ]
+    },
+    {
       "id": "awb_74cf2309f679c5df18ad",
       "name": "Duma FM",
       "country": "BW",
@@ -71,7 +113,7 @@
             "68c06be6-cab9-4c88-9872-6719839a287b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:11:09Z"
+          "lastCheckedAt": "2026-12-02T02:56:49Z"
         }
       ]
     },
@@ -108,7 +150,7 @@
             "89e6f90f-35e5-4dc4-9068-68ca4ef8c631"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:27:06Z"
+          "lastCheckedAt": "2026-12-02T04:26:24Z"
         }
       ]
     },
@@ -151,42 +193,142 @@
             "9627628e-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:22:15Z"
+          "lastCheckedAt": "2026-12-02T15:18:24Z"
         }
       ]
     },
     {
-      "id": "awb_e4836da131f89dc77e01",
-      "name": "Gabz-FM",
+      "id": "awb_35c0231567dc7cc81ebf",
+      "name": "JazzySoul Radio Nata",
       "country": "BW",
-      "subdivision": null,
-      "languages": [],
+      "subdivision": "Botswana",
+      "languages": [
+        "en",
+        "tn"
+      ],
       "categories": [],
-      "tags": [],
-      "homepage": "https://www.gabzfm.com/",
-      "favicon": "https://static.wixstatic.com/media/d5db8a_df3ec1fd291e481896ce3d394517d1b2~mv2.png/v1/fill/w_116,h_46,al_c,q_85,usm_1.20_1.00_0.01,enc_auto/logo.png",
+      "tags": [
+        "africa",
+        "botswana",
+        "bw"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=JazzySoul+Radio+Nata&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-14T22:54:06Z",
+      "updatedAt": "2026-12-02T08:37:53Z",
       "streams": [
         {
-          "id": "aws_23030f474cc7baa17ec4",
-          "stationId": "awb_e4836da131f89dc77e01",
-          "name": "Gabz-FM",
+          "id": "aws_18c57a6a395234d40e7f",
+          "stationId": "awb_35c0231567dc7cc81ebf",
+          "name": "JazzySoul Radio Nata",
           "country": "BW",
-          "url": "http://fmt01.egihosting.com:17721/;",
+          "url": "https://az13.yesstreaming.net:8360/radio.mp3",
           "codec": "mp3",
-          "bitrate": 96,
-          "protocol": "http",
+          "bitrate": 128,
+          "protocol": "https",
           "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "b9a14e44-cced-460d-a1b4-a2e5df52526c"
+            "4b55e126-ebed-4530-9616-d65aaba2af50"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:53:06Z"
+          "lastCheckedAt": "2026-12-02T08:37:54Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_928abe67e37cf2e0faf6",
+      "name": "Moagi Sharp FM",
+      "country": "BW",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "electronic",
+        "jazz",
+        "news",
+        "reggae",
+        "rock",
+        "sports"
+      ],
+      "tags": [
+        "house",
+        "jazz",
+        "news",
+        "reggae",
+        "rock",
+        "sports"
+      ],
+      "homepage": "https://moagi-sharp-fm.page.radio/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-25T14:22:49Z",
+      "streams": [
+        {
+          "id": "aws_48c589b83159f859cedc",
+          "stationId": "awb_928abe67e37cf2e0faf6",
+          "name": "Moagi Sharp FM",
+          "country": "BW",
+          "url": "https://play.radioking.io/moagi-sharp-fm/917321",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "56039fe9-7dfe-4c76-b0e1-2fd0c2968c62"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-30T14:23:19Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_13df0dc18025b60b1dcc",
+      "name": "The Cross FM",
+      "country": "BW",
+      "subdivision": "Botswana",
+      "languages": [
+        "en",
+        "tn"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "botswana",
+        "bw"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=The+Cross+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:52:42Z",
+      "streams": [
+        {
+          "id": "aws_a37eba1b2f6602045b7c",
+          "stationId": "awb_13df0dc18025b60b1dcc",
+          "name": "The Cross FM",
+          "country": "BW",
+          "url": "https://stream.radiojar.com/pwd30v5rv98uv",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c88db85e-c12e-488e-a09a-7bc044faa306"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:52:42Z"
         }
       ]
     },
@@ -221,7 +363,7 @@
             "7057d1f1-729f-4aae-bccd-987331d87ee8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:33:25Z"
+          "lastCheckedAt": "2026-12-01T21:38:19Z"
         }
       ]
     }

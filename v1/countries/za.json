@@ -1,7 +1,7 @@
 {
   "code": "ZA",
-  "stationCount": 194,
-  "streamCount": 209,
+  "stationCount": 220,
+  "streamCount": 233,
   "stations": [
     {
       "id": "awb_a88754c389c94f7b7d24",
@@ -34,7 +34,7 @@
             "49cac6f8-ff6d-4d71-861d-c357e1ffea55"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:36:46Z"
+          "lastCheckedAt": "2026-12-02T01:36:16Z"
         },
         {
           "id": "aws_6a009bef1d3c88fcf134",
@@ -53,7 +53,7 @@
             "e9167f0a-5551-4952-b9ec-e2fb66879fc9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:17:13Z"
+          "lastCheckedAt": "2026-12-01T22:48:31Z"
         }
       ]
     },
@@ -84,7 +84,7 @@
           "stationId": "awb_311dff2df7476a643558",
           "name": "702 Johannesburg",
           "country": "ZA",
-          "url": "http://21633.live.streamtheworld.com/FM702_SC",
+          "url": "http://22673.live.streamtheworld.com:3690/FM702_SC",
           "codec": "mp3",
           "bitrate": 64,
           "protocol": "http",
@@ -96,7 +96,50 @@
             "96192d12-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:09:46Z"
+          "lastCheckedAt": "2026-12-02T10:17:51Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_bb1bf2460ca77dd3d783",
+      "name": "90.6 FM",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": "https://albert.antfarm.co.za/",
+      "favicon": "https://ui-avatars.com/api/?name=90.6+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:20:23Z",
+      "streams": [
+        {
+          "id": "aws_b22a4a637a89ba5f638b",
+          "stationId": "awb_bb1bf2460ca77dd3d783",
+          "name": "90.6 FM",
+          "country": "ZA",
+          "url": "https://albert.antfarm.co.za/vcr/vcr.stream/playlist.m3u8",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a5c18f12-ad71-47d4-acb6-90859b01cec8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:20:23Z"
         }
       ]
     },
@@ -113,8 +156,8 @@
       "homepage": "https://919.co.za/",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-01-15T01:39:32Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-01-15T01:36:04Z",
       "streams": [
         {
           "id": "aws_f09811e7e2a9f6f56194",
@@ -133,26 +176,7 @@
             "dcead878-3e26-4a2c-a441-f99fe560cd76"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:30:40Z"
-        },
-        {
-          "id": "aws_94fcb4697645263fde32",
-          "stationId": "awb_30fb361e8ad23f7aa4e8",
-          "name": "919",
-          "country": "ZA",
-          "url": "https://edge.iono.fm/xice/112_medium.aac",
-          "codec": "aac",
-          "bitrate": 0,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "7d9c37ec-0129-499c-9cf3-6c5fd30c0cc7"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:09:10Z"
+          "lastCheckedAt": "2026-12-02T15:46:37Z"
         }
       ]
     },
@@ -187,7 +211,7 @@
           "stationId": "awb_4964fd9751051e401d88",
           "name": "94.7",
           "country": "ZA",
-          "url": "http://27943.live.streamtheworld.com:3690/FM947AAC_SC",
+          "url": "http://27863.live.streamtheworld.com/FM947AAC_SC",
           "codec": "aac+",
           "bitrate": 32,
           "protocol": "http",
@@ -199,7 +223,7 @@
             "ab05e667-14e1-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:37:40Z"
+          "lastCheckedAt": "2026-12-02T06:39:21Z"
         }
       ]
     },
@@ -214,7 +238,7 @@
       "homepage": "http://www.947.co.za/?override=true",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-06-28T07:13:59Z",
       "streams": [
         {
@@ -231,11 +255,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "a065d794-90bd-40ae-bbf7-90e228dec333",
-            "e0ed999c-584b-4441-b501-e9895f3b0914"
+            "a065d794-90bd-40ae-bbf7-90e228dec333"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:32:38Z"
+          "lastCheckedAt": "2026-12-02T14:06:06Z"
         }
       ]
     },
@@ -268,7 +291,7 @@
           "stationId": "awb_b227b713b04bc9f4d8b1",
           "name": "947",
           "country": "ZA",
-          "url": "http://27753.live.streamtheworld.com/FM947_SC",
+          "url": "http://27913.live.streamtheworld.com/FM947_SC",
           "codec": "mp3",
           "bitrate": 64,
           "protocol": "http",
@@ -280,7 +303,7 @@
             "9610b7f6-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T22:46:34Z"
+          "lastCheckedAt": "2026-12-02T04:23:37Z"
         }
       ]
     },
@@ -317,7 +340,7 @@
             "e4617145-dce9-460a-8afc-fcc446711cfe"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:06:37Z"
+          "lastCheckedAt": "2026-12-02T07:54:14Z"
         }
       ]
     },
@@ -356,7 +379,7 @@
             "4c41fb58-fe5c-419e-bad7-ea81e4932092"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:01:38Z"
+          "lastCheckedAt": "2026-12-02T06:39:19Z"
         }
       ]
     },
@@ -391,7 +414,7 @@
             "7701a154-1bd7-4e88-86a8-ee1d0c8ef33e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:03:00Z"
+          "lastCheckedAt": "2026-12-02T00:38:16Z"
         }
       ]
     },
@@ -426,7 +449,7 @@
             "629c8df6-1cbb-4602-bc26-c4c580228759"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:44:49Z"
+          "lastCheckedAt": "2026-12-01T21:38:53Z"
         }
       ]
     },
@@ -461,7 +484,7 @@
             "2128490c-0414-4555-8146-596bb234e7da"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:49:47Z"
+          "lastCheckedAt": "2026-12-02T14:13:46Z"
         }
       ]
     },
@@ -496,7 +519,7 @@
             "b7c46425-7fd3-4176-8e57-e3916ace3fd2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:18:40Z"
+          "lastCheckedAt": "2026-12-02T02:46:27Z"
         }
       ]
     },
@@ -531,7 +554,50 @@
             "e361fbe4-ca90-42f3-9abe-deda661fc149"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:10:00Z"
+          "lastCheckedAt": "2026-12-02T01:53:17Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4d6862f71e40c4f5652c",
+      "name": "All Jazz Radio ZA",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": "https://zas3.ndx.co.za/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzas3.ndx.co.za&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:20:22Z",
+      "streams": [
+        {
+          "id": "aws_241ea8a338a5e6a523cf",
+          "stationId": "awb_4d6862f71e40c4f5652c",
+          "name": "All Jazz Radio ZA",
+          "country": "ZA",
+          "url": "https://zas3.ndx.co.za:8056/stream",
+          "codec": "mp3",
+          "bitrate": 160,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ed85e634-3937-43d4-be20-288602c91713"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:20:22Z"
         }
       ]
     },
@@ -551,8 +617,8 @@
       "homepage": "https://radiosa.org/amapiano/",
       "favicon": "https://cdn.webrad.io/images/logos/radiosa-org/amapiano.png",
       "type": null,
-      "sourceCount": 4,
-      "updatedAt": "2026-08-22T21:59:19Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-01-15T04:22:03Z",
       "streams": [
         {
           "id": "aws_5a4a7d51510158771502",
@@ -571,7 +637,7 @@
             "bc6cebdf-e061-49db-a5d9-ce1131eb58a9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:50:16Z"
+          "lastCheckedAt": "2026-12-02T02:09:01Z"
         },
         {
           "id": "aws_afa1499780b933aa108a",
@@ -587,11 +653,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "2864685a-7ca7-4ed3-8f83-bb5e31c7f274",
             "cf477514-6fc0-446b-adf2-d252dba5ee75"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:12:53Z"
+          "lastCheckedAt": "2026-12-01T22:23:00Z"
         }
       ]
     },
@@ -626,7 +691,7 @@
             "ff4f6728-5280-4e06-8bba-80d31e93f191"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:27:04Z"
+          "lastCheckedAt": "2026-12-02T03:24:58Z"
         }
       ]
     },
@@ -641,8 +706,8 @@
       "homepage": "https://www.audiolounge247.co.za/",
       "favicon": "https://audiolounge247.co.za/logo.png",
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-08-17T12:59:33Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-08-01T13:57:36Z",
       "streams": [
         {
           "id": "aws_104a08c9ce8e3bcb8a68",
@@ -658,11 +723,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "45a3bc9a-02ff-422f-8d34-5c7ae62c293e",
             "dbe0d0a6-432e-4da2-9825-d575d27a49ca"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:48:20Z"
+          "lastCheckedAt": "2026-12-02T02:46:24Z"
         }
       ]
     },
@@ -708,48 +772,93 @@
             "888ea4f5-4525-4ac0-b3b4-9427137d5053"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:44:24Z"
+          "lastCheckedAt": "2026-12-02T04:40:08Z"
         }
       ]
     },
     {
-      "id": "awb_f663f7663db26e308b80",
-      "name": "Befonk in stereo",
+      "id": "awb_f61c7136f7e6019f3924",
+      "name": "BayFM",
       "country": "ZA",
-      "subdivision": "Pretoria",
+      "subdivision": "South Africa",
       "languages": [
-        "af"
+        "af",
+        "en",
+        "zu"
       ],
-      "categories": [
-        "pop"
-      ],
+      "categories": [],
       "tags": [
-        "pop"
+        "africa",
+        "south-africa",
+        "za"
       ],
-      "homepage": "https://c42.radioboss.fm:8073/stream",
-      "favicon": "https://open.spotify.com/user/31hyxl7mwvprh7euli3ywlh5rf3u?si=63SHSEjVRrC09Y9EmjGkYA",
+      "homepage": "https://zas7.ndx.co.za/",
+      "favicon": "https://ui-avatars.com/api/?name=BayFM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-05-24T11:40:29Z",
+      "updatedAt": "2026-12-02T08:23:35Z",
       "streams": [
         {
-          "id": "aws_a1e5ce867c1a514d16be",
-          "stationId": "awb_f663f7663db26e308b80",
-          "name": "Befonk in stereo",
+          "id": "aws_c34610fa44c91ea988d4",
+          "stationId": "awb_f61c7136f7e6019f3924",
+          "name": "BayFM",
           "country": "ZA",
-          "url": "https://c42.radioboss.fm:8073/stream",
-          "codec": "mp3",
-          "bitrate": 128,
+          "url": "https://zas7.ndx.co.za:8032/stream",
+          "codec": "aac",
+          "bitrate": 48,
           "protocol": "https",
           "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "7d91876d-7035-40ba-a434-c2e74d8374ca"
+            "b5643ff5-8455-4132-b0f1-d352b7e4950b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:23:20Z"
+          "lastCheckedAt": "2026-12-02T08:23:35Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_76c08fb15fb28326fb88",
+      "name": "Bigode Grosso",
+      "country": "ZA",
+      "subdivision": "maputo",
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "classical"
+      ],
+      "tags": [
+        "black music",
+        "classical",
+        "dance"
+      ],
+      "homepage": "https://www.owh.radio.br/",
+      "favicon": "https://cp-1.owh.radio.br/static/uploads/owh_s35236/album_art.1790703504.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-09T17:42:58Z",
+      "streams": [
+        {
+          "id": "aws_063bb1f4c11a655e094b",
+          "stationId": "awb_76c08fb15fb28326fb88",
+          "name": "Bigode Grosso",
+          "country": "ZA",
+          "url": "https://cp-1.owh.radio.br/listen/owh_s35468/radio-mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "89804a29-d338-4d0e-8f7f-af63061b82eb"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-29T19:45:38Z"
         }
       ]
     },
@@ -764,8 +873,8 @@
       "homepage": "https://www.bokradio.co.za/",
       "favicon": "https://www.bokradio.co.za/wp-content/uploads/2020/06/logo-4-1-100x100.png",
       "type": null,
-      "sourceCount": 3,
-      "updatedAt": "2026-06-27T13:45:22Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-01-17T07:16:35Z",
       "streams": [
         {
           "id": "aws_a67bedc586384ae09cf0",
@@ -784,7 +893,7 @@
             "a45361ad-fe7f-47d2-89a6-db858c9d0e1d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:27:07Z"
+          "lastCheckedAt": "2026-12-02T03:56:14Z"
         },
         {
           "id": "aws_38e864ef626955ff818c",
@@ -800,48 +909,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "64ac2d85-61c5-4752-a1be-d3af5b539108",
             "e348e898-96ac-443e-aa03-d6c76d36301c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:14:26Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_05d1ee19bf7530d4ae6c",
-      "name": "Bokradio",
-      "country": "ZA",
-      "subdivision": null,
-      "languages": [
-        "af"
-      ],
-      "categories": [],
-      "tags": [],
-      "homepage": "http://bokradio.co.za/",
-      "favicon": "http://fmradiobuffer.co.za/wp-content/uploads/2015/03/bok-radio-top-40.jpg",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T03:20:40Z",
-      "streams": [
-        {
-          "id": "aws_0c6d3103c2b09db49b79",
-          "stationId": "awb_05d1ee19bf7530d4ae6c",
-          "name": "Bokradio",
-          "country": "ZA",
-          "url": "http://bokradio.highquality.radiostream.co.za/",
-          "codec": "mp3",
-          "bitrate": 96,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "fd4982b0-41c2-11e8-b74d-52543be04c81"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:23:45Z"
+          "lastCheckedAt": "2026-12-02T02:19:49Z"
         }
       ]
     },
@@ -884,7 +955,7 @@
             "9621d2a4-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:46:53Z"
+          "lastCheckedAt": "2026-12-02T05:49:20Z"
         },
         {
           "id": "aws_e63bc97ef590fad85504",
@@ -903,7 +974,7 @@
             "6f36e760-be10-4d43-9e99-1915cc543bad"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:07:35Z"
+          "lastCheckedAt": "2026-12-02T09:51:19Z"
         }
       ]
     },
@@ -928,7 +999,7 @@
           "country": "ZA",
           "url": "https://play.streamafrica.net/chillwave",
           "codec": "mp3",
-          "bitrate": 0,
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -938,7 +1009,7 @@
             "9571c114-bcc1-4dca-9358-22cb831e0606"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:35:43Z"
+          "lastCheckedAt": "2026-12-02T01:27:51Z"
         }
       ]
     },
@@ -963,7 +1034,7 @@
           "country": "ZA",
           "url": "https://boxradio-edge-00.streamafrica.net/chillwave",
           "codec": "mp3",
-          "bitrate": 0,
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -973,42 +1044,7 @@
             "52e6aa2b-9d35-4b8c-938a-a91bac4140ed"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:18:40Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_d31b8e486c95bd0baa86",
-      "name": "BOX Dreamscapes",
-      "country": "ZA",
-      "subdivision": null,
-      "languages": [],
-      "categories": [],
-      "tags": [],
-      "homepage": "https://boxradio-edge-00.streamafrica.net/dreamscapes",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-14T22:54:07Z",
-      "streams": [
-        {
-          "id": "aws_48415670032fc06d2596",
-          "stationId": "awb_d31b8e486c95bd0baa86",
-          "name": "BOX Dreamscapes",
-          "country": "ZA",
-          "url": "https://boxradio-edge-00.streamafrica.net/dreamscapes",
-          "codec": "mp3",
-          "bitrate": 0,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "9415f050-3ff8-45a4-939d-7fe12ccf82b2"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:10:44Z"
+          "lastCheckedAt": "2026-12-01T23:34:56Z"
         }
       ]
     },
@@ -1056,7 +1092,7 @@
             "3618029d-4a05-4094-9097-3649255d265f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:28:43Z"
+          "lastCheckedAt": "2026-12-02T02:45:37Z"
         }
       ]
     },
@@ -1091,7 +1127,50 @@
             "8aaf34ac-10d3-4a0b-9822-3c5a7c4b75bb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:56:28Z"
+          "lastCheckedAt": "2026-12-02T03:47:12Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ab4da884e55ead090396",
+      "name": "By The Grace",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=By+The+Grace&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:26:27Z",
+      "streams": [
+        {
+          "id": "aws_7cda4c107ea5906d3fcc",
+          "stationId": "awb_ab4da884e55ead090396",
+          "name": "By The Grace",
+          "country": "ZA",
+          "url": "http://s7.voscast.com:9580/",
+          "codec": "mp3",
+          "bitrate": 256,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "58a06001-dcd0-4241-9ba0-75f2d939aeb5"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:26:27Z"
         }
       ]
     },
@@ -1126,7 +1205,7 @@
             "1b3437e8-cccb-4766-a422-7ef9b0d3dcba"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T09:56:45Z"
+          "lastCheckedAt": "2026-12-02T03:18:39Z"
         }
       ]
     },
@@ -1158,7 +1237,7 @@
           "stationId": "awb_0171080d7c2dc0b17a0e",
           "name": "Cape Talk",
           "country": "ZA",
-          "url": "http://28573.live.streamtheworld.com/CAPE_TALK_SC",
+          "url": "http://21633.live.streamtheworld.com/CAPE_TALK_SC",
           "codec": "mp3",
           "bitrate": 64,
           "protocol": "http",
@@ -1170,7 +1249,7 @@
             "961b24b2-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:39:56Z"
+          "lastCheckedAt": "2026-12-02T02:05:11Z"
         }
       ]
     },
@@ -1213,7 +1292,7 @@
             "b291f81b-288c-4f78-9953-06aed3277af4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:23:53Z"
+          "lastCheckedAt": "2026-12-02T04:44:59Z"
         }
       ]
     },
@@ -1254,7 +1333,50 @@
             "d7371c0b-e4f1-445c-b66a-9fb11d0b41c7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:24:16Z"
+          "lastCheckedAt": "2026-12-02T13:07:27Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_7a4b71f8abb422c9cc53",
+      "name": "Cape Winelands FM",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Cape+Winelands+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:26:29Z",
+      "streams": [
+        {
+          "id": "aws_af8c354165e437f3e020",
+          "stationId": "awb_7a4b71f8abb422c9cc53",
+          "name": "Cape Winelands FM",
+          "country": "ZA",
+          "url": "https://stream.zeno.fm/x265y658k0quv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8a798920-3df1-464e-8f39-200ee39d518b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:26:29Z"
         }
       ]
     },
@@ -1291,7 +1413,7 @@
             "5c38f647-53c0-4d59-95c8-2c3034953bc4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:53:42Z"
+          "lastCheckedAt": "2026-12-02T07:52:03Z"
         }
       ]
     },
@@ -1333,7 +1455,7 @@
             "cc43705f-e328-463b-ae81-b9aef27a9358"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:52:09Z"
+          "lastCheckedAt": "2026-12-01T23:06:01Z"
         }
       ]
     },
@@ -1341,14 +1463,14 @@
       "id": "awb_667efc06f349b0289d19",
       "name": "Cassette Radio",
       "country": "ZA",
-      "subdivision": "Durban",
+      "subdivision": "KZN",
       "languages": [],
       "categories": [],
       "tags": [],
       "homepage": "https://app.megazone.fm/",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-01-14T22:54:12Z",
       "streams": [
         {
@@ -1365,11 +1487,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "61fa9e9d-afeb-422c-bc0a-b22138ac674d",
             "81e6e014-151d-4a43-a5c5-09af4adfb9ea"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T02:07:52Z"
+          "lastCheckedAt": "2026-12-02T02:29:10Z"
         }
       ]
     },
@@ -1412,7 +1533,7 @@
             "db841ae9-452c-4479-a4cc-cc789fe9b69b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:37:15Z"
+          "lastCheckedAt": "2026-12-02T02:49:33Z"
         }
       ]
     },
@@ -1447,7 +1568,50 @@
             "b65fccc0-1e7c-4337-acff-b64d19e84e95"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:08:12Z"
+          "lastCheckedAt": "2026-12-02T10:26:23Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_1395cc4d311ea255ceed",
+      "name": "Channel Islam",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Channel+Islam&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:26:28Z",
+      "streams": [
+        {
+          "id": "aws_eca020859410ff39e4a4",
+          "stationId": "awb_1395cc4d311ea255ceed",
+          "name": "Channel Islam",
+          "country": "ZA",
+          "url": "https://edge.iono.fm/xice/109_medium.aac",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "fefe87a9-0e59-4ddf-91e7-c2a969779ec3"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:26:28Z"
         }
       ]
     },
@@ -1482,7 +1646,50 @@
             "a224255e-160e-4ade-8ef0-586e436f78b0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:31:32Z"
+          "lastCheckedAt": "2026-12-02T01:19:42Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_39633fffd1478f5a88f3",
+      "name": "Classic FM",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Classic+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:26:29Z",
+      "streams": [
+        {
+          "id": "aws_4a54d6ecae5c020ad912",
+          "stationId": "awb_39633fffd1478f5a88f3",
+          "name": "Classic FM",
+          "country": "ZA",
+          "url": "https://edge.iono.fm/xice/49_medium.mp3?p=embed",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7641fc64-c429-4c08-b693-5d464d491168"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:26:29Z"
         }
       ]
     },
@@ -1524,7 +1731,7 @@
             "5de8baec-2c0a-11e9-a35e-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:23:20Z"
+          "lastCheckedAt": "2026-12-02T06:14:26Z"
         }
       ]
     },
@@ -1563,7 +1770,53 @@
             "e9332006-0fb7-4d45-a03f-3e0aa1be1442"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:52:51Z"
+          "lastCheckedAt": "2026-12-02T04:42:50Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_471dbfd3a3fee001f4ca",
+      "name": "Daybreak Radio",
+      "country": "ZA",
+      "subdivision": "Free State",
+      "languages": [
+        "af",
+        "en"
+      ],
+      "categories": [
+        "religious",
+        "talk"
+      ],
+      "tags": [
+        "christian",
+        "music",
+        "preaching",
+        "talk"
+      ],
+      "homepage": "https://daybreakradio.inksnapp.com/",
+      "favicon": "https://daybreakradio.inksnapp.com/wp-content/uploads/2026/11/favicon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-13T11:35:15Z",
+      "streams": [
+        {
+          "id": "aws_877601fc133f9347fd9a",
+          "stationId": "awb_471dbfd3a3fee001f4ca",
+          "name": "Daybreak Radio",
+          "country": "ZA",
+          "url": "https://radio.inksnapp.co.za/listen/daybreak_radio/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "bb7ea5c2-8630-4cda-b211-9e2502dfa11d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-03T11:37:05Z"
         }
       ]
     },
@@ -1598,7 +1851,7 @@
             "6d608cbb-bb82-4e18-b5da-2982e66e6752"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:04:22Z"
+          "lastCheckedAt": "2026-12-02T03:38:41Z"
         }
       ]
     },
@@ -1637,7 +1890,7 @@
             "dd493e42-1c7c-4256-8277-53cf61452d88"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:14:34Z"
+          "lastCheckedAt": "2026-12-02T03:18:35Z"
         }
       ]
     },
@@ -1674,7 +1927,7 @@
             "ZA:east-coast-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:31:09Z"
+          "lastCheckedAt": "2026-12-02T04:21:35Z"
         }
       ]
     },
@@ -1717,7 +1970,7 @@
             "9618310a-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:33:29Z"
+          "lastCheckedAt": "2026-12-01T23:46:34Z"
         }
       ]
     },
@@ -1732,7 +1985,7 @@
       "homepage": "https://www.edenfm.co.za/",
       "favicon": "https://app.cue24.co.za/images/24/logo.png",
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-22T21:55:43Z",
       "streams": [
         {
@@ -1749,102 +2002,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "873528b4-4f42-49c8-9cff-8095d29625e7",
             "c400131c-c5ae-4272-bd38-dd95a072d18d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:24:16Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_5e6f0c26a8e64302f224",
-      "name": "Express 106.6FM",
-      "country": "ZA",
-      "subdivision": "Gauteng",
-      "languages": [
-        "af",
-        "en"
-      ],
-      "categories": [
-        "blues",
-        "country",
-        "electronic",
-        "folk",
-        "hip-hop",
-        "metal",
-        "pop",
-        "punk",
-        "reggae",
-        "religious",
-        "rock"
-      ],
-      "tags": [
-        "christian",
-        "christian blues",
-        "christian contemporary",
-        "christian country",
-        "christian dance",
-        "christian edm",
-        "christian folk",
-        "christian hip hop",
-        "christian hits",
-        "christian indie",
-        "christian metal",
-        "christian music",
-        "christian pop",
-        "christian praise",
-        "christian praise&worship",
-        "christian punk",
-        "christian r&b",
-        "christian rap",
-        "christian reggae",
-        "christian rock",
-        "christian top 20",
-        "christian top40",
-        "christian worship",
-        "gospel blues",
-        "gospel contemporary",
-        "gospel country",
-        "gospel dance",
-        "gospel edm",
-        "gospel folk",
-        "gospel hip-hop",
-        "gospel hits",
-        "gospel indie",
-        "gospel metal",
-        "gospel music",
-        "gospel pop",
-        "gospel praise",
-        "gospel punk",
-        "gospel r&b",
-        "gospel rap",
-        "gospel reggae"
-      ],
-      "homepage": "https://www.express-fm.co.za/listen",
-      "favicon": "https://www.express-fm.co.za/image/catalog/express_fm_logo_in_colour.png",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-02-15T18:38:35Z",
-      "streams": [
-        {
-          "id": "aws_cfc94d3eff86ebe182e5",
-          "stationId": "awb_5e6f0c26a8e64302f224",
-          "name": "Express 106.6FM",
-          "country": "ZA",
-          "url": "http://198.7.59.28:34235/stream",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "6e3c6a56-f0e1-4ac8-a640-af2c3103f430"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:34:28Z"
+          "lastCheckedAt": "2026-12-01T21:44:55Z"
         }
       ]
     },
@@ -1935,7 +2096,7 @@
             "c29a8ef0-f80c-4263-a371-061e503d34b7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:51:00Z"
+          "lastCheckedAt": "2026-12-02T03:53:04Z"
         }
       ]
     },
@@ -1977,7 +2138,7 @@
             "3a05a166-c046-4db8-9cc2-fc64aac53564"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:19:30Z"
+          "lastCheckedAt": "2026-12-02T05:57:10Z"
         }
       ]
     },
@@ -1986,25 +2147,20 @@
       "name": "Fine Music Radio",
       "country": "ZA",
       "subdivision": null,
-      "languages": [
-        "af",
-        "en"
-      ],
+      "languages": [],
       "categories": [
-        "classical",
-        "jazz"
+        "classical"
       ],
       "tags": [
         "classical",
-        "jazz",
         "m3u8",
         "music"
       ],
       "homepage": "http://www.fmr.co.za/",
       "favicon": "http://www.fmr.co.za/favicon.ico",
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-01-15T07:07:34Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-01-14T22:54:03Z",
       "streams": [
         {
           "id": "aws_f4ff79a18d5f8597f946",
@@ -2023,26 +2179,7 @@
             "961d5b7f-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:51:34Z"
-        },
-        {
-          "id": "aws_be8ac929709425a58905",
-          "stationId": "awb_7347875a52c7e4dedb9c",
-          "name": "Fine Music Radio",
-          "country": "ZA",
-          "url": "https://edge.iono.fm/xhls/fmr_live_high.m3u8",
-          "codec": "unknown",
-          "bitrate": 0,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "8bd6e684-e3f3-4ab8-8089-71e27f6ceb74"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:20:10Z"
+          "lastCheckedAt": "2026-12-02T04:24:35Z"
         }
       ]
     },
@@ -2077,7 +2214,7 @@
             "489e2233-2d46-4998-97ed-5708a0b06a7c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:35:33Z"
+          "lastCheckedAt": "2026-12-02T10:12:27Z"
         }
       ]
     },
@@ -2119,7 +2256,7 @@
             "854d7137-a38b-4b82-8dec-82e6014520f9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:08:12Z"
+          "lastCheckedAt": "2026-12-02T03:08:31Z"
         }
       ]
     },
@@ -2159,7 +2296,50 @@
             "f257e332-aca1-4859-af61-f4d2347403b3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:16:31Z"
+          "lastCheckedAt": "2026-12-02T15:29:43Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_a06177b369289c002269",
+      "name": "Good News Community",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Good+News+Community&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:30:33Z",
+      "streams": [
+        {
+          "id": "aws_fbc9bdd7034c4a7214f7",
+          "stationId": "awb_a06177b369289c002269",
+          "name": "Good News Community",
+          "country": "ZA",
+          "url": "https://edge.iono.fm/xice/155_medium.aac",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e6c6dc7a-9982-492e-bb54-07f713304ecf"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:30:33Z"
         }
       ]
     },
@@ -2194,7 +2374,7 @@
             "7ab42a01-97d4-4892-86e1-eb6f814b2687"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:47:59Z"
+          "lastCheckedAt": "2026-12-02T10:10:56Z"
         }
       ]
     },
@@ -2229,7 +2409,7 @@
             "146d7bfd-1488-47bf-bd1e-112b73671fa3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:11:25Z"
+          "lastCheckedAt": "2026-12-02T01:46:40Z"
         }
       ]
     },
@@ -2264,7 +2444,7 @@
             "bfefe2ec-00a4-484d-adb4-0337e27bb33d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:12:50Z"
+          "lastCheckedAt": "2026-12-02T12:36:56Z"
         }
       ]
     },
@@ -2282,13 +2462,7 @@
         "rock"
       ],
       "tags": [
-        "2000's",
-        "60's",
-        "70's",
-        "80's",
-        "90's",
         "afrikaans",
-        "all the hits",
         "easy listening",
         "pop",
         "rock",
@@ -2297,7 +2471,7 @@
       "homepage": "https://hartiesfm.com/",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-01-15T07:48:14Z",
       "streams": [
         {
@@ -2314,11 +2488,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "a61d65fb-63ed-43d6-a3ae-982a6aed4ecd",
             "e706282d-6ae5-46c4-8af1-a94caf5a102b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:21:44Z"
+          "lastCheckedAt": "2026-12-02T02:39:59Z"
         }
       ]
     },
@@ -2353,45 +2526,7 @@
             "87ec7035-0f4e-4334-ad13-7ca9898218a9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:56:11Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_2e0b5b55df9e063558b2",
-      "name": "Heaven FM",
-      "country": "ZA",
-      "subdivision": "Cape Town",
-      "languages": [
-        "en",
-        "sw"
-      ],
-      "categories": [],
-      "tags": [],
-      "homepage": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2Fs8BCMBe8SFoxoGmF4Gk5pqG5fudBTZsqHIsquERr3W0%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNJbHRpQ21Bb01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNJbHFpS29BZ01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE3MDc0ODg2MTUwMDA.webp&w=3840&q=100",
-      "favicon": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2Fs8BCMBe8SFoxoGmF4Gk5pqG5fudBTZsqHIsquERr3W0%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNJbHRpQ21Bb01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNJbHFpS29BZ01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE3MDc0ODg2MTUwMDA.webp&w=3840&q=100",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T03:45:08Z",
-      "streams": [
-        {
-          "id": "aws_84d1c4f6a3f462988537",
-          "stationId": "awb_2e0b5b55df9e063558b2",
-          "name": "Heaven FM",
-          "country": "ZA",
-          "url": "https://stream.zeno.fm/eequgfw72hhvv",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "0c9260f9-0b4b-4f9a-8c1f-d76905e16542"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:48:20Z"
+          "lastCheckedAt": "2026-12-02T04:49:19Z"
         }
       ]
     },
@@ -2433,7 +2568,50 @@
             "da81140d-96ed-49fe-a17d-761de31f6d19"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:13:35Z"
+          "lastCheckedAt": "2026-12-01T23:38:09Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_92a6e56bf547bfbe141d",
+      "name": "HOPE FM",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": "https://zas7.ndx.co.za/",
+      "favicon": "https://ui-avatars.com/api/?name=HOPE+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:37:56Z",
+      "streams": [
+        {
+          "id": "aws_de68bbdea1a84cfb6662",
+          "stationId": "awb_92a6e56bf547bfbe141d",
+          "name": "HOPE FM",
+          "country": "ZA",
+          "url": "https://zas7.ndx.co.za:8020/stream",
+          "codec": "aac",
+          "bitrate": 56,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "71ff4a02-98f2-4f86-8e02-e05938d246f0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:37:57Z"
         }
       ]
     },
@@ -2470,7 +2648,7 @@
             "d6647132-efaf-4de4-a76b-7e71383117b8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:54:38Z"
+          "lastCheckedAt": "2026-12-02T04:25:31Z"
         }
       ]
     },
@@ -2507,7 +2685,7 @@
             "ZA:hot-102-7-fm-club"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:59:20Z"
+          "lastCheckedAt": "2026-12-02T01:55:20Z"
         }
       ]
     },
@@ -2548,7 +2726,7 @@
             "510d8a58-3270-4aa6-b996-57436cc507ba"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:23:40Z"
+          "lastCheckedAt": "2026-12-02T08:26:03Z"
         }
       ]
     },
@@ -2583,7 +2761,7 @@
             "c0ba91ff-e31a-4fac-bc5c-0fda77fb12cc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:35:22Z"
+          "lastCheckedAt": "2026-12-02T00:40:41Z"
         }
       ]
     },
@@ -2620,7 +2798,50 @@
             "e703d33b-d498-11e8-a54a-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:40:16Z"
+          "lastCheckedAt": "2026-12-02T15:43:29Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_2fc55e8ca84d31e9ec1c",
+      "name": "IFM",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=IFM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:38:04Z",
+      "streams": [
+        {
+          "id": "aws_472cc945f4aaf5d2d28a",
+          "stationId": "awb_2fc55e8ca84d31e9ec1c",
+          "name": "IFM",
+          "country": "ZA",
+          "url": "http://s7.voscast.com:9538/stream1529424118219/1",
+          "codec": "mp3",
+          "bitrate": 64,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f882eec5-78df-4622-9b08-47ca225bfa5e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:38:04Z"
         }
       ]
     },
@@ -2655,7 +2876,7 @@
             "a096b4e7-0c07-4dea-988e-2c5a09b03fd7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:47:21Z"
+          "lastCheckedAt": "2026-12-01T23:38:04Z"
         },
         {
           "id": "aws_27a52493086b0f689b9b",
@@ -2674,7 +2895,7 @@
             "ff2c9f53-d5b6-40b5-ba2a-64b381ff997f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:44:57Z"
+          "lastCheckedAt": "2026-12-02T01:49:59Z"
         }
       ]
     },
@@ -2709,7 +2930,7 @@
             "8215d10f-6f5e-4e07-a4bc-fe83548ebc3e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T02:07:52Z"
+          "lastCheckedAt": "2026-12-02T14:01:42Z"
         }
       ]
     },
@@ -2744,7 +2965,50 @@
             "91dbdf0b-57d0-452e-aaad-a1e0dabc7e17"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:29:40Z"
+          "lastCheckedAt": "2026-12-02T00:36:37Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b3ea674ff628e3f528cc",
+      "name": "Inanda FM 884",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Inanda+FM+884&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:38:00Z",
+      "streams": [
+        {
+          "id": "aws_ee8d2d81c68f85add28b",
+          "stationId": "awb_b3ea674ff628e3f528cc",
+          "name": "Inanda FM 884",
+          "country": "ZA",
+          "url": "https://streaming.fabrik.fm/inandafm/echocast/audio/low/index.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "fbab6cca-cb91-43f3-8eb4-a9e3a739aa4a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:38:01Z"
         }
       ]
     },
@@ -2789,42 +3053,7 @@
             "84a1258a-a45a-4ede-8008-e27f89107d65"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:58:59Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_1becb1fd2659cb32e8e4",
-      "name": "Jacaranda",
-      "country": "ZA",
-      "subdivision": "Gauteng",
-      "languages": [],
-      "categories": [],
-      "tags": [],
-      "homepage": null,
-      "favicon": "https://static.iono.fm/files/p155/logo_155_20210311_154401_600.jpg",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-14T22:54:06Z",
-      "streams": [
-        {
-          "id": "aws_6548be306608862a3bad",
-          "stationId": "awb_1becb1fd2659cb32e8e4",
-          "name": "Jacaranda",
-          "country": "ZA",
-          "url": "https://live.jacarandafm.com/jacarandahigh.mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "85d2f4f2-08c8-4c4f-b41d-60e9c06c52e7"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:24:59Z"
+          "lastCheckedAt": "2026-12-01T22:07:06Z"
         }
       ]
     },
@@ -2849,8 +3078,8 @@
       "homepage": "https://www.jacarandafm.com/",
       "favicon": "https://turntable.kagiso.io/core/images/jacaranda/apple-touch-icon.png",
       "type": null,
-      "sourceCount": 5,
-      "updatedAt": "2026-07-23T12:11:15Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-06-28T07:13:07Z",
       "streams": [
         {
           "id": "aws_b6f68ba6caf3c411f93a",
@@ -2866,11 +3095,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "9614225b-0601-11e8-ae97-52543be04c81",
             "dfdd1b0a-2264-4e7a-bfdd-116b8b90cf32"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:20:56Z"
+          "lastCheckedAt": "2026-12-02T02:54:33Z"
         },
         {
           "id": "aws_fd65fd99aca43fd651b5",
@@ -2889,27 +3117,7 @@
             "4521215b-50ff-4d08-89a6-a023619001c2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:34:45Z"
-        },
-        {
-          "id": "aws_19f8339228554619c6cb",
-          "stationId": "awb_03c971a8995396f72790",
-          "name": "Jacaranda FM",
-          "country": "ZA",
-          "url": "https://live.jacarandafm.com/jacarandahigh.mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "7256b281-613a-4282-a541-560bc3a0bab7",
-            "cf1404fa-6fee-48a0-a85f-bab63f803dd5"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:25:57Z"
+          "lastCheckedAt": "2026-12-02T03:50:02Z"
         }
       ]
     },
@@ -2948,7 +3156,7 @@
             "baecc41d-5879-4294-aa09-0adefefb141f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:16:41Z"
+          "lastCheckedAt": "2026-12-01T23:49:40Z"
         }
       ]
     },
@@ -2983,7 +3191,7 @@
             "5fcebb16-26a8-4b9f-872d-94d686da58f5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:38:44Z"
+          "lastCheckedAt": "2026-12-02T02:33:25Z"
         }
       ]
     },
@@ -3025,7 +3233,50 @@
             "050ced6a-151c-11ea-a87e-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:30:39Z"
+          "lastCheckedAt": "2026-12-02T06:15:41Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_79c7e9d7704b89609526",
+      "name": "Joe FM",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Joe+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:38:03Z",
+      "streams": [
+        {
+          "id": "aws_129b624171a3c676187b",
+          "stationId": "awb_79c7e9d7704b89609526",
+          "name": "Joe FM",
+          "country": "ZA",
+          "url": "https://stream.zeno.fm/anyrmew32mzuv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6dc41ce3-5c9e-49f7-86c3-bdc93fff259b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:38:03Z"
         }
       ]
     },
@@ -3039,13 +3290,12 @@
         "classical"
       ],
       "tags": [
-        "classical",
-        "international"
+        "classical"
       ],
       "homepage": "https://joygospelradiogroup.webradiosite.com/",
       "favicon": "https://www.google.com/search?q=joy+gospel+radio+group&client=ms-android-mobicell&prmd=nmiv&sxsrf=APq-WBvKOVGQbCq5i6NX0F8KleM7OsyOlg:1647248530624&source=lnms&tbm=isch&sa=X&ved=2ahUKEwig6pj8nsX2AhWCYsAKHbWfBZQQ_AUoA3oECAIQAw&biw=377&bih=627&dpr=1.27#imgrc=seUxB2JYeu2ZVM",
       "type": null,
-      "sourceCount": 3,
+      "sourceCount": 2,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -3063,11 +3313,11 @@
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "22a21e54-0c74-4c29-868c-8e8dd6ab8f22",
-            "ZA:joy-gospel-radio"
+            "ZA:joy-gospel-radio",
+            "a12c36da-728a-4551-b4f3-318b6aaf015d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:37:11Z"
+          "lastCheckedAt": "2026-12-01T23:57:33Z"
         }
       ]
     },
@@ -3084,11 +3334,30 @@
         "regional radio"
       ],
       "homepage": "https://www.jozifm.co.za/",
-      "favicon": null,
+      "favicon": "https://media-cdn.socastsrm.com/uploads/station/1549/mobile_header_logo-6554c07da4068.png",
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-08-23",
+      "sourceCount": 3,
+      "updatedAt": "2026-11-29T02:53:38Z",
       "streams": [
+        {
+          "id": "aws_9df7eaffa7d255b46cba",
+          "stationId": "awb_81b0e8bcd153458644f9",
+          "name": "Jozi FM",
+          "country": "ZA",
+          "url": "https://edge.iono.fm/xice/51_high.aac?starttime=1795920724",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d455743e-7cdb-404f-8e8d-6cc4fbed05b9"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-29T02:53:41Z"
+        },
         {
           "id": "aws_e58904869b70bf9c22a4",
           "stationId": "awb_81b0e8bcd153458644f9",
@@ -3108,7 +3377,7 @@
             "e13e8d57-0608-11ea-afd6-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:05:20Z"
+          "lastCheckedAt": "2026-12-02T05:28:40Z"
         }
       ]
     },
@@ -3147,7 +3416,42 @@
             "ZA:jozi-fm-hifi-aac"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T22:06:05Z"
+          "lastCheckedAt": "2026-12-02T11:12:51Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b6a2afff8db51fc4ae86",
+      "name": "JustGospelRadio",
+      "country": "ZA",
+      "subdivision": "Gauteng",
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://justgospelrtv.co.za/",
+      "favicon": "https://cdn-profiles.tunein.com/s339980/images/logoq.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-02T04:13:57Z",
+      "streams": [
+        {
+          "id": "aws_b367e731582cbfe561af",
+          "stationId": "awb_b6a2afff8db51fc4ae86",
+          "name": "JustGospelRadio",
+          "country": "ZA",
+          "url": "https://stream.zeno.fm/yfr50tzge0hvv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a91f1b72-69b7-47b4-8d7a-c22c45f4a58b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T11:02:56Z"
         }
       ]
     },
@@ -3187,7 +3491,7 @@
             "ca97191f-aa31-49e9-b699-413aef9ffa1c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:50:29Z"
+          "lastCheckedAt": "2026-12-02T07:20:52Z"
         }
       ]
     },
@@ -3237,7 +3541,7 @@
             "55ed164c-9ca6-49dd-bf8c-1c4339507e3b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T17:29:18Z"
+          "lastCheckedAt": "2026-11-30T18:07:05Z"
         }
       ]
     },
@@ -3276,7 +3580,7 @@
             "d612cf1d-e3d6-4ed5-b12a-06eb4efbd8fe"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:49:26Z"
+          "lastCheckedAt": "2026-12-02T04:30:52Z"
         }
       ]
     },
@@ -3311,7 +3615,7 @@
             "c99495bd-d31c-4e31-9d39-479ac3fc65ca"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:54:12Z"
+          "lastCheckedAt": "2026-12-02T02:13:40Z"
         }
       ]
     },
@@ -3357,7 +3661,7 @@
             "ZA:kaya-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:55:06Z"
+          "lastCheckedAt": "2026-12-02T03:59:13Z"
         }
       ]
     },
@@ -3398,51 +3702,7 @@
             "119f07c3-81f0-4309-91e8-f46525f0d35d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:43:57Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_d3ba10105341f772ba43",
-      "name": "KFM 94.5",
-      "country": "ZA",
-      "subdivision": null,
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "pop",
-        "rock"
-      ],
-      "tags": [
-        "pop",
-        "rock"
-      ],
-      "homepage": "http://www.kfm.co.za/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-08-22T21:57:51Z",
-      "streams": [
-        {
-          "id": "aws_ae401073e8c62382f188",
-          "stationId": "awb_d3ba10105341f772ba43",
-          "name": "KFM 94.5",
-          "country": "ZA",
-          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KFM.mp3",
-          "codec": "mp3",
-          "bitrate": 64,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "16eb6e95-baa2-495f-8cda-6f6ee3c6d8d8",
-            "cd6d66e4-adc0-4284-9392-f1a1f87091d9"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:16:16Z"
+          "lastCheckedAt": "2026-12-02T01:56:59Z"
         }
       ]
     },
@@ -3481,53 +3741,7 @@
             "0fba8bc1-fa6f-4974-ac4e-227fa6812b22"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T22:11:42Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_da8ebfab040a383df3f3",
-      "name": "Kingdom Sounds Radio",
-      "country": "ZA",
-      "subdivision": "North West",
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "community",
-        "religious"
-      ],
-      "tags": [
-        "bible teaching",
-        "christian",
-        "community",
-        "family",
-        "gospel"
-      ],
-      "homepage": "https://www.kingdomsoundsradio.co.za/",
-      "favicon": null,
-      "type": "community",
-      "sourceCount": 1,
-      "updatedAt": "2026-09-25T15:06:37Z",
-      "streams": [
-        {
-          "id": "aws_2adbb9aa585c54fc84b9",
-          "stationId": "awb_da8ebfab040a383df3f3",
-          "name": "Kingdom Sounds Radio",
-          "country": "ZA",
-          "url": "https://radiohost.ifastekpanel.com/listen/kingdom/live",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "8e0c4b8b-4da3-492d-bc30-da929d481a30"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:38:09Z"
+          "lastCheckedAt": "2026-12-02T14:37:20Z"
         }
       ]
     },
@@ -3562,7 +3776,7 @@
             "9d60e5e6-db7c-4521-9de6-c2690f06e371"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:41:10Z"
+          "lastCheckedAt": "2026-12-02T09:13:24Z"
         }
       ]
     },
@@ -3602,7 +3816,42 @@
             "93c527ac-4897-4395-8e18-35601f6f6b48"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:54:38Z"
+          "lastCheckedAt": "2026-12-02T03:14:08Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_9b85874cdc08bd07e754",
+      "name": "KwaZulu-Natal - 104.4 FM SAfm",
+      "country": "ZA",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://www.radio-south-africa.co.za/safm",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-14T17:53:52Z",
+      "streams": [
+        {
+          "id": "aws_f31d952057d8e8a3a310",
+          "stationId": "awb_9b85874cdc08bd07e754",
+          "name": "KwaZulu-Natal - 104.4 FM SAfm",
+          "country": "ZA",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SAFMAAC.aac",
+          "codec": "aac+",
+          "bitrate": 48,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a987ef1c-0d2f-4089-84df-7bf6921fc28e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-29T17:57:08Z"
         }
       ]
     },
@@ -3647,7 +3896,7 @@
             "ZA:lekker-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:17:13Z"
+          "lastCheckedAt": "2026-12-02T02:55:33Z"
         }
       ]
     },
@@ -3682,7 +3931,7 @@
             "a3e9e91b-ab33-4524-a683-cf5ba8463e2e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:45:56Z"
+          "lastCheckedAt": "2026-12-02T02:34:12Z"
         }
       ]
     },
@@ -3717,7 +3966,7 @@
             "49970d3a-0a50-4655-8dfb-9065b279d662"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:34:21Z"
+          "lastCheckedAt": "2026-12-02T02:16:50Z"
         }
       ]
     },
@@ -3752,53 +4001,7 @@
             "a9861981-51ca-45c4-b0e1-444176ece18e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:56:28Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_31e9651d7bd9053df9f2",
-      "name": "Link FM (RSA-EC)",
-      "country": "ZA",
-      "subdivision": "Eastern Cape",
-      "languages": [
-        "en",
-        "xh"
-      ],
-      "categories": [
-        "news",
-        "religious"
-      ],
-      "tags": [
-        "christianity",
-        "gospel music",
-        "local news",
-        "weather"
-      ],
-      "homepage": "https://linkfm.co.za/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T03:56:47Z",
-      "streams": [
-        {
-          "id": "aws_e97dc219034662624e53",
-          "stationId": "awb_31e9651d7bd9053df9f2",
-          "name": "Link FM (RSA-EC)",
-          "country": "ZA",
-          "url": "https://de2.streamingpulse.com/ssl/LinkFM",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "003efaa4-e791-4095-84aa-81bedd09a986"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:31:11Z"
+          "lastCheckedAt": "2026-12-02T06:59:26Z"
         }
       ]
     },
@@ -3833,42 +4036,7 @@
             "1ff050a9-24ac-40dc-862a-7616080be46e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:09:18Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_bd165d477af2056f1a77",
-      "name": "LM Radio",
-      "country": "ZA",
-      "subdivision": null,
-      "languages": [],
-      "categories": [],
-      "tags": [],
-      "homepage": "https://lmradio.co.za/",
-      "favicon": "https://lmradio.co.za/wp-content/uploads/2024/03/LM-Radio-Light-Version.png",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-06-28T07:34:36Z",
-      "streams": [
-        {
-          "id": "aws_78eeb9ca00ff486e4bc3",
-          "stationId": "awb_bd165d477af2056f1a77",
-          "name": "LM Radio",
-          "country": "ZA",
-          "url": "https://ukwesta.streaming.broadcast.radio/lmradio",
-          "codec": "mp3",
-          "bitrate": 0,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "5fecda18-bea6-4ece-af7b-df83518ea016"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:18:48Z"
+          "lastCheckedAt": "2026-12-02T00:38:15Z"
         }
       ]
     },
@@ -3903,7 +4071,7 @@
             "e5a34365-80b9-41fc-bdd4-da7075cc5c19"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:11:10Z"
+          "lastCheckedAt": "2026-12-02T02:05:53Z"
         }
       ]
     },
@@ -3945,7 +4113,7 @@
             "617ed463-4b44-4856-8231-2dd57da2adbe"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:42:10Z"
+          "lastCheckedAt": "2026-12-02T04:44:59Z"
         }
       ]
     },
@@ -3980,7 +4148,7 @@
             "8e40a7ca-c66b-4875-b55f-dd4a20144aa6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T21:40:03Z"
+          "lastCheckedAt": "2026-12-01T21:46:03Z"
         }
       ]
     },
@@ -4025,7 +4193,7 @@
             "bffdc007-3f6b-445e-aa53-edd1ae20d040"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:46:15Z"
+          "lastCheckedAt": "2026-12-02T08:46:18Z"
         },
         {
           "id": "aws_147bf9f76ca6c803c55d",
@@ -4044,7 +4212,7 @@
             "f1248129-1d36-4075-8da8-d405e7ee2745"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:33:14Z"
+          "lastCheckedAt": "2026-12-01T22:46:42Z"
         },
         {
           "id": "aws_547d0cca366272d4bac8",
@@ -4063,7 +4231,7 @@
             "8286f8cd-c17d-4322-b58b-a4aafbba2b87"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:16:41Z"
+          "lastCheckedAt": "2026-12-02T00:48:08Z"
         },
         {
           "id": "aws_78887d68e5f71f88fd86",
@@ -4082,7 +4250,7 @@
             "6adfd307-cb44-4e0e-8fd0-85b272f02a78"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:13:44Z"
+          "lastCheckedAt": "2026-12-02T09:50:35Z"
         }
       ]
     },
@@ -4117,7 +4285,7 @@
             "f56e79d2-7b59-42b3-8a0a-f375c6f2d71a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:08:57Z"
+          "lastCheckedAt": "2026-12-01T22:21:01Z"
         }
       ]
     },
@@ -4152,7 +4320,50 @@
             "c31350b3-a41d-4e56-83fb-c02eb3be0679"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:26:03Z"
+          "lastCheckedAt": "2026-12-02T09:01:48Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f9e0d4e016f96edf0600",
+      "name": "Mbhashe FM",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": "https://zenolive.com/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:38:03Z",
+      "streams": [
+        {
+          "id": "aws_d8d0273eaf1419f4b673",
+          "stationId": "awb_f9e0d4e016f96edf0600",
+          "name": "Mbhashe FM",
+          "country": "ZA",
+          "url": "https://stream.zenolive.com/u5hrk66sxxquv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "854f753b-f999-4ca8-b87e-1c5fc32d7aab"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:38:03Z"
         }
       ]
     },
@@ -4187,7 +4398,7 @@
             "d844cb73-f62e-485d-8447-f120bf64616c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:44:24Z"
+          "lastCheckedAt": "2026-12-02T00:40:47Z"
         }
       ]
     },
@@ -4222,7 +4433,7 @@
             "bee57d58-d02e-47c9-9670-a40d4514edf6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:20:31Z"
+          "lastCheckedAt": "2026-12-02T10:08:03Z"
         }
       ]
     },
@@ -4257,7 +4468,7 @@
             "19bdb520-e481-4cf0-87dd-47a853da5be1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:11:10Z"
+          "lastCheckedAt": "2026-12-02T04:14:29Z"
         }
       ]
     },
@@ -4296,7 +4507,7 @@
             "058d5c5b-8d3b-4e21-b0a7-aebabdd0d817"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:35:33Z"
+          "lastCheckedAt": "2026-12-01T23:49:39Z"
         }
       ]
     },
@@ -4304,14 +4515,14 @@
       "id": "awb_32d479bfcb7207f7772a",
       "name": "Megazone South",
       "country": "ZA",
-      "subdivision": "KZN",
+      "subdivision": null,
       "languages": [],
       "categories": [],
       "tags": [],
       "homepage": "https://app.megazone.fm/",
       "favicon": null,
       "type": null,
-      "sourceCount": 3,
+      "sourceCount": 1,
       "updatedAt": "2026-01-14T22:54:12Z",
       "streams": [
         {
@@ -4328,11 +4539,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "a168cef4-140b-44b0-bc6e-6582ef3cdac6",
-            "c8de966e-df6f-445e-930d-d779227f5578"
+            "a31ea18b-9ba9-4368-ad2e-5da164cb53b8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:14:11Z"
+          "lastCheckedAt": "2026-12-02T05:52:24Z"
         }
       ]
     },
@@ -4367,7 +4577,7 @@
             "13942d11-f0e4-43e4-9e9b-3d3902944a2a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:36:45Z"
+          "lastCheckedAt": "2026-12-02T05:12:26Z"
         }
       ]
     },
@@ -4380,10 +4590,10 @@
       "categories": [],
       "tags": [],
       "homepage": "https://www.metrofm.co.za/metro-fm/",
-      "favicon": "https://www.metrofm.co.za/metro-fm/wp-content/uploads/2024/04/cropped-metro-fm-icon-32x32.png",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-09-09T07:18:52Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-09-09T07:05:59Z",
       "streams": [
         {
           "id": "aws_c19b4c7bb02d6d8baa7c",
@@ -4399,11 +4609,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "69554e68-f8f1-498b-b845-47c62484c0ae",
             "f8b2d07d-95ba-4553-a62b-92fcf0707904"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:11:53Z"
+          "lastCheckedAt": "2026-12-02T04:50:16Z"
         }
       ]
     },
@@ -4445,7 +4654,7 @@
             "bf31e986-2314-4fd8-b054-6254503dd704"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:28:36Z"
+          "lastCheckedAt": "2026-12-02T01:25:58Z"
         }
       ]
     },
@@ -4480,7 +4689,7 @@
             "cbad45e6-1de5-439a-8f5f-828100e79026"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:59:29Z"
+          "lastCheckedAt": "2026-12-02T09:20:58Z"
         }
       ]
     },
@@ -4527,7 +4736,7 @@
             "ZA:mix-93-8-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:20:10Z"
+          "lastCheckedAt": "2026-12-02T01:09:36Z"
         }
       ]
     },
@@ -4562,7 +4771,93 @@
             "3e3633dd-52f1-4a1f-8906-d542096a9b9a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:31:17Z"
+          "lastCheckedAt": "2026-12-02T01:26:54Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_903fcdb5a51d7d552254",
+      "name": "Moutse Community",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": "https://zas7.ndx.co.za/",
+      "favicon": "https://ui-avatars.com/api/?name=Moutse+Community&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:40:54Z",
+      "streams": [
+        {
+          "id": "aws_eaa5e22a24b204d55491",
+          "stationId": "awb_903fcdb5a51d7d552254",
+          "name": "Moutse Community",
+          "country": "ZA",
+          "url": "https://zas7.ndx.co.za:8042/stream",
+          "codec": "aac",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "9560d520-f6a0-4b20-b38d-390fa53e7096"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:40:54Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6a9a0656dc64d3f82b8a",
+      "name": "MPM",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=MPM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:40:58Z",
+      "streams": [
+        {
+          "id": "aws_0c6643eefb90fb7e305a",
+          "stationId": "awb_6a9a0656dc64d3f82b8a",
+          "name": "MPM",
+          "country": "ZA",
+          "url": "https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&port=9063&type=s1",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "caf31aae-c575-4c79-91a9-68991a31ac5e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:40:58Z"
         }
       ]
     },
@@ -4597,7 +4892,7 @@
             "7430efde-1fbe-4aa2-800b-4d70060d5e7e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:23:40Z"
+          "lastCheckedAt": "2026-12-02T03:21:57Z"
         }
       ]
     },
@@ -4632,7 +4927,7 @@
             "894dbee7-22de-4e58-822f-5b36d46da85c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:26:17Z"
+          "lastCheckedAt": "2026-12-02T15:44:34Z"
         }
       ]
     },
@@ -4667,7 +4962,7 @@
             "a30362c3-7e3d-45fa-a895-06594a248780"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:30:39Z"
+          "lastCheckedAt": "2026-12-02T08:02:02Z"
         }
       ]
     },
@@ -4704,7 +4999,50 @@
             "c0e0cede-b1bd-4a16-a51f-72e287829ae4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:15:02Z"
+          "lastCheckedAt": "2026-12-02T03:14:11Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_93ff04ac88bb728442b7",
+      "name": "OFM",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=OFM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:40:57Z",
+      "streams": [
+        {
+          "id": "aws_412e414ccb8b6ed61036",
+          "stationId": "awb_93ff04ac88bb728442b7",
+          "name": "OFM",
+          "country": "ZA",
+          "url": "https://edge.iono.fm/xice/ofm_live_high.aac",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ae275449-6fc5-4512-8fc7-a5ee875511db"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:40:57Z"
         }
       ]
     },
@@ -4750,7 +5088,7 @@
             "961e3141-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:49:11Z"
+          "lastCheckedAt": "2026-12-02T09:41:32Z"
         }
       ]
     },
@@ -4785,7 +5123,7 @@
             "60bf816d-9c12-462a-8921-adb18dee7479"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:09:34Z"
+          "lastCheckedAt": "2026-12-02T06:41:34Z"
         }
       ]
     },
@@ -4820,7 +5158,7 @@
             "045f3748-7488-4249-bf43-6feb7bb8db3d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:09:54Z"
+          "lastCheckedAt": "2026-12-02T08:02:49Z"
         }
       ]
     },
@@ -4859,7 +5197,7 @@
             "ZA:pep-feel-good-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:56:20Z"
+          "lastCheckedAt": "2026-12-02T04:42:51Z"
         }
       ]
     },
@@ -4898,7 +5236,7 @@
             "d4ad996c-fdbf-4f35-8de4-9a638e7f7509"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:11:59Z"
+          "lastCheckedAt": "2026-12-02T12:15:01Z"
         }
       ]
     },
@@ -4933,7 +5271,7 @@
             "3e0a9b36-3f58-4b68-be58-35b95f89d2c9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:31:31Z"
+          "lastCheckedAt": "2026-12-02T01:43:01Z"
         }
       ]
     },
@@ -4968,7 +5306,7 @@
             "682f0221-4dc9-45ea-b807-d0becd414a0f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:49:11Z"
+          "lastCheckedAt": "2026-12-01T21:40:49Z"
         }
       ]
     },
@@ -5003,7 +5341,7 @@
             "cf181801-2b36-42ca-b19b-216821da3871"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:09:47Z"
+          "lastCheckedAt": "2026-12-02T05:10:52Z"
         }
       ]
     },
@@ -5049,7 +5387,7 @@
             "ZA:power-98-7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:45:48Z"
+          "lastCheckedAt": "2026-12-01T23:39:48Z"
         }
       ]
     },
@@ -5086,7 +5424,7 @@
             "c1cb378c-014e-4835-a0e8-a6fc0cb40cb6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:18:26Z"
+          "lastCheckedAt": "2026-12-02T02:52:24Z"
         }
       ]
     },
@@ -5121,7 +5459,7 @@
             "68dee448-5980-4c10-ab8e-0674c7dd1fcd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:31:29Z"
+          "lastCheckedAt": "2026-12-02T14:29:23Z"
         },
         {
           "id": "aws_4e23bed564a98eda09a7",
@@ -5140,7 +5478,7 @@
             "e6dd9def-97d2-467b-9c07-bf5065f28959"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:41:27Z"
+          "lastCheckedAt": "2026-12-02T15:08:19Z"
         },
         {
           "id": "aws_0edd4b92cfeb07d9b10f",
@@ -5159,7 +5497,7 @@
             "0606fff2-73ce-4113-a283-2bbf4348b0cf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:37:05Z"
+          "lastCheckedAt": "2026-12-02T06:20:31Z"
         }
       ]
     },
@@ -5194,46 +5532,7 @@
             "7d1cd6bb-be5d-4064-9639-4adc513a7ea5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:29:04Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_f427da4eccb27e89537f",
-      "name": "Radio Bigode Grosso",
-      "country": "ZA",
-      "subdivision": "maputo",
-      "languages": [
-        "pt"
-      ],
-      "categories": [],
-      "tags": [
-        "popular"
-      ],
-      "homepage": "https://www.owh.radio.br/",
-      "favicon": "https://cp-1.owh.radio.br/static/uploads/owh_s35236/album_art.1790703504.jpg",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-10-23T12:56:11Z",
-      "streams": [
-        {
-          "id": "aws_1a2e28011463c5920b23",
-          "stationId": "awb_f427da4eccb27e89537f",
-          "name": "Radio Bigode Grosso",
-          "country": "ZA",
-          "url": "https://cp-1.owh.radio.br/listen/owh_s35236/radio-mp3",
-          "codec": "aac",
-          "bitrate": 96,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "ff6240ce-0f35-40c5-955b-54d6a2315b50"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T15:43:41Z"
+          "lastCheckedAt": "2026-12-02T04:44:07Z"
         }
       ]
     },
@@ -5257,8 +5556,8 @@
           "name": "Radio Bloem",
           "country": "ZA",
           "url": "https://stream.zeno.fm/9fg1eqywrf9uv",
-          "codec": "mp3",
-          "bitrate": 320,
+          "codec": "aac",
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -5268,7 +5567,50 @@
             "0e9f4ddc-e7d0-40dd-b838-40a727275e60"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:53:31Z"
+          "lastCheckedAt": "2026-12-02T02:19:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f543de1f870744eef3f0",
+      "name": "Radio Cape Pulpit",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Radio+Cape+Pulpit&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:43:42Z",
+      "streams": [
+        {
+          "id": "aws_8577845497cda2a521fd",
+          "stationId": "awb_f543de1f870744eef3f0",
+          "name": "Radio Cape Pulpit",
+          "country": "ZA",
+          "url": "https://edge.iono.fm/xice/110_medium.aac",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b174ddd5-56e8-46be-ae98-c51ade70d7ed"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:43:43Z"
         }
       ]
     },
@@ -5277,14 +5619,21 @@
       "name": "Radio Daspoort",
       "country": "ZA",
       "subdivision": "Pretoria",
-      "languages": [],
-      "categories": [],
-      "tags": [],
+      "languages": [
+        "af"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "afrikaans",
+        "pop"
+      ],
       "homepage": "https://c32.radioboss.fm:8899/stream",
       "favicon": null,
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-10-15T03:02:08Z",
+      "updatedAt": "2026-11-05T12:11:08Z",
       "streams": [
         {
           "id": "aws_7c7a8ebc56509b4ac03f",
@@ -5300,10 +5649,92 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "567e2590-44ca-4c67-a530-416e21a84280"
+            "bb9e94e7-0809-48ef-99bb-0e986b06d3ca"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T08:38:14Z"
+          "lastCheckedAt": "2026-11-30T14:49:21Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c0e2d215c7d6a9fa1b1b",
+      "name": "Radio Disa",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": "https://zas7.ndx.co.za/",
+      "favicon": "https://ui-avatars.com/api/?name=Radio+Disa&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:43:43Z",
+      "streams": [
+        {
+          "id": "aws_c69395ccca37562d8166",
+          "stationId": "awb_c0e2d215c7d6a9fa1b1b",
+          "name": "Radio Disa",
+          "country": "ZA",
+          "url": "https://zas7.ndx.co.za:8022/stream",
+          "codec": "aac",
+          "bitrate": 48,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b1ea1359-92a2-4d82-a684-505f3fffc120"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:43:43Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_38857775e88f5bc67907",
+      "name": "Radio Free Tankwa",
+      "country": "ZA",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [],
+      "tags": [
+        "african"
+      ],
+      "homepage": "https://www.radiofreetankwa.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-13T17:34:07Z",
+      "streams": [
+        {
+          "id": "aws_480924daab32409ed67f",
+          "stationId": "awb_38857775e88f5bc67907",
+          "name": "Radio Free Tankwa",
+          "country": "ZA",
+          "url": "https://a8.asurahosting.com:8810/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "13753f27-f094-42ac-a3d2-6ef7e634e4ee"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-28T17:38:29Z"
         }
       ]
     },
@@ -5338,7 +5769,7 @@
             "cd157ca8-dbae-40f2-8cf9-e6da02ccea4e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:42:09Z"
+          "lastCheckedAt": "2026-12-02T14:04:26Z"
         }
       ]
     },
@@ -5375,7 +5806,98 @@
             "bb59897c-65b7-4a5d-88fd-045b1d0a6938"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:57:31Z"
+          "lastCheckedAt": "2026-12-02T01:19:46Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f0e6210d19f2234a2b96",
+      "name": "Radio Inspirers",
+      "country": "ZA",
+      "subdivision": "Gauteng",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "religious",
+        "talk"
+      ],
+      "tags": [
+        "hadith",
+        "islam",
+        "prayer",
+        "quran",
+        "religion",
+        "spiritual",
+        "talk"
+      ],
+      "homepage": "https://radio.inspirers.ai/",
+      "favicon": "https://pub-e6cad2232a254205be709d1abf4799cc.r2.dev/radyo/logo/radio-inspirers.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T15:04:20Z",
+      "streams": [
+        {
+          "id": "aws_78fb6db9afa23cbba1ee",
+          "stationId": "awb_f0e6210d19f2234a2b96",
+          "name": "Radio Inspirers",
+          "country": "ZA",
+          "url": "https://a5.asurahosting.com:6760/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "be92ffa7-53c8-4078-a517-885c8ef8bf52"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T15:04:23Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ecb238e6944a8ad5f748",
+      "name": "Radio Islam",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": "https://radioislam.org.za/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioislam.org.za&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:44:08Z",
+      "streams": [
+        {
+          "id": "aws_5b0f2347694f751d5982",
+          "stationId": "awb_ecb238e6944a8ad5f748",
+          "name": "Radio Islam",
+          "country": "ZA",
+          "url": "http://listen.radioislam.org.za:8080/radioislam.mp3",
+          "codec": "mp3",
+          "bitrate": 64,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "95e77507-5fc3-452d-97d4-7ef128be92e4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:44:09Z"
         }
       ]
     },
@@ -5410,7 +5932,7 @@
             "b905e9d6-368f-4321-b90f-4a36ef02a296"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:59:52Z"
+          "lastCheckedAt": "2026-12-01T22:47:44Z"
         }
       ]
     },
@@ -5445,7 +5967,7 @@
             "aecc5c24-57bc-4ed4-aed1-34d1d5d3688b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:33:09Z"
+          "lastCheckedAt": "2026-12-02T14:29:27Z"
         }
       ]
     },
@@ -5480,7 +6002,7 @@
             "b5652db9-a4bc-4ec8-8dc4-2188e04eb044"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:24:23Z"
+          "lastCheckedAt": "2026-12-02T04:36:36Z"
         }
       ]
     },
@@ -5517,7 +6039,49 @@
             "b735c24f-0f5e-4f1d-9c1e-6f8c7fd312a7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:42:55Z"
+          "lastCheckedAt": "2026-12-02T09:55:50Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_54f5952e27cd8e47fd96",
+      "name": "Radio Overberg 2",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en"
+      ],
+      "categories": [
+        "community"
+      ],
+      "tags": [
+        "community radio"
+      ],
+      "homepage": "https://radiooverberg.co.za/",
+      "favicon": null,
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-11-02T09:52:48Z",
+      "streams": [
+        {
+          "id": "aws_c8165ae0f876e0a047d7",
+          "stationId": "awb_54f5952e27cd8e47fd96",
+          "name": "Radio Overberg 2",
+          "country": "ZA",
+          "url": "https://zas7.ndx.co.za:8040/stream",
+          "codec": "aac",
+          "bitrate": 48,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4b9179f5-dc92-4953-bc62-5a181d46aa39"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T12:16:37Z"
         }
       ]
     },
@@ -5554,7 +6118,7 @@
             "dbf646d1-2a66-440f-b5f7-1d16740e5042"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:22:04Z"
+          "lastCheckedAt": "2026-12-02T06:39:20Z"
         }
       ]
     },
@@ -5598,7 +6162,7 @@
             "ZA:radio-rosestad-100-6-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:31:02Z"
+          "lastCheckedAt": "2026-12-02T07:18:07Z"
         }
       ]
     },
@@ -5610,18 +6174,13 @@
       "languages": [
         "en"
       ],
-      "categories": [
-        "anime",
-        "pop"
-      ],
-      "tags": [
-        "k-pop"
-      ],
+      "categories": [],
+      "tags": [],
       "homepage": "https://app.megazone.fm/",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-01-15T01:10:16Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-01-15T00:31:56Z",
       "streams": [
         {
           "id": "aws_1fca33dfd546062217e0",
@@ -5637,11 +6196,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "8e5625fd-b4ec-4e11-a68a-5fa6fd8dd19b",
-            "a8b4567f-909c-485a-bce0-754d63b53f4f"
+            "8e5625fd-b4ec-4e11-a68a-5fa6fd8dd19b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:23:35Z"
+          "lastCheckedAt": "2026-12-02T15:40:17Z"
         }
       ]
     },
@@ -5676,7 +6234,7 @@
             "1680e92f-c3b2-451c-9d76-f1a9708daecb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:38:03Z"
+          "lastCheckedAt": "2026-12-02T04:59:11Z"
         }
       ]
     },
@@ -5711,7 +6269,7 @@
             "8ee4d023-658b-46bd-97f9-0bb7d38db4d2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:41:33Z"
+          "lastCheckedAt": "2026-12-02T08:52:09Z"
         }
       ]
     },
@@ -5731,7 +6289,7 @@
       "homepage": "https://rt1485.com/",
       "favicon": "https://rt1485.com/wp-content/uploads/2020/06/RTH-Logo01-W.png",
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-01-15T02:06:33Z",
       "streams": [
         {
@@ -5740,7 +6298,7 @@
           "name": "Radio Today",
           "country": "ZA",
           "url": "https://rt1485.out.airtime.pro/rt1485_b",
-          "codec": "mp3",
+          "codec": "aac",
           "bitrate": 64,
           "protocol": "https",
           "hls": false,
@@ -5748,11 +6306,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "8c0a5e3f-1c20-41be-9f81-efc3270b7b2c",
-            "bf83f318-ddb6-4d57-b0f1-4c9813855b9f"
+            "8c0a5e3f-1c20-41be-9f81-efc3270b7b2c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:04:04Z"
+          "lastCheckedAt": "2026-12-02T09:39:01Z"
         }
       ]
     },
@@ -5787,7 +6344,7 @@
             "9964eed0-d786-4bbb-9b95-dcdff4c6aa32"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:11:47Z"
+          "lastCheckedAt": "2026-12-01T23:20:16Z"
         }
       ]
     },
@@ -5822,7 +6379,7 @@
             "4a687830-f905-408e-a291-782bbb24071f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:05:29Z"
+          "lastCheckedAt": "2026-12-02T01:09:36Z"
         },
         {
           "id": "aws_193ad85859765288dfc7",
@@ -5841,7 +6398,7 @@
             "47b19cf6-3bb6-43fb-b3bb-de30e04d6a1a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:27:49Z"
+          "lastCheckedAt": "2026-12-02T07:56:40Z"
         }
       ]
     },
@@ -5876,7 +6433,7 @@
             "9b15a70a-8fa3-4797-a73a-575fa120e176"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:17:21Z"
+          "lastCheckedAt": "2026-12-02T02:05:03Z"
         }
       ]
     },
@@ -5911,7 +6468,7 @@
             "2ae7474d-ee79-49c3-8281-9622cf404995"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:24:23Z"
+          "lastCheckedAt": "2026-12-02T00:48:00Z"
         }
       ]
     },
@@ -5946,7 +6503,7 @@
             "721c3cda-5c8d-451f-afc1-f59da137d725"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:26:49Z"
+          "lastCheckedAt": "2026-12-02T08:16:26Z"
         }
       ]
     },
@@ -5955,7 +6512,10 @@
       "name": "Rainbow FM",
       "country": "ZA",
       "subdivision": null,
-      "languages": [],
+      "languages": [
+        "af",
+        "en"
+      ],
       "categories": [
         "religious"
       ],
@@ -5966,7 +6526,7 @@
       "favicon": "https://rainbowfm.co.za/wp-content/uploads/2024/08/cropped-rainbowfmicon-180x180.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-14T22:54:07Z",
+      "updatedAt": "2026-11-17T07:28:41Z",
       "streams": [
         {
           "id": "aws_a9caf1b639adb36e5613",
@@ -5985,7 +6545,7 @@
             "23606a1e-a4a2-472f-90dc-775d4b2dbbe3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:52:57Z"
+          "lastCheckedAt": "2026-12-02T09:06:08Z"
         }
       ]
     },
@@ -6020,7 +6580,7 @@
             "6b5a1935-6a40-4aed-82cd-84ce166873e9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T22:21:46Z"
+          "lastCheckedAt": "2026-12-02T00:19:55Z"
         }
       ]
     },
@@ -6057,7 +6617,7 @@
             "46b220e2-74d9-423b-83d6-d18a78e30542"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:28:38Z"
+          "lastCheckedAt": "2026-12-02T10:05:22Z"
         }
       ]
     },
@@ -6092,7 +6652,50 @@
             "b981e0c8-37f4-475d-9e09-9045731cbd7c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:23:09Z"
+          "lastCheckedAt": "2026-12-02T07:24:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_3d5e4b27f25b999a110c",
+      "name": "RMR",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=RMR&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:49:58Z",
+      "streams": [
+        {
+          "id": "aws_1879bbddbfbe3f2c17b0",
+          "stationId": "awb_3d5e4b27f25b999a110c",
+          "name": "RMR",
+          "country": "ZA",
+          "url": "https://edge.iono.fm/xice/70_medium.aac",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b39498f3-d79b-4aed-8d46-d39c2b2e72da"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:49:58Z"
         }
       ]
     },
@@ -6127,7 +6730,42 @@
             "1fc71dc2-88c5-4e0c-ba2f-7e4e6d194669"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:04:31Z"
+          "lastCheckedAt": "2026-12-02T01:18:12Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_e13ef8fd0b61c356b62b",
+      "name": "RSG - Radio Sonder Grense",
+      "country": "ZA",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://www.radio-south-africa.co.za/rsg",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-14T17:47:39Z",
+      "streams": [
+        {
+          "id": "aws_0225a8a084806ce4c3a6",
+          "stationId": "awb_e13ef8fd0b61c356b62b",
+          "name": "RSG - Radio Sonder Grense",
+          "country": "ZA",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RSG.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3febd017-def6-4bfa-b852-4c843a241b43"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-29T17:53:11Z"
         }
       ]
     },
@@ -6164,7 +6802,7 @@
             "7d803118-4e2e-4d62-bb61-b65315f12a2b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:17:18Z"
+          "lastCheckedAt": "2026-12-02T05:58:52Z"
         }
       ]
     },
@@ -6201,7 +6839,7 @@
             "9635d27f-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:52:28Z"
+          "lastCheckedAt": "2026-12-02T07:44:38Z"
         }
       ]
     },
@@ -6245,7 +6883,7 @@
             "fbf0bb38-272f-438a-b8f3-d325b2232df8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:24:53Z"
+          "lastCheckedAt": "2026-12-01T23:49:41Z"
         }
       ]
     },
@@ -6280,7 +6918,7 @@
             "0325ae1c-48c4-40be-971b-fedd73139da9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:24:52Z"
+          "lastCheckedAt": "2026-12-02T01:46:40Z"
         }
       ]
     },
@@ -6317,7 +6955,50 @@
             "20f70b9f-e036-4427-b179-0249dc7a9b69"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:13:33Z"
+          "lastCheckedAt": "2026-12-02T02:16:54Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c76f30bef384316a5912",
+      "name": "Sikanye Nawe",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Sikanye+Nawe&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:50:00Z",
+      "streams": [
+        {
+          "id": "aws_a90ddb7261ddfafaa5be",
+          "stationId": "awb_c76f30bef384316a5912",
+          "name": "Sikanye Nawe",
+          "country": "ZA",
+          "url": "https://stream.zeno.fm/avuxx3srp7zuv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "08ab1473-db38-46a7-8648-31568c4cfb84"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:50:01Z"
         }
       ]
     },
@@ -6334,16 +7015,14 @@
         "hip-hop"
       ],
       "tags": [
-        "amapiano",
         "hip-hop",
         "house",
-        "r&b",
-        "soul"
+        "r&b"
       ],
       "homepage": "https://www.smsradio.co.za/",
       "favicon": "https://www.smsradio.co.za/wp-content/uploads/2024/04/cropped-SMS-Centered-Logo.png",
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-01-15T06:29:43Z",
       "streams": [
         {
@@ -6360,11 +7039,53 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "c8bf230b-7edb-4d4e-984c-855a49d13ee1",
             "e1a8db15-123a-4ff9-a5d9-8f1de59944be"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:26:00Z"
+          "lastCheckedAt": "2026-12-02T01:32:07Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_cec54e123c83940b01de",
+      "name": "Sirius FM",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Sirius+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:50:00Z",
+      "streams": [
+        {
+          "id": "aws_7dd16ace61cd26d26fed",
+          "stationId": "awb_cec54e123c83940b01de",
+          "name": "Sirius FM",
+          "country": "ZA",
+          "url": "http://s8.voscast.com:7112/",
+          "codec": "mp3",
+          "bitrate": 64,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "949bfe4a-4be3-489c-9df1-8204caaa70bc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:50:00Z"
         }
       ]
     },
@@ -6404,7 +7125,7 @@
             "bf94b075-7a8b-4849-8f9e-d7e94add043b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:14:34Z"
+          "lastCheckedAt": "2026-12-02T01:56:53Z"
         }
       ]
     },
@@ -6417,13 +7138,11 @@
         "en"
       ],
       "categories": [
-        "electronic",
         "hip-hop"
       ],
       "tags": [
         "afrobeats",
         "amapiano",
-        "electronic",
         "hip hop",
         "johannesburg",
         "kwaito",
@@ -6433,8 +7152,8 @@
       "homepage": "https://southsidestereo.co.za/",
       "favicon": "https://southsidestereo.co.za/favicon.ico",
       "type": null,
-      "sourceCount": 3,
-      "updatedAt": "2026-06-26T22:12:13Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-06-26T21:05:27Z",
       "streams": [
         {
           "id": "aws_2ff37732698e9effa539",
@@ -6450,11 +7169,90 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "9212435f-2b7f-4576-a6f8-6722ea5ffaac",
-            "d7746a02-9831-485e-9dbe-bb03704c2c0f"
+            "b9ef5043-c45c-440b-a1d0-8897ffa88de3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:09:47Z"
+          "lastCheckedAt": "2026-12-02T09:09:48Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_83feadac6dce69fff14b",
+      "name": "Soweto Underground",
+      "country": "ZA",
+      "subdivision": "Johannesburg",
+      "languages": [
+        "en"
+      ],
+      "categories": [],
+      "tags": [
+        "amapiano"
+      ],
+      "homepage": "https://radio.d3kani.com/public/soweto_underground",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-03T07:12:29Z",
+      "streams": [
+        {
+          "id": "aws_7ae3652f216932dc11e5",
+          "stationId": "awb_83feadac6dce69fff14b",
+          "name": "Soweto Underground",
+          "country": "ZA",
+          "url": "https://radio.d3kani.com/listen/soweto_underground/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "114a917e-e246-4353-96c5-402227931916"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-03T07:12:30Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_49c63af94af5068d0428",
+      "name": "Spirit Radio",
+      "country": "ZA",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "blues"
+      ],
+      "tags": [
+        "rhythm and blues"
+      ],
+      "homepage": "https://boxradio.net/es/radio/spirit-radio",
+      "favicon": "https://ik.imagekit.io/boxradio/radios/4K55GQSQ2leHCpL3OPjcRM6mkqfmXuOBh5hZDvFo.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-29T21:04:38Z",
+      "streams": [
+        {
+          "id": "aws_f921ad0541639e8e7780",
+          "stationId": "awb_49c63af94af5068d0428",
+          "name": "Spirit Radio",
+          "country": "ZA",
+          "url": "https://play.streamafrica.net/spiritrnb",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "fef65edd-b504-43e4-8bff-d91bb90ce0f4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-29T21:04:38Z"
         }
       ]
     },
@@ -6489,7 +7287,7 @@
             "8fe6c009-2206-4b86-a9b9-305a21daadfa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:49:26Z"
+          "lastCheckedAt": "2026-12-02T08:22:41Z"
         }
       ]
     },
@@ -6528,7 +7326,7 @@
             "9253a65c-395d-444c-998c-5fd1369cb0e1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:13:15Z"
+          "lastCheckedAt": "2026-12-02T06:38:34Z"
         }
       ]
     },
@@ -6577,7 +7375,7 @@
             "a6e8bb41-9417-46b8-8627-46d5e26b86c5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:48:05Z"
+          "lastCheckedAt": "2026-12-02T07:09:28Z"
         }
       ]
     },
@@ -6612,7 +7410,7 @@
             "0b43cb16-0559-47a5-a31d-4fe63098ec09"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:26:03Z"
+          "lastCheckedAt": "2026-12-02T08:46:15Z"
         }
       ]
     },
@@ -6647,7 +7445,7 @@
             "0c5a3d4f-ecd6-430e-bcf4-f51ff1b13d1c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:30:09Z"
+          "lastCheckedAt": "2026-12-02T04:54:39Z"
         }
       ]
     },
@@ -6682,7 +7480,7 @@
             "fc25ddf3-a4a8-4d2f-8525-b3ae3299e622"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:38:19Z"
+          "lastCheckedAt": "2026-12-02T03:28:17Z"
         }
       ]
     },
@@ -6717,7 +7515,7 @@
             "9b956c86-14f4-4965-b20e-24734e5ea462"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:35:04Z"
+          "lastCheckedAt": "2026-12-02T03:41:00Z"
         }
       ]
     },
@@ -6742,7 +7540,7 @@
           "country": "ZA",
           "url": "https://radio.eclipse-streaming.co.za/listen/thegrindradio/radio.mp3",
           "codec": "mp3",
-          "bitrate": 128,
+          "bitrate": 0,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -6752,48 +7550,7 @@
             "a0a245af-451a-4e5e-b873-7e629e62c691"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T02:17:26Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_60ac93c92ec57f020c21",
-      "name": "The Voice of the Cape",
-      "country": "ZA",
-      "subdivision": "Cape Town",
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "tags": [
-        "islamic"
-      ],
-      "homepage": "https://vocfm.co.za/",
-      "favicon": "https://vocfm.co.za/wp-content/uploads/2020/06/Logo_2022_VOC_D03-1-1.png",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-05-28T08:51:36Z",
-      "streams": [
-        {
-          "id": "aws_36ccb48f18cbe73fe8e7",
-          "stationId": "awb_60ac93c92ec57f020c21",
-          "name": "The Voice of the Cape",
-          "country": "ZA",
-          "url": "https://streaming.fabrik.fm/voc/echocast/audio/low/index.m3u8?session_id=8wKfTQs6bLWBkbu&device_id=EPTf1JHg",
-          "codec": "unknown",
-          "bitrate": 0,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "fcc4b2aa-5f59-47fe-a7e9-d887b2b79e82"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:45:56Z"
+          "lastCheckedAt": "2026-12-02T03:36:07Z"
         }
       ]
     },
@@ -6842,7 +7599,7 @@
             "fc94c734-f869-4f68-b894-603ece8db18f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:42:38Z"
+          "lastCheckedAt": "2026-12-02T15:45:48Z"
         }
       ]
     },
@@ -6877,7 +7634,50 @@
             "3bdf2126-b792-46f6-b0bd-9c991411e373"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T22:47:32Z"
+          "lastCheckedAt": "2026-12-02T07:03:46Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_5e521fb2a77478c060a6",
+      "name": "TruLight Radio XM",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=TruLight+Radio+XM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:52:37Z",
+      "streams": [
+        {
+          "id": "aws_584030c8fc2285a6812b",
+          "stationId": "awb_5e521fb2a77478c060a6",
+          "name": "TruLight Radio XM",
+          "country": "ZA",
+          "url": "https://s18.myradiostream.com/:9438/listen.mp3",
+          "codec": "mp3",
+          "bitrate": 48,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "cde36308-430e-4946-bbf1-3ddcca568b6a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:52:39Z"
         }
       ]
     },
@@ -6919,7 +7719,7 @@
             "9619fd8c-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T02:24:01Z"
+          "lastCheckedAt": "2026-12-02T03:57:10Z"
         }
       ]
     },
@@ -6954,7 +7754,50 @@
             "35533bda-4bc1-4f2a-9dd6-3f271d41ad3b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:16:51Z"
+          "lastCheckedAt": "2026-12-02T07:15:03Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d7ccad6f64be3149eb18",
+      "name": "TWR Africa",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": "https://iceant.antfarm.co.za/",
+      "favicon": "https://ui-avatars.com/api/?name=TWR+Africa&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:53:00Z",
+      "streams": [
+        {
+          "id": "aws_3b20c2b9ce1f9de6db9d",
+          "stationId": "awb_d7ccad6f64be3149eb18",
+          "name": "TWR Africa",
+          "country": "ZA",
+          "url": "https://iceant.antfarm.co.za/TWR",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0110fa0a-7da9-4558-88e3-6534edee71dd"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:53:00Z"
         }
       ]
     },
@@ -7012,7 +7855,7 @@
             "ZA:ubuntufm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:59:34Z"
+          "lastCheckedAt": "2026-12-02T09:33:02Z"
         }
       ]
     },
@@ -7051,77 +7894,50 @@
             "e35c02fe-5a63-4d6a-903f-04b00380c16a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:31:54Z"
+          "lastCheckedAt": "2026-12-01T23:34:51Z"
         }
       ]
     },
     {
-      "id": "awb_165b2f29a636cd7af36b",
-      "name": "UbuntuFM Radio Africa",
+      "id": "awb_d4287092ed5b6430735f",
+      "name": "Ukhozi FM",
       "country": "ZA",
-      "subdivision": null,
-      "languages": [],
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
       "categories": [],
-      "tags": [],
-      "homepage": "https://www.ubuntufmafrica.com/",
-      "favicon": "https://www.ubuntufmafrica.com/sites/default/files//favicons/apple-touch-icon.png",
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Ukhozi+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-14T22:54:12Z",
+      "updatedAt": "2026-12-02T08:53:00Z",
       "streams": [
         {
-          "id": "aws_1d56b1ca96d6544eb1a3",
-          "stationId": "awb_165b2f29a636cd7af36b",
-          "name": "UbuntuFM Radio Africa",
+          "id": "aws_1dff0c23e426596f65c7",
+          "stationId": "awb_d4287092ed5b6430735f",
+          "name": "Ukhozi FM",
           "country": "ZA",
-          "url": "https://streaming.coollective.nl:8443/UbuntuFMafrica",
-          "codec": "mp3",
-          "bitrate": 128,
+          "url": "https://23613.live.streamtheworld.com/UKHOZIFMAAC.aac",
+          "codec": "aac+",
+          "bitrate": 48,
           "protocol": "https",
           "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "475bce46-41a5-4e8f-981a-a7f81a5eaf9e"
+            "14c9c6fb-c776-4079-ac4e-8d6c3f3e0fd1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:13:59Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_f1581843af07901e0c2f",
-      "name": "UbuntuFM Radio International",
-      "country": "ZA",
-      "subdivision": null,
-      "languages": [],
-      "categories": [],
-      "tags": [],
-      "homepage": "https://www.ubuntufm.international/",
-      "favicon": "https://www.ubuntufm.international/images/logo.webp",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-14T22:54:12Z",
-      "streams": [
-        {
-          "id": "aws_559890f8735fbf961404",
-          "stationId": "awb_f1581843af07901e0c2f",
-          "name": "UbuntuFM Radio International",
-          "country": "ZA",
-          "url": "https://streaming.coollective.nl:8443/RadioXYZ",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "efb11d41-857b-4bec-b79c-6e8a520152dc"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:54:52Z"
+          "lastCheckedAt": "2026-12-02T08:53:00Z"
         }
       ]
     },
@@ -7136,7 +7952,7 @@
       "homepage": "https://www.ukhozifm.co.za/",
       "favicon": "https://www.ukhozifm.co.za/wp-content/uploads/2023/07/cropped-ukhozi-tranparent-logo.png",
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-22T22:01:23Z",
       "streams": [
         {
@@ -7153,11 +7969,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "ac81df15-039c-43df-b944-7462426b9db5",
             "dee635b4-96ff-4295-919c-cb42685c1b09"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:40:04Z"
+          "lastCheckedAt": "2026-12-02T01:20:46Z"
         }
       ]
     },
@@ -7192,7 +8007,7 @@
             "4a0ada25-20e1-4754-ae2f-e805e69549e8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:39:03Z"
+          "lastCheckedAt": "2026-12-02T02:09:00Z"
         }
       ]
     },
@@ -7235,7 +8050,7 @@
             "d33574a2-b4ac-4553-a309-539c3e15e414"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:12:53Z"
+          "lastCheckedAt": "2026-12-02T07:42:10Z"
         }
       ]
     },
@@ -7279,7 +8094,50 @@
             "a0ce0304-60b3-4378-969f-722bee38b14b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:34:11Z"
+          "lastCheckedAt": "2026-12-02T03:31:29Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_36c1e72ae7a8ea08dd99",
+      "name": "Umsinga Fm",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Umsinga+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:53:01Z",
+      "streams": [
+        {
+          "id": "aws_9bf9bae015b8869d447e",
+          "stationId": "awb_36c1e72ae7a8ea08dd99",
+          "name": "Umsinga Fm",
+          "country": "ZA",
+          "url": "https://stream.zeno.fm/sact73uquzzuv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6b740e42-845d-4773-88b5-e80654bb113a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:53:01Z"
         }
       ]
     },
@@ -7314,7 +8172,7 @@
             "a9e6359d-1ef4-4cd1-8fde-3717d4eed01f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:51:34Z"
+          "lastCheckedAt": "2026-12-02T14:04:35Z"
         }
       ]
     },
@@ -7353,7 +8211,7 @@
             "cec89f5b-ba88-4fbe-9e32-4de87b606c71"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:07:18Z"
+          "lastCheckedAt": "2026-12-02T13:34:04Z"
         }
       ]
     },
@@ -7388,7 +8246,50 @@
             "69654639-1e10-4a6c-8cbd-61dffab238c8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:38:55Z"
+          "lastCheckedAt": "2026-12-02T08:31:50Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4d6e9fbebf12376fb821",
+      "name": "Vibe FM",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": "https://zas3.ndx.co.za/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzas3.ndx.co.za&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:53:01Z",
+      "streams": [
+        {
+          "id": "aws_f09159f98404c8ac84bf",
+          "stationId": "awb_4d6e9fbebf12376fb821",
+          "name": "Vibe FM",
+          "country": "ZA",
+          "url": "https://zas3.ndx.co.za:8016/stream",
+          "codec": "aac+",
+          "bitrate": 48,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0999ba48-8f5d-46bc-b35a-cc6d2e23d783"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:53:01Z"
         }
       ]
     },
@@ -7423,7 +8324,50 @@
             "aa139de9-fbc9-48b2-8f51-7957ac6c18ea"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:24:52Z"
+          "lastCheckedAt": "2026-12-01T23:49:42Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_00cdb483d9b1de9cc674",
+      "name": "Viper-Oceania Sound Revolution",
+      "country": "ZA",
+      "subdivision": "Western Cape",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "club dance",
+        "house",
+        "techno"
+      ],
+      "homepage": "https://viper-oceania.com/",
+      "favicon": "https://viper-oceania.com/wp-content/uploads/2020/06/Viper-Oceania-Sound-Revolution-370x370.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-17T19:30:53Z",
+      "streams": [
+        {
+          "id": "aws_e4eb85ba9133fedfba85",
+          "stationId": "awb_00cdb483d9b1de9cc674",
+          "name": "Viper-Oceania Sound Revolution",
+          "country": "ZA",
+          "url": "https://vipersoundrevolution.radioca.st/viper-oceania-sound-revolution.fm",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ccb8c1cf-dc41-489d-b688-50c541ffc7b4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T19:31:47Z"
         }
       ]
     },
@@ -7458,7 +8402,7 @@
             "5f44735a-20e7-4ec5-989e-3613c4d99b4f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:26:11Z"
+          "lastCheckedAt": "2026-12-02T16:29:28Z"
         }
       ]
     },
@@ -7477,10 +8421,10 @@
         "islamic"
       ],
       "homepage": "https://vocfm.co.za/",
-      "favicon": "https://vocfm.co.za/wp-content/uploads/2020/06/Logo_2022_VOC_D03-1-1.png",
+      "favicon": "https://vocfm.co.za/favicon.jpg",
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-05-28T08:48:57Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-05-28T08:28:39Z",
       "streams": [
         {
           "id": "aws_96fa0f750ef98af2726c",
@@ -7496,40 +8440,44 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "3de93938-a4c5-4f20-ad73-976603d869d1",
             "954568ae-9047-4f0e-826b-c6b7996d57aa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:38:09Z"
+          "lastCheckedAt": "2026-12-02T02:16:50Z"
         }
       ]
     },
     {
-      "id": "awb_74d3cc3e27dc74f167e8",
-      "name": "Voice of the Cape",
+      "id": "awb_284b4c562b856ee2cd67",
+      "name": "Voetsek FM",
       "country": "ZA",
-      "subdivision": "Cape Town",
+      "subdivision": null,
       "languages": [
+        "af",
         "en"
       ],
       "categories": [
-        "religious"
+        "talk"
       ],
       "tags": [
-        "islamic"
+        "ai radio",
+        "comedy",
+        "music",
+        "satire",
+        "talk"
       ],
-      "homepage": "https://vocfm.co.za/",
-      "favicon": "https://vocfm.co.za/wp-content/uploads/2020/06/Logo_2022_VOC_D03-1-1.png",
+      "homepage": "https://submitjoy.co.za/voetsek-fm/",
+      "favicon": "https://submitjoy.co.za/wp-content/mu-plugins/sj-radio/assets/logos/studio-voetsek-fm.png",
       "type": null,
-      "sourceCount": 3,
-      "updatedAt": "2026-05-28T08:52:50Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-11-29T01:04:06Z",
       "streams": [
         {
-          "id": "aws_83882584f80dbd97a902",
-          "stationId": "awb_74d3cc3e27dc74f167e8",
-          "name": "Voice of the Cape",
+          "id": "aws_79677b0df83b3f5941be",
+          "stationId": "awb_284b4c562b856ee2cd67",
+          "name": "Voetsek FM",
           "country": "ZA",
-          "url": "https://streaming.fabrik.fm/voc/echocast/audio/low/index.m3u8?session_id=8wKfTQs6bLWBkbu&device_id=EPTf1JHg",
+          "url": "https://submitjoy.co.za/radio/studio-stream/voetsek-fm/index.m3u8",
           "codec": "unknown",
           "bitrate": 0,
           "protocol": "https",
@@ -7538,11 +8486,96 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "548687db-49d1-4ea0-8022-fea32d3bc37d",
-            "7b85c452-7c94-4b9f-b9a3-8b838c6b482f"
+            "851d88db-3ff4-4f0f-b85b-3d7da74403b0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:14:11Z"
+          "lastCheckedAt": "2026-11-29T01:04:07Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_a29bcb0659c424c8983b",
+      "name": "Voice of the Cape",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Voice+of+the+Cape&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:56:57Z",
+      "streams": [
+        {
+          "id": "aws_9168bffd3cd548feca89",
+          "stationId": "awb_a29bcb0659c424c8983b",
+          "name": "Voice of the Cape",
+          "country": "ZA",
+          "url": "https://streaming.fabrik.fm/voc/echocast/audio/low/index.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "813a968b-8101-4519-9b69-3be5e7d8595d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:56:57Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_9f8ae5db788d22c4c868",
+      "name": "Vuma FM",
+      "country": "ZA",
+      "subdivision": "South Africa",
+      "languages": [
+        "af",
+        "en",
+        "zu"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "south-africa",
+        "za"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Vuma+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:56:57Z",
+      "streams": [
+        {
+          "id": "aws_25a6ab86b4c826146fbb",
+          "stationId": "awb_9f8ae5db788d22c4c868",
+          "name": "Vuma FM",
+          "country": "ZA",
+          "url": "https://edge.iono.fm/xice/77_medium.aac",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7acbb5af-da76-445e-82da-5f6b5443791d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:56:58Z"
         }
       ]
     },
@@ -7584,7 +8617,7 @@
             "41e779cf-6f14-4408-a85a-f99065a63ac2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:11:54Z"
+          "lastCheckedAt": "2026-12-02T03:33:42Z"
         }
       ]
     },
@@ -7628,7 +8661,7 @@
             "ad13c837-f8f3-412b-8646-ec4b8367b165"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:23:59Z"
+          "lastCheckedAt": "2026-12-01T22:27:13Z"
         }
       ]
     },
@@ -7669,7 +8702,7 @@
             "9a1a816a-45ba-4621-bd4f-5603f387b389"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:34:13Z"
+          "lastCheckedAt": "2026-11-30T01:01:21Z"
         }
       ]
     },
@@ -7704,7 +8737,7 @@
           "country": "ZA",
           "url": "https://www.dn-radio.co.za/listen/world_gospel_radio/radio.mp3",
           "codec": "mp3",
-          "bitrate": 192,
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -7714,7 +8747,7 @@
             "dcaa4c6c-c4c0-4048-ac6b-52f2432db952"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:18:40Z"
+          "lastCheckedAt": "2026-12-02T14:25:16Z"
         }
       ]
     },
@@ -7751,7 +8784,7 @@
             "a21017f9-f175-4af3-ac81-690492e18c3d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:48:03Z"
+          "lastCheckedAt": "2026-12-02T00:40:44Z"
         }
       ]
     },
@@ -7774,7 +8807,7 @@
           "stationId": "awb_ede78ae543d9b68f4d6f",
           "name": "zoibi FM",
           "country": "ZA",
-          "url": "https://radio.eclipse-streaming.co.za/listen/zoibi_fm/zoom",
+          "url": "https://radio.eclipse-streaming.co.za/listen/zoibi_fm/mainout",
           "codec": "mp3",
           "bitrate": 128,
           "protocol": "https",
@@ -7786,7 +8819,7 @@
             "43f4f4d6-a481-406e-a43a-0d7df0430c8a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:33:53Z"
+          "lastCheckedAt": "2026-12-02T14:36:25Z"
         }
       ]
     },
@@ -7809,7 +8842,7 @@
           "stationId": "awb_94ba2efac3c61688ed98",
           "name": "zoibicube",
           "country": "ZA",
-          "url": "https://radio3.eclipse-streaming.co.za/listen/zoibi/eggstra",
+          "url": "https://radio3.eclipse-streaming.co.za/listen/zoibi/zoibi.mp3",
           "codec": "mp3",
           "bitrate": 128,
           "protocol": "https",
@@ -7821,7 +8854,7 @@
             "f81a8e55-80ec-4eea-9e61-04e4a81eb299"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:11:59Z"
+          "lastCheckedAt": "2026-12-02T02:39:57Z"
         }
       ]
     },
@@ -7866,7 +8899,7 @@
             "eb4f9a62-0cb4-4de5-bff2-f221ea6e7a37"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:29:53Z"
+          "lastCheckedAt": "2026-12-02T15:32:07Z"
         }
       ]
     }

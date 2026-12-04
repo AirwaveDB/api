@@ -1,6 +1,6 @@
 {
   "code": "cmn",
-  "stationCount": 38,
+  "stationCount": 33,
   "stations": [
     {
       "id": "awb_44ddaa63acabcd773309",
@@ -36,8 +36,8 @@
           "name": "90.1 NBC FM - Narwee - 90.1 FM (AAC)",
           "country": "AU",
           "url": "https://studio.901nbcfm.com.au:8902/newstream",
-          "codec": "mp3",
-          "bitrate": 64,
+          "codec": "aac",
+          "bitrate": 0,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -47,55 +47,7 @@
             "f919b900-be81-4fd8-a3de-6132b9f2620b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T03:05:42Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_116c4d9b7b1ab683f0ae",
-      "name": "90.1 NBC FM - Narwee - 90.1 FM (MP3)",
-      "country": "AU",
-      "subdivision": "Sydney NSW",
-      "languages": [
-        "ar",
-        "cmn",
-        "el",
-        "en",
-        "es",
-        "mk",
-        "ne",
-        "yue"
-      ],
-      "categories": [
-        "community"
-      ],
-      "tags": [
-        "community radio"
-      ],
-      "homepage": "https://www.901nbcfm.com.au/",
-      "favicon": "https://i.ibb.co/L683p7B/147954-d2e590e6ccda4d25a7213e2565ed7274-mv2.png",
-      "type": "community",
-      "sourceCount": 1,
-      "updatedAt": "2026-01-14T23:53:54Z",
-      "streams": [
-        {
-          "id": "aws_2ffbe3700f72b6ab608d",
-          "stationId": "awb_116c4d9b7b1ab683f0ae",
-          "name": "90.1 NBC FM - Narwee - 90.1 FM (MP3)",
-          "country": "AU",
-          "url": "https://studio.901nbcfm.com.au:8902/newstream",
-          "codec": "mp3",
-          "bitrate": 64,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "2b0f66d1-d459-44ae-8dad-383625816284"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:41:10Z"
+          "lastCheckedAt": "2026-12-02T09:49:34Z"
         }
       ]
     },
@@ -135,28 +87,9 @@
       "homepage": "https://www.sbs.com.au/popasia/",
       "favicon": "https://www.sbs.com.au/_next/static/img/language/app-icon_128x128-18ef105.png",
       "type": null,
-      "sourceCount": 3,
+      "sourceCount": 2,
       "updatedAt": "2026-08-24",
       "streams": [
-        {
-          "id": "aws_54aa8b07fec3c8e2befd",
-          "stationId": "awb_3085b96fb5b72bf0f3e5",
-          "name": "SBS PopAsia",
-          "country": "AU",
-          "url": "https://sbs-hls.streamguys1.com/tunein/popasia/playlist.m3u8?listeningSessionID=667c5fdb6ca0f9e1_63636174_mH1Ok9KD_MjA0LjkzLjI1NC4xOTk!_0000008mNaL&downloadSessionID=0",
-          "codec": "unknown",
-          "bitrate": 0,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "7994f837-f801-43bc-a980-e62a5d1e469e"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:16:42Z"
-        },
         {
           "id": "aws_c89f9b44b8ffa9923d07",
           "stationId": "awb_3085b96fb5b72bf0f3e5",
@@ -176,7 +109,7 @@
             "AU:sbs-popasia"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:41:22Z"
+          "lastCheckedAt": "2026-12-01T23:32:50Z"
         }
       ]
     },
@@ -216,7 +149,7 @@
             "62ea9365-d99d-4c5e-b8f3-688bf3d43019"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:12:50Z"
+          "lastCheckedAt": "2026-12-02T01:27:50Z"
         }
       ]
     },
@@ -249,7 +182,7 @@
           "country": "CA",
           "url": "https://ais-sa1.streamon.fm/7681_64k.mp3",
           "codec": "mp3",
-          "bitrate": 72,
+          "bitrate": 70,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -259,48 +192,7 @@
             "eaf13335-827f-45df-b9c8-a983b3778bd8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:48:54Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_c9ba9b3855f64eb65bd0",
-      "name": "CHKT 1430 \"Fairchild Radio\" Toronto, ON",
-      "country": "CA",
-      "subdivision": "Ontario",
-      "languages": [
-        "cmn",
-        "yue"
-      ],
-      "categories": [],
-      "tags": [
-        "multicultural",
-        "multilingual"
-      ],
-      "homepage": "http://www.am1430.com/splash.php",
-      "favicon": "https://upload.wikimedia.org/wikipedia/en/thumb/0/06/Fairchild_Radio_2012.png/100px-Fairchild_Radio_2012.png",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T01:03:21Z",
-      "streams": [
-        {
-          "id": "aws_6f1671b65027e5cd6d85",
-          "stationId": "awb_c9ba9b3855f64eb65bd0",
-          "name": "CHKT 1430 \"Fairchild Radio\" Toronto, ON",
-          "country": "CA",
-          "url": "https://5b2959fe11444.streamlock.net/radio/am1430.stream/playlist.m3u8",
-          "codec": "aac",
-          "bitrate": 50,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "ec10de1d-8019-485e-98e5-e6713eaff24a"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:56:20Z"
+          "lastCheckedAt": "2026-12-02T02:55:31Z"
         }
       ]
     },
@@ -345,7 +237,7 @@
             "CN:radio-maria-chinese"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:08:30Z"
+          "lastCheckedAt": "2026-12-02T04:07:51Z"
         }
       ]
     },
@@ -384,7 +276,7 @@
             "9618f4fb-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:18:39Z"
+          "lastCheckedAt": "2026-12-02T08:13:37Z"
         }
       ]
     },
@@ -427,45 +319,7 @@
             "c6f6b3d8-c63d-40db-a1be-f1ca31095117"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:46:27Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_bbfca0da055c23a98618",
-      "name": "昆明汽车广播",
-      "country": "CN",
-      "subdivision": "Yunnan",
-      "languages": [
-        "cmn",
-        "zh"
-      ],
-      "categories": [],
-      "tags": [],
-      "homepage": "http://www.kunmingbc.com/",
-      "favicon": "https://pic.qtfm.cn/2020/0405/20200405095837.png",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T05:18:50Z",
-      "streams": [
-        {
-          "id": "aws_4d5030d1a446d6ee268a",
-          "stationId": "awb_bbfca0da055c23a98618",
-          "name": "昆明汽车广播",
-          "country": "CN",
-          "url": "https://lhttp.qtfm.cn/live/1936/64k.mp3",
-          "codec": "mp3",
-          "bitrate": 0,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "efdd6b48-abaa-4bd3-899a-d3e2e6f563e5"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T02:05:23Z"
+          "lastCheckedAt": "2026-12-02T01:17:10Z"
         }
       ]
     },
@@ -484,8 +338,8 @@
       "homepage": "https://rfimandingue64k.ice.infomaniak.ch/rfimandingue-64k.mp3",
       "favicon": null,
       "type": null,
-      "sourceCount": 3,
-      "updatedAt": "2026-01-15T08:07:13Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-01-15T01:14:34Z",
       "streams": [
         {
           "id": "aws_09be9fd8467992d4df2d",
@@ -501,54 +355,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "9f7aa1d6-7c67-481b-8478-de64f22b7adb",
-            "bf3f013a-11c7-4beb-b9ba-b9ce00a2428d"
+            "ab52c8a0-9e9d-46a3-86b3-ebb0ea110a30"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:49:26Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_24c8adabe529fbfab2be",
-      "name": "Metro Plus 1044 AM",
-      "country": "HK",
-      "subdivision": "Hong Kong, SAR of China",
-      "languages": [
-        "cmn",
-        "en"
-      ],
-      "categories": [
-        "news"
-      ],
-      "tags": [
-        "music",
-        "news"
-      ],
-      "homepage": "https://www.metroradio.com.hk/",
-      "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNMHNUQklLiwV95JbCYaxW22hy5mMqCqxm1w&usqp=CAU",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T04:32:05Z",
-      "streams": [
-        {
-          "id": "aws_34d3068eedfd4b8b06b3",
-          "stationId": "awb_24c8adabe529fbfab2be",
-          "name": "Metro Plus 1044 AM",
-          "country": "HK",
-          "url": "http://162.220.162.10:8011/stream",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "3f82d490-0bf2-41bd-8c69-00f4fe8580e7"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:30:40Z"
+          "lastCheckedAt": "2026-12-02T02:05:07Z"
         }
       ]
     },
@@ -632,7 +442,7 @@
             "d78c4367-fd2d-40f7-9f2c-80a7c3e066ad"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:44:03Z"
+          "lastCheckedAt": "2026-12-02T05:42:25Z"
         }
       ]
     },
@@ -675,7 +485,7 @@
             "b14a7f8b-eae9-49d7-81e0-e52797556805"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:22:04Z"
+          "lastCheckedAt": "2026-12-02T07:21:41Z"
         }
       ]
     },
@@ -689,14 +499,11 @@
         "en"
       ],
       "categories": [],
-      "tags": [
-        "variety",
-        "world music"
-      ],
+      "tags": [],
       "homepage": "https://wap.macaulotustv.cc/wap.php",
-      "favicon": "https://upload.wikimedia.org/wikipedia/en/9/99/Lotus_TV_Macau_logo.jpg",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -710,15 +517,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "MO:lotus-fm-macau-hd-97-4-fm",
-            "deb070ed-fa67-411a-afa4-b36bd45a15be"
+            "MO:lotus-fm-macau-hd-97-4-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:24:00Z"
+          "lastCheckedAt": "2026-08-23"
         }
       ]
     },
@@ -732,14 +537,11 @@
         "en"
       ],
       "categories": [],
-      "tags": [
-        "variety",
-        "world music"
-      ],
+      "tags": [],
       "homepage": "https://wap.macaulotustv.cc/wap.php",
-      "favicon": "https://upload.wikimedia.org/wikipedia/en/9/99/Lotus_TV_Macau_logo.jpg",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -753,15 +555,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "535befe5-6f62-4e14-86bb-ec4ac4b7b337",
             "MO:lotus-macau-radio-1062-am"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:33:09Z"
+          "lastCheckedAt": "2026-08-23"
         }
       ]
     },
@@ -806,7 +606,7 @@
             "MO:m80-radio-macau-80s"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:48:20Z"
+          "lastCheckedAt": "2026-12-02T05:12:25Z"
         }
       ]
     },
@@ -853,47 +653,7 @@
             "a7dfd0bc-c9cd-492d-aeb4-e43c8ed83745"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:50:07Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_62fc95161fa2229d44c1",
-      "name": "Romance Radio 95.5 FM",
-      "country": "MO",
-      "subdivision": "Macao, SAR of China",
-      "languages": [
-        "cmn",
-        "zh"
-      ],
-      "categories": [],
-      "tags": [
-        "love songs"
-      ],
-      "homepage": "https://norilynonecoin.wixsite.com/criradioplayers-push",
-      "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0ZaX_MeobQXgZYNlYWuf1F_UdPiX_QHNuHQ&usqp=CAU",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T05:25:40Z",
-      "streams": [
-        {
-          "id": "aws_ed19f3d94cdaa85610b1",
-          "stationId": "awb_62fc95161fa2229d44c1",
-          "name": "Romance Radio 95.5 FM",
-          "country": "MO",
-          "url": "http://162.220.162.10:8011/stream",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "ea10db0c-35e8-4f6b-ae2d-7adb099d5de0"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T22:21:46Z"
+          "lastCheckedAt": "2026-12-02T05:52:21Z"
         }
       ]
     },
@@ -938,7 +698,7 @@
             "MO:rtp-macau-97-1-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T02:01:52Z"
+          "lastCheckedAt": "2026-12-02T04:50:17Z"
         }
       ]
     },
@@ -981,7 +741,7 @@
             "dd9cddc3-e19b-40be-8f22-c5e20420b4cb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:10:08Z"
+          "lastCheckedAt": "2026-12-02T04:55:50Z"
         }
       ]
     },
@@ -1021,7 +781,7 @@
             "fdde6cdc-6a42-49c4-8804-1be9da41022b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:40:26Z"
+          "lastCheckedAt": "2026-12-02T02:39:57Z"
         }
       ]
     },
@@ -1063,7 +823,63 @@
             "MY:eight-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:57:11Z"
+          "lastCheckedAt": "2026-12-02T02:19:51Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_cf8d7b63f421f21970e5",
+      "name": "Neon Current",
+      "country": "SG",
+      "subdivision": null,
+      "languages": [
+        "cmn",
+        "en"
+      ],
+      "categories": [
+        "electronic",
+        "jazz",
+        "pop",
+        "reggae",
+        "rock",
+        "talk"
+      ],
+      "tags": [
+        "ai music",
+        "electronic",
+        "jazz",
+        "mandopop",
+        "original music",
+        "pop",
+        "reggae",
+        "rock",
+        "talk",
+        "various"
+      ],
+      "homepage": "https://radio.neoncurrent.dev/",
+      "favicon": "https://radio.neoncurrent.dev/static/brand/icon-512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-10-30T06:47:39Z",
+      "streams": [
+        {
+          "id": "aws_0a8548e08ac36e9c072f",
+          "stationId": "awb_cf8d7b63f421f21970e5",
+          "name": "Neon Current",
+          "country": "SG",
+          "url": "https://stream.neoncurrent.dev/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "90d57966-01d3-4bdc-9232-35794ba1aac4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-29T19:45:43Z"
         }
       ]
     },
@@ -1094,7 +910,7 @@
           "country": "SG",
           "url": "https://22893.live.streamtheworld.com/YES933_SC?dist=radiosingapore",
           "codec": "mp3",
-          "bitrate": 96,
+          "bitrate": 48,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -1106,50 +922,7 @@
             "SG:singapore-chinese-pop-yes-fm-933"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:14:11Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_090cfab997fc6fa2465d",
-      "name": "Classical 古典音樂台 FM 97.7",
-      "country": "TW",
-      "subdivision": null,
-      "languages": [
-        "cmn",
-        "zh"
-      ],
-      "categories": [
-        "classical"
-      ],
-      "tags": [
-        "classical music"
-      ],
-      "homepage": "http://www.family977.com.tw/index.php",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 3,
-      "updatedAt": "2026-01-15T01:53:33Z",
-      "streams": [
-        {
-          "id": "aws_6d1b38c34703cda97043",
-          "stationId": "awb_090cfab997fc6fa2465d",
-          "name": "Classical 古典音樂台 FM 97.7",
-          "country": "TW",
-          "url": "http://59.120.88.155:8000/live.mp3",
-          "codec": "mp3",
-          "bitrate": 192,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "a2ae6e7e-e193-4f95-b25d-1fa4e5a7d632",
-            "ef2e5996-1f46-44bf-a07b-2949615f60ce"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:29:53Z"
+          "lastCheckedAt": "2026-12-02T15:08:05Z"
         }
       ]
     },
@@ -1208,7 +981,7 @@
             "TW:supreme-master-tv"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:14:26Z"
+          "lastCheckedAt": "2026-12-02T03:20:49Z"
         }
       ]
     },
@@ -1251,7 +1024,7 @@
             "48a90040-a11d-459c-85e0-866b2f4e94dc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:36:49Z"
+          "lastCheckedAt": "2026-12-02T01:48:43Z"
         }
       ]
     },
@@ -1294,7 +1067,7 @@
             "b8932709-f573-4674-b976-09c4ef8aa96a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:19:21Z"
+          "lastCheckedAt": "2026-12-02T03:14:12Z"
         }
       ]
     },
@@ -1341,7 +1114,7 @@
             "f7a5c94a-c966-4e7f-932f-31d2020f9032"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:06:37Z"
+          "lastCheckedAt": "2026-12-02T03:07:35Z"
         }
       ]
     },
@@ -1388,7 +1161,7 @@
             "80f2fde9-58c1-4a37-a2d7-493b454c316f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:03:23Z"
+          "lastCheckedAt": "2026-12-02T04:32:56Z"
         }
       ]
     },
@@ -1435,7 +1208,7 @@
             "a0af9a7f-60d7-49a1-b975-89cf97218ffb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:41:10Z"
+          "lastCheckedAt": "2026-12-01T22:09:13Z"
         }
       ]
     },
@@ -1482,7 +1255,7 @@
             "10730198-5342-46b1-bc6a-98af04c638fc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:31:54Z"
+          "lastCheckedAt": "2026-12-01T21:53:45Z"
         }
       ]
     },
@@ -1529,7 +1302,7 @@
             "665c3e49-f179-44d5-a33a-51fa71aceb63"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:05:20Z"
+          "lastCheckedAt": "2026-12-02T04:40:02Z"
         }
       ]
     },
@@ -1576,7 +1349,7 @@
             "61d496df-7169-469b-922c-0e842f59a0f2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:16:33Z"
+          "lastCheckedAt": "2026-12-01T22:21:00Z"
         }
       ]
     },
@@ -1623,7 +1396,7 @@
             "21faf135-ace7-418b-a561-a43d8d162df3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:40:04Z"
+          "lastCheckedAt": "2026-12-02T04:30:58Z"
         }
       ]
     },
@@ -1670,7 +1443,7 @@
             "7902974d-1b62-4bca-8ba7-d2469fbc27d4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:30:52Z"
+          "lastCheckedAt": "2026-12-02T15:43:18Z"
         }
       ]
     },
@@ -1717,7 +1490,7 @@
             "79c96d7f-6c87-47d2-a328-208f37f7392b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:40:26Z"
+          "lastCheckedAt": "2026-12-02T02:26:09Z"
         }
       ]
     }

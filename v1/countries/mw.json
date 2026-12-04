@@ -1,7 +1,7 @@
 {
   "code": "MW",
-  "stationCount": 60,
-  "streamCount": 61,
+  "stationCount": 65,
+  "streamCount": 65,
   "stations": [
     {
       "id": "awb_180d563627b971a2ce44",
@@ -41,6 +41,48 @@
       ]
     },
     {
+      "id": "awb_9a191c6c7dcedd4781a9",
+      "name": "Adventist North Malawi Radio (ANMR)",
+      "country": "MW",
+      "subdivision": "Malawi",
+      "languages": [
+        "en",
+        "ny"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "malawi",
+        "mw"
+      ],
+      "homepage": "https://play.streamafrica.net/",
+      "favicon": "https://ui-avatars.com/api/?name=Adventist+North+Malawi+Radio+%28ANMR%29&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:20:22Z",
+      "streams": [
+        {
+          "id": "aws_04aaac433d2b0a9f4fac",
+          "stationId": "awb_9a191c6c7dcedd4781a9",
+          "name": "Adventist North Malawi Radio (ANMR)",
+          "country": "MW",
+          "url": "https://play.streamafrica.net/anmr",
+          "codec": "aac",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a617034a-103a-4127-8d5c-e372a8a3329a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:20:22Z"
+        }
+      ]
+    },
+    {
       "id": "awb_ac57312664b8e87a034f",
       "name": "Amaryllis E-Radio",
       "country": "MW",
@@ -73,51 +115,91 @@
             "d5c8ae88-3b49-4fd9-8e68-4cfa9cc877d5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:11:59Z"
+          "lastCheckedAt": "2026-12-02T02:21:46Z"
         }
       ]
     },
     {
-      "id": "awb_3c343b1fa7fdfb91c232",
-      "name": "Angoni Radio Station",
+      "id": "awb_8287e390cdfcaf5a6da1",
+      "name": "Antenna Web Lilongwe",
       "country": "MW",
-      "subdivision": "Ntcheu",
+      "subdivision": "Malawi",
       "languages": [
+        "en",
         "ny"
       ],
-      "categories": [
-        "news",
-        "talk"
-      ],
+      "categories": [],
       "tags": [
-        "education",
-        "news",
-        "talk"
+        "africa",
+        "malawi",
+        "mw"
       ],
-      "homepage": null,
-      "favicon": null,
+      "homepage": "https://malawi.radioantennaweb.com/",
+      "favicon": "https://ui-avatars.com/api/?name=Antenna+Web+Lilongwe&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-10-16T10:06:41Z",
+      "updatedAt": "2026-12-02T08:23:01Z",
       "streams": [
         {
-          "id": "aws_b7d55dace8b9e1ded975",
-          "stationId": "awb_3c343b1fa7fdfb91c232",
-          "name": "Angoni Radio Station",
+          "id": "aws_310bd3c5e70002cfca47",
+          "stationId": "awb_8287e390cdfcaf5a6da1",
+          "name": "Antenna Web Lilongwe",
           "country": "MW",
-          "url": "https://live.netradio.pro/listen/angoni/radio.mp3",
+          "url": "https://malawi.radioantennaweb.com/Lilongwe",
           "codec": "mp3",
-          "bitrate": 192,
+          "bitrate": 320,
           "protocol": "https",
           "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "de97fdca-66c6-482e-8761-d22383ca1a6e"
+            "12880600-c27b-4e2a-95d2-8fd0113ca338"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T17:29:18Z"
+          "lastCheckedAt": "2026-12-02T08:23:01Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_caba65526a66ee0fa9f4",
+      "name": "Balaka Community Radio",
+      "country": "MW",
+      "subdivision": "Malawi",
+      "languages": [
+        "en",
+        "ny"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "malawi",
+        "mw"
+      ],
+      "homepage": "https://play.streamafrica.net/",
+      "favicon": "https://ui-avatars.com/api/?name=Balaka+Community+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:23:27Z",
+      "streams": [
+        {
+          "id": "aws_6ef2c2af70d060daa6c3",
+          "stationId": "awb_caba65526a66ee0fa9f4",
+          "name": "Balaka Community Radio",
+          "country": "MW",
+          "url": "https://play.streamafrica.net/balaka",
+          "codec": "aac",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "44081f2a-7cfc-4e9e-91af-59d0ce5aa66b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:23:28Z"
         }
       ]
     },
@@ -162,7 +244,7 @@
             "39cffa90-5b3d-4ef6-b9a6-8c34cfb31701"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T20:53:58Z"
+          "lastCheckedAt": "2026-12-02T01:09:39Z"
         }
       ]
     },
@@ -209,7 +291,7 @@
             "37cb1f3d-9a49-40ec-af09-438c21fbcc65"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T20:53:58Z"
+          "lastCheckedAt": "2026-12-02T09:20:57Z"
         }
       ]
     },
@@ -254,7 +336,49 @@
             "526b2c3f-955c-4bbb-bdca-6cff2d7a79b2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T20:53:58Z"
+          "lastCheckedAt": "2026-12-02T05:17:31Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_1ac31069d6b9c8a35182",
+      "name": "Capital FM Malawi",
+      "country": "MW",
+      "subdivision": "Malawi",
+      "languages": [
+        "en",
+        "ny"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "malawi",
+        "mw"
+      ],
+      "homepage": "https://node.stream-africa.com/",
+      "favicon": "https://ui-avatars.com/api/?name=Capital+FM+Malawi&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:26:27Z",
+      "streams": [
+        {
+          "id": "aws_df21e212cff6d0f960d7",
+          "stationId": "awb_1ac31069d6b9c8a35182",
+          "name": "Capital FM Malawi",
+          "country": "MW",
+          "url": "https://node.stream-africa.com:8443/CapitalFM",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "141a7a90-99b2-47ac-9b13-a01668fbdcb7"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:26:27Z"
         }
       ]
     },
@@ -298,7 +422,7 @@
             "a100776c-c632-4617-a5a2-23f86af9b630"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:11:26Z"
+          "lastCheckedAt": "2026-12-02T10:10:51Z"
         }
       ]
     },
@@ -345,7 +469,7 @@
             "74718c15-023e-449b-8116-a4e28392a681"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T11:05:10Z"
+          "lastCheckedAt": "2026-11-30T14:49:58Z"
         }
       ]
     },
@@ -386,7 +510,49 @@
             "53aef288-a31b-47d4-87c5-3bce7ea42275"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T20:53:58Z"
+          "lastCheckedAt": "2026-12-02T07:41:30Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_1c00ef9339ce21a0e306",
+      "name": "Dzimwe Community Radio",
+      "country": "MW",
+      "subdivision": "Malawi",
+      "languages": [
+        "en",
+        "ny"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "malawi",
+        "mw"
+      ],
+      "homepage": "https://netradio.pro/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fnetradio.pro&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:26:29Z",
+      "streams": [
+        {
+          "id": "aws_8845b9cf68a3020633e8",
+          "stationId": "awb_1c00ef9339ce21a0e306",
+          "name": "Dzimwe Community Radio",
+          "country": "MW",
+          "url": "https://live.netradio.pro/listen/dzimw/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "dc813b4f-756a-4ff0-87ad-b08c58e94ffc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:26:29Z"
         }
       ]
     },
@@ -430,7 +596,7 @@
             "1692f15e-caf7-40a3-88b2-b30f43bf4426"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T20:53:58Z"
+          "lastCheckedAt": "2026-12-02T01:15:16Z"
         }
       ]
     },
@@ -475,7 +641,7 @@
             "67a7381e-9707-47ca-9159-f6be4f16965e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T17:29:18Z"
+          "lastCheckedAt": "2026-12-01T23:38:11Z"
         }
       ]
     },
@@ -484,21 +650,13 @@
       "name": "Groove100 FM",
       "country": "MW",
       "subdivision": null,
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "hip-hop"
-      ],
-      "tags": [
-        "hip-hop",
-        "rap",
-        "trap"
-      ],
+      "languages": [],
+      "categories": [],
+      "tags": [],
       "homepage": "https://groove100.mw/",
       "favicon": "https://groove100.mw/apple-touch-icon.png",
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-13T13:37:34Z",
       "streams": [
         {
@@ -518,26 +676,7 @@
             "bb34c088-e61e-45a7-a9c2-5655000b9c90"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:52:51Z"
-        },
-        {
-          "id": "aws_3d37a4f556aa9b052ba2",
-          "stationId": "awb_f847a02bda84dcad7d9c",
-          "name": "Groove100 FM",
-          "country": "MW",
-          "url": "https://stream.zeno.fm/0r0xa792kwzuv",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "04564909-649b-4fc3-b391-05f81f98a4b9"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:42:09Z"
+          "lastCheckedAt": "2026-12-02T04:16:36Z"
         }
       ]
     },
@@ -580,7 +719,7 @@
             "606b924c-31a0-41d7-aba0-d73112a9d7ac"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T17:29:18Z"
+          "lastCheckedAt": "2026-11-30T17:40:27Z"
         }
       ]
     },
@@ -625,7 +764,7 @@
             "8c4771e5-ac71-488a-bf14-0f6232191450"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T17:29:18Z"
+          "lastCheckedAt": "2026-11-30T17:39:48Z"
         }
       ]
     },
@@ -669,48 +808,7 @@
             "c894feb5-76f2-4009-8470-7f725d62a65e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T11:05:10Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_9a28bf4e94db6fd09357",
-      "name": "Khoza Radio",
-      "country": "MW",
-      "subdivision": "Karonga",
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "talk"
-      ],
-      "tags": [
-        "talk"
-      ],
-      "homepage": "https://kalumw.com/lunkhunkhu2/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-10-16T10:14:35Z",
-      "streams": [
-        {
-          "id": "aws_b9bea62b5ae408c698cf",
-          "stationId": "awb_9a28bf4e94db6fd09357",
-          "name": "Khoza Radio",
-          "country": "MW",
-          "url": "https://stream.zeno.fm/d0gkttv941zuv",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "7cf8a6c1-0a43-4e8c-8141-333c442bae4b"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T17:29:18Z"
+          "lastCheckedAt": "2026-11-30T14:49:58Z"
         }
       ]
     },
@@ -758,7 +856,49 @@
             "fc553990-b612-4486-9d29-9c53ee62b5a6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T21:08:29Z"
+          "lastCheckedAt": "2026-12-02T03:54:07Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_fa82d0afa91abe21335d",
+      "name": "Kwathu Online Radio",
+      "country": "MW",
+      "subdivision": "Malawi",
+      "languages": [
+        "en",
+        "ny"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "malawi",
+        "mw"
+      ],
+      "homepage": "https://play.streamafrica.net/",
+      "favicon": "https://ui-avatars.com/api/?name=Kwathu+Online+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:37:59Z",
+      "streams": [
+        {
+          "id": "aws_91e7aa54e90faa6b3ec3",
+          "stationId": "awb_fa82d0afa91abe21335d",
+          "name": "Kwathu Online Radio",
+          "country": "MW",
+          "url": "https://play.streamafrica.net/kwathu",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0c63b1be-c517-4b46-a989-5eeb7112b33a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:38:00Z"
         }
       ]
     },
@@ -802,7 +942,7 @@
             "fa41c642-dfde-430c-b5eb-da803d5afd07"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T17:29:18Z"
+          "lastCheckedAt": "2026-12-02T07:47:41Z"
         }
       ]
     },
@@ -847,7 +987,7 @@
             "b36fe5f9-a0f2-4964-b3ef-81b9605010dd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T14:16:25Z"
+          "lastCheckedAt": "2026-11-30T18:08:57Z"
         }
       ]
     },
@@ -893,7 +1033,91 @@
             "690c0fd6-b992-4f41-a642-174429c00c98"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:20:56Z"
+          "lastCheckedAt": "2026-12-02T04:02:23Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b7e9b0f0509261a8ab0e",
+      "name": "Love FM",
+      "country": "MW",
+      "subdivision": "Malawi",
+      "languages": [
+        "en",
+        "ny"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "malawi",
+        "mw"
+      ],
+      "homepage": "https://play.streamafrica.net/",
+      "favicon": "https://ui-avatars.com/api/?name=Love+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:38:05Z",
+      "streams": [
+        {
+          "id": "aws_becb8f571d46c7e7862d",
+          "stationId": "awb_b7e9b0f0509261a8ab0e",
+          "name": "Love FM",
+          "country": "MW",
+          "url": "https://play.streamafrica.net/love",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f88e32af-b2b9-47eb-819a-5af66396e187"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:38:05Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6973e3831655da0076a7",
+      "name": "Magic Radio Station",
+      "country": "MW",
+      "subdivision": "Malawi",
+      "languages": [
+        "en",
+        "ny"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "malawi",
+        "mw"
+      ],
+      "homepage": "https://play.streamafrica.net/",
+      "favicon": "https://ui-avatars.com/api/?name=Magic+Radio+Station&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:38:03Z",
+      "streams": [
+        {
+          "id": "aws_a66bf91f1863a1fa0281",
+          "stationId": "awb_6973e3831655da0076a7",
+          "name": "Magic Radio Station",
+          "country": "MW",
+          "url": "https://play.streamafrica.net/magic",
+          "codec": "aac",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "04b1b798-6e7b-4c86-9ede-81ea81723707"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:38:03Z"
         }
       ]
     },
@@ -935,7 +1159,7 @@
             "6bd12146-f1f9-489b-8b5b-632f320b72ce"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T20:53:58Z"
+          "lastCheckedAt": "2026-12-02T04:50:12Z"
         }
       ]
     },
@@ -975,7 +1199,7 @@
             "6ad7cad2-6ab4-4293-bb4f-64b788dada16"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T21:08:29Z"
+          "lastCheckedAt": "2026-12-02T04:24:31Z"
         }
       ]
     },
@@ -1021,7 +1245,7 @@
             "40d328d6-c229-40a5-9bdc-892af633fa8f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T20:53:58Z"
+          "lastCheckedAt": "2026-12-02T02:42:27Z"
         }
       ]
     },
@@ -1056,7 +1280,7 @@
             "4864348b-2514-4452-88bf-18dfcbe514c6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:24:23Z"
+          "lastCheckedAt": "2026-12-01T22:27:20Z"
         }
       ]
     },
@@ -1091,7 +1315,7 @@
             "c0c4fe2e-af82-4496-8e4b-bacf39644081"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:37:41Z"
+          "lastCheckedAt": "2026-12-01T22:46:37Z"
         }
       ]
     },
@@ -1124,7 +1348,7 @@
           "country": "MW",
           "url": "http://65.108.124.70:7954/mij",
           "codec": "mp3",
-          "bitrate": 192,
+          "bitrate": 128,
           "protocol": "http",
           "hls": false,
           "sources": [
@@ -1134,7 +1358,7 @@
             "415a0f27-3378-4ce0-b1e5-05c8ea6dc439"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T21:40:03Z"
+          "lastCheckedAt": "2026-12-02T12:26:29Z"
         }
       ]
     },
@@ -1177,7 +1401,7 @@
             "3acd37bd-9562-4d6f-83f0-55f5172b2874"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T10:59:05Z"
+          "lastCheckedAt": "2026-11-30T11:20:39Z"
         }
       ]
     },
@@ -1221,7 +1445,49 @@
             "7adbdad1-ee3f-41c0-90b0-f46e86ee23d0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T17:29:18Z"
+          "lastCheckedAt": "2026-11-30T17:40:26Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_bb05973416a975971777",
+      "name": "MobiSchool",
+      "country": "MW",
+      "subdivision": "Malawi",
+      "languages": [
+        "en",
+        "ny"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "malawi",
+        "mw"
+      ],
+      "homepage": "https://play.streamafrica.net/",
+      "favicon": "https://ui-avatars.com/api/?name=MobiSchool&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:40:57Z",
+      "streams": [
+        {
+          "id": "aws_4aac8dc7d7a703721e9d",
+          "stationId": "awb_bb05973416a975971777",
+          "name": "MobiSchool",
+          "country": "MW",
+          "url": "https://play.streamafrica.net/mobi",
+          "codec": "aac",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "589374c9-49ff-454a-91af-3986c4d3df13"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:40:57Z"
         }
       ]
     },
@@ -1268,7 +1534,7 @@
             "c734716c-d85a-4c7b-bad8-356610782825"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T14:16:25Z"
+          "lastCheckedAt": "2026-11-30T17:39:50Z"
         }
       ]
     },
@@ -1311,7 +1577,7 @@
             "97775582-132a-4421-bf14-3e4913092453"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T10:59:05Z"
+          "lastCheckedAt": "2026-11-30T18:07:05Z"
         }
       ]
     },
@@ -1356,7 +1622,7 @@
             "f908d42f-1d0f-4492-88af-7b1a7ee88877"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T21:27:37Z"
+          "lastCheckedAt": "2026-12-02T01:26:00Z"
         }
       ]
     },
@@ -1399,7 +1665,7 @@
             "6aee7ee8-1170-409a-8f3e-9663fb2464e4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T11:05:10Z"
+          "lastCheckedAt": "2026-11-30T11:20:35Z"
         }
       ]
     },
@@ -1442,86 +1708,7 @@
             "14c5d71b-0bbe-4437-ae81-635eb5d0cc33"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T21:27:37Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_94d4b17d94968fdc5bdb",
-      "name": "Nkhoma Synod Radio",
-      "country": "MW",
-      "subdivision": "Lilongwe",
-      "languages": [
-        "ny"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "tags": [
-        "christian",
-        "gospel",
-        "religious"
-      ],
-      "homepage": null,
-      "favicon": null,
-      "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-10-16T10:08:10Z",
-      "streams": [
-        {
-          "id": "aws_9a1cf9102c9ca41b759b",
-          "stationId": "awb_94d4b17d94968fdc5bdb",
-          "name": "Nkhoma Synod Radio",
-          "country": "MW",
-          "url": "http://cast1.asurahosting.com:7347/live",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "bb4735b4-9e5e-41ce-8e4b-d8a477ea4c63",
-            "ec8b44a1-2fdb-4664-a986-b567ba9c7d18"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T21:08:29Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_7639b0bc1eea122b0747",
-      "name": "Nthambi Radio",
-      "country": "MW",
-      "subdivision": "Lilongwe",
-      "languages": [],
-      "categories": [],
-      "tags": [],
-      "homepage": "https://nthambiradio.exclusivemw.live/",
-      "favicon": "https://nthambiradio.exclusivemw.live/",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-10-15T12:00:41Z",
-      "streams": [
-        {
-          "id": "aws_56d01bef507e33c6af4d",
-          "stationId": "awb_7639b0bc1eea122b0747",
-          "name": "Nthambi Radio",
-          "country": "MW",
-          "url": "https://radio.exclusivemw.live/listen/nthambi_online_radio/radio.mp3",
-          "codec": "aac",
-          "bitrate": 96,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "57f5f581-69a3-41f6-bebe-b6382d2a18fe"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T11:05:10Z"
+          "lastCheckedAt": "2026-12-02T15:42:02Z"
         }
       ]
     },
@@ -1567,7 +1754,7 @@
             "f3d03d0a-751c-405b-acd6-8e8e897835c4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T17:29:18Z"
+          "lastCheckedAt": "2026-11-30T18:07:00Z"
         }
       ]
     },
@@ -1611,7 +1798,7 @@
             "11985332-15d8-4eb3-a113-3660009ad257"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T11:05:10Z"
+          "lastCheckedAt": "2026-11-30T11:19:40Z"
         }
       ]
     },
@@ -1657,7 +1844,7 @@
             "1fb1aa25-4d6b-4345-a3a9-93d718a5e51e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T17:29:18Z"
+          "lastCheckedAt": "2026-11-30T18:07:05Z"
         }
       ]
     },
@@ -1699,7 +1886,7 @@
             "eef4ad23-99d8-4a03-a20f-dfe4b1be1af0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T10:59:05Z"
+          "lastCheckedAt": "2026-11-30T11:09:57Z"
         }
       ]
     },
@@ -1736,7 +1923,7 @@
             "MW:power-global-media"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:18:00Z"
+          "lastCheckedAt": "2026-12-02T14:25:27Z"
         }
       ]
     },
@@ -1744,26 +1931,25 @@
       "id": "awb_eda42491d2b18e347f1f",
       "name": "Prof K. Online Radio",
       "country": "MW",
-      "subdivision": "Lilongwe",
+      "subdivision": "Malawi",
       "languages": [
+        "en",
         "ny"
       ],
-      "categories": [
-        "news",
-        "talk"
-      ],
+      "categories": [],
       "tags": [
-        "news",
-        "talk"
+        "africa",
+        "malawi",
+        "mw"
       ],
-      "homepage": null,
-      "favicon": null,
+      "homepage": "https://play.streamafrica.net/",
+      "favicon": "https://ui-avatars.com/api/?name=Prof+K.+Online+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-10-16T10:14:33Z",
+      "updatedAt": "2026-12-02T08:43:23Z",
       "streams": [
         {
-          "id": "aws_6bfbcfc6cc0cdcb81efc",
+          "id": "aws_0ca31c9e3359d6a7068c",
           "stationId": "awb_eda42491d2b18e347f1f",
           "name": "Prof K. Online Radio",
           "country": "MW",
@@ -1776,10 +1962,94 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "54971480-a3bb-4e62-9bcc-aacf32f13939"
+            "dc435ef2-5d74-4648-8f08-1b20f0244d8e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T20:53:58Z"
+          "lastCheckedAt": "2026-12-02T08:43:23Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_359d318863636e0d32c8",
+      "name": "Radio Alinafe",
+      "country": "MW",
+      "subdivision": "Malawi",
+      "languages": [
+        "en",
+        "ny"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "malawi",
+        "mw"
+      ],
+      "homepage": "https://radioalinafe.live/",
+      "favicon": "https://ui-avatars.com/api/?name=Radio+Alinafe&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:43:19Z",
+      "streams": [
+        {
+          "id": "aws_5e8e0299ab77639451ce",
+          "stationId": "awb_359d318863636e0d32c8",
+          "name": "Radio Alinafe",
+          "country": "MW",
+          "url": "https://radioalinafe.live/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f9b196f4-a3da-48ab-95da-a2857a1b7ea6"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:43:20Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_bd82923d1aadac6b8472",
+      "name": "Radio Bembeke FM",
+      "country": "MW",
+      "subdivision": "Malawi",
+      "languages": [
+        "en",
+        "ny"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "malawi",
+        "mw"
+      ],
+      "homepage": "https://play.streamafrica.net/",
+      "favicon": "https://ui-avatars.com/api/?name=Radio+Bembeke+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:43:23Z",
+      "streams": [
+        {
+          "id": "aws_32dedf4acf9710b92fe3",
+          "stationId": "awb_bd82923d1aadac6b8472",
+          "name": "Radio Bembeke FM",
+          "country": "MW",
+          "url": "https://play.streamafrica.net/bembeke",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "45093e70-0c3c-442b-99d3-54405ce04141"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:43:23Z"
         }
       ]
     },
@@ -1826,7 +2096,7 @@
             "e22b42d8-c4cb-44a8-b0e7-7ff32f159a48"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T17:29:18Z"
+          "lastCheckedAt": "2026-11-30T18:07:04Z"
         }
       ]
     },
@@ -1868,7 +2138,7 @@
             "83baf74b-5aa9-11e9-a622-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:23:40Z"
+          "lastCheckedAt": "2026-12-02T15:44:33Z"
         }
       ]
     },
@@ -1876,29 +2146,25 @@
       "id": "awb_9fcd0cd530cdfac428e4",
       "name": "Radio Tigabane",
       "country": "MW",
-      "subdivision": "Mzuzu",
+      "subdivision": "Malawi",
       "languages": [
+        "en",
         "ny"
       ],
-      "categories": [
-        "news",
-        "religious",
-        "talk"
-      ],
+      "categories": [],
       "tags": [
-        "christian",
-        "news",
-        "religious",
-        "talk"
+        "africa",
+        "malawi",
+        "mw"
       ],
-      "homepage": null,
-      "favicon": null,
+      "homepage": "https://play.streamafrica.net/",
+      "favicon": "https://ui-avatars.com/api/?name=Radio+Tigabane&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-10-16T10:06:13Z",
+      "updatedAt": "2026-12-02T08:47:00Z",
       "streams": [
         {
-          "id": "aws_08a4cd515376ff79d42e",
+          "id": "aws_f9c75cb673c897a5208d",
           "stationId": "awb_9fcd0cd530cdfac428e4",
           "name": "Radio Tigabane",
           "country": "MW",
@@ -1911,10 +2177,52 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "7dc397f5-4cd3-4a8d-a4aa-89b3c0b1939d"
+            "1ffb6113-d13d-429a-95e9-a17671faa755"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T10:59:05Z"
+          "lastCheckedAt": "2026-12-02T08:47:00Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6a1c08592a484b00aae4",
+      "name": "Rukuru Live",
+      "country": "MW",
+      "subdivision": "Malawi",
+      "languages": [
+        "en",
+        "ny"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "malawi",
+        "mw"
+      ],
+      "homepage": "https://play.streamafrica.net/",
+      "favicon": "https://ui-avatars.com/api/?name=Rukuru+Live&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:49:58Z",
+      "streams": [
+        {
+          "id": "aws_4d44f82bcc212c0e4d41",
+          "stationId": "awb_6a1c08592a484b00aae4",
+          "name": "Rukuru Live",
+          "country": "MW",
+          "url": "https://play.streamafrica.net/beyond",
+          "codec": "aac",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "87d02ba7-afb8-4220-85bc-4c0a416badd2"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:49:59Z"
         }
       ]
     },
@@ -1959,52 +2267,7 @@
             "5bce3ce9-5884-41ef-b6f6-dfbe8f03aff9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T17:29:18Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_5257f7f83fd63db509fa",
-      "name": "Story Club FM",
-      "country": "MW",
-      "subdivision": "Lilongwe",
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "news",
-        "sports",
-        "talk"
-      ],
-      "tags": [
-        "news",
-        "sports",
-        "talk"
-      ],
-      "homepage": "https://www.storyclubfm.com/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-10-16T10:10:01Z",
-      "streams": [
-        {
-          "id": "aws_f35be1a77bade65826ef",
-          "stationId": "awb_5257f7f83fd63db509fa",
-          "name": "Story Club FM",
-          "country": "MW",
-          "url": "https://stream.zeno.fm/pmsyym60maauv",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "66c9f684-260b-4426-89f1-c7465dd54726"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T14:16:25Z"
+          "lastCheckedAt": "2026-11-30T17:39:53Z"
         }
       ]
     },
@@ -2049,7 +2312,7 @@
             "65c2351d-ed01-4b5f-9383-a464142dd791"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T20:53:58Z"
+          "lastCheckedAt": "2026-12-01T23:38:07Z"
         }
       ]
     },
@@ -2092,7 +2355,7 @@
             "3ff30192-e5c5-4d0b-94b4-7fd61f17bdb2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T21:27:37Z"
+          "lastCheckedAt": "2026-12-01T23:49:47Z"
         }
       ]
     },
@@ -2139,7 +2402,7 @@
             "a0989bf3-823f-4409-bbcd-2b36f4f0a8c8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T17:29:18Z"
+          "lastCheckedAt": "2026-11-30T18:08:55Z"
         }
       ]
     },
@@ -2152,9 +2415,9 @@
       "categories": [],
       "tags": [],
       "homepage": "https://mytuner-radio.com/radio/timveni-500583/",
-      "favicon": "https://static2.mytuner.mobi/media/tvos_radios/b3f7kdxwudw4.png",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -2163,20 +2426,18 @@
           "name": "Timveni Radio",
           "country": "MW",
           "url": "https://play.streamafrica.net/timveni",
-          "codec": "aac+",
+          "codec": "aac",
           "bitrate": 64,
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "0b59210b-3248-47d6-83c5-9fa919c0c655",
             "MW:timveni-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:18:21Z"
+          "lastCheckedAt": "2026-08-23"
         }
       ]
     },
@@ -2222,53 +2483,7 @@
             "a112108b-cb47-4afa-ba87-42fc7cefb92b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T14:16:25Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_25559f824edd2ace66f8",
-      "name": "Tuntufye FM Radio",
-      "country": "MW",
-      "subdivision": "Karonga",
-      "languages": [
-        "ny"
-      ],
-      "categories": [
-        "news",
-        "religious",
-        "talk"
-      ],
-      "tags": [
-        "christian",
-        "news",
-        "religious",
-        "talk"
-      ],
-      "homepage": "https://tuntufyefm.com/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-10-16T10:10:59Z",
-      "streams": [
-        {
-          "id": "aws_ade034ddcd40b63e1e94",
-          "stationId": "awb_25559f824edd2ace66f8",
-          "name": "Tuntufye FM Radio",
-          "country": "MW",
-          "url": "https://stream.zeno.fm/ekhjwjjj0a0vv",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "9bdb2efa-d6e5-4728-9190-e67e96e780c1"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T10:59:05Z"
+          "lastCheckedAt": "2026-11-30T17:39:50Z"
         }
       ]
     },
@@ -2315,7 +2530,7 @@
             "b6c6f563-efa8-43a2-a11a-5f3b3789f585"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T14:16:25Z"
+          "lastCheckedAt": "2026-11-30T14:49:20Z"
         }
       ]
     },
@@ -2361,50 +2576,7 @@
             "4f153c6b-0d08-443c-b525-2e996385b62d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:11:25Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_ce3d8424319ba22b8913",
-      "name": "UWALA Radio",
-      "country": "MW",
-      "subdivision": "Lilongwe",
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "news",
-        "talk"
-      ],
-      "tags": [
-        "news",
-        "talk"
-      ],
-      "homepage": null,
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-10-16T10:13:30Z",
-      "streams": [
-        {
-          "id": "aws_83e373cfebe6703ffa38",
-          "stationId": "awb_ce3d8424319ba22b8913",
-          "name": "UWALA Radio",
-          "country": "MW",
-          "url": "https://servidor22.brlogic.com:7078/live",
-          "codec": "mp3",
-          "bitrate": 96,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "39007a42-9bff-44c6-830d-d20e9e08d43d"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T11:05:10Z"
+          "lastCheckedAt": "2026-12-02T08:49:34Z"
         }
       ]
     },
@@ -2449,52 +2621,7 @@
             "5e937021-8bbc-4a39-9dd2-7c89629ba7c5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T10:59:05Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_cc5fbda44b6f25123018",
-      "name": "We Can Media Online Radio",
-      "country": "MW",
-      "subdivision": "Lilongwe",
-      "languages": [
-        "ny"
-      ],
-      "categories": [
-        "news",
-        "sports",
-        "talk"
-      ],
-      "tags": [
-        "news",
-        "sports",
-        "talk"
-      ],
-      "homepage": "https://zeno.fm/radio/we-can-media-online-radio/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-10-16T10:12:58Z",
-      "streams": [
-        {
-          "id": "aws_4074962952e98473bb86",
-          "stationId": "awb_cc5fbda44b6f25123018",
-          "name": "We Can Media Online Radio",
-          "country": "MW",
-          "url": "https://stream.zeno.fm/sg6x5m9nviltv",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "62e53beb-462c-45b5-8616-373273aad9db"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T17:29:18Z"
+          "lastCheckedAt": "2026-11-30T11:20:41Z"
         }
       ]
     },
@@ -2540,7 +2667,7 @@
             "5b4e5798-e379-4950-91bb-518d85d97d67"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T21:08:29Z"
+          "lastCheckedAt": "2026-12-02T06:17:31Z"
         }
       ]
     },
@@ -2582,7 +2709,49 @@
             "3365fd48-f30a-4ce2-9017-1166de2de1a0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T20:53:58Z"
+          "lastCheckedAt": "2026-12-02T11:30:17Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_57c95173a0bd7ec60f75",
+      "name": "Z-Radio",
+      "country": "MW",
+      "subdivision": "Malawi",
+      "languages": [
+        "en",
+        "ny"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "malawi",
+        "mw"
+      ],
+      "homepage": "https://play.streamafrica.net/",
+      "favicon": "https://ui-avatars.com/api/?name=Z-Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:56:57Z",
+      "streams": [
+        {
+          "id": "aws_6b69d66f3e6f37c6c0c2",
+          "stationId": "awb_57c95173a0bd7ec60f75",
+          "name": "Z-Radio",
+          "country": "MW",
+          "url": "https://play.streamafrica.net/zradio",
+          "codec": "aac",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "50831bb6-3c6f-4f45-a8a9-3ef848849c80"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:56:57Z"
         }
       ]
     },
@@ -2629,7 +2798,7 @@
             "MW:zbs-zodiak-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:38:44Z"
+          "lastCheckedAt": "2026-12-02T05:32:59Z"
         }
       ]
     }

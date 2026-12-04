@@ -1,7 +1,7 @@
 {
   "code": "BS",
-  "stationCount": 11,
-  "streamCount": 11,
+  "stationCount": 13,
+  "streamCount": 13,
   "stations": [
     {
       "id": "awb_58e74a2ddccee33d8056",
@@ -40,7 +40,7 @@
             "4240ed04-41af-4a4c-bca4-419976cb0a67"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:12:34Z"
+          "lastCheckedAt": "2026-12-02T02:38:29Z"
         }
       ]
     },
@@ -53,9 +53,9 @@
       "categories": [],
       "tags": [],
       "homepage": "https://guardiantalkradio.com/",
-      "favicon": "https://guardiantalkradio.com/wp-content/themes/guardianradio/images/logo_site1.png",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -65,19 +65,17 @@
           "country": "BS",
           "url": "https://radiostreams.streamcomedia.com:8000/969guardianradio",
           "codec": "mp3",
-          "bitrate": 152,
+          "bitrate": 96,
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "3e7a0936-43cb-4c5e-9220-948b98d11ccd",
             "BS:96-9-fm-guardianradio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:59:01Z"
+          "lastCheckedAt": "2026-08-23"
         }
       ]
     },
@@ -112,7 +110,7 @@
             "f7dfc0b9-ffd6-4da6-903c-7284a0fd5486"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:36:04Z"
+          "lastCheckedAt": "2026-12-02T02:05:10Z"
         }
       ]
     },
@@ -154,6 +152,47 @@
       ]
     },
     {
+      "id": "awb_038578845aabc9488ffe",
+      "name": "AW Freeport",
+      "country": "BS",
+      "subdivision": "Bahamas",
+      "languages": [
+        "en"
+      ],
+      "categories": [],
+      "tags": [
+        "bahamas",
+        "bs",
+        "central-america"
+      ],
+      "homepage": "https://bahamas.radioantennaweb.com/",
+      "favicon": "https://ui-avatars.com/api/?name=AW+Freeport&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T09:04:33Z",
+      "streams": [
+        {
+          "id": "aws_b4bfde4d269e2ec7a577",
+          "stationId": "awb_038578845aabc9488ffe",
+          "name": "AW Freeport",
+          "country": "BS",
+          "url": "https://bahamas.radioantennaweb.com/Freeport",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3b9aa42c-c481-4a43-8dae-f170ccfee6b1"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T09:04:33Z"
+        }
+      ]
+    },
+    {
       "id": "awb_4f2cf322f11c4ded9626",
       "name": "Bahamian or Nuttin",
       "country": "BS",
@@ -162,14 +201,11 @@
         "en"
       ],
       "categories": [],
-      "tags": [
-        "caribbean",
-        "junkanoo"
-      ],
+      "tags": [],
       "homepage": "https://www.bahamianornuttin.com/",
-      "favicon": "https://img1.wsimg.com/isteam/ip/3828e59f-f1ce-4e2a-8946-b8dbdfaadc31/favicon/78d0b8fe-c6cf-4ef3-a4dc-f5284754eed2.png/:/rs=w:64,h:64,m",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -183,15 +219,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "65d7732e-7d7f-4617-beb6-a22f67d5d102",
             "BS:bahamian-or-nuttin"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:21:24Z"
+          "lastCheckedAt": "2026-08-23"
         }
       ]
     },
@@ -231,44 +265,7 @@
             "50d40505-0930-4068-b96a-4cf5cf0444bc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:51:06Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_d392b4f29da217589b00",
-      "name": "Global 99.5 FM",
-      "country": "BS",
-      "subdivision": null,
-      "languages": [
-        "en"
-      ],
-      "categories": [],
-      "tags": [],
-      "homepage": "http://globalradio995fm.com/",
-      "favicon": "https://cdn-radiotime-logos.tunein.com/s206590q.png",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T01:20:44Z",
-      "streams": [
-        {
-          "id": "aws_0043d68f6976906c57f3",
-          "stationId": "awb_d392b4f29da217589b00",
-          "name": "Global 99.5 FM",
-          "country": "BS",
-          "url": "http://ice64.securenetsystems.net/GLOBALBS",
-          "codec": "aac",
-          "bitrate": 32,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "a90e52ff-840e-11e8-aa66-52543be04c81"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:50:21Z"
+          "lastCheckedAt": "2026-12-02T00:42:50Z"
         }
       ]
     },
@@ -305,7 +302,7 @@
             "BS:kingdom-living-publications-media-ltd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:42:08Z"
+          "lastCheckedAt": "2026-12-02T07:15:02Z"
         }
       ]
     },
@@ -349,7 +346,7 @@
             "963fbb20-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:07:45Z"
+          "lastCheckedAt": "2026-12-02T09:44:11Z"
         }
       ]
     },
@@ -393,7 +390,7 @@
             "963f2357-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:21:43Z"
+          "lastCheckedAt": "2026-12-02T09:28:38Z"
         }
       ]
     },
@@ -428,7 +425,89 @@
             "673ccbd5-deb6-4b8b-9120-2a354b71109c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T09:46:14Z"
+          "lastCheckedAt": "2026-12-02T04:55:42Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_9a117bbdfbe2d8901397",
+      "name": "MORE 94 FM",
+      "country": "BS",
+      "subdivision": "Bahamas",
+      "languages": [
+        "en"
+      ],
+      "categories": [],
+      "tags": [
+        "bahamas",
+        "bs",
+        "central-america"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=MORE+94+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T09:26:22Z",
+      "streams": [
+        {
+          "id": "aws_cc7a4292d519de654a91",
+          "stationId": "awb_9a117bbdfbe2d8901397",
+          "name": "MORE 94 FM",
+          "country": "BS",
+          "url": "https://morefmbahamas.radioca.st/stream",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6c158a03-c978-49d8-b7cc-eaa45fa7b2e3"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T09:26:22Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_21df441cb3a1b1f25343",
+      "name": "Vogue Play BHS",
+      "country": "BS",
+      "subdivision": "Bahamas",
+      "languages": [
+        "en"
+      ],
+      "categories": [],
+      "tags": [
+        "bahamas",
+        "bs",
+        "central-america"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Vogue+Play+BHS&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T10:21:29Z",
+      "streams": [
+        {
+          "id": "aws_1f329a2d55a6d6f5b0f3",
+          "stationId": "awb_21df441cb3a1b1f25343",
+          "name": "Vogue Play BHS",
+          "country": "BS",
+          "url": "https://stream.zeno.fm/51m7pxn8508uv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "86086296-f5a2-418c-a74e-4cff58b7014f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T10:21:29Z"
         }
       ]
     }

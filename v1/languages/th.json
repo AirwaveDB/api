@@ -1,6 +1,6 @@
 {
   "code": "th",
-  "stationCount": 73,
+  "stationCount": 113,
   "stations": [
     {
       "id": "awb_8a6e6ca80ba3f81e6e0d",
@@ -36,7 +36,7 @@
             "c7291bda-55db-494b-bc3d-c4a9af0d1a13"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:23:45Z"
+          "lastCheckedAt": "2026-12-02T12:26:43Z"
         }
       ]
     },
@@ -44,7 +44,7 @@
       "id": "awb_4fe786c3c36227cec8e1",
       "name": "Ariane Web Radio",
       "country": "FR",
-      "subdivision": "Provence-Alpes-Côte d’Azur",
+      "subdivision": "Provence-Alpes-Cote d Azur",
       "languages": [
         "ar",
         "de",
@@ -81,7 +81,7 @@
       "homepage": "https://arianeradio.com/",
       "favicon": "https://www.de-lussigny.com/wp-content/uploads/2026/09/radio-guy-de-lussigny-v1.jpg",
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-09-25T14:42:11Z",
       "streams": [
         {
@@ -98,11 +98,269 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "02fd3139-34c3-4c4a-8eb9-37cd5f8e50e1",
-            "bd6caebf-47e7-438f-905c-6ef3a604d2fb"
+            "02fd3139-34c3-4c4a-8eb9-37cd5f8e50e1"
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-09-25T14:42:12Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_473faab7c8fc697aa364",
+      "name": "Komodo",
+      "country": "ID",
+      "subdivision": "Bali",
+      "languages": [
+        "en",
+        "id",
+        "th",
+        "zh"
+      ],
+      "categories": [
+        "rock"
+      ],
+      "tags": [
+        "alternative",
+        "asian alternative",
+        "rock"
+      ],
+      "homepage": "https://www.radioseribatu.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-07T02:59:10Z",
+      "streams": [
+        {
+          "id": "aws_b7abc1c1ec52710fea83",
+          "stationId": "awb_473faab7c8fc697aa364",
+          "name": "Komodo",
+          "country": "ID",
+          "url": "https://komodo.out.airtime.pro/komodo_a",
+          "codec": "aac",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "001e2022-8d87-49ec-9d52-ff60b2b56478"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:26:24Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ea9b880673d7d15b3240",
+      "name": "Translation of the Quran in Thai",
+      "country": "KW",
+      "subdivision": null,
+      "languages": [
+        "th"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "islam",
+        "islamic",
+        "quran",
+        "religion",
+        "thai"
+      ],
+      "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%aa%d8%a7%d9%8a%d9%84%d8%a7%d9%86%d8%af%d9%8a%d8%a9/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-03T06:38:24Z",
+      "streams": [
+        {
+          "id": "aws_b069372b3e51bdd3cb19",
+          "stationId": "awb_ea9b880673d7d15b3240",
+          "name": "Translation of the Quran in Thai",
+          "country": "KW",
+          "url": "https://serverkw.quran-uni.com:8134/;",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "684d7fe4-c643-416b-9ccb-a4933ccfae40"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-28T17:11:01Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4e1d54def97748fa50c3",
+      "name": "102",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://media.login.in.th/",
+      "favicon": "https://ui-avatars.com/api/?name=102&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:08:01Z",
+      "streams": [
+        {
+          "id": "aws_49836e0277430223c3c9",
+          "stationId": "awb_4e1d54def97748fa50c3",
+          "name": "102",
+          "country": "TH",
+          "url": "http://media.login.in.th:1100/",
+          "codec": "mp3",
+          "bitrate": 64,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5a5a162d-04c5-43ed-8df4-30d5b6eea486"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:08:01Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_83377eea902083fae85c",
+      "name": "104 Green Fm",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://radio14.plathong.net/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio14.plathong.net&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:07:59Z",
+      "streams": [
+        {
+          "id": "aws_95a07c3383de9618d138",
+          "stationId": "awb_83377eea902083fae85c",
+          "name": "104 Green Fm",
+          "country": "TH",
+          "url": "https://radio14.plathong.net/7072/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "61d20f04-006a-4b99-851c-395c6883139b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:08:00Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_02ea8956eb8a13bafd26",
+      "name": "18K",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=18K&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:08:01Z",
+      "streams": [
+        {
+          "id": "aws_09608e65bf044f1dbe30",
+          "stationId": "awb_02ea8956eb8a13bafd26",
+          "name": "18K",
+          "country": "TH",
+          "url": "http://112.121.151.133:8147/live",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4949e6fd-acb2-47ba-8db4-af1393186d91"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:08:01Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_20417204c06bf26f3990",
+      "name": "8090 Music",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://8090music.duckdns.org/",
+      "favicon": "https://ui-avatars.com/api/?name=8090+Music&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:08:01Z",
+      "streams": [
+        {
+          "id": "aws_3b88d46847ba4c42ddb1",
+          "stationId": "awb_20417204c06bf26f3990",
+          "name": "8090 Music",
+          "country": "TH",
+          "url": "https://8090music.duckdns.org/listen/8090_music/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ddf7480a-a0a5-41ed-9643-e65104deabad"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:08:01Z"
         }
       ]
     },
@@ -139,7 +397,7 @@
             "4a2a8db3-b35f-4c95-8180-89565bc24d65"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:29:48Z"
+          "lastCheckedAt": "2026-12-02T06:55:06Z"
         }
       ]
     },
@@ -176,7 +434,7 @@
             "fdff2a27-bdd6-4f19-a2bd-5e7e852ae2ef"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:40:15Z"
+          "lastCheckedAt": "2026-12-02T06:55:01Z"
         }
       ]
     },
@@ -213,44 +471,7 @@
             "f786266f-2814-4fa9-8b53-2bdc3c07e1fc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:09:46Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_440887b2ba44f346f5bd",
-      "name": "90 rakthai",
-      "country": "TH",
-      "subdivision": null,
-      "languages": [
-        "th"
-      ],
-      "categories": [],
-      "tags": [],
-      "homepage": "http://radio11.plathong.net:8896/;stream.mp3",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-14T23:39:08Z",
-      "streams": [
-        {
-          "id": "aws_3e3fa2e48d2c51fc96e4",
-          "stationId": "awb_440887b2ba44f346f5bd",
-          "name": "90 rakthai",
-          "country": "TH",
-          "url": "http://radio11.plathong.net:8896/;stream.mp3",
-          "codec": "mp3",
-          "bitrate": 96,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "964326ca-0601-11e8-ae97-52543be04c81"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:49:47Z"
+          "lastCheckedAt": "2026-12-02T05:31:56Z"
         }
       ]
     },
@@ -287,81 +508,7 @@
             "98020575-1da9-4ee0-aa56-c7da7d906d49"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:02:20Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_af85fc6a49a2e3c445ba",
-      "name": "93.5 Mhz. radio Thailand",
-      "country": "TH",
-      "subdivision": "Bangkok",
-      "languages": [
-        "th"
-      ],
-      "categories": [],
-      "tags": [],
-      "homepage": "https://radiothailand.prd.go.th/radiothailand",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-09-14T09:52:11Z",
-      "streams": [
-        {
-          "id": "aws_c2e5d9da35b31fc3dc4c",
-          "stationId": "awb_af85fc6a49a2e3c445ba",
-          "name": "93.5 Mhz. radio Thailand",
-          "country": "TH",
-          "url": "https://cdn-th2.login.in.th/shoutcast/8430",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "3b861ec3-9a27-4498-9f20-ca07c3fb6a29"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:59:34Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_cf715d18f6f78dc9bda1",
-      "name": "95.5 Metro life",
-      "country": "TH",
-      "subdivision": "Bangkok",
-      "languages": [
-        "th"
-      ],
-      "categories": [],
-      "tags": [],
-      "homepage": "https://prdee.prd.go.th/radio",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-08-26T04:07:27Z",
-      "streams": [
-        {
-          "id": "aws_bc02d346aa87f101e7ae",
-          "stationId": "awb_cf715d18f6f78dc9bda1",
-          "name": "95.5 Metro life",
-          "country": "TH",
-          "url": "https://cdn-th2.login.in.th/shoutcast/8435",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "5a56f3ee-d4b3-45a5-8989-2e4bd1cd8293"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:49:16Z"
+          "lastCheckedAt": "2026-12-02T04:40:05Z"
         }
       ]
     },
@@ -404,46 +551,7 @@
             "fdc6ac17-0e78-4bdf-a5eb-82f432040874"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:28:38Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_adf37560b26622186a12",
-      "name": "Best Radio FM. 89.0 MHz.",
-      "country": "TH",
-      "subdivision": null,
-      "languages": [
-        "th"
-      ],
-      "categories": [],
-      "tags": [
-        "คลื่นฮิตอันดับ 1 ของชาวขอนแก่น"
-      ],
-      "homepage": "https://bestradio89.com/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T04:00:03Z",
-      "streams": [
-        {
-          "id": "aws_a4d5b0ffb359370131db",
-          "stationId": "awb_adf37560b26622186a12",
-          "name": "Best Radio FM. 89.0 MHz.",
-          "country": "TH",
-          "url": "https://80sv2.hostpleng.com/?url=http://112.121.150.133:8198/;",
-          "codec": "aac+",
-          "bitrate": 52,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "46c93c88-147e-4bf5-9e08-ff93680984bf"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:17:32Z"
+          "lastCheckedAt": "2026-12-02T03:43:49Z"
         }
       ]
     },
@@ -484,7 +592,7 @@
             "c67db859-7714-453c-95bd-d2d271939507"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:38:55Z"
+          "lastCheckedAt": "2026-12-02T00:10:50Z"
         }
       ]
     },
@@ -523,7 +631,133 @@
             "8e3840ba-a912-4aec-8e2e-54aefd5db534"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:44:08Z"
+          "lastCheckedAt": "2026-12-02T15:30:51Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_0c0309a219b80957788d",
+      "name": "Capitol.fm",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Capitol.fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:09:59Z",
+      "streams": [
+        {
+          "id": "aws_2e71f6f1557333b57e4f",
+          "stationId": "awb_0c0309a219b80957788d",
+          "name": "Capitol.fm",
+          "country": "TH",
+          "url": "http://atlanticthai.primcast.com:5898/",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3d433f6a-bb8a-43cf-8d3e-6680cb67a445"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:09:59Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4f68f8dba78ddd001fd8",
+      "name": "Chiang Mai Radio 93.75",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Chiang+Mai+Radio+93.75&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:10:20Z",
+      "streams": [
+        {
+          "id": "aws_d49be48901df20fdf56e",
+          "stationId": "awb_4f68f8dba78ddd001fd8",
+          "name": "Chiang Mai Radio 93.75",
+          "country": "TH",
+          "url": "http://112.121.151.133:8124/live",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e372ede6-21ef-40f2-9ecc-b29e5b600a9a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:10:20Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_a1558dde1321a6957712",
+      "name": "CityLife 93.75 FM",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://onair.onair.network/",
+      "favicon": "https://ui-avatars.com/api/?name=CityLife+93.75+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:10:20Z",
+      "streams": [
+        {
+          "id": "aws_b9b66a14b804d7b5c752",
+          "stationId": "awb_a1558dde1321a6957712",
+          "name": "CityLife 93.75 FM",
+          "country": "TH",
+          "url": "http://onair.onair.network:8076/",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b41ec032-a667-4369-826d-9284ec58c82a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:10:20Z"
         }
       ]
     },
@@ -542,13 +776,13 @@
       "homepage": "http://www.coolism.net/index.php",
       "favicon": "http://www.coolism.net/favicon.ico",
       "type": null,
-      "sourceCount": 4,
+      "sourceCount": 3,
       "updatedAt": "2026-08-23",
       "streams": [
         {
           "id": "aws_b788f44c6f43a6352078",
           "stationId": "awb_e89268d88eb9449b5f9e",
-          "name": "Cool fahrenheit",
+          "name": "Cool Fahrenheit",
           "country": "TH",
           "url": "https://coolism-web.cdn.byteark.com/;stream/1",
           "codec": "mp3",
@@ -564,7 +798,7 @@
             "TH:cool-fahrenheit"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:51:37Z"
+          "lastCheckedAt": "2026-12-02T02:33:27Z"
         },
         {
           "id": "aws_ae8fc87b76ce586b65b0",
@@ -583,125 +817,134 @@
             "0c1aae6c-8412-464b-91bd-bc06cd396ef9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:41:54Z"
+          "lastCheckedAt": "2026-12-02T08:44:58Z"
         }
       ]
     },
     {
-      "id": "awb_6b691bfc0e32dfbc87eb",
-      "name": "COOL Fahrenheit 93 FM",
+      "id": "awb_2d712b08b970c136fe87",
+      "name": "DontreeSeason Modern 9875 FM",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://80.hostpleng.com/",
+      "favicon": "https://ui-avatars.com/api/?name=DontreeSeason+Modern+9875+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:13:07Z",
+      "streams": [
+        {
+          "id": "aws_67306ead9aead41c9946",
+          "stationId": "awb_2d712b08b970c136fe87",
+          "name": "DontreeSeason Modern 9875 FM",
+          "country": "TH",
+          "url": "https://80.hostpleng.com/api.php?url=http://112.121.150.133:8203/live",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d22afcdf-3127-414a-a3f8-b49856b8399e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:13:07Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_03e995b072f211c7c4b9",
+      "name": "EFM 94",
       "country": "TH",
       "subdivision": "Bangkok",
       "languages": [
         "th"
       ],
+      "categories": [
+        "pop",
+        "talk"
+      ],
+      "tags": [
+        "pop",
+        "talk"
+      ],
+      "homepage": "https://atime.live/efm",
+      "favicon": "https://cdn-profiles.tunein.com/s351034/images/logog.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-30T21:51:28Z",
+      "streams": [
+        {
+          "id": "aws_6e91e606e396bb71cd42",
+          "stationId": "awb_03e995b072f211c7c4b9",
+          "name": "EFM 94",
+          "country": "TH",
+          "url": "https://atimehd2.smartclick.co.th/efm/hls/efm.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "efd7fee5-f369-457c-8a5a-4ef3d2069b4b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-30T21:51:30Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4756dc963bb27f928dc8",
+      "name": "Farclubradio",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
       "categories": [],
       "tags": [
-        "adult contemporary",
-        "easy listening",
-        "thai",
+        "rest-asia",
+        "th",
         "thailand"
       ],
-      "homepage": "https://www.coolism.net/",
-      "favicon": "https://static.mytuner.mobi/media/tvos_radios/KvDHAwT62s.png",
+      "homepage": "https://radio14.plathong.net/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio14.plathong.net&size=128",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-20T12:14:05Z",
+      "updatedAt": "2026-12-02T06:13:10Z",
       "streams": [
         {
-          "id": "aws_93ed6630f0df0b35571b",
-          "stationId": "awb_6b691bfc0e32dfbc87eb",
-          "name": "COOL Fahrenheit 93 FM",
+          "id": "aws_5280bb6e3973675a4c9b",
+          "stationId": "awb_4756dc963bb27f928dc8",
+          "name": "Farclubradio",
           "country": "TH",
-          "url": "https://coolism-web.cdn.byteark.com/;stream/1",
+          "url": "https://radio14.plathong.net/7030/stream.mp3",
           "codec": "mp3",
-          "bitrate": 128,
+          "bitrate": 96,
           "protocol": "https",
           "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "c764e9db-1d62-47fb-bb10-bcf132702499"
+            "0a5d9a6e-ec7f-4830-8f6a-498cf6e1aef1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:23:41Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_0336b322e5a9e5f2fd6f",
-      "name": "COOLISM",
-      "country": "TH",
-      "subdivision": null,
-      "languages": [
-        "th"
-      ],
-      "categories": [],
-      "tags": [
-        "คูลลิซึ่ม คลื่นเพลงเพราะอันดับ 1 ของเมืองไทย"
-      ],
-      "homepage": "https://www.coolism.net/",
-      "favicon": "https://www.coolism.net/favicon.ico",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T08:12:44Z",
-      "streams": [
-        {
-          "id": "aws_8feb48697718b73e79c8",
-          "stationId": "awb_0336b322e5a9e5f2fd6f",
-          "name": "COOLISM",
-          "country": "TH",
-          "url": "https://coolism-web.cdn.byteark.com/;stream/1",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "db30d2d4-7f59-410d-9c8c-36979b103fe8"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:29:07Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_c071bed2f998fba5b237",
-      "name": "CWK",
-      "country": "TH",
-      "subdivision": "phay",
-      "languages": [
-        "th"
-      ],
-      "categories": [],
-      "tags": [],
-      "homepage": "https://autodj.plathong.net/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-10-22T09:03:03Z",
-      "streams": [
-        {
-          "id": "aws_83bddc8f33a75c1954a5",
-          "stationId": "awb_c071bed2f998fba5b237",
-          "name": "CWK",
-          "country": "TH",
-          "url": "https://radio11.plathong.net/7020/;stream.mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "57f33ee9-c0dd-421e-943b-b575586da8fe"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:05:20Z"
+          "lastCheckedAt": "2026-12-02T06:13:10Z"
         }
       ]
     },
@@ -740,7 +983,49 @@
             "b4880e4a-8ede-47bf-abba-0f22c14ec6c0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:05:08Z"
+          "lastCheckedAt": "2026-12-02T14:28:15Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_a62ba80e082936ac33db",
+      "name": "FM 100.5 MCOT News Network",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://rstream.mcot.net/",
+      "favicon": "https://ui-avatars.com/api/?name=FM+100.5+MCOT+News+Network&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:16:24Z",
+      "streams": [
+        {
+          "id": "aws_023cc47c167cc805a89d",
+          "stationId": "awb_a62ba80e082936ac33db",
+          "name": "FM 100.5 MCOT News Network",
+          "country": "TH",
+          "url": "http://rstream.mcot.net:8000/fm1005",
+          "codec": "mp3",
+          "bitrate": 185,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "faf912fa-67b6-42dd-bbe6-6fb17a8b0493"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:16:24Z"
         }
       ]
     },
@@ -761,7 +1046,7 @@
       "homepage": "https://news1005.mcot.net/news1005/th",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-09-27T12:47:14Z",
       "streams": [
         {
@@ -778,11 +1063,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "9727e8fc-c905-43e9-b067-a998de4a23c9",
-            "fbe4a5fd-373b-4183-bfe1-86c136af4dde"
+            "9727e8fc-c905-43e9-b067-a998de4a23c9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:25:19Z"
+          "lastCheckedAt": "2026-12-02T00:45:23Z"
         }
       ]
     },
@@ -819,7 +1103,7 @@
             "7d562ace-1890-4252-9397-8da544ef00ee"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:08:16Z"
+          "lastCheckedAt": "2026-12-02T06:17:26Z"
         }
       ]
     },
@@ -860,7 +1144,49 @@
             "d54c5fa1-b129-410a-8eac-c76ec6daa734"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:50:10Z"
+          "lastCheckedAt": "2026-12-02T03:29:20Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_862a14b4e95b8953fb54",
+      "name": "FM 95 ลูกทุ่งมหานคร",
+      "country": "TH",
+      "subdivision": "Bangkok",
+      "languages": [
+        "th"
+      ],
+      "categories": [
+        "country"
+      ],
+      "tags": [
+        "luk thung",
+        "thai country"
+      ],
+      "homepage": "https://ltmfm95.mcot.net/ltmfm95/th",
+      "favicon": "https://api-service.mcot.net/data/section/223/5c768f7a-7da2-4411-8f45-c5ac703c8704.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-30T21:52:07Z",
+      "streams": [
+        {
+          "id": "aws_a052514078f933779781",
+          "stationId": "awb_862a14b4e95b8953fb54",
+          "name": "FM 95 ลูกทุ่งมหานคร",
+          "country": "TH",
+          "url": "https://play-fm95.mcot.net/fm95/fm95.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6a8736d6-1bb7-4318-a7f7-38ce7342d10e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-30T21:52:07Z"
         }
       ]
     },
@@ -897,7 +1223,51 @@
             "294a799d-00b9-40b9-a921-5c5c8ae74619"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:28:38Z"
+          "lastCheckedAt": "2026-12-02T05:39:18Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_072782ecf80e1520f920",
+      "name": "Friends Bangkok",
+      "country": "TH",
+      "subdivision": null,
+      "languages": [
+        "th"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "adult contemporary",
+        "easy listening",
+        "pop",
+        "smooth"
+      ],
+      "homepage": "https://www.friendsbangkok.com/",
+      "favicon": "https://www.friendsbangkok.com/directory_template_frontend/img/fav.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-06T04:42:40Z",
+      "streams": [
+        {
+          "id": "aws_0cc9ae4e99e475d62214",
+          "stationId": "awb_072782ecf80e1520f920",
+          "name": "Friends Bangkok",
+          "country": "TH",
+          "url": "https://c14.radioboss.fm:8369/stream",
+          "codec": "mp3",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4f48dc0f-2fe0-4350-8c88-bdf2ebcb2d18"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T14:33:47Z"
         }
       ]
     },
@@ -934,34 +1304,120 @@
             "14431bb0-b877-4c78-a0d4-e28f8777379c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:05:20Z"
+          "lastCheckedAt": "2026-12-02T08:11:22Z"
         }
       ]
     },
     {
-      "id": "awb_77f8a6f18693ae6a9b29",
-      "name": "Greenwave",
+      "id": "awb_6dea04e5b893231479bc",
+      "name": "Good fm Thailand",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://a.hostpleng.cloud/",
+      "favicon": "https://ui-avatars.com/api/?name=Good+fm+Thailand&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:16:21Z",
+      "streams": [
+        {
+          "id": "aws_a10613ca4bdd1ee86ad9",
+          "stationId": "awb_6dea04e5b893231479bc",
+          "name": "Good fm Thailand",
+          "country": "TH",
+          "url": "https://a.hostpleng.cloud/8062/live.mp3",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "adcf5ec2-ec86-4241-a5e6-085b77145a6c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:16:22Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_276d100c8d210dd50725",
+      "name": "Great 93 FM",
       "country": "TH",
       "subdivision": null,
       "languages": [
         "th"
       ],
-      "categories": [],
-      "tags": [
-        "live"
+      "categories": [
+        "pop"
       ],
-      "homepage": "https://atimehd.smartclick.co.th/",
-      "favicon": null,
+      "tags": [
+        "pop"
+      ],
+      "homepage": "https://great93.jimdofree.com/",
+      "favicon": "https://static.mytuner.mobi/media/tvos_radios/682/great-online-thailand.5a600f1b.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-10-28T18:09:58Z",
+      "updatedAt": "2026-11-06T04:52:58Z",
       "streams": [
         {
-          "id": "aws_8dc3ebf093046d67f5ae",
-          "stationId": "awb_77f8a6f18693ae6a9b29",
-          "name": "Greenwave",
+          "id": "aws_a452451b3bdcb3795ea9",
+          "stationId": "awb_276d100c8d210dd50725",
+          "name": "Great 93 FM",
           "country": "TH",
-          "url": "https://atimehd.smartclick.co.th/greenwave/hls/greenwave.m3u8",
+          "url": "https://radio.vpsthai.net/proxy/chydhnxz/stream/1/",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "92514dda-5f79-45fe-baac-223b7683ce4f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T22:33:33Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_465f4aa5d1152aa2aba3",
+      "name": "Green Wave 106.5",
+      "country": "TH",
+      "subdivision": "Bangkok",
+      "languages": [
+        "th"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "easy listening",
+        "pop"
+      ],
+      "homepage": "https://atime.live/greenwave",
+      "favicon": "https://graph.facebook.com/GreenwaveOfficial/picture?width=1024&height=1024",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-30T21:51:30Z",
+      "streams": [
+        {
+          "id": "aws_c48c032de7f8c2f0894e",
+          "stationId": "awb_465f4aa5d1152aa2aba3",
+          "name": "Green Wave 106.5",
+          "country": "TH",
+          "url": "https://atimehd2.smartclick.co.th/greenwave/hls/greenwave.m3u8",
           "codec": "unknown",
           "bitrate": 0,
           "protocol": "https",
@@ -970,10 +1426,94 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "b684e88f-bdcf-4b21-a734-dba2eb82a0e3"
+            "32b921c5-1c57-409d-b04e-413984b87958"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T22:40:48Z"
+          "lastCheckedAt": "2026-11-30T21:51:30Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_2c58756d1c1f09504e21",
+      "name": "Huahin Radio",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://radio10.plathong.net/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio10.plathong.net&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:23:02Z",
+      "streams": [
+        {
+          "id": "aws_bb90e560de380d02a7d6",
+          "stationId": "awb_2c58756d1c1f09504e21",
+          "name": "Huahin Radio",
+          "country": "TH",
+          "url": "https://radio10.plathong.net/7008/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3b53d663-c0e1-46eb-b0b1-e85aa9028b0f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:23:03Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_98e69cbb1af0a72579f5",
+      "name": "Ibestradio",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://radio11.plathong.net/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio11.plathong.net&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:23:03Z",
+      "streams": [
+        {
+          "id": "aws_70cc4c8770bd88ed1a12",
+          "stationId": "awb_98e69cbb1af0a72579f5",
+          "name": "Ibestradio",
+          "country": "TH",
+          "url": "https://radio11.plathong.net/7040/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "cfd2cacd-d8ef-4cd1-b8b2-3866659db4c6"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:23:03Z"
         }
       ]
     },
@@ -1014,7 +1554,49 @@
             "0662ca31-689c-11ea-9d09-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:07:19Z"
+          "lastCheckedAt": "2026-12-02T14:32:33Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_78344416a9e3219f17f4",
+      "name": "Jakkajee Radio Station",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://inter.lannaradio.com/",
+      "favicon": "https://ui-avatars.com/api/?name=Jakkajee+Radio+Station&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:23:17Z",
+      "streams": [
+        {
+          "id": "aws_82eea9cb09f2cca6af4e",
+          "stationId": "awb_78344416a9e3219f17f4",
+          "name": "Jakkajee Radio Station",
+          "country": "TH",
+          "url": "https://inter.lannaradio.com/radio/8020/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "42985c82-23e7-4c6a-a5b5-d9ab7385eefa"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:23:18Z"
         }
       ]
     },
@@ -1054,7 +1636,91 @@
             "89cd3adf-c3a8-4d56-ada6-1d539f5bfad5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:09:54Z"
+          "lastCheckedAt": "2026-12-02T00:10:45Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_e17a16151fc8ed6bd3fe",
+      "name": "Khonrrakradio",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://radio14.plathong.net/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio14.plathong.net&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:23:51Z",
+      "streams": [
+        {
+          "id": "aws_848adcf270f0c71c0d08",
+          "stationId": "awb_e17a16151fc8ed6bd3fe",
+          "name": "Khonrrakradio",
+          "country": "TH",
+          "url": "https://radio14.plathong.net/7338",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0bb06167-0c07-42d8-8349-654538e32267"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:23:52Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ee39f37002ab353eb2ca",
+      "name": "Konsurin radio",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://radio10.plathong.net/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio10.plathong.net&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:23:53Z",
+      "streams": [
+        {
+          "id": "aws_dc0bd978d0bfc964aad0",
+          "stationId": "awb_ee39f37002ab353eb2ca",
+          "name": "Konsurin radio",
+          "country": "TH",
+          "url": "https://radio10.plathong.net/7230/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b5800666-5c6d-479c-91a5-6cb0deacfe89"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:23:53Z"
         }
       ]
     },
@@ -1100,7 +1766,7 @@
             "f221453e-e44d-4dbb-8409-298d65907aff"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:21:37Z"
+          "lastCheckedAt": "2026-12-02T00:24:11Z"
         }
       ]
     },
@@ -1146,7 +1812,7 @@
             "TH:krb-radio-2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:08:06Z"
+          "lastCheckedAt": "2026-12-01T22:42:16Z"
         }
       ]
     },
@@ -1192,7 +1858,133 @@
             "a9da7a8b-6ec1-4ada-88df-d56b04556168"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:43:57Z"
+          "lastCheckedAt": "2026-12-02T14:26:16Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f2a910a25296b8d19c90",
+      "name": "Looktung Eingdoi Station เพลงลูกทุ่ง เพื่อชีวิต",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://inter.lannaradio.com/",
+      "favicon": "https://ui-avatars.com/api/?name=Looktung+Eingdoi+Station+%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%87%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%97%E0%B8%B8%E0%B9%88%E0%B8%87+%E0%B9%80%E0%B8%9E%E0%B8%B7&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:24:08Z",
+      "streams": [
+        {
+          "id": "aws_fa3d31acc39acc0af313",
+          "stationId": "awb_f2a910a25296b8d19c90",
+          "name": "Looktung Eingdoi Station เพลงลูกทุ่ง เพื่อชีวิต",
+          "country": "TH",
+          "url": "https://inter.lannaradio.com/radio/8000/radio.aac",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f02165fe-e251-4db8-851e-2147cb4965f3"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:24:09Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_1a010867f9d00bd0bab1",
+      "name": "Love Radio 93 FM",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://media.onair.one/",
+      "favicon": "https://ui-avatars.com/api/?name=Love+Radio+93+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:24:09Z",
+      "streams": [
+        {
+          "id": "aws_7f0640f1b154b098352f",
+          "stationId": "awb_1a010867f9d00bd0bab1",
+          "name": "Love Radio 93 FM",
+          "country": "TH",
+          "url": "https://media.onair.one:8090/onair",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "942e0f56-c9b5-445d-9f0e-abc9853010a8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:24:10Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_62f3b86309019e2f4bf8",
+      "name": "Mazz",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://radio1.comgig.com/",
+      "favicon": "https://ui-avatars.com/api/?name=Mazz&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:26:52Z",
+      "streams": [
+        {
+          "id": "aws_bb78d1f4701a4c52945b",
+          "stationId": "awb_62f3b86309019e2f4bf8",
+          "name": "Mazz",
+          "country": "TH",
+          "url": "http://radio1.comgig.com:4096/stream.m4a",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3b205557-2b4d-46ba-b51a-2220f441792c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:26:52Z"
         }
       ]
     },
@@ -1221,8 +2013,8 @@
           "name": "MCOT Chumphon (Amphoe Lang Suan) FM 104.75",
           "country": "TH",
           "url": "https://lb-media.mcot.net/RegionRadio/ChumphonLangsuan.stream_aac/playlist.m3u8",
-          "codec": "unknown",
-          "bitrate": 250,
+          "codec": "aac",
+          "bitrate": 128,
           "protocol": "https",
           "hls": true,
           "sources": [
@@ -1232,7 +2024,7 @@
             "afcd0235-164b-498b-a74c-235e791d4ef2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:40:29Z"
+          "lastCheckedAt": "2026-12-01T23:31:32Z"
         }
       ]
     },
@@ -1272,7 +2064,7 @@
             "a9ecb07a-9e74-4669-80b8-0d3f05890090"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:04:49Z"
+          "lastCheckedAt": "2026-12-02T08:02:03Z"
         }
       ]
     },
@@ -1309,7 +2101,49 @@
             "3a857333-2d43-4207-a137-ce76e2b19ee8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:18:00Z"
+          "lastCheckedAt": "2026-12-02T09:03:56Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_52016dc0b39c49f45f35",
+      "name": "MCOT Radio Chiangmai",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://rstream.mcot.net/",
+      "favicon": "https://ui-avatars.com/api/?name=MCOT+Radio+Chiangmai&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:26:50Z",
+      "streams": [
+        {
+          "id": "aws_adf4ead22ac6ac805d1a",
+          "stationId": "awb_52016dc0b39c49f45f35",
+          "name": "MCOT Radio Chiangmai",
+          "country": "TH",
+          "url": "http://rstream.mcot.net:9066/",
+          "codec": "mp3",
+          "bitrate": 185,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c15cbfa4-c6f4-4b69-9edd-663b6cabff51"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:26:50Z"
         }
       ]
     },
@@ -1348,7 +2182,171 @@
             "dd07e2b1-a32c-4376-aac1-8f1991aa8b6c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:31:01Z"
+          "lastCheckedAt": "2026-12-02T15:32:00Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f0a30dc0edcfc9b34bbd",
+      "name": "MET 107",
+      "country": "TH",
+      "subdivision": "Bangkok",
+      "languages": [
+        "th"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "hits",
+        "international pop"
+      ],
+      "homepage": "https://met107.mcot.net/met107/th",
+      "favicon": "https://api-service.mcot.net/data/section/363/dab71b30-a5b7-4055-9dbd-41dc1e185a02.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-30T21:52:07Z",
+      "streams": [
+        {
+          "id": "aws_1725945a9bffe2f6cb15",
+          "stationId": "awb_f0a30dc0edcfc9b34bbd",
+          "name": "MET 107",
+          "country": "TH",
+          "url": "https://play-fm107.mcot.net/fm107/fm107.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4c392cef-227a-4145-bb5f-674d6ba678f0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-30T21:52:07Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_640aa6bc1fcf838d34ca",
+      "name": "MjuRadio FM 95.50 MHz",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://hp2.hostpleng.cloud/",
+      "favicon": "https://ui-avatars.com/api/?name=MjuRadio+FM+95.50+MHz&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:27:14Z",
+      "streams": [
+        {
+          "id": "aws_b2dc5c3c587a80ad18a7",
+          "stationId": "awb_640aa6bc1fcf838d34ca",
+          "name": "MjuRadio FM 95.50 MHz",
+          "country": "TH",
+          "url": "https://hp2.hostpleng.cloud/9000/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2fcf4f07-478e-4a54-96cf-c73cbdfedc64"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:27:15Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d500023651419325f40f",
+      "name": "MUN Forward 103",
+      "country": "TH",
+      "subdivision": null,
+      "languages": [
+        "th"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://live.munforward.com/",
+      "favicon": "https://live.munforward.com/assets/img/head-logo-1.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-06T04:13:46Z",
+      "streams": [
+        {
+          "id": "aws_81888c3e2890e5c4fb53",
+          "stationId": "awb_d500023651419325f40f",
+          "name": "MUN Forward 103",
+          "country": "TH",
+          "url": "https://cdn-th2.livestreaming.in.th/shoutcast/8730",
+          "codec": "mp3",
+          "bitrate": 160,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "21163cc0-fc97-4427-8651-7748c424b77e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T15:10:30Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4c6cd85bb2b3ed63c9f0",
+      "name": "MUN Forward Xtra 88",
+      "country": "TH",
+      "subdivision": null,
+      "languages": [
+        "th"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "pop",
+        "pop music",
+        "thailand"
+      ],
+      "homepage": "https://live.munforward.com/",
+      "favicon": "https://live.munforward.com/assets/img/head-logo-2-1.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-06T05:04:16Z",
+      "streams": [
+        {
+          "id": "aws_53d3194269b402726c23",
+          "stationId": "awb_4c6cd85bb2b3ed63c9f0",
+          "name": "MUN Forward Xtra 88",
+          "country": "TH",
+          "url": "https://cdn-th2.livestreaming.in.th/shoutcast/8795",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4bfea522-3d0a-412d-bc87-c68d91c299ae"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T01:22:51Z"
         }
       ]
     },
@@ -1385,7 +2383,7 @@
             "7978d3f3-1b2d-487d-8c8e-0a314f485860"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:35:22Z"
+          "lastCheckedAt": "2026-12-02T01:58:56Z"
         }
       ]
     },
@@ -1422,7 +2420,7 @@
             "005e134c-bf85-4150-808a-56b4fb13d36f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:16:14Z"
+          "lastCheckedAt": "2026-12-01T22:25:48Z"
         }
       ]
     },
@@ -1459,7 +2457,7 @@
             "f6f444c3-d48a-45de-bfb3-b2f7baa3aad2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:31:11Z"
+          "lastCheckedAt": "2026-12-02T06:49:27Z"
         }
       ]
     },
@@ -1503,7 +2501,91 @@
             "f2765c5d-4236-4b85-98aa-fcd1d8964a42"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:35:01Z"
+          "lastCheckedAt": "2026-12-01T22:52:41Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_7e41c6e8af251f47e31f",
+      "name": "Northeastenjoymusic",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://radio10.plathong.net/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio10.plathong.net&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:27:07Z",
+      "streams": [
+        {
+          "id": "aws_06a8c6d491d2ca69bf4f",
+          "stationId": "awb_7e41c6e8af251f47e31f",
+          "name": "Northeastenjoymusic",
+          "country": "TH",
+          "url": "https://radio10.plathong.net/7084/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "534dcd85-eff1-4518-8812-bd03024a6abe"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:27:08Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_12c8649ad7745c74ce57",
+      "name": "onairPLUS | City Radio Pattaya",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://media.onair.one/",
+      "favicon": "https://ui-avatars.com/api/?name=onairPLUS+%7C+City+Radio+Pattaya&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:27:31Z",
+      "streams": [
+        {
+          "id": "aws_102e46f8f207a8b1f9d1",
+          "stationId": "awb_12c8649ad7745c74ce57",
+          "name": "onairPLUS | City Radio Pattaya",
+          "country": "TH",
+          "url": "https://media.onair.one:8200/",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7270eda4-790f-4023-9a96-2d5072453a19"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:27:33Z"
         }
       ]
     },
@@ -1517,13 +2599,12 @@
       ],
       "categories": [],
       "tags": [
-        "89.5 livemusic nonstop all day all night",
         "music nonstop all day all night"
       ],
       "homepage": "https://mytuner-radio.com/radio/rad-radio-895-483972/",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-01-15T05:05:52Z",
       "streams": [
         {
@@ -1540,11 +2621,52 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "14e41fc9-aeb1-4d18-8777-4cb9677e93fd",
             "be8e2e87-7a7c-46cd-95aa-3a5436a3b82a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:23:45Z"
+          "lastCheckedAt": "2026-12-02T07:49:59Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ea6904a244487bdc2bf2",
+      "name": "Radio BTR",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://cp11.serverse.com/",
+      "favicon": "https://ui-avatars.com/api/?name=Radio+BTR&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:34:43Z",
+      "streams": [
+        {
+          "id": "aws_cd71f5c6d3dce940860d",
+          "stationId": "awb_ea6904a244487bdc2bf2",
+          "name": "Radio BTR",
+          "country": "TH",
+          "url": "https://cp11.serverse.com/proxy/radiohappyplus?mp=%2Fstream&1697437438930=",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e253edf6-a1d2-42fc-8eee-29bc02653a62"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:34:43Z"
         }
       ]
     },
@@ -1592,7 +2714,49 @@
             "f758776d-230e-4237-a426-93005a478ca0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:37:12Z"
+          "lastCheckedAt": "2026-12-02T06:48:22Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_e3650b614c11e14773bf",
+      "name": "Radio Trip Phuket 89.75",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://media.login.in.th/",
+      "favicon": "https://ui-avatars.com/api/?name=Radio+Trip+Phuket+89.75&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:45:39Z",
+      "streams": [
+        {
+          "id": "aws_1c13a0f17a9a2b05df0c",
+          "stationId": "awb_e3650b614c11e14773bf",
+          "name": "Radio Trip Phuket 89.75",
+          "country": "TH",
+          "url": "http://media.login.in.th:1150/stream.nsv",
+          "codec": "mp3",
+          "bitrate": 80,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5980be31-5cfe-4443-91c3-1cae362acd67"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:45:39Z"
         }
       ]
     },
@@ -1635,7 +2799,7 @@
             "1c895922-3b7c-4fdf-91ee-3bb071750830"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:02:34Z"
+          "lastCheckedAt": "2026-12-02T07:10:19Z"
         }
       ]
     },
@@ -1675,7 +2839,7 @@
             "f15e075c-9820-49e3-a87c-aa4100c2eb71"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:10:48Z"
+          "lastCheckedAt": "2026-12-02T07:15:02Z"
         }
       ]
     },
@@ -1718,7 +2882,7 @@
             "9cd8439a-00ec-44ec-9172-eed18e86d8a2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:10:44Z"
+          "lastCheckedAt": "2026-12-02T07:20:05Z"
         }
       ]
     },
@@ -1757,7 +2921,7 @@
             "7bbea465-f9de-431c-9b72-0bf97bc1ed9f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:31:01Z"
+          "lastCheckedAt": "2026-12-02T06:02:27Z"
         }
       ]
     },
@@ -1804,7 +2968,133 @@
             "6ef7f7ad-3d00-4230-9197-f06b0f1e4166"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:41:01Z"
+          "lastCheckedAt": "2026-12-02T10:09:58Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_7df86fc1952efcbc1f20",
+      "name": "Soraya Radio",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://radio14.plathong.net/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio14.plathong.net&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:46:09Z",
+      "streams": [
+        {
+          "id": "aws_5dc62fcbab4fb68d5d6c",
+          "stationId": "awb_7df86fc1952efcbc1f20",
+          "name": "Soraya Radio",
+          "country": "TH",
+          "url": "https://radio14.plathong.net/7146/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "414df4d1-b569-45c2-85ca-7f9d2298b3fa"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:46:09Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_a024c326629bec9bac5b",
+      "name": "Sukson",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Sukson&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:46:05Z",
+      "streams": [
+        {
+          "id": "aws_262192005e01da8ffa75",
+          "stationId": "awb_a024c326629bec9bac5b",
+          "name": "Sukson",
+          "country": "TH",
+          "url": "http://stream.pjcdn.com:9000/SuksonRadio?t=1461247913065",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a48a1f3c-d33d-4877-8cfa-c60a8b6a9329"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:46:06Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4f194740931c4eea01e2",
+      "name": "Sunshine Radio",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Sunshine+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:46:10Z",
+      "streams": [
+        {
+          "id": "aws_b2007868a5c094f16000",
+          "stationId": "awb_4f194740931c4eea01e2",
+          "name": "Sunshine Radio",
+          "country": "TH",
+          "url": "https://cdn-th2.livestreaming.in.th/shoutcast/8030",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4d3a59f5-7ebb-4083-8484-9e4c3b75f443"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:46:10Z"
         }
       ]
     },
@@ -1841,7 +3131,7 @@
             "2c61f382-592f-4605-82dd-1c37f14780c6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T22:06:04Z"
+          "lastCheckedAt": "2026-12-02T08:07:21Z"
         }
       ]
     },
@@ -1878,7 +3168,49 @@
             "a75cb53a-cb43-486c-9e58-443fdfaaa081"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:58:01Z"
+          "lastCheckedAt": "2026-12-02T14:11:01Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_1b4528c56492e8d8715e",
+      "name": "Thai Muslim Radio",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://radio12.plathong.net/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio12.plathong.net&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:46:24Z",
+      "streams": [
+        {
+          "id": "aws_4143c63c1c764dba3d3f",
+          "stationId": "awb_1b4528c56492e8d8715e",
+          "name": "Thai Muslim Radio",
+          "country": "TH",
+          "url": "https://radio12.plathong.net/7234/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ddc30c44-c123-4564-b25e-5f34c1101245"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:46:25Z"
         }
       ]
     },
@@ -1915,7 +3247,91 @@
             "6b9d44bb-2628-11e9-a80b-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:40:03Z"
+          "lastCheckedAt": "2026-12-02T01:26:52Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_9d6041817699ae99a080",
+      "name": "theSPOT.fm",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://rsas.bkk.fm/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Frsas.bkk.fm&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:46:39Z",
+      "streams": [
+        {
+          "id": "aws_72c81139cd2e2936be0c",
+          "stationId": "awb_9d6041817699ae99a080",
+          "name": "theSPOT.fm",
+          "country": "TH",
+          "url": "https://rsas.bkk.fm/spot",
+          "codec": "aac",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e43d1939-31d4-43d0-9494-3befe7e0a333"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:46:40Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6d43c0bebd3e540a063a",
+      "name": "Three Tops",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://myradio.plathong.net/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmyradio.plathong.net&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:46:41Z",
+      "streams": [
+        {
+          "id": "aws_d92abac07bdfc9c344af",
+          "stationId": "awb_6d43c0bebd3e540a063a",
+          "name": "Three Tops",
+          "country": "TH",
+          "url": "http://myradio.plathong.net:8068/",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "45f360e9-a383-46d1-9a35-995c506643ed"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:46:42Z"
         }
       ]
     },
@@ -1959,7 +3375,7 @@
             "7d791618-8666-4113-b788-878a0b15a06a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:50:10Z"
+          "lastCheckedAt": "2026-12-02T07:19:58Z"
         }
       ]
     },
@@ -2005,7 +3421,49 @@
             "d8f5ee23-374a-42a3-8ba2-cb96450b27af"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:26:41Z"
+          "lastCheckedAt": "2026-12-02T00:16:32Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_a1bbfd7a1b27e56c9885",
+      "name": "Top Viewpoint Radio 93.75 FM.",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://radio9.plathong.net/",
+      "favicon": "https://ui-avatars.com/api/?name=Top+Viewpoint+Radio+93.75+FM.&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:46:57Z",
+      "streams": [
+        {
+          "id": "aws_174c50853bbd228501d9",
+          "stationId": "awb_a1bbfd7a1b27e56c9885",
+          "name": "Top Viewpoint Radio 93.75 FM.",
+          "country": "TH",
+          "url": "https://radio9.plathong.net/7146/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5c2f5a30-1b19-425c-8cd8-abc3d2907d7a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:46:58Z"
         }
       ]
     },
@@ -2042,7 +3500,133 @@
             "5daccbf1-d500-434a-b39f-1e771ebebf54"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:27:05Z"
+          "lastCheckedAt": "2026-12-01T22:34:58Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ad130a17c998395109e2",
+      "name": "Traffic pro",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Traffic+pro&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:46:58Z",
+      "streams": [
+        {
+          "id": "aws_55789d0ae01ad07dfe76",
+          "stationId": "awb_ad130a17c998395109e2",
+          "name": "Traffic pro",
+          "country": "TH",
+          "url": "http://122.155.16.48:8955/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7d0a1adc-f793-43ee-879b-106b40d4f508"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:46:59Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_52af16a61e64aa1ff3ea",
+      "name": "Vipak radio",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Vipak+radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:47:17Z",
+      "streams": [
+        {
+          "id": "aws_8ef5df712a6131c75765",
+          "stationId": "awb_52af16a61e64aa1ff3ea",
+          "name": "Vipak radio",
+          "country": "TH",
+          "url": "http://103.22.182.105:7068/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e0737008-5eac-4a8a-a217-05f954092bbb"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:47:18Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_2b4e82dba760160a58b4",
+      "name": "Voice of Navy",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://radio12.plathong.net/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio12.plathong.net&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:47:19Z",
+      "streams": [
+        {
+          "id": "aws_2fb738cbe863f949aef8",
+          "stationId": "awb_2b4e82dba760160a58b4",
+          "name": "Voice of Navy",
+          "country": "TH",
+          "url": "https://radio12.plathong.net/7346/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "666bff44-3ce8-41b1-a9b7-0e112461fe46"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:47:19Z"
         }
       ]
     },
@@ -2079,7 +3663,7 @@
             "48bdff19-f367-409a-b965-9825393dbe2d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:15:03Z"
+          "lastCheckedAt": "2026-12-02T01:46:45Z"
         }
       ]
     },
@@ -2116,7 +3700,7 @@
             "fd2a8aa7-e338-4863-932f-52e79290255c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:54:12Z"
+          "lastCheckedAt": "2026-12-02T03:21:52Z"
         }
       ]
     },
@@ -2142,7 +3726,7 @@
           "name": "VYBE 103.5 ลำปาง",
           "country": "TH",
           "url": "https://radio9.plathong.net/7076",
-          "codec": "aac+",
+          "codec": "mp3",
           "bitrate": 320,
           "protocol": "https",
           "hls": false,
@@ -2153,7 +3737,91 @@
             "95bc2280-86fe-480b-9354-a4b484dc1039"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:07:59Z"
+          "lastCheckedAt": "2026-12-02T07:24:51Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_0f67e5f434ff2ed6e5c8",
+      "name": "Yesterday",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://4122.radio4.thzhost.com/",
+      "favicon": "https://ui-avatars.com/api/?name=Yesterday&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:50:19Z",
+      "streams": [
+        {
+          "id": "aws_cf01138a320b6a17a04c",
+          "stationId": "awb_0f67e5f434ff2ed6e5c8",
+          "name": "Yesterday",
+          "country": "TH",
+          "url": "https://4122.radio4.thzhost.com/stream",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f8055b65-328a-45c5-bf43-6b33a10b8506"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:50:19Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_af73d71ed2cdcd4e3e05",
+      "name": "Yesterday",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://radio2.comgig.com/",
+      "favicon": "https://ui-avatars.com/api/?name=Yesterday&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:50:19Z",
+      "streams": [
+        {
+          "id": "aws_b16f1c7c0724399bc2af",
+          "stationId": "awb_af73d71ed2cdcd4e3e05",
+          "name": "Yesterday",
+          "country": "TH",
+          "url": "http://radio2.comgig.com:4122/stream.mp4",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "adb2073e-f66f-4eef-94ac-6174be75d8fc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:50:20Z"
         }
       ]
     },
@@ -2190,7 +3858,7 @@
             "dd7195b4-d4bf-4680-8c2f-5d648cea887a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:41:35Z"
+          "lastCheckedAt": "2026-12-02T09:48:18Z"
         }
       ]
     },
@@ -2208,17 +3876,13 @@
       ],
       "tags": [
         "country",
-        "hits 90's",
         "indie",
-        "looktung",
-        "thailanna",
-        "top 40",
         "top-40"
       ],
       "homepage": "https://www.lannaradio.com/",
-      "favicon": "https://www.lannaradio.com/favicon.ico",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -2232,15 +3896,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "7316c4df-d61f-4ba1-9de4-f92e66b97f03",
             "TH:fm-106-5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:25:06Z"
+          "lastCheckedAt": "2026-08-23"
         }
       ]
     },
@@ -2281,128 +3943,133 @@
             "b6bfa020-8770-40d5-b295-ff93368cc02f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:44:15Z"
+          "lastCheckedAt": "2026-12-02T14:30:14Z"
         }
       ]
     },
     {
-      "id": "awb_cf3af08adc20889f9155",
-      "name": "มิติข่าว 90.5",
+      "id": "awb_2643c43759d680bbe04d",
+      "name": "เพลงลูกทุ่งหมอลำ กันตรึม",
       "country": "TH",
-      "subdivision": "Bangkok",
+      "subdivision": "Thailand",
       "languages": [
-        "th"
-      ],
-      "categories": [
-        "news",
-        "talk"
-      ],
-      "tags": [
-        "news",
-        "news talk"
-      ],
-      "homepage": "http://www.smartbomb.co.th/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T05:19:36Z",
-      "streams": [
-        {
-          "id": "aws_3a2f6612f0dc3e46af61",
-          "stationId": "awb_cf3af08adc20889f9155",
-          "name": "มิติข่าว 90.5",
-          "country": "TH",
-          "url": "http://live3.smartbomb.co.th:8624/;stream.mp3",
-          "codec": "mp3",
-          "bitrate": 0,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "b192034c-6cbd-11e8-b15b-52543be04c81"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:49:41Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_5137daf657d23693ba9c",
-      "name": "ล้านนา เรดิโอ",
-      "country": "TH",
-      "subdivision": null,
-      "languages": [
+        "en",
         "th"
       ],
       "categories": [],
       "tags": [
-        "ลูกทุ่ง เพื่อชีวิต"
+        "rest-asia",
+        "th",
+        "thailand"
       ],
-      "homepage": "https://www.lannaradio.com/",
-      "favicon": null,
+      "homepage": "https://inter.lannaradio.com/",
+      "favicon": "https://ui-avatars.com/api/?name=%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%87%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%97%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B8%AB%E0%B8%A1%E0%B8%AD%E0%B8%A5%E0%B8%B3+%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B6%E0%B8%A1&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-15T08:38:09Z",
+      "updatedAt": "2026-12-02T06:53:01Z",
       "streams": [
         {
-          "id": "aws_149a88bc2fa70d55ec0d",
-          "stationId": "awb_5137daf657d23693ba9c",
-          "name": "ล้านนา เรดิโอ",
+          "id": "aws_2709aa0643514704abe9",
+          "stationId": "awb_2643c43759d680bbe04d",
+          "name": "เพลงลูกทุ่งหมอลำ กันตรึม",
           "country": "TH",
-          "url": "https://inter.lannaradio.com/radio/8000/radio.mp3",
+          "url": "https://inter.lannaradio.com/radio/8040/radio.mp3",
           "codec": "mp3",
-          "bitrate": 320,
+          "bitrate": 96,
           "protocol": "https",
           "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "a96eb618-1e83-4513-9165-b21a19477d90"
+            "6d95c3a9-1b2c-4b79-9c73-be404435b806"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:28:57Z"
+          "lastCheckedAt": "2026-12-02T06:53:01Z"
         }
       ]
     },
     {
-      "id": "awb_395ba1408dc588399b94",
-      "name": "ลานนาเรดิโอ",
+      "id": "awb_e4fb7a0a572d68d27aef",
+      "name": "เพื่อนเพลงสเตชั่น",
       "country": "TH",
-      "subdivision": null,
+      "subdivision": "Thailand",
       "languages": [
+        "en",
         "th"
       ],
       "categories": [],
       "tags": [
-        "music"
+        "rest-asia",
+        "th",
+        "thailand"
       ],
-      "homepage": "https://www.lannaradio.com/",
-      "favicon": "https://www.lannaradio.com/favicon.ico",
+      "homepage": "https://radio14.plathong.net/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio14.plathong.net&size=128",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-15T08:44:04Z",
+      "updatedAt": "2026-12-02T06:53:01Z",
       "streams": [
         {
-          "id": "aws_bd1c26ff9897746b337e",
-          "stationId": "awb_395ba1408dc588399b94",
-          "name": "ลานนาเรดิโอ",
+          "id": "aws_2f82e03aeb7b9b282327",
+          "stationId": "awb_e4fb7a0a572d68d27aef",
+          "name": "เพื่อนเพลงสเตชั่น",
           "country": "TH",
-          "url": "https://inter.lannaradio.com/radio/8000/radio.mp3",
+          "url": "https://radio14.plathong.net/7060/stream.mp3",
           "codec": "mp3",
-          "bitrate": 320,
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "a0910224-dfca-4a2d-8693-f0e86b28d148"
+            "b1c976d8-dcdb-490e-ba20-06a86f0743ac"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:12:50Z"
+          "lastCheckedAt": "2026-12-02T06:53:01Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_13a400411d7059fa163c",
+      "name": "รักษ์ปักษ์ใต้เรดิโอ",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://radio10.plathong.net/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio10.plathong.net&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:53:00Z",
+      "streams": [
+        {
+          "id": "aws_431015c3fa87e8ae4d68",
+          "stationId": "awb_13a400411d7059fa163c",
+          "name": "รักษ์ปักษ์ใต้เรดิโอ",
+          "country": "TH",
+          "url": "https://radio10.plathong.net/7100/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "37473e22-c0be-4cc1-9f09-e102d96d4db0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:53:01Z"
         }
       ]
     },
@@ -2441,7 +4108,7 @@
             "64888c21-f4c6-4dfa-a61f-4757c1720ad8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:32:20Z"
+          "lastCheckedAt": "2026-12-02T03:30:33Z"
         }
       ]
     },
@@ -2455,13 +4122,12 @@
       ],
       "categories": [],
       "tags": [
-        "fm 98.5 mhz ลูกทุ่ง ทั้งวัน ทั้งคืน",
         "ลูกทุ่ง ทั้งวัน ทังคืน"
       ],
       "homepage": "http://looktung.net/",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-01-15T06:45:25Z",
       "streams": [
         {
@@ -2471,18 +4137,17 @@
           "country": "TH",
           "url": "http://media.login.in.th:8200/;stream.mp3",
           "codec": "mp3",
-          "bitrate": 320,
+          "bitrate": 32,
           "protocol": "http",
           "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "2c7a4dc9-f174-4fb2-94d0-40f50276d1dd",
-            "38b22bc7-e2a1-43b9-9fbf-f66d275e9188"
+            "2c7a4dc9-f174-4fb2-94d0-40f50276d1dd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T22:47:32Z"
+          "lastCheckedAt": "2026-12-02T11:03:00Z"
         }
       ]
     },
@@ -2519,7 +4184,7 @@
             "43680e4a-c5b9-46ff-b79e-2dfa24118b76"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:37:30Z"
+          "lastCheckedAt": "2026-12-02T04:13:22Z"
         }
       ]
     },
@@ -2558,7 +4223,7 @@
             "4e2c35fc-3201-4f18-841f-ce74a2e1c317"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:15:03Z"
+          "lastCheckedAt": "2026-12-01T23:56:31Z"
         }
       ]
     },
@@ -2572,13 +4237,12 @@
       ],
       "categories": [],
       "tags": [
-        "วัดป่าไทรงาม กำแพงเพชร (fm 98.25 mhz)",
-        "วิทยุออนไลน์ วัดป่าไทรงาม (fm 98.25 mhz)"
+        "วัดป่าไทรงาม กำแพงเพชร (fm 98.25 mhz)"
       ],
       "homepage": "http://www.watpasaingam.com/",
       "favicon": null,
       "type": null,
-      "sourceCount": 3,
+      "sourceCount": 2,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -2596,11 +4260,11 @@
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "7ed7ae3f-97fb-4704-971c-c932392afc39",
-            "TH:watpasaingam"
+            "TH:watpasaingam",
+            "ccea138b-a69b-4d23-990c-9322e5081468"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:35:52Z"
+          "lastCheckedAt": "2026-12-02T16:20:33Z"
         }
       ]
     },
@@ -2639,7 +4303,7 @@
             "fb93be0b-d1c6-42aa-9e3e-fd2f418b7ef9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:24:45Z"
+          "lastCheckedAt": "2026-12-02T01:52:28Z"
         }
       ]
     },
@@ -2678,7 +4342,7 @@
             "TH:muslim"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:35:44Z"
+          "lastCheckedAt": "2026-12-02T02:35:04Z"
         }
       ]
     },
@@ -2715,7 +4379,7 @@
             "00635b1c-49b1-4b38-88f6-f924e8f45af8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:01:45Z"
+          "lastCheckedAt": "2026-12-02T00:08:56Z"
         }
       ]
     },
@@ -2761,7 +4425,91 @@
             "a996e9f4-b01e-4881-8fc7-7e034c8ae996"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:28:18Z"
+          "lastCheckedAt": "2026-12-02T00:15:40Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_177db35c1814c6395832",
+      "name": "สบายดี เรดิโอ",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://radio9.plathong.net/",
+      "favicon": "https://ui-avatars.com/api/?name=%E0%B8%AA%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%94%E0%B8%B5+%E0%B9%80%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B9%82%E0%B8%AD&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:53:01Z",
+      "streams": [
+        {
+          "id": "aws_0268dbba1a162754e9ff",
+          "stationId": "awb_177db35c1814c6395832",
+          "name": "สบายดี เรดิโอ",
+          "country": "TH",
+          "url": "https://radio9.plathong.net/7264/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "20fa86b1-e78f-4c91-bb79-cd6f82f845ad"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:53:01Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_03804a90ebf9136aed28",
+      "name": "สวท.แพร่ FM 91 MHz",
+      "country": "TH",
+      "subdivision": "Thailand",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "categories": [],
+      "tags": [
+        "rest-asia",
+        "th",
+        "thailand"
+      ],
+      "homepage": "https://radio-org-01-ott.prd.go.th/",
+      "favicon": "https://ui-avatars.com/api/?name=%E0%B8%AA%E0%B8%A7%E0%B8%97.%E0%B9%81%E0%B8%9E%E0%B8%A3%E0%B9%88+FM+91+MHz&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T06:53:00Z",
+      "streams": [
+        {
+          "id": "aws_69001aab7e509f9102b6",
+          "stationId": "awb_03804a90ebf9136aed28",
+          "name": "สวท.แพร่ FM 91 MHz",
+          "country": "TH",
+          "url": "https://radio-org-01-ott.prd.go.th/pre_fm91",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7b1294af-d410-41be-95b6-0cb572fe53e4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T06:53:00Z"
         }
       ]
     },
@@ -2801,46 +4549,7 @@
             "4ded6637-6cbb-11e8-b15b-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:36:38Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_8260f8ae2e349e842da7",
-      "name": "สังฆทานธรม",
-      "country": "TH",
-      "subdivision": null,
-      "languages": [
-        "th"
-      ],
-      "categories": [],
-      "tags": [
-        "คลื่นขาว จาก ชาวพุทธ"
-      ],
-      "homepage": "https://www.watsanghathan.com/content/5406/%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B8%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%86%E0%B8%97%E0%B8%B2%E0%B8%99%E0%",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T00:57:53Z",
-      "streams": [
-        {
-          "id": "aws_a41b69c71f1e291ec027",
-          "stationId": "awb_8260f8ae2e349e842da7",
-          "name": "สังฆทานธรม",
-          "country": "TH",
-          "url": "https://cdn-th2.livestreaming.in.th/shoutcast/8615",
-          "codec": "mp3",
-          "bitrate": 40,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "8ed3ae14-1b53-4469-a8f8-be2be28af043"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:14:33Z"
+          "lastCheckedAt": "2026-12-02T05:50:32Z"
         }
       ]
     },
@@ -2881,7 +4590,7 @@
             "TH:watsanghathan"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:05:38Z"
+          "lastCheckedAt": "2026-12-02T15:42:16Z"
         }
       ]
     },
@@ -2940,7 +4649,7 @@
             "TW:supreme-master-tv"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:14:26Z"
+          "lastCheckedAt": "2026-12-02T03:20:49Z"
         }
       ]
     },
@@ -2967,7 +4676,7 @@
           "country": "US",
           "url": "http://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8",
           "codec": "aac",
-          "bitrate": 2401,
+          "bitrate": 2457,
           "protocol": "http",
           "hls": true,
           "sources": [
@@ -2977,7 +4686,7 @@
             "8dd07fce-2782-11e9-a80b-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:12:53Z"
+          "lastCheckedAt": "2026-12-01T23:26:47Z"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "code": "eo",
-  "stationCount": 4,
+  "stationCount": 3,
   "stations": [
     {
       "id": "awb_31657b68c7f64e6c6069",
@@ -25,7 +25,7 @@
       "favicon": null,
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-10-27T21:42:09Z",
+      "updatedAt": "2026-12-01T22:34:54Z",
       "streams": [
         {
           "id": "aws_b466cfe228d34adf28b5",
@@ -44,7 +44,7 @@
             "30f1e8b0-cab1-446f-a9a4-d4ca349d0cda"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:42:11Z"
+          "lastCheckedAt": "2026-12-01T22:34:54Z"
         }
       ]
     },
@@ -89,79 +89,59 @@
       ]
     },
     {
-      "id": "awb_75b0828166ece06e8150",
-      "name": "Muzaiko",
-      "country": "FR",
-      "subdivision": null,
+      "id": "awb_74a61af9f43adc6743c7",
+      "name": "Radio Habana Cuba 102.5 MHz",
+      "country": "CU",
+      "subdivision": "La Habana",
       "languages": [
-        "eo"
+        "en",
+        "eo",
+        "es",
+        "fr",
+        "pt"
       ],
-      "categories": [],
-      "tags": [],
-      "homepage": "http://muzaiko.info/",
-      "favicon": null,
+      "categories": [
+        "news",
+        "sports"
+      ],
+      "tags": [
+        "102.5 fm",
+        "11760 khz",
+        "15140 khz",
+        "6000 khz",
+        "deportes",
+        "fidel castro",
+        "news",
+        "noticias",
+        "radio habana cuba",
+        "revolución",
+        "shortwave",
+        "shortwave radio"
+      ],
+      "homepage": "https://radiohc.cu/",
+      "favicon": "https://static2.mytuner.mobi/media/tvos_radios/wBFBCeE72A.jpg",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-15T03:48:59Z",
+      "updatedAt": "2026-11-11T21:54:07Z",
       "streams": [
         {
-          "id": "aws_b6f13eb09bd9774a32c0",
-          "stationId": "awb_75b0828166ece06e8150",
-          "name": "Muzaiko",
-          "country": "FR",
-          "url": "http://fluo.muzaiko.saluton.dk:8000/radio.mp3",
+          "id": "aws_7b6549e85c36eb205e8a",
+          "stationId": "awb_74a61af9f43adc6743c7",
+          "name": "Radio Habana Cuba 102.5 MHz",
+          "country": "CU",
+          "url": "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/McW3fLhs",
           "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "http",
+          "bitrate": 64,
+          "protocol": "https",
           "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "786f0939-fa03-4cb6-b229-89c070ff38c6"
+            "23f98d74-519d-4f3b-8d69-5e5a652070ef"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:24:45Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_0245c80c4053bbbcd12e",
-      "name": "Muzaiko",
-      "country": "US",
-      "subdivision": null,
-      "languages": [
-        "eo"
-      ],
-      "categories": [],
-      "tags": [
-        "esperanto"
-      ],
-      "homepage": "http://muzaiko.info/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 3,
-      "updatedAt": "2026-01-15T02:17:46Z",
-      "streams": [
-        {
-          "id": "aws_b414908cfd8256e57d11",
-          "stationId": "awb_0245c80c4053bbbcd12e",
-          "name": "Muzaiko",
-          "country": "US",
-          "url": "http://fluo.muzaiko.saluton.dk:8000/radio.mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "53fd5aca-1afd-4435-b500-f66ae07ed738",
-            "b84f567d-42ac-487a-8b66-402e71f64156"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:56:28Z"
+          "lastCheckedAt": "2026-12-01T22:07:07Z"
         }
       ]
     }

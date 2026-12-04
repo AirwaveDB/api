@@ -1,7 +1,7 @@
 {
   "code": "IE",
-  "stationCount": 195,
-  "streamCount": 219,
+  "stationCount": 230,
+  "streamCount": 252,
   "stations": [
     {
       "id": "awb_48a57bf00803875b8c35",
@@ -73,7 +73,7 @@
             "f4f568cb-cdb5-4b28-9e6f-815437e1af3d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:21:44Z"
+          "lastCheckedAt": "2026-12-02T08:02:52Z"
         }
       ]
     },
@@ -86,9 +86,9 @@
       "categories": [],
       "tags": [],
       "homepage": "http://www.80s-rewind.com/",
-      "favicon": "http://80s-rewind.com/branding/80s_Rewind_Poster.jpg",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -102,15 +102,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "3e0aff80-1a32-4225-8885-ac26275aac55",
             "IE:80s-rewind"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:07:10Z"
+          "lastCheckedAt": "2026-08-24"
         }
       ]
     },
@@ -155,7 +153,7 @@
             "IE:8radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:29:48Z"
+          "lastCheckedAt": "2026-12-02T12:03:37Z"
         },
         {
           "id": "aws_b88132fba9f8129c0cc9",
@@ -174,7 +172,49 @@
             "6650bb57-12aa-41d3-8ae4-ed5dcf0909cd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:17:50Z"
+          "lastCheckedAt": "2026-12-02T02:57:50Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f20959fba8d983dc8648",
+      "name": "8Radio.com",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://securestreams.autopo.st/",
+      "favicon": "https://ui-avatars.com/api/?name=8Radio.com&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:00:57Z",
+      "streams": [
+        {
+          "id": "aws_355e21cfe6262d4ef6b6",
+          "stationId": "awb_f20959fba8d983dc8648",
+          "name": "8Radio.com",
+          "country": "IE",
+          "url": "https://securestreams.autopo.st:1035/",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4570910a-5688-4fab-a5d2-f31def397369"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:00:58Z"
         }
       ]
     },
@@ -215,7 +255,7 @@
             "d3c1b8ec-44b8-4450-a026-0e68913bd59d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:06:28Z"
+          "lastCheckedAt": "2026-12-02T01:32:14Z"
         }
       ]
     },
@@ -252,7 +292,7 @@
             "IE:98fm-dance"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:50:21Z"
+          "lastCheckedAt": "2026-12-02T01:25:11Z"
         }
       ]
     },
@@ -267,7 +307,7 @@
       "homepage": "https://www.98fm.com/",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -281,50 +321,181 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "IE:98fm-throwback",
-            "e9a7b860-6641-491d-bde2-24cad72c3026"
+            "IE:98fm-throwback"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:46:30Z"
+          "lastCheckedAt": "2026-08-24"
         }
       ]
     },
     {
-      "id": "awb_8a4a04081b1814358153",
-      "name": "ABC 80s (Dublin)",
+      "id": "awb_6de98fbdb1bed70f72b1",
+      "name": "ABC 80s Dublin - Neuer Stream",
       "country": "IE",
-      "subdivision": null,
-      "languages": [],
-      "categories": [],
-      "tags": [],
+      "subdivision": "Dublin",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "oldies",
+        "pop"
+      ],
+      "tags": [
+        "80s pop"
+      ],
       "homepage": "https://onlineradiobox.com/ie/abc80s/?cs=ie.abc80s",
-      "favicon": "https://cdn.onlineradiobox.com/img/l/4/32814.v10.png",
+      "favicon": null,
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-10-12T14:56:54Z",
+      "updatedAt": "2026-11-15T16:02:37Z",
       "streams": [
         {
-          "id": "aws_20c1609ee7cf68bd1526",
-          "stationId": "awb_8a4a04081b1814358153",
-          "name": "ABC 80s (Dublin)",
+          "id": "aws_0efc03fd20f104f30288",
+          "stationId": "awb_6de98fbdb1bed70f72b1",
+          "name": "ABC 80s Dublin - Neuer Stream",
           "country": "IE",
-          "url": "https://canada1.reliastream.com/proxy/brendan3?mp=/stream",
+          "url": "https://cast3.torontocast.com:1750/stream",
           "codec": "mp3",
-          "bitrate": 96,
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "fe8cc823-e90f-472f-853c-138b9c97c112"
+            "123590a8-b97b-4b10-8ac0-549c9a680418"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:07:13Z"
+          "lastCheckedAt": "2026-11-30T16:07:38Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_382caecdece9f53b1cf2",
+      "name": "AfterHours FM on MixLive.ie",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://fr.ah.fm/",
+      "favicon": "https://ui-avatars.com/api/?name=AfterHours+FM+on+MixLive.ie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:00:59Z",
+      "streams": [
+        {
+          "id": "aws_44630c458223a9cfb5e7",
+          "stationId": "awb_382caecdece9f53b1cf2",
+          "name": "AfterHours FM on MixLive.ie",
+          "country": "IE",
+          "url": "http://fr.ah.fm:8000/192k/stream/1",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "beaf00aa-7eb7-4d1e-bad5-d57d5ad2d2cb"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:00:59Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_709938fcf2170bcd06a8",
+      "name": "All 80s",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=All+80s&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:00:55Z",
+      "streams": [
+        {
+          "id": "aws_c3e326d38b59fc2fa2ea",
+          "stationId": "awb_709938fcf2170bcd06a8",
+          "name": "All 80s",
+          "country": "IE",
+          "url": "https://all80s.radioca.st/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "03016e33-6fde-43df-8405-799395f263a0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:00:56Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_96c992ee32b8f45280dd",
+      "name": "Ambient Lounge on MixLive.ie",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Ambient+Lounge+on+MixLive.ie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:00:56Z",
+      "streams": [
+        {
+          "id": "aws_7c3c3b5515704e10cdbf",
+          "stationId": "awb_96c992ee32b8f45280dd",
+          "name": "Ambient Lounge on MixLive.ie",
+          "country": "IE",
+          "url": "https://listen.openstream.co/6273/audio",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "527f4608-e600-44c2-83ad-09816f5a9bb7"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:00:57Z"
         }
       ]
     },
@@ -367,53 +538,91 @@
             "316ce48f-fc79-43cd-b669-73a6bd460c23"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T19:19:51Z"
+          "lastCheckedAt": "2026-11-29T21:33:55Z"
         }
       ]
     },
     {
-      "id": "awb_3528e092204f75cb46b9",
-      "name": "Banter FM",
+      "id": "awb_7a00b0e6ea7c54cff325",
+      "name": "Ballina Killaloe Local",
       "country": "IE",
-      "subdivision": null,
+      "subdivision": "Ireland",
       "languages": [
-        "en"
+        "en",
+        "ga"
       ],
-      "categories": [
-        "pop"
-      ],
+      "categories": [],
       "tags": [
-        "chart",
-        "hits",
-        "irish",
-        "music",
-        "pop",
-        "top 40"
+        "ie",
+        "ireland",
+        "western-europe"
       ],
-      "homepage": "https://banterfm.tech/",
-      "favicon": "https://banterfm.tech/assets/cast-logo.png",
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Ballina+Killaloe+Local&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-10-27T16:10:09Z",
+      "updatedAt": "2026-12-01T14:00:58Z",
       "streams": [
         {
-          "id": "aws_3f47d2d1d1d77c41011a",
-          "stationId": "awb_3528e092204f75cb46b9",
-          "name": "Banter FM",
+          "id": "aws_0266132a201a5856bf51",
+          "stationId": "awb_7a00b0e6ea7c54cff325",
+          "name": "Ballina Killaloe Local",
           "country": "IE",
-          "url": "https://banterfm.tech/listen/banterfm/radio.mp3",
+          "url": "https://streaming.live365.com/a89412",
           "codec": "mp3",
-          "bitrate": 320,
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "79e66fb1-364b-4e59-8042-80e071e42ddb"
+            "19bf8e6f-0089-4491-88d9-6e02a30e7f21"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:10:11Z"
+          "lastCheckedAt": "2026-12-01T14:00:58Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_44659350b3cc9f0e2454",
+      "name": "Bass Station DnB on MixLive.ie",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Bass+Station+DnB+on+MixLive.ie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:00:57Z",
+      "streams": [
+        {
+          "id": "aws_5f32f5bcbd784be4ba5b",
+          "stationId": "awb_44659350b3cc9f0e2454",
+          "name": "Bass Station DnB on MixLive.ie",
+          "country": "IE",
+          "url": "https://listen.openstream.co/6518/audio",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "db15dcd6-0b6d-45a8-b241-4e1ea1141b9d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:00:57Z"
         }
       ]
     },
@@ -440,7 +649,7 @@
       "homepage": "https://www.beat102103.com/",
       "favicon": "https://www.beat102103.com/images/ico/android-icon-192x192.png",
       "type": null,
-      "sourceCount": 5,
+      "sourceCount": 4,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -460,7 +669,7 @@
             "acabb60f-6bd8-4930-84eb-f5e2f338b117"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:41:47Z"
+          "lastCheckedAt": "2026-12-02T00:40:45Z"
         },
         {
           "id": "aws_4765d7a8766991a3cac8",
@@ -469,7 +678,7 @@
           "country": "IE",
           "url": "http://stream.audioxi.com/BEATAAC",
           "codec": "aac",
-          "bitrate": 95,
+          "bitrate": 96,
           "protocol": "http",
           "hls": false,
           "sources": [
@@ -479,7 +688,7 @@
             "2ac62767-b780-4c89-9bee-00098817a794"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:32:02Z"
+          "lastCheckedAt": "2026-12-02T10:17:51Z"
         },
         {
           "id": "aws_9dcb6f26f6174ccaeeec",
@@ -500,7 +709,7 @@
             "IE:beat-102-103"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:30:39Z"
+          "lastCheckedAt": "2026-12-01T23:05:54Z"
         }
       ]
     },
@@ -537,7 +746,7 @@
             "IE:bfbs-northern-ireland"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:54:45Z"
+          "lastCheckedAt": "2026-12-02T08:46:15Z"
         }
       ]
     },
@@ -574,7 +783,7 @@
             "IE:biggest-disco-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:59:22Z"
+          "lastCheckedAt": "2026-12-02T03:32:48Z"
         }
       ]
     },
@@ -609,7 +818,7 @@
             "cb8ab74f-3d80-4296-bdd5-e9c70993007f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:35:40Z"
+          "lastCheckedAt": "2026-12-02T00:15:42Z"
         }
       ]
     },
@@ -620,13 +829,11 @@
       "subdivision": null,
       "languages": [],
       "categories": [],
-      "tags": [
-        "whatever"
-      ],
+      "tags": [],
       "homepage": "https://easycoast.fm/player/bobfm/",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -640,15 +847,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "84992286-caac-4752-b362-844244393e62",
             "IE:bob-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:14:37Z"
+          "lastCheckedAt": "2026-08-24"
         }
       ]
     },
@@ -667,13 +872,13 @@
       "homepage": "https://www.eastcoast.fm/player/bobfm/",
       "favicon": "https://www.bobfm.ie/",
       "type": null,
-      "sourceCount": 3,
-      "updatedAt": "2026-06-22T23:37:53Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-06-22T23:28:39Z",
       "streams": [
         {
           "id": "aws_b7a589709d80c27382dd",
           "stationId": "awb_ef17dfb7a806c053be76",
-          "name": "BOB fm",
+          "name": "Bob fm",
           "country": "IE",
           "url": "https://bobfm-seanashmore.radioca.st/stream",
           "codec": "mp3",
@@ -684,11 +889,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "6340e201-ded8-4610-a9e2-fa1d6df42b62",
-            "6c3e44ca-56c9-4668-beca-18bc718b4bf7"
+            "a33493fc-77b0-4d92-9bf7-756e20ef98d7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:15:27Z"
+          "lastCheckedAt": "2026-12-02T05:21:54Z"
         }
       ]
     },
@@ -731,42 +935,7 @@
             "IE:brian-daly"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:03:34Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_544f66e8393fe6823434",
-      "name": "C103 North",
-      "country": "IE",
-      "subdivision": null,
-      "languages": [],
-      "categories": [],
-      "tags": [],
-      "homepage": "https://www.c103.ie/",
-      "favicon": "https://mm.aiircdn.com/619/5d5199be0aa8e.png",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-14T22:54:06Z",
-      "streams": [
-        {
-          "id": "aws_1e5b35b95597054e7814",
-          "stationId": "awb_544f66e8393fe6823434",
-          "name": "C103 North",
-          "country": "IE",
-          "url": "http://wg.cdn.tibus.net/C103",
-          "codec": "aac",
-          "bitrate": 127,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "e4e13330-27d5-4a5d-b1ac-f0fbd0fa2ca5"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:41:47Z"
+          "lastCheckedAt": "2026-12-02T08:29:55Z"
         }
       ]
     },
@@ -803,7 +972,7 @@
             "IE:c103-west"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:11:25Z"
+          "lastCheckedAt": "2026-12-02T12:26:32Z"
         }
       ]
     },
@@ -840,7 +1009,7 @@
             "2b33fcdc-8eba-4a2d-9e93-59050bd80bb2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:00:15Z"
+          "lastCheckedAt": "2026-12-02T06:14:26Z"
         }
       ]
     },
@@ -857,7 +1026,7 @@
       "homepage": "http://crcfm.ie/index.html",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -866,20 +1035,60 @@
           "name": "CFC FM",
           "country": "IE",
           "url": "https://visual.shoutca.st/stream/crcfm",
-          "codec": "aac+",
+          "codec": "aac",
           "bitrate": 384,
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "973aedb0-2763-4e70-8ab7-90978ab4278d",
             "IE:cfc-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:41:33Z"
+          "lastCheckedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "awb_e1c5d18e98b74e58f711",
+      "name": "Chillout Essentials on MixLive.ie",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Chillout+Essentials+on+MixLive.ie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:00:59Z",
+      "streams": [
+        {
+          "id": "aws_c6ce953d56d9413eb358",
+          "stationId": "awb_e1c5d18e98b74e58f711",
+          "name": "Chillout Essentials on MixLive.ie",
+          "country": "IE",
+          "url": "https://listen.openstream.co/6516/audio",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6aef7062-cab9-4f2e-98f6-b08a3d7c9a04"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:00:59Z"
         }
       ]
     },
@@ -921,7 +1130,7 @@
             "97c7ac4e-ef97-4423-9c0e-1dc7e2443108"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T21:05:57Z"
+          "lastCheckedAt": "2026-11-29T21:32:04Z"
         }
       ]
     },
@@ -965,7 +1174,7 @@
             "c1b571b9-5aee-4ff1-952b-c3159338075a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T21:40:03Z"
+          "lastCheckedAt": "2026-12-02T00:19:53Z"
         },
         {
           "id": "aws_308ac96213c0b85ae6ac",
@@ -986,7 +1195,7 @@
             "IE:christmas-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:34:30Z"
+          "lastCheckedAt": "2026-12-02T03:24:13Z"
         }
       ]
     },
@@ -1023,7 +1232,7 @@
             "IE:christmas-fm-classical"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:35:07Z"
+          "lastCheckedAt": "2026-12-02T05:03:46Z"
         }
       ]
     },
@@ -1060,7 +1269,7 @@
             "IE:christmas-fm-classical-carols-2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:30:56Z"
+          "lastCheckedAt": "2026-12-02T07:29:56Z"
         }
       ]
     },
@@ -1106,7 +1315,7 @@
             "c422abf3-929d-41bc-9d39-bffdf56b7a7e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:08:12Z"
+          "lastCheckedAt": "2026-12-02T15:42:11Z"
         }
       ]
     },
@@ -1143,7 +1352,7 @@
             "ba3115af-e5a8-4b36-afdd-8fc5d9d1ef02"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:54:14Z"
+          "lastCheckedAt": "2026-12-02T00:45:24Z"
         }
       ]
     },
@@ -1180,7 +1389,7 @@
             "dab42837-8e90-43e0-8d50-c8e3742b4d3f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:30:46Z"
+          "lastCheckedAt": "2026-12-01T22:07:09Z"
         }
       ]
     },
@@ -1227,7 +1436,7 @@
             "IE:circle-of-white-light-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:05:46Z"
+          "lastCheckedAt": "2026-12-01T22:51:47Z"
         }
       ]
     },
@@ -1262,7 +1471,49 @@
             "ff3b1463-45e2-41a7-a522-e6fd6d2ca859"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:13:12Z"
+          "lastCheckedAt": "2026-12-01T21:38:17Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d9da8ff38696df63d231",
+      "name": "Claremorris Community",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://s2.radio.co/",
+      "favicon": "https://ui-avatars.com/api/?name=Claremorris+Community&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:00:59Z",
+      "streams": [
+        {
+          "id": "aws_40b29bab7d8d6c273679",
+          "stationId": "awb_d9da8ff38696df63d231",
+          "name": "Claremorris Community",
+          "country": "IE",
+          "url": "https://s2.radio.co/sddd96b52a/listen",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e0a8aaae-664d-425e-a4be-aeedc323404f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:00:59Z"
         }
       ]
     },
@@ -1275,9 +1526,9 @@
       "categories": [],
       "tags": [],
       "homepage": "https://classicgoldradio.ie/radiochannel/classic-gold-radio/",
-      "favicon": "https://classicgoldradio.ie/wp-content/uploads/2024/07/Logo-Classic-Gold-02.png",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -1291,15 +1542,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "41e7bd44-7e41-4c6d-a11c-fbd491a08b5b",
             "IE:classic-gold-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:46:27Z"
+          "lastCheckedAt": "2026-08-24"
         }
       ]
     },
@@ -1334,7 +1583,7 @@
             "7e75d295-da3d-41e9-9d69-757e7a281821"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:59:22Z"
+          "lastCheckedAt": "2026-12-02T14:29:29Z"
         }
       ]
     },
@@ -1376,7 +1625,7 @@
             "IE:classic-hits-80s"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:43:40Z"
+          "lastCheckedAt": "2026-12-02T02:49:38Z"
         }
       ]
     },
@@ -1429,7 +1678,7 @@
             "IE:clonmellon-community-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:06:57Z"
+          "lastCheckedAt": "2026-12-02T06:48:29Z"
         }
       ]
     },
@@ -1466,7 +1715,7 @@
             "IE:club-fm-dublin"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:24:54Z"
+          "lastCheckedAt": "2026-12-02T03:07:37Z"
         }
       ]
     },
@@ -1507,7 +1756,7 @@
             "IE:club-fm-dublin-dublins-hottest-dance-mix"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:23:35Z"
+          "lastCheckedAt": "2026-12-02T00:55:27Z"
         }
       ]
     },
@@ -1542,7 +1791,7 @@
             "a8813b31-4b1d-406c-b985-333115acb2f3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:09:45Z"
+          "lastCheckedAt": "2026-12-01T23:51:46Z"
         }
       ]
     },
@@ -1581,46 +1830,49 @@
             "608bb746-6e69-4435-bc8e-e1954511c716"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T21:40:03Z"
+          "lastCheckedAt": "2026-12-02T04:40:10Z"
         }
       ]
     },
     {
-      "id": "awb_0bee7939ad1044a70b52",
-      "name": "Cork 96 FM",
+      "id": "awb_9432eb0ecb6168c091bb",
+      "name": "Cork's 96 FM",
       "country": "IE",
-      "subdivision": null,
-      "languages": [],
-      "categories": [
-        "talk"
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
       ],
+      "categories": [],
       "tags": [
-        "talk & speech"
+        "ie",
+        "ireland",
+        "western-europe"
       ],
-      "homepage": "https://96fm.ie/",
-      "favicon": null,
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Cork%27s+96+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-14T22:54:12Z",
+      "updatedAt": "2026-12-01T14:00:59Z",
       "streams": [
         {
-          "id": "aws_52aa600e37bd69ed048e",
-          "stationId": "awb_0bee7939ad1044a70b52",
-          "name": "Cork 96 FM",
+          "id": "aws_e41d24e80a98ccf9ad6f",
+          "stationId": "awb_9432eb0ecb6168c091bb",
+          "name": "Cork's 96 FM",
           "country": "IE",
-          "url": "http://wg.cdn.tibus.net/96fm",
+          "url": "https://wg.cdn.tibus.net/96fm",
           "codec": "aac",
           "bitrate": 127,
-          "protocol": "http",
+          "protocol": "https",
           "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "cd81d32c-871f-4050-9534-80bc3e60c12b"
+            "023480ba-cd60-44e4-95fd-7f9af7c9e96d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:51:06Z"
+          "lastCheckedAt": "2026-12-01T14:00:59Z"
         }
       ]
     },
@@ -1663,7 +1915,49 @@
             "b75b0946-9f42-4c9d-bff2-ea13f9141356"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:10:11Z"
+          "lastCheckedAt": "2026-12-02T03:31:49Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d48006eef2ef01567805",
+      "name": "CRC FM",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://ascella.streamerr.co/",
+      "favicon": "https://ui-avatars.com/api/?name=CRC+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:00:59Z",
+      "streams": [
+        {
+          "id": "aws_6e47906d17bf4bdbee15",
+          "stationId": "awb_d48006eef2ef01567805",
+          "name": "CRC FM",
+          "country": "IE",
+          "url": "https://ascella.streamerr.co/radio/8140/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c886049d-0913-4bda-ad00-1a2d24c15535"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:00:59Z"
         }
       ]
     },
@@ -1698,7 +1992,49 @@
             "61d45bd6-dc37-4965-b27d-7ffa66667240"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:19:30Z"
+          "lastCheckedAt": "2026-12-01T23:49:42Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6ca9c5a96584f166bdb1",
+      "name": "Cruize Radio Online",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://centauri.shoutca.st/",
+      "favicon": "https://ui-avatars.com/api/?name=Cruize+Radio+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:00:59Z",
+      "streams": [
+        {
+          "id": "aws_1301b36dda47b79efac6",
+          "stationId": "awb_6ca9c5a96584f166bdb1",
+          "name": "Cruize Radio Online",
+          "country": "IE",
+          "url": "http://centauri.shoutca.st:8965/stream.nsv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "db63740d-7135-4f5a-90dd-28a168f4eaae"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:00:59Z"
         }
       ]
     },
@@ -1735,7 +2071,7 @@
             "cb754458-3448-43c5-8207-a389b5c07548"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:32:38Z"
+          "lastCheckedAt": "2026-12-02T00:21:58Z"
         }
       ]
     },
@@ -1770,7 +2106,49 @@
             "8af583b1-ac35-473b-8ff6-6f6f98e52202"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:35:33Z"
+          "lastCheckedAt": "2026-12-02T16:25:03Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_9456821b5a101c3af0e2",
+      "name": "Decades",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://my2.radiolize.com/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmy2.radiolize.com&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:00:59Z",
+      "streams": [
+        {
+          "id": "aws_f043e3507808d117e0dd",
+          "stationId": "awb_9456821b5a101c3af0e2",
+          "name": "Decades",
+          "country": "IE",
+          "url": "https://my2.radiolize.com/radio/8150/radio.mp3",
+          "codec": "aac",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4c523e8f-d502-4300-b014-2b47681447b5"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:00:59Z"
         }
       ]
     },
@@ -1785,8 +2163,8 @@
       "homepage": "https://deephouse-radio.com/",
       "favicon": "https://deephouse-radio.com/dhr-logo-bg.png",
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-07-15T12:46:15Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-05-19T13:13:20Z",
       "streams": [
         {
           "id": "aws_e3a1be1ad13aa75f02ac",
@@ -1802,58 +2180,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "bbc43504-6901-4ef1-8175-11c3fc02ddfa",
-            "ed1ced42-fbf7-4d5e-a95f-6dd21b7dbc3b"
+            "bbc43504-6901-4ef1-8175-11c3fc02ddfa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T22:46:34Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_687c9e9eeaf49206ab15",
-      "name": "Deep House Radio (DHR)",
-      "country": "IE",
-      "subdivision": "Co. Cork",
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "ambient",
-        "electronic"
-      ],
-      "tags": [
-        "chillout+lounge",
-        "deep house",
-        "deep techno",
-        "deephouse",
-        "house",
-        "house/soulful/deep house"
-      ],
-      "homepage": "https://deephouse-radio.com/",
-      "favicon": "https://deephouse-radio.com/dhr-logo-bg.png",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-09-07T12:41:32Z",
-      "streams": [
-        {
-          "id": "aws_6304a264f4b7d0be771d",
-          "stationId": "awb_687c9e9eeaf49206ab15",
-          "name": "Deep House Radio (DHR)",
-          "country": "IE",
-          "url": "https://listen.adtonos.com/deep-house-radio-dhr-4",
-          "codec": "mp3",
-          "bitrate": 0,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "03fb50d2-3cb7-4224-82c7-bc1909f34347"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:55:06Z"
+          "lastCheckedAt": "2026-12-02T02:46:22Z"
         }
       ]
     },
@@ -1890,7 +2220,7 @@
             "cfb55d7d-9576-4dc8-ac00-e8e912e10578"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:44:49Z"
+          "lastCheckedAt": "2026-12-02T09:49:37Z"
         }
       ]
     },
@@ -1903,9 +2233,9 @@
       "categories": [],
       "tags": [],
       "homepage": "https://deisechristmas.com/",
-      "favicon": "https://img1.wsimg.com/isteam/ip/0f31d834-d4d9-411f-9779-2be3e50de7a6/dc1.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:710,cg:true",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -1919,15 +2249,55 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "67aba42b-46a0-465c-8267-c9418b18b6dd",
             "IE:deise-christmas-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:35:44Z"
+          "lastCheckedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "awb_81e0454ff6502de36a0e",
+      "name": "Downda Road",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Downda+Road&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:00:59Z",
+      "streams": [
+        {
+          "id": "aws_f6b4abf2f6dc08e7d55f",
+          "stationId": "awb_81e0454ff6502de36a0e",
+          "name": "Downda Road",
+          "country": "IE",
+          "url": "https://downdaroad.out.airtime.pro/downdaroad_b",
+          "codec": "mp3",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d005831a-4e2a-4a71-bd76-8abfc89df168"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:00:59Z"
         }
       ]
     },
@@ -1975,7 +2345,49 @@
             "IE:dublin-digital-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:17:13Z"
+          "lastCheckedAt": "2026-12-01T22:06:17Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f6fc7dd93478f4f6b796",
+      "name": "Dublin South",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Dublin+South&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:00:59Z",
+      "streams": [
+        {
+          "id": "aws_e0d6b5f7b8731ec3eb8c",
+          "stationId": "awb_f6fc7dd93478f4f6b796",
+          "name": "Dublin South",
+          "country": "IE",
+          "url": "https://dublinsouthfm.radioca.st/live",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1448b9df-9e81-42ae-8209-f722a934c306"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:00:59Z"
         }
       ]
     },
@@ -2021,7 +2433,7 @@
             "36fac466-1863-4940-a793-5a6c091e6a5d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:21:54Z"
+          "lastCheckedAt": "2026-12-02T09:01:47Z"
         },
         {
           "id": "aws_f1c9209cf10478af533c",
@@ -2042,7 +2454,7 @@
             "ad48771d-17a7-11ea-a620-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:03:54Z"
+          "lastCheckedAt": "2026-12-02T00:12:30Z"
         }
       ]
     },
@@ -2073,7 +2485,7 @@
           "country": "IE",
           "url": "https://onic.dublin.live.stream.broadcasting.news/stream-fm104",
           "codec": "aac",
-          "bitrate": 128,
+          "bitrate": 127,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -2083,7 +2495,7 @@
             "e51f7fbf-ff3d-4fc0-845d-71faf507183b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:45:34Z"
+          "lastCheckedAt": "2026-12-02T00:37:20Z"
         },
         {
           "id": "aws_61ed660359f6df34c3a2",
@@ -2092,7 +2504,7 @@
           "country": "IE",
           "url": "https://wg.cdn.tibus.net/fm104MP3128",
           "codec": "aac",
-          "bitrate": 128,
+          "bitrate": 127,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -2104,7 +2516,7 @@
             "IE:dublin-s-fm104"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:05:29Z"
+          "lastCheckedAt": "2026-12-02T14:46:24Z"
         }
       ]
     },
@@ -2147,50 +2559,7 @@
             "IE:dublin-s-q102"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:34:40Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_6709fcbd01cfa99bd500",
-      "name": "Dublin's Q102 80s",
-      "country": "IE",
-      "subdivision": "Dublin",
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "oldies"
-      ],
-      "tags": [
-        "1980s",
-        "80s",
-        "decades"
-      ],
-      "homepage": "https://www.q102.ie/on-air/streams/q102-80s/",
-      "favicon": "https://cdn-profiles.tunein.com/s306851/images/logog.jpg",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T05:19:36Z",
-      "streams": [
-        {
-          "id": "aws_09d767d49c092f51efea",
-          "stationId": "awb_6709fcbd01cfa99bd500",
-          "name": "Dublin's Q102 80s",
-          "country": "IE",
-          "url": "http://wg.cdn.tibus.net/Q10280s",
-          "codec": "aac",
-          "bitrate": 127,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "e2b4f407-6a8f-404e-a0bf-bed8cc8088c6"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:23:35Z"
+          "lastCheckedAt": "2026-12-02T02:43:38Z"
         }
       ]
     },
@@ -2233,7 +2602,7 @@
             "9615d92c-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:22:07Z"
+          "lastCheckedAt": "2026-12-02T15:24:59Z"
         }
       ]
     },
@@ -2285,16 +2654,14 @@
         "rock"
       ],
       "tags": [
-        "classic pop",
-        "classic rock",
         "classic-rock",
         "pop",
         "r&b"
       ],
       "homepage": "https://easy.radio/station/47/665",
-      "favicon": "https://easy.radio/static/assets/img/apple-icon-120x120.png",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -2308,15 +2675,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "IE:easy-radio-ireland-easy-mix",
-            "aae9455c-4af5-43c5-9d6d-bfbf7ec50c86"
+            "IE:easy-radio-ireland-easy-mix"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:47:13Z"
+          "lastCheckedAt": "2026-08-24"
         }
       ]
     },
@@ -2331,7 +2696,7 @@
       "homepage": "https://eist.radio/",
       "favicon": null,
       "type": null,
-      "sourceCount": 3,
+      "sourceCount": 2,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -2353,7 +2718,7 @@
             "IE:eist"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:11:10Z"
+          "lastCheckedAt": "2026-12-01T23:51:44Z"
         }
       ]
     },
@@ -2396,7 +2761,7 @@
             "efc272c7-1db4-4e49-b94f-3106ad623746"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:16:44Z"
+          "lastCheckedAt": "2026-12-02T04:32:04Z"
         }
       ]
     },
@@ -2437,7 +2802,49 @@
             "a39642b1-9405-43cd-8e0e-bd0a476b30db"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:00:15Z"
+          "lastCheckedAt": "2026-12-02T05:50:33Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_cc06f7c7cc88ced9eae7",
+      "name": "Flirt FM",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://audio-edge-3mayu.fra.h.radiomast.io/",
+      "favicon": "https://ui-avatars.com/api/?name=Flirt+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:00:54Z",
+      "streams": [
+        {
+          "id": "aws_3ed39adeee5af07e5b73",
+          "stationId": "awb_cc06f7c7cc88ced9eae7",
+          "name": "Flirt FM",
+          "country": "IE",
+          "url": "https://audio-edge-3mayu.fra.h.radiomast.io/89e24041-fdab-4b2d-95bd-830f5bfda900",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ea8e2e03-8771-4599-9903-8cac2e986cf3"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:00:55Z"
         }
       ]
     },
@@ -2485,7 +2892,7 @@
             "a67d4b9c-fc8f-482f-adeb-3c3d0a54c5fa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:57:31Z"
+          "lastCheckedAt": "2026-12-02T10:29:59Z"
         },
         {
           "id": "aws_169b91808153e2fcfe8d",
@@ -2506,7 +2913,7 @@
             "IE:flirt-fm-101-3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:19:27Z"
+          "lastCheckedAt": "2026-12-02T02:20:54Z"
         }
       ]
     },
@@ -2531,7 +2938,7 @@
           "country": "IE",
           "url": "https://wg.cdn.tibus.net/fm104MP3128?aw_0_1st.playerId=wireless-website&listenerid=79ac2cc9cb7616aca4d7286d94dd9291&awparams=companionAds%3Atrue&aw_0_req.gdpr=false&aw_0_req.userConsentV2=undefined&aw_0_1st.octave_permutive=%5B%2282977%22%5D&_=472417",
           "codec": "aac",
-          "bitrate": 128,
+          "bitrate": 127,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -2543,7 +2950,7 @@
             "c3d4c77d-e090-44a4-ab26-dea91ab5d215"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:48:01Z"
+          "lastCheckedAt": "2026-12-01T22:23:05Z"
         }
       ]
     },
@@ -2592,7 +2999,7 @@
             "ca8c736b-8547-46a3-a5ea-b5c729f4dbf4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:07:10Z"
+          "lastCheckedAt": "2026-12-02T00:57:40Z"
         }
       ]
     },
@@ -2645,7 +3052,7 @@
             "aa9ee750-9e83-4360-89db-ab8f4c416a79"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:08:40Z"
+          "lastCheckedAt": "2026-12-02T14:46:22Z"
         }
       ]
     },
@@ -2666,10 +3073,10 @@
         "rare groove",
         "soul"
       ],
-      "homepage": "https://funkyasstunes.com/",
-      "favicon": "https://funkyasstunes.com/public_3a05_aceb1777f3554a7da05b8a52cb676132.png",
+      "homepage": "https://www.funkyasstunes.com/",
+      "favicon": "https://www.funkyasstunes.com/public_3a05_aceb1777f3554a7da05b8a52cb676132.png",
       "type": null,
-      "sourceCount": 3,
+      "sourceCount": 2,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -2687,11 +3094,49 @@
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "25b78904-5bff-4fe1-985b-0440774c7ba2",
+            "43d1fc29-a033-4fa7-a3d9-74b2ccd0dd2c",
             "IE:funky-ass-tunes"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:34:03Z"
+          "lastCheckedAt": "2026-12-02T06:37:07Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_69bc462da377bf2700b8",
+      "name": "Galway Bay FM",
+      "country": "IE",
+      "subdivision": "Galway",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://www.galwaybayfm.ie/",
+      "favicon": "https://www.galwaybayfm.ie/favicon.ico",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-27T10:26:39Z",
+      "streams": [
+        {
+          "id": "aws_95aa7e8031e611fe1e9c",
+          "stationId": "awb_69bc462da377bf2700b8",
+          "name": "Galway Bay FM",
+          "country": "IE",
+          "url": "https://gbfm.tibus.stream/stream1-aac",
+          "codec": "aac",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f9f2e01e-39d9-4ecc-9d7d-f29bf4cb717d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T13:11:07Z"
         }
       ]
     },
@@ -2709,9 +3154,6 @@
       ],
       "tags": [
         "80's",
-        "ad free",
-        "classics",
-        "gold",
         "hits",
         "pop",
         "rock"
@@ -2719,7 +3161,7 @@
       "homepage": "https://www.gemnewwave.com/",
       "favicon": "https://static2.mytuner.mobi/media/tvos_radios/vJZNMZAyy6.png",
       "type": null,
-      "sourceCount": 3,
+      "sourceCount": 2,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -2733,15 +3175,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "IE:gem-new-wave-radio",
-            "d42c11ea-5b19-4ef9-a99c-9a8fbef05a8d"
+            "IE:gem-new-wave-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:37:30Z"
+          "lastCheckedAt": "2026-08-24"
         },
         {
           "id": "aws_9e9a32c90f1a9ce8cca9",
@@ -2760,7 +3200,7 @@
             "14c2d4ae-4942-4bf6-bf38-d40dd484f841"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:14:26Z"
+          "lastCheckedAt": "2026-12-02T04:33:05Z"
         }
       ]
     },
@@ -2802,55 +3242,7 @@
             "1a67978d-cf66-4bdf-b902-31017f9b5936"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:23:41Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_840fa3543d3208fad6dc",
-      "name": "Gem Radio Gold",
-      "country": "IE",
-      "subdivision": null,
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "pop",
-        "rock"
-      ],
-      "tags": [
-        "ad free",
-        "classics",
-        "gold",
-        "hits",
-        "pop",
-        "rock"
-      ],
-      "homepage": "https://www.gemnewwave.com/",
-      "favicon": "https://uk.radio.net/300/gemradiogold.png?version=821b631d86bb60e11cc1f872384823d6",
-      "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-01-15T07:23:51Z",
-      "streams": [
-        {
-          "id": "aws_ace2fb9a05926c0fe78c",
-          "stationId": "awb_840fa3543d3208fad6dc",
-          "name": "Gem Radio Gold",
-          "country": "IE",
-          "url": "https://gemradio.radioca.st/stream/1/",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "713f93f3-e43b-496c-a119-9e7fa4b603d1",
-            "fdacbb42-82fd-48dc-a940-351b787a35d3"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:10:39Z"
+          "lastCheckedAt": "2026-12-02T05:25:14Z"
         }
       ]
     },
@@ -2864,16 +3256,13 @@
         "oldies"
       ],
       "tags": [
-        "70's",
         "70s",
-        "80's",
-        "80s",
-        "new wave"
+        "80s"
       ],
       "homepage": "https://gemradio.webs.com/",
-      "favicon": "https://cdn.onlineradiobox.com/img/l/3/111903.v1.png",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -2887,15 +3276,55 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "2e2e3729-2304-474c-a4d1-eeb91609f9bd",
             "IE:gem-radio-new-wave"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:16:33Z"
+          "lastCheckedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "awb_165e43ed3e7017d6a809",
+      "name": "Global Irish",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://s3.radio.co/",
+      "favicon": "https://ui-avatars.com/api/?name=Global+Irish&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:18Z",
+      "streams": [
+        {
+          "id": "aws_52af04c9d008f006fe8d",
+          "stationId": "awb_165e43ed3e7017d6a809",
+          "name": "Global Irish",
+          "country": "IE",
+          "url": "https://s3.radio.co:80/s05b500bb8/listen",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e3cf34c3-3150-4ed9-905f-5c51fe3f6bd3"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:18Z"
         }
       ]
     },
@@ -2930,7 +3359,7 @@
             "6b3f2262-d057-49d4-8271-bb8b82011374"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:50:10Z"
+          "lastCheckedAt": "2026-12-01T22:39:23Z"
         }
       ]
     },
@@ -2943,9 +3372,9 @@
       "categories": [],
       "tags": [],
       "homepage": "https://gravityhits.ie/",
-      "favicon": "https://gravityhits.ie/wp-content/uploads/2024/10/gravity512_3.png",
+      "favicon": "https://gravityhits.ie/wp-content/uploads/2024/10/ghmobile.png",
       "type": null,
-      "sourceCount": 3,
+      "sourceCount": 2,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -2967,7 +3396,49 @@
             "IE:gravity-hits"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:56:28Z"
+          "lastCheckedAt": "2026-12-01T22:04:00Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_3539f684619612e3bbb6",
+      "name": "Halloween FM",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://christmasfm.cdnstream1.com/",
+      "favicon": "https://ui-avatars.com/api/?name=Halloween+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:17Z",
+      "streams": [
+        {
+          "id": "aws_532153ada94c037ae645",
+          "stationId": "awb_3539f684619612e3bbb6",
+          "name": "Halloween FM",
+          "country": "IE",
+          "url": "https://christmasfm.cdnstream1.com/2552_64.aac",
+          "codec": "aac+",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "31a62414-a2c6-41e1-99de-4f08de26c8e0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:17Z"
         }
       ]
     },
@@ -2977,16 +3448,12 @@
       "country": "IE",
       "subdivision": null,
       "languages": [],
-      "categories": [
-        "jazz"
-      ],
-      "tags": [
-        "jazz fusion"
-      ],
+      "categories": [],
+      "tags": [],
       "homepage": "https://www.headwaxradio.ie/",
-      "favicon": "https://www.wix.com/favicon.ico",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -3000,15 +3467,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "08d1d016-ff49-4e50-95be-e2ded8a32924",
             "IE:headwax-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:26:14Z"
+          "lastCheckedAt": "2026-08-24"
         }
       ]
     },
@@ -3029,9 +3494,9 @@
         "smooth"
       ],
       "homepage": "http://heartbeatfm.net/",
-      "favicon": "https://heartbeatfm.net/wp-content/uploads/2021/02/cropped-cropped-cropped-Heartbeat-Logo-Master-5.png",
+      "favicon": "https://static.mytuner.mobi/media/tvos_radios/KpTMbhCTjy.png",
       "type": null,
-      "sourceCount": 6,
+      "sourceCount": 3,
       "updatedAt": "2026-02-20T13:58:45Z",
       "streams": [
         {
@@ -3049,10 +3514,10 @@
           ],
           "sourceIds": [
             "40fec7f4-fac4-41e1-8322-a13a84e00269",
-            "706fa89f-6486-4d7d-b93f-3cc85102d6da"
+            "9615c387-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:37:07Z"
+          "lastCheckedAt": "2026-12-02T02:40:49Z"
         },
         {
           "id": "aws_1105df7d21ebde3bce4c",
@@ -3068,11 +3533,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "4c4f28cf-6102-4f62-bae4-55d125d2b548",
             "d1796d3a-4e42-4393-85d8-0539e7d4a66f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:21:32Z"
+          "lastCheckedAt": "2026-12-02T04:31:01Z"
         }
       ]
     },
@@ -3114,7 +3578,7 @@
             "IE:highland-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:26:11Z"
+          "lastCheckedAt": "2026-12-02T13:42:56Z"
         }
       ]
     },
@@ -3160,44 +3624,7 @@
             "IE:hitmix-radio-ireland"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:12:53Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_86bfd3fdae793387a03a",
-      "name": "Ignore Radio shoegaze",
-      "country": "IE",
-      "subdivision": null,
-      "languages": [
-        "en"
-      ],
-      "categories": [],
-      "tags": [],
-      "homepage": "https://ignoreradio.com/wp/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-09-26T10:42:00Z",
-      "streams": [
-        {
-          "id": "aws_0545e2dd03902945c52d",
-          "stationId": "awb_86bfd3fdae793387a03a",
-          "name": "Ignore Radio shoegaze",
-          "country": "IE",
-          "url": "https://sp1.autopo.st/8026/stream",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "6a434991-0bdf-4d94-bb07-0efc0e881292"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:46:53Z"
+          "lastCheckedAt": "2026-12-02T03:33:49Z"
         }
       ]
     },
@@ -3234,7 +3661,7 @@
             "IE:ignoreradio-shoegaze"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:20:08Z"
+          "lastCheckedAt": "2026-12-02T00:27:31Z"
         }
       ]
     },
@@ -3266,7 +3693,7 @@
           "country": "IE",
           "url": "https://live-bauerie.sharp-stream.com/IRADNWAAC",
           "codec": "aac",
-          "bitrate": 64,
+          "bitrate": 63,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -3278,7 +3705,84 @@
             "IE:iradio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:41:33Z"
+          "lastCheckedAt": "2026-12-01T22:58:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d6b34f5223f1eb13ac67",
+      "name": "Ireland's Classic Hits",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://audioxi.com/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Faudioxi.com&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:17Z",
+      "streams": [
+        {
+          "id": "aws_d8647560ebb39d6c8dd0",
+          "stationId": "awb_d6b34f5223f1eb13ac67",
+          "name": "Ireland's Classic Hits",
+          "country": "IE",
+          "url": "https://stream.audioxi.com/CLASSIC",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2b33f0f8-5728-43c8-85b6-fa68dbc8ee30"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:17Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_24edc8ab966189a36b02",
+      "name": "Ireland's Love Radio",
+      "country": "IE",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://loveradio.ie/",
+      "favicon": "https://static2.mytuner.mobi/media/tvos_radios/414/irelands-love-radio.43bea26a.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-07T10:57:13Z",
+      "streams": [
+        {
+          "id": "aws_c0020dfe35617b58404e",
+          "stationId": "awb_24edc8ab966189a36b02",
+          "name": "Ireland's Love Radio",
+          "country": "IE",
+          "url": "https://stream.btsstream.com:8092/loveradio.aac",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6cd3e750-4369-484f-81c9-f74f10c942f3"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T16:19:18Z"
         }
       ]
     },
@@ -3322,7 +3826,7 @@
             "bcd91fa9-7242-4443-96dc-aefe52e6798b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:35:11Z"
+          "lastCheckedAt": "2026-12-02T16:16:56Z"
         }
       ]
     },
@@ -3349,7 +3853,7 @@
       "favicon": "https://www.irishpubradio.com/images/logo.png",
       "type": null,
       "sourceCount": 3,
-      "updatedAt": "2026-01-15T04:14:02Z",
+      "updatedAt": "2026-11-12T07:34:12Z",
       "streams": [
         {
           "id": "aws_603182bbc2d8b2f44ab1",
@@ -3368,7 +3872,7 @@
             "c5613036-f32f-40c8-bce0-c980f55c5a11"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:48:37Z"
+          "lastCheckedAt": "2026-12-01T22:06:14Z"
         },
         {
           "id": "aws_d083da570ab65c750357",
@@ -3387,7 +3891,7 @@
             "e30883d9-2a3d-4c5b-8518-a472646f5a4a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:31:29Z"
+          "lastCheckedAt": "2026-12-02T08:07:24Z"
         },
         {
           "id": "aws_4938b5bdb44568ed847d",
@@ -3406,7 +3910,91 @@
             "db747080-d906-484c-9132-4b289dbb9c26"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:34:40Z"
+          "lastCheckedAt": "2026-12-01T22:01:45Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_8cb8a4abb21f20bbca6a",
+      "name": "Jazz Radio Ireland",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://carina.streamerr.co/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fcarina.streamerr.co&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:15Z",
+      "streams": [
+        {
+          "id": "aws_a9f59952a35c501f23cb",
+          "stationId": "awb_8cb8a4abb21f20bbca6a",
+          "name": "Jazz Radio Ireland",
+          "country": "IE",
+          "url": "https://carina.streamerr.co:8116/stream",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a6b39e6b-6ca1-45c0-b721-b440c489808f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:15Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_cda993e13cd5f4c1707a",
+      "name": "Kfm",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://sirius.shoutca.st/",
+      "favicon": "https://ui-avatars.com/api/?name=Kfm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:18Z",
+      "streams": [
+        {
+          "id": "aws_508ac3c13262e27b3b4c",
+          "stationId": "awb_cda993e13cd5f4c1707a",
+          "name": "Kfm",
+          "country": "IE",
+          "url": "http://sirius.shoutca.st:9307/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a6ec70c3-ecc0-4cf4-9fd8-16585eabaa8a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:18Z"
         }
       ]
     },
@@ -3443,52 +4031,7 @@
             "IE:kfm-97-6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:58:30Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_d82c8cbd291be2a6327d",
-      "name": "LCRfm 102.9",
-      "country": "IE",
-      "subdivision": null,
-      "languages": [
-        "en",
-        "ga"
-      ],
-      "categories": [
-        "community"
-      ],
-      "tags": [
-        "community",
-        "community radio",
-        "eclectic",
-        "eclectic programming"
-      ],
-      "homepage": "https://lcrfm.ie/",
-      "favicon": "https://lcrfm.ie/upload/players/63e18c0f077144.38140615.png",
-      "type": "community",
-      "sourceCount": 1,
-      "updatedAt": "2026-05-16T09:11:01Z",
-      "streams": [
-        {
-          "id": "aws_a1b3e746ae51492eab1e",
-          "stationId": "awb_d82c8cbd291be2a6327d",
-          "name": "LCRfm 102.9",
-          "country": "IE",
-          "url": "http://stream1.hippynet.co.uk/stream/loughrea",
-          "codec": "aac",
-          "bitrate": 128,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "aa0a748f-2210-4e6e-86c1-3abc45235a52"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:03:14Z"
+          "lastCheckedAt": "2026-12-02T07:42:16Z"
         }
       ]
     },
@@ -3538,7 +4081,7 @@
             "df3c1b03-8de1-4e39-9d1c-c823024e538c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:06:25Z"
+          "lastCheckedAt": "2026-12-02T02:11:59Z"
         }
       ]
     },
@@ -3589,7 +4132,7 @@
             "d45a9c6f-8526-11e9-aa30-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:35:04Z"
+          "lastCheckedAt": "2026-12-02T07:12:31Z"
         }
       ]
     },
@@ -3626,7 +4169,7 @@
             "IE:live95-limerick"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:26:11Z"
+          "lastCheckedAt": "2026-12-02T15:25:51Z"
         }
       ]
     },
@@ -3663,7 +4206,7 @@
             "IE:live95fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:14:11Z"
+          "lastCheckedAt": "2026-12-02T04:50:17Z"
         }
       ]
     },
@@ -3673,6 +4216,7 @@
       "country": "IE",
       "subdivision": "Dublin",
       "languages": [
+        "en",
         "gd"
       ],
       "categories": [],
@@ -3684,7 +4228,7 @@
       "favicon": "https://ugc.production.linktr.ee/25ptJVPeSsK0acaBjPZg_EC3n4X2PX71u30I0?io=true&size=avatar-v3_0",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-07-10T03:45:19Z",
+      "updatedAt": "2026-11-12T00:32:40Z",
       "streams": [
         {
           "id": "aws_774e27b689bbb81aa22d",
@@ -3703,7 +4247,7 @@
             "c45a34d3-6423-4cdd-880f-ab8f1cefb368"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:12:53Z"
+          "lastCheckedAt": "2026-12-02T00:55:27Z"
         }
       ]
     },
@@ -3740,42 +4284,7 @@
             "aa2dca41-8713-4efe-8ca8-42cb67e57c8e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:07:21Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_06c5eec511ee3456dfd4",
-      "name": "LMFM Country",
-      "country": "IE",
-      "subdivision": null,
-      "languages": [],
-      "categories": [],
-      "tags": [],
-      "homepage": "https://www.lmfm.ie/player/lmfms-country-express/",
-      "favicon": "https://mm.aiircdn.com/616/5d77b00deee6a.png",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-14T22:54:04Z",
-      "streams": [
-        {
-          "id": "aws_2b5e11df791fdfe5815b",
-          "stationId": "awb_06c5eec511ee3456dfd4",
-          "name": "LMFM Country",
-          "country": "IE",
-          "url": "http://gbradio.cdn.tibus.net/LMFMCountry?aw_0_1st.platform=website&aw_0_1st.playerid=wireless-website&aw_0_req.gdpr=true&aw_0_awz.listenerid=#ADVERTISINGID&_=223438",
-          "codec": "aac",
-          "bitrate": 128,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "3d52191b-37c2-4be6-9b56-dc43b17f36a4"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:08:30Z"
+          "lastCheckedAt": "2026-12-01T23:34:56Z"
         }
       ]
     },
@@ -3810,7 +4319,49 @@
             "d076cfe4-9ce5-4698-8173-e205d3b7a2d9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T02:24:01Z"
+          "lastCheckedAt": "2026-12-02T11:21:37Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_5b10f0db9b15b2081db6",
+      "name": "Louth Meath FM",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Louth+Meath+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:17Z",
+      "streams": [
+        {
+          "id": "aws_668889bdebb6e61d017d",
+          "stationId": "awb_5b10f0db9b15b2081db6",
+          "name": "Louth Meath FM",
+          "country": "IE",
+          "url": "https://wg.cdn.tibus.net/LMFM",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a04ffa32-1d1d-4653-9a73-aaac820e15c3"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:18Z"
         }
       ]
     },
@@ -3845,7 +4396,7 @@
             "91bbf0a0-0a94-4363-ac42-c86992c6872f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:51:26Z"
+          "lastCheckedAt": "2026-12-02T07:42:12Z"
         }
       ]
     },
@@ -3858,30 +4409,11 @@
       "categories": [],
       "tags": [],
       "homepage": "https://www.midwestradio.ie/",
-      "favicon": "https://www.midwestradio.ie/wp-content/uploads/2024/10/cropped-favicon-180x180.webp",
+      "favicon": "https://www.midwestradio.ie/wp-content/uploads/2024/11/Midwest_Radio.jpg",
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-01-15T17:33:48Z",
       "streams": [
-        {
-          "id": "aws_a2ffda3cda08e4c2fe33",
-          "stationId": "awb_a1e122fb3c6722a42c9d",
-          "name": "Midwest Radio",
-          "country": "IE",
-          "url": "http://tx.sharp-stream.com/http_live.php?i=midwestfmie2.aac&device=website",
-          "codec": "aac",
-          "bitrate": 192,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "857a2f2e-f359-4670-ba7b-1af835229428"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:25:44Z"
-        },
         {
           "id": "aws_5b7d7932d301c026716d",
           "stationId": "awb_a1e122fb3c6722a42c9d",
@@ -3899,7 +4431,7 @@
             "cfd84c16-fd97-410e-8333-f6498996c754"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:39:56Z"
+          "lastCheckedAt": "2026-12-02T10:12:31Z"
         }
       ]
     },
@@ -3938,7 +4470,7 @@
             "f72d4ff1-2da7-457b-a50b-6a41facab783"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:07:14Z"
+          "lastCheckedAt": "2026-12-02T03:15:14Z"
         }
       ]
     },
@@ -3977,7 +4509,7 @@
             "96159ba6-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:24:43Z"
+          "lastCheckedAt": "2026-12-02T12:13:51Z"
         },
         {
           "id": "aws_17250de315f97dff08e4",
@@ -3998,7 +4530,7 @@
             "IE:midwest-radio-mp3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:45:45Z"
+          "lastCheckedAt": "2026-12-02T03:15:14Z"
         }
       ]
     },
@@ -4037,7 +4569,49 @@
             "5f374674-a09e-44f4-9700-a2647915bfc8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T21:05:57Z"
+          "lastCheckedAt": "2026-11-29T21:32:03Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_9e0768cb43bd1d8764bd",
+      "name": "Minimal & Techno on MixLive.ie",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Minimal+%26+Techno+on+MixLive.ie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:18Z",
+      "streams": [
+        {
+          "id": "aws_9a8d3a9d6a22a03d995d",
+          "stationId": "awb_9e0768cb43bd1d8764bd",
+          "name": "Minimal & Techno on MixLive.ie",
+          "country": "IE",
+          "url": "https://listen.openstream.co/6521/audio",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "619dff6d-bc65-4271-bfc7-bc46e9192cb9"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:18Z"
         }
       ]
     },
@@ -4079,7 +4653,130 @@
             "8b134338-068c-4dff-b20c-ba78efc8dc50"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:50:29Z"
+          "lastCheckedAt": "2026-12-02T00:40:44Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_293a66fb900f7566a7d5",
+      "name": "Mix Pulse FM",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://zenolive.com/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:18Z",
+      "streams": [
+        {
+          "id": "aws_839883207596709be542",
+          "stationId": "awb_293a66fb900f7566a7d5",
+          "name": "Mix Pulse FM",
+          "country": "IE",
+          "url": "https://stream.zenolive.com/zh3zvrzszwzuv.aac",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "af1384e2-2142-4442-b554-88fde1f11ae8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:18Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_8f51bb90bd6a648c39bf",
+      "name": "MixLive - Deep Planet",
+      "country": "IE",
+      "subdivision": null,
+      "languages": [],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "deep house",
+        "deep techno",
+        "house"
+      ],
+      "homepage": "https://mixlive.net/stream/deep-planet/",
+      "favicon": "https://mixlive.net/wp-content/uploads/2024/11/cropped-m-192x192.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-28T12:11:54Z",
+      "streams": [
+        {
+          "id": "aws_3ae6cccc260ee42f0551",
+          "stationId": "awb_8f51bb90bd6a648c39bf",
+          "name": "MixLive - Deep Planet",
+          "country": "IE",
+          "url": "https://listen.openstream.co/6524/audio",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0513d8e9-e528-423e-8cf1-a85ccb803590"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-03T12:12:12Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_1f418e1ffbaedfebaaf0",
+      "name": "MixLive - House & Techno Classics",
+      "country": "IE",
+      "subdivision": null,
+      "languages": [],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "house",
+        "techno"
+      ],
+      "homepage": "https://mixlive.net/stream/house-techno-classics/",
+      "favicon": "https://mixlive.net/wp-content/uploads/2024/11/cropped-m-192x192.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-28T12:15:29Z",
+      "streams": [
+        {
+          "id": "aws_b9d43ec0c150d54f6865",
+          "stationId": "awb_1f418e1ffbaedfebaaf0",
+          "name": "MixLive - House & Techno Classics",
+          "country": "IE",
+          "url": "https://listen.openstream.co/6519/audio",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e4d7c087-e6e0-4cb9-ab54-54932ae92e36"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-03T12:16:01Z"
         }
       ]
     },
@@ -4122,7 +4819,92 @@
             "IE:mixlive-progressive-tech-house"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:35:33Z"
+          "lastCheckedAt": "2026-12-02T15:25:33Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c7c25c2ef4e0bc4aea96",
+      "name": "MixLive - Trance Illusion",
+      "country": "IE",
+      "subdivision": null,
+      "languages": [],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "progressive trance",
+        "trance",
+        "vocal trance"
+      ],
+      "homepage": "https://mixlive.net/stream/trance-illusion/",
+      "favicon": "https://mixlive.net/wp-content/uploads/2024/11/cropped-m-192x192.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-28T11:59:40Z",
+      "streams": [
+        {
+          "id": "aws_cbe5a112e9e06158be00",
+          "stationId": "awb_c7c25c2ef4e0bc4aea96",
+          "name": "MixLive - Trance Illusion",
+          "country": "IE",
+          "url": "https://listen.openstream.co/6522/audio",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "80118c01-bead-48e6-9b14-47be09e63bf3"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-03T12:10:46Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_407ac3399098fd29a7a1",
+      "name": "MixLive - Transit Underground",
+      "country": "IE",
+      "subdivision": null,
+      "languages": [],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "deep house",
+        "progressive house",
+        "progressive trance",
+        "tech house",
+        "techno",
+        "trance"
+      ],
+      "homepage": "https://mixlive.net/stream/transit-underground/",
+      "favicon": "https://mixlive.net/wp-content/uploads/2024/11/cropped-m-192x192.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-28T12:21:31Z",
+      "streams": [
+        {
+          "id": "aws_5fa9facd81c18650ddc1",
+          "stationId": "awb_407ac3399098fd29a7a1",
+          "name": "MixLive - Transit Underground",
+          "country": "IE",
+          "url": "https://listen.openstream.co/6523/audio",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a555f165-904a-4882-b5a7-23ce4e39f0e6"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-03T12:22:17Z"
         }
       ]
     },
@@ -4161,7 +4943,7 @@
             "3305af2f-65b0-11e8-b15b-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:45:34Z"
+          "lastCheckedAt": "2026-12-02T04:34:09Z"
         }
       ]
     },
@@ -4202,7 +4984,7 @@
             "4232a717-d281-45b8-846d-fdcf7969778b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:30:38Z"
+          "lastCheckedAt": "2026-12-02T03:36:14Z"
         }
       ]
     },
@@ -4243,7 +5025,7 @@
             "ba6fb930-d9be-4b59-bf8c-2c24c5db6699"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:18:21Z"
+          "lastCheckedAt": "2026-12-02T11:24:25Z"
         },
         {
           "id": "aws_0312803c707b5f58bcf8",
@@ -4262,7 +5044,7 @@
             "30f5266b-88d6-41a6-b295-c7cee5a45033"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:27:05Z"
+          "lastCheckedAt": "2026-12-02T15:44:41Z"
         }
       ]
     },
@@ -4279,16 +5061,14 @@
         "pop"
       ],
       "tags": [
-        "hit music",
         "pop",
-        "pop music",
         "pop-music"
       ],
       "homepage": "https://mpbradio1.com/",
-      "favicon": "https://radiodns.mpbnl.nl/logos/mpb/radio1.png",
+      "favicon": null,
       "type": null,
-      "sourceCount": 4,
-      "updatedAt": "2026-10-31T23:25:50Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-08-24",
       "streams": [
         {
           "id": "aws_b2d509f273252b7b2f40",
@@ -4296,20 +5076,18 @@
           "name": "MPB Radio 1",
           "country": "IE",
           "url": "https://sc.mpbnl.nl/radio1.mp3",
-          "codec": "aac+",
+          "codec": "aac",
           "bitrate": 320,
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "85038c56-31f9-455b-a4bd-e43a5264d51f",
             "IE:mpb-radio-1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:49:55Z"
+          "lastCheckedAt": "2026-08-24"
         }
       ]
     },
@@ -4326,30 +5104,11 @@
         "dance-music"
       ],
       "homepage": "https://mpbradio1.com/",
-      "favicon": "https://www.mpbradio1.com/_next/image?url=%2Fincludes%2Fpng%2Flogo.png&w=128&q=80",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-24",
       "streams": [
-        {
-          "id": "aws_77819840213ad3ac7303",
-          "stationId": "awb_a44327735b7952495ef8",
-          "name": "MPB Radio 1 Dance",
-          "country": "IE",
-          "url": "https://icy1.mpbnl.nl/radio1-mm",
-          "codec": "aac+",
-          "bitrate": 384,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "cbaff03f-5f1a-4b25-9822-900325aee353"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:22:57Z"
-        },
         {
           "id": "aws_ec7860cddeca4974a1bb",
           "stationId": "awb_a44327735b7952495ef8",
@@ -4401,7 +5160,7 @@
       "favicon": "https://radiodns.mpbnl.nl/logos/mpb/radio2.png",
       "type": null,
       "sourceCount": 2,
-      "updatedAt": "2026-10-27T18:52:16Z",
+      "updatedAt": "2026-12-02T02:39:55Z",
       "streams": [
         {
           "id": "aws_f01ca9305539afcbf98c",
@@ -4422,7 +5181,7 @@
             "IE:mpb-radio-2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:52:18Z"
+          "lastCheckedAt": "2026-12-02T02:39:55Z"
         }
       ]
     },
@@ -4453,7 +5212,7 @@
       "favicon": "https://radiodns.mpbnl.nl/logos/mpb/radio2-90s00s.png",
       "type": null,
       "sourceCount": 2,
-      "updatedAt": "2026-10-27T15:22:22Z",
+      "updatedAt": "2026-12-02T13:11:00Z",
       "streams": [
         {
           "id": "aws_1fdf139237b49688eec3",
@@ -4474,7 +5233,7 @@
             "e2d36184-272d-4976-9518-4a174e17d11a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:22:24Z"
+          "lastCheckedAt": "2026-12-02T13:11:00Z"
         }
       ]
     },
@@ -4494,7 +5253,7 @@
       "homepage": "https://nearfm.ie/",
       "favicon": "https://nearfm.ie/favicon.ico",
       "type": "community",
-      "sourceCount": 4,
+      "sourceCount": 3,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -4511,11 +5270,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "317da756-0089-468d-941c-bb19c4533df2",
             "fa144ef5-60a2-4866-94ea-b44d2a197622"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:08:06Z"
+          "lastCheckedAt": "2026-12-02T08:42:30Z"
         },
         {
           "id": "aws_251b983fa29a7d195de7",
@@ -4536,7 +5294,7 @@
             "IE:near-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:55:06Z"
+          "lastCheckedAt": "2026-12-02T14:13:44Z"
         }
       ]
     },
@@ -4571,30 +5329,37 @@
             "b40ca040-9e3e-43c7-978e-462da0470dc9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:50:21Z"
+          "lastCheckedAt": "2026-12-02T09:06:11Z"
         }
       ]
     },
     {
-      "id": "awb_62e2140522639e829031",
-      "name": "NearFM",
+      "id": "awb_83badceaea268894fe6f",
+      "name": "Nearfm",
       "country": "IE",
-      "subdivision": null,
-      "languages": [],
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
       "categories": [],
-      "tags": [],
-      "homepage": "http://nearfm.ie/",
-      "favicon": null,
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Nearfm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-14T22:54:12Z",
+      "updatedAt": "2026-12-01T14:01:18Z",
       "streams": [
         {
-          "id": "aws_3dae337c60df64afcd6d",
-          "stationId": "awb_62e2140522639e829031",
-          "name": "NearFM",
+          "id": "aws_98bce48762a706143d3d",
+          "stationId": "awb_83badceaea268894fe6f",
+          "name": "Nearfm",
           "country": "IE",
-          "url": "http://stream11.shoutcastsolutions.com:8114/stream",
+          "url": "http://stream11.shoutcastsolutions.com:8114/",
           "codec": "mp3",
           "bitrate": 192,
           "protocol": "http",
@@ -4603,10 +5368,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "6597cfec-22fa-11e9-a80b-52543be04c81"
+            "072c6ee0-47f4-4ab3-bd09-73382b94660d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:39:02Z"
+          "lastCheckedAt": "2026-12-01T14:01:18Z"
         }
       ]
     },
@@ -4619,9 +5384,9 @@
       "categories": [],
       "tags": [],
       "homepage": "https://www.newstalk.com/",
-      "favicon": "https://www.newstalk.com/i/android-icon-192x192.png",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -4635,15 +5400,55 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "IE:newstalk",
-            "d037031b-f31e-4298-b36e-654eaad6416e"
+            "IE:newstalk"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:15:08Z"
+          "lastCheckedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "awb_7f260e9fb43914633cf0",
+      "name": "Newstalk",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://audioxi.com/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Faudioxi.com&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:18Z",
+      "streams": [
+        {
+          "id": "aws_11935514d5c17c27cd61",
+          "stationId": "awb_7f260e9fb43914633cf0",
+          "name": "Newstalk",
+          "country": "IE",
+          "url": "https://stream.audioxi.com/NT",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c9cc12d9-4939-4c27-82be-85202685a35e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:18Z"
         }
       ]
     },
@@ -4684,7 +5489,7 @@
             "395c7b09-6311-44d2-9593-61185e2c6b7a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:00:41Z"
+          "lastCheckedAt": "2026-12-01T23:47:31Z"
         }
       ]
     },
@@ -4721,7 +5526,7 @@
             "IE:newstalk-ireland-aac"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:49:25Z"
+          "lastCheckedAt": "2026-12-02T02:19:55Z"
         }
       ]
     },
@@ -4761,7 +5566,49 @@
             "f7bfc24e-d5b4-43f8-b9fd-cb501910d5c8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T23:17:52Z"
+          "lastCheckedAt": "2026-11-30T01:01:21Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_3699a3052248078bca9b",
+      "name": "Ocean FM",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://securestreams.autopo.st/",
+      "favicon": "https://ui-avatars.com/api/?name=Ocean+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:17Z",
+      "streams": [
+        {
+          "id": "aws_59dd7438e638175619a2",
+          "stationId": "awb_3699a3052248078bca9b",
+          "name": "Ocean FM",
+          "country": "IE",
+          "url": "https://securestreams.autopo.st:1209/sligo",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b2c58ca0-a7be-42ad-8104-c2ad1ec02f5c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:17Z"
         }
       ]
     },
@@ -4807,7 +5654,7 @@
             "IE:off-the-ball"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:40:26Z"
+          "lastCheckedAt": "2026-12-02T01:22:45Z"
         }
       ]
     },
@@ -4850,7 +5697,7 @@
             "IE:onic-80s"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:28:07Z"
+          "lastCheckedAt": "2026-12-02T14:10:59Z"
         }
       ]
     },
@@ -4891,7 +5738,7 @@
             "IE:onic-alternative"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:35:01Z"
+          "lastCheckedAt": "2026-12-02T11:06:46Z"
         }
       ]
     },
@@ -4934,7 +5781,7 @@
             "IE:onic-classical"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:06:06Z"
+          "lastCheckedAt": "2026-12-01T23:43:35Z"
         }
       ]
     },
@@ -4965,7 +5812,7 @@
           "country": "IE",
           "url": "https://live.onic.ie/stream-country?_=267164",
           "codec": "aac",
-          "bitrate": 128,
+          "bitrate": 127,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -4977,7 +5824,7 @@
             "IE:onic-country"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:38:03Z"
+          "lastCheckedAt": "2026-12-02T07:10:18Z"
         }
       ]
     },
@@ -5018,7 +5865,7 @@
             "d3c353a0-47c5-4568-9716-4f2b4d118d5b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:17:24Z"
+          "lastCheckedAt": "2026-12-02T01:48:44Z"
         }
       ]
     },
@@ -5061,7 +5908,7 @@
             "IE:onic-hits"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:05:49Z"
+          "lastCheckedAt": "2026-12-02T15:07:47Z"
         }
       ]
     },
@@ -5104,7 +5951,7 @@
             "IE:onic-kids"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:29:04Z"
+          "lastCheckedAt": "2026-12-02T14:13:49Z"
         }
       ]
     },
@@ -5147,7 +5994,7 @@
             "IE:onic-movies"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:30:15Z"
+          "lastCheckedAt": "2026-12-01T22:25:46Z"
         }
       ]
     },
@@ -5189,7 +6036,7 @@
             "d0d473be-8648-4600-96c0-a905a9be02a2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:19:36Z"
+          "lastCheckedAt": "2026-12-02T03:07:31Z"
         }
       ]
     },
@@ -5221,7 +6068,7 @@
           "country": "IE",
           "url": "https://live.onic.ie/stream-rnb?_=890764",
           "codec": "aac",
-          "bitrate": 127,
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -5233,7 +6080,7 @@
             "IE:onic-rnb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:38:55Z"
+          "lastCheckedAt": "2026-12-01T23:18:18Z"
         }
       ]
     },
@@ -5278,7 +6125,49 @@
             "IE:onic-rock"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:32:20Z"
+          "lastCheckedAt": "2026-12-02T01:34:15Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6b28c2f4c45d877b12d1",
+      "name": "Open-Stage Project on MixLive.ie",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Open-Stage+Project+on+MixLive.ie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:17Z",
+      "streams": [
+        {
+          "id": "aws_5becebee94251630a335",
+          "stationId": "awb_6b28c2f4c45d877b12d1",
+          "name": "Open-Stage Project on MixLive.ie",
+          "country": "IE",
+          "url": "https://listen.openstream.co/6525/audio",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c98ddade-dd90-4396-8c68-a53c26a528fa"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:17Z"
         }
       ]
     },
@@ -5326,7 +6215,7 @@
             "7eda14d6-f31e-4b32-b0ac-abafd2bc4d2d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:24:45Z"
+          "lastCheckedAt": "2026-12-02T15:10:28Z"
         }
       ]
     },
@@ -5398,7 +6287,7 @@
             "IE:phantom-radio-ireland"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:13:35Z"
+          "lastCheckedAt": "2026-12-02T06:22:42Z"
         }
       ]
     },
@@ -5441,7 +6330,7 @@
             "a7683a1d-462c-4fa8-8ea1-e61c597371ed"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:36:03Z"
+          "lastCheckedAt": "2026-12-01T22:44:31Z"
         }
       ]
     },
@@ -5480,7 +6369,7 @@
             "f399310e-9579-4ee1-9dcd-a51446c71003"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:10:44Z"
+          "lastCheckedAt": "2026-12-02T04:59:01Z"
         }
       ]
     },
@@ -5517,7 +6406,7 @@
             "d31925ea-53d0-400e-acb0-ca62576d3a96"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:39:21Z"
+          "lastCheckedAt": "2026-12-02T07:24:51Z"
         }
       ]
     },
@@ -5562,7 +6451,7 @@
             "ab60fa96-0abd-4896-9156-91874f8240d2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T22:40:08Z"
+          "lastCheckedAt": "2026-12-02T05:19:39Z"
         }
       ]
     },
@@ -5615,7 +6504,49 @@
             "8a4afabd-a6f3-4bae-8c1a-1ffb781b9835"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:26:00Z"
+          "lastCheckedAt": "2026-12-02T04:40:54Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_e68ed6c24391d6a58b84",
+      "name": "Power FM",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://war.powerfm.org/",
+      "favicon": "https://ui-avatars.com/api/?name=Power+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:16Z",
+      "streams": [
+        {
+          "id": "aws_7d373a7af8a0c453fbba",
+          "stationId": "awb_e68ed6c24391d6a58b84",
+          "name": "Power FM",
+          "country": "IE",
+          "url": "http://war.powerfm.org:8000/powerfm.mp3",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1a62fa84-709e-4920-890d-8a27aeed6091"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:17Z"
         }
       ]
     },
@@ -5632,15 +6563,13 @@
       ],
       "tags": [
         "dance",
-        "drum and bass",
         "electronic",
-        "house",
-        "jungle"
+        "house"
       ],
       "homepage": "https://www.powerfm.org/",
-      "favicon": "https://powerfm.org/favicon.ico",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -5654,15 +6583,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "65dc00f6-2a86-4195-a64f-91aed29bd153",
             "IE:powerfm-dublin-320kbps-mp3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T22:33:45Z"
+          "lastCheckedAt": "2026-08-24"
         }
       ]
     },
@@ -5701,7 +6628,49 @@
             "e3119588-7d01-446c-9bcc-5cb9e302943f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:28:38Z"
+          "lastCheckedAt": "2026-12-02T07:18:54Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_2a3959545e9ba5779cb9",
+      "name": "Progressive & Tech-house on MixLive.ie",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Progressive+%26+Tech-house+on+MixLive.ie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:18Z",
+      "streams": [
+        {
+          "id": "aws_9d5fd81e04c0be625076",
+          "stationId": "awb_2a3959545e9ba5779cb9",
+          "name": "Progressive & Tech-house on MixLive.ie",
+          "country": "IE",
+          "url": "https://listen.openstream.co/6520/audio",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5eb59315-e10b-44b6-9410-f286530c642b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:18Z"
         }
       ]
     },
@@ -5742,7 +6711,7 @@
             "5dd7afc6-40a9-4ce1-8757-552ada188346"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:40:12Z"
+          "lastCheckedAt": "2026-12-02T09:13:26Z"
         }
       ]
     },
@@ -5769,7 +6738,7 @@
           "country": "IE",
           "url": "https://wg.cdn.tibus.net/q102MP3128",
           "codec": "aac",
-          "bitrate": 127,
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -5781,7 +6750,7 @@
             "IE:q102"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:41:01Z"
+          "lastCheckedAt": "2026-12-01T22:02:55Z"
         }
       ]
     },
@@ -5816,7 +6785,7 @@
             "9ddd4727-33c3-471d-b588-6235816ed054"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:05:23Z"
+          "lastCheckedAt": "2026-12-01T22:33:34Z"
         }
       ]
     },
@@ -5851,7 +6820,7 @@
             "17772366-3fed-4426-aaac-d06da28691ed"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:12:00Z"
+          "lastCheckedAt": "2026-12-02T08:09:28Z"
         }
       ]
     },
@@ -5886,7 +6855,49 @@
             "fb5f5cde-b21b-453e-8e55-15999c6d0437"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:42:09Z"
+          "lastCheckedAt": "2026-12-02T02:04:21Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ecdb85e26c554f3cdd8d",
+      "name": "Radio Corca Baiscinn",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Radio+Corca+Baiscinn&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:15Z",
+      "streams": [
+        {
+          "id": "aws_89d74e432829f0762c36",
+          "stationId": "awb_ecdb85e26c554f3cdd8d",
+          "name": "Radio Corca Baiscinn",
+          "country": "IE",
+          "url": "http://178.33.135.245:3074/stream?1586883419361",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "aeeca5b6-8e70-44d9-9f12-b543a28fb17a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:16Z"
         }
       ]
     },
@@ -5925,7 +6936,7 @@
             "c69f8645-06e8-49b8-ab05-3d53ecbce027"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T21:05:57Z"
+          "lastCheckedAt": "2026-11-29T21:32:02Z"
         }
       ]
     },
@@ -5973,7 +6984,49 @@
             "6ef27cbc-6229-4d8f-97a9-0d1fc834695a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:07:35Z"
+          "lastCheckedAt": "2026-12-02T11:02:58Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_1821d9b0e7909c8494c6",
+      "name": "Radio Maria",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://dreamsiteradiocp2.com/",
+      "favicon": "https://ui-avatars.com/api/?name=Radio+Maria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:41Z",
+      "streams": [
+        {
+          "id": "aws_2ae8e7026671da44cec3",
+          "stationId": "awb_1821d9b0e7909c8494c6",
+          "name": "Radio Maria",
+          "country": "IE",
+          "url": "https://dreamsiteradiocp2.com/proxy/rmirlanda2?mp=/stream",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "18706baa-0f92-4c5e-a943-49fb65460a90"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:41Z"
         }
       ]
     },
@@ -6015,7 +7068,53 @@
             "9615f63a-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:24:16Z"
+          "lastCheckedAt": "2026-12-02T00:33:18Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_aed76f323cecf065f4cf",
+      "name": "Radio North 846 AM Redcastle, Ireland",
+      "country": "IE",
+      "subdivision": "County Donegal",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "country",
+        "pop",
+        "religious"
+      ],
+      "tags": [
+        "christian preaching",
+        "classic country",
+        "classic hits",
+        "gospel music"
+      ],
+      "homepage": "https://radionorth.co.uk/",
+      "favicon": "https://fastcast4u.com/player/ljohns03/_user/cover/l/ljohns03/various.artists.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-21T17:26:01Z",
+      "streams": [
+        {
+          "id": "aws_0ecd018023a177cad889",
+          "stationId": "awb_aed76f323cecf065f4cf",
+          "name": "Radio North 846 AM Redcastle, Ireland",
+          "country": "IE",
+          "url": "https://usa6.fastcast4u.com/proxy/ljohns03?mp=/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "255abcf5-6c11-4425-b209-42fe175020a5"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T17:27:13Z"
         }
       ]
     },
@@ -6059,7 +7158,7 @@
             "f3d6ed6f-bdd3-42bf-b4a6-6db8eadd5bc0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:28:38Z"
+          "lastCheckedAt": "2026-12-02T00:39:48Z"
         }
       ]
     },
@@ -6094,7 +7193,7 @@
             "af936b96-04ed-4e29-9eb4-0cbeb1377fb6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:15:08Z"
+          "lastCheckedAt": "2026-12-02T03:41:04Z"
         }
       ]
     },
@@ -6136,7 +7235,7 @@
             "aa92d0d1-fce2-4897-9211-0a10fd879471"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:44:18Z"
+          "lastCheckedAt": "2026-12-02T05:23:10Z"
         },
         {
           "id": "aws_efbbaca5b5995fe7b65e",
@@ -6155,7 +7254,7 @@
             "bfc3ac34-2b24-4ab9-ae83-6b3bbc16566e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:47:57Z"
+          "lastCheckedAt": "2026-12-02T04:49:23Z"
         }
       ]
     },
@@ -6209,7 +7308,7 @@
             "92d157ae-2a18-11e8-91bf-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:57:28Z"
+          "lastCheckedAt": "2026-12-02T09:59:37Z"
         }
       ]
     },
@@ -6250,7 +7349,7 @@
             "069656f5-0e23-4564-bd0a-33d9b220415b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:02:20Z"
+          "lastCheckedAt": "2026-12-02T07:27:42Z"
         }
       ]
     },
@@ -6291,7 +7390,7 @@
             "96157e6f-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:14:33Z"
+          "lastCheckedAt": "2026-12-02T02:33:29Z"
         }
       ]
     },
@@ -6328,7 +7427,7 @@
             "IE:raidio-ri-ra"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:33:08Z"
+          "lastCheckedAt": "2026-12-02T11:32:50Z"
         }
       ]
     },
@@ -6363,7 +7462,7 @@
             "b370d015-aeb0-484a-b4e4-6bb8cc228eea"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:20:44Z"
+          "lastCheckedAt": "2026-12-01T23:59:37Z"
         }
       ]
     },
@@ -6408,7 +7507,49 @@
             "a411cbbe-6f63-47aa-a7a5-90d7d186a8d0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:50:10Z"
+          "lastCheckedAt": "2026-12-02T06:01:26Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_890fa82c1ed9f4bde67b",
+      "name": "Redrock",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Redrock&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:41Z",
+      "streams": [
+        {
+          "id": "aws_8869e1788c561cb0d176",
+          "stationId": "awb_890fa82c1ed9f4bde67b",
+          "name": "Redrock",
+          "country": "IE",
+          "url": "https://stream.zeno.fm/6wkae5vugtzuv",
+          "codec": "aac",
+          "bitrate": 48,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1b633a46-5d91-4fb0-a8f3-765e97fa6af8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:41Z"
         }
       ]
     },
@@ -6423,13 +7564,12 @@
       ],
       "tags": [
         "90s",
-        "club dance",
         "dance"
       ],
       "homepage": "https://www.retrorewind.ie/",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -6443,15 +7583,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "IE:retro-rewind",
-            "bf149353-e79c-4a67-bd8d-d6e961b22651"
+            "IE:retro-rewind"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:09:46Z"
+          "lastCheckedAt": "2026-08-24"
         }
       ]
     },
@@ -6494,7 +7632,7 @@
             "9bd7e003-fa39-4b83-b402-eb85434dbc0d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:20:03Z"
+          "lastCheckedAt": "2026-12-02T10:08:08Z"
         }
       ]
     },
@@ -6511,9 +7649,6 @@
         "pop"
       ],
       "tags": [
-        "1960s",
-        "1970s",
-        "1980s",
         "classic hits",
         "classic-hits",
         "gold",
@@ -6522,7 +7657,7 @@
       "homepage": "https://rewind.ie/",
       "favicon": "https://imgur.com/Kc1dhwp",
       "type": null,
-      "sourceCount": 3,
+      "sourceCount": 2,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -6544,7 +7679,7 @@
             "df44c4d5-df63-4f39-9230-ea57fa8d916b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:45:56Z"
+          "lastCheckedAt": "2026-12-01T21:36:29Z"
         }
       ]
     },
@@ -6581,7 +7716,7 @@
             "d1f3bbb8-bb22-4efd-9f23-0e22ad2ae209"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:58:16Z"
+          "lastCheckedAt": "2026-12-02T03:20:49Z"
         }
       ]
     },
@@ -6598,10 +7733,10 @@
         "music",
         "popular music"
       ],
-      "homepage": "https://www.rte.ie/radio/",
+      "homepage": "https://www.rte.ie/radio/2fm/",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-01-15T08:03:36Z",
       "streams": [
         {
@@ -6618,11 +7753,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "8cd4957a-9a7f-4493-b231-196b434b34f5",
             "f11919a5-3545-47a9-a420-80c5be17fe38"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:24:11Z"
+          "lastCheckedAt": "2026-12-02T07:08:36Z"
         }
       ]
     },
@@ -6640,11 +7774,11 @@
       "tags": [
         "classic hits"
       ],
-      "homepage": "https://www.rte.ie/radio/",
+      "homepage": "https://www.rte.ie/radio/gold/",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-01-15T06:36:23Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-01-15T03:23:20Z",
       "streams": [
         {
           "id": "aws_7dd834035353d8ebd0e3",
@@ -6660,11 +7794,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "8f7e7bbb-bfe6-453c-9213-fdc2eb88a561",
             "e2a68842-b99a-4175-a139-4c842bd0268b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:41:43Z"
+          "lastCheckedAt": "2026-12-02T03:52:58Z"
         }
       ]
     },
@@ -6681,13 +7814,12 @@
       ],
       "tags": [
         "classical",
-        "classical music",
         "music"
       ],
       "homepage": "https://www.rte.ie/radio/lyricfm/",
       "favicon": "https://www.liveradio.ie/files/images/101096/resized/140x134c/rte_lyric_fm.png",
       "type": null,
-      "sourceCount": 3,
+      "sourceCount": 2,
       "updatedAt": "2026-01-15T05:48:31Z",
       "streams": [
         {
@@ -6707,7 +7839,7 @@
             "c96b0b99-6dc6-4b76-9971-b48a55c628ca"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:31:29Z"
+          "lastCheckedAt": "2026-12-02T02:49:41Z"
         },
         {
           "id": "aws_945c81f6556a69dd06dd",
@@ -6723,11 +7855,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "8ea007b1-157d-4972-a967-ffcb4baa61c7",
-            "b61dd7ab-6f38-4ac6-9c62-24a53358c656"
+            "8ea007b1-157d-4972-a967-ffcb4baa61c7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:21:06Z"
+          "lastCheckedAt": "2026-12-02T16:27:09Z"
         }
       ]
     },
@@ -6753,10 +7884,10 @@
         "talk",
         "talk & speech"
       ],
-      "homepage": "https://www.rte.ie/radio/",
+      "homepage": "http://www.rte.ie/radio",
       "favicon": null,
       "type": null,
-      "sourceCount": 3,
+      "sourceCount": 2,
       "updatedAt": "2026-01-15T07:43:38Z",
       "streams": [
         {
@@ -6776,7 +7907,7 @@
             "1692f135-2fca-4d2d-a315-5019bc890635"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:34:45Z"
+          "lastCheckedAt": "2026-12-01T21:36:29Z"
         },
         {
           "id": "aws_d0541a8d87d99f83d3db",
@@ -6792,11 +7923,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "02dd025e-d691-4310-bd2f-cf16007bdefb",
-            "ca6de309-f3fc-4e52-80e7-eacb885dd318"
+            "02dd025e-d691-4310-bd2f-cf16007bdefb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:20:02Z"
+          "lastCheckedAt": "2026-12-02T03:25:02Z"
         }
       ]
     },
@@ -6831,94 +7961,44 @@
             "bccbc87b-3ecf-489a-aacd-cd60249450c9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:07:59Z"
+          "lastCheckedAt": "2026-12-02T06:55:04Z"
         }
       ]
     },
     {
-      "id": "awb_35362b254184ddb8a975",
-      "name": "RTÉ Raidió na Gaeltachta",
-      "country": "IE",
-      "subdivision": "Dublin",
-      "languages": [
-        "en",
-        "gd"
-      ],
-      "categories": [],
-      "tags": [
-        "gaelic",
-        "irish language",
-        "mixed"
-      ],
-      "homepage": "https://www.rte.ie/radio/rnag/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T07:10:26Z",
-      "streams": [
-        {
-          "id": "aws_0dfcdd5c04930da469c0",
-          "stationId": "awb_35362b254184ddb8a975",
-          "name": "RTÉ Raidió na Gaeltachta",
-          "country": "IE",
-          "url": "https://liveaudio.rte.ie/hls-radio/rnag/chunklist.m3u8",
-          "codec": "aac",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "17bd5838-0913-498e-b914-bbdd564e2ee5"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:24:43Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_22b27924d9ca26f8dbd4",
-      "name": "RTE1",
+      "id": "awb_ec0599f4a8bf95a69735",
+      "name": "RTÉ Raidio na Gaeltachta",
       "country": "IE",
       "subdivision": null,
       "languages": [
-        "en"
+        "gd"
       ],
-      "categories": [
-        "news",
-        "talk"
-      ],
-      "tags": [
-        "music",
-        "news",
-        "talk",
-        "variety"
-      ],
-      "homepage": "https://www.rte.ie/radio/radio1/",
-      "favicon": "http://i.imgur.com/KDHt1eb.jpg",
+      "categories": [],
+      "tags": [],
+      "homepage": "https://www.rte.ie/rnag/",
+      "favicon": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/RT%C3%89_RnaG_2010.svg/1280px-RT%C3%89_RnaG_2010.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-15T05:29:20Z",
+      "updatedAt": "2026-11-24T09:49:40Z",
       "streams": [
         {
-          "id": "aws_5fdbc4ceef74b59123f2",
-          "stationId": "awb_22b27924d9ca26f8dbd4",
-          "name": "RTE1",
+          "id": "aws_b238de3c013fc1e5c980",
+          "stationId": "awb_ec0599f4a8bf95a69735",
+          "name": "RTÉ Raidio na Gaeltachta",
           "country": "IE",
-          "url": "http://icecast.rte.ie/radio1",
+          "url": "https://25553.live.streamtheworld.com/RTE_RAIDIO_NA_GAELTACHTA.mp3?tdsdk=rte",
           "codec": "mp3",
           "bitrate": 160,
-          "protocol": "http",
+          "protocol": "https",
           "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "8643cfcb-a7bb-4c46-8391-fffe266bce16"
+            "711a5e4a-34ab-444c-987f-5ba36be14a91"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:22:57Z"
+          "lastCheckedAt": "2026-11-29T09:50:15Z"
         }
       ]
     },
@@ -6955,7 +8035,84 @@
             "e0e39893-e989-4ec3-a57a-e184c4e0af7a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:59:29Z"
+          "lastCheckedAt": "2026-12-02T09:45:42Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b05e47dfa0c6fcda10e9",
+      "name": "Shannon Side FM",
+      "country": "IE",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://www.shannonside.ie/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-15T13:09:52Z",
+      "streams": [
+        {
+          "id": "aws_19e8884d3c97d9e28298",
+          "stationId": "awb_b05e47dfa0c6fcda10e9",
+          "name": "Shannon Side FM",
+          "country": "IE",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SHANNONSIDE_FM.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "87f3829a-1721-4a8f-b62e-a7aa8e9e8858"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-30T13:12:33Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_7b170b449604bb5a8a6c",
+      "name": "Smooth Gold Radio Ireland",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Smooth+Gold+Radio+Ireland&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:41Z",
+      "streams": [
+        {
+          "id": "aws_37a78caf6e51760301f4",
+          "stationId": "awb_7b170b449604bb5a8a6c",
+          "name": "Smooth Gold Radio Ireland",
+          "country": "IE",
+          "url": "https://az11.yesstreaming.net:8060/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a5661c04-5878-488a-a388-34a37b5dbcdb"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:41Z"
         }
       ]
     },
@@ -6971,7 +8128,7 @@
       "favicon": null,
       "type": null,
       "sourceCount": 3,
-      "updatedAt": "2026-08-24",
+      "updatedAt": "2026-11-11T23:35:45Z",
       "streams": [
         {
           "id": "aws_c3af15bb9bcaad04c95a",
@@ -6990,7 +8147,7 @@
             "b42d1cbe-acf8-4a1f-a077-5675daefeab2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:47:30Z"
+          "lastCheckedAt": "2026-12-02T00:13:30Z"
         },
         {
           "id": "aws_07c00ea99fbf831bcac0",
@@ -7011,7 +8168,7 @@
             "IE:solid-gold-radio-ireland"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:30:56Z"
+          "lastCheckedAt": "2026-12-02T04:32:04Z"
         }
       ]
     },
@@ -7034,7 +8191,7 @@
           "stationId": "awb_6eb80855ca4ba1c7c6ef",
           "name": "SOLID GOLD RADIO IRELAND 1",
           "country": "IE",
-          "url": "https://az10.yesstreaming.net:8530/radio.mp3",
+          "url": "https://az10.yesstreaming.net:8060/radio.mp3",
           "codec": "mp3",
           "bitrate": 320,
           "protocol": "https",
@@ -7046,7 +8203,7 @@
             "87669242-210d-41ed-bc23-0dbed0cd51b3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:57:28Z"
+          "lastCheckedAt": "2026-12-02T06:22:43Z"
         }
       ]
     },
@@ -7095,7 +8252,7 @@
             "a3781a35-80c9-4df6-88f3-d54c56aeccfe"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:31:09Z"
+          "lastCheckedAt": "2026-12-02T02:17:48Z"
         }
       ]
     },
@@ -7130,7 +8287,49 @@
             "0275d375-99e6-4f1b-86e9-a1ea71a02d5c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:02:46Z"
+          "lastCheckedAt": "2026-12-02T02:46:23Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ab65d7cb3a6040ad5f60",
+      "name": "SPIN 1038",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://audioxi.com/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Faudioxi.com&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:40Z",
+      "streams": [
+        {
+          "id": "aws_b481192d7daac6f0df54",
+          "stationId": "awb_ab65d7cb3a6040ad5f60",
+          "name": "SPIN 1038",
+          "country": "IE",
+          "url": "https://stream.audioxi.com/SP",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6624b961-c485-4509-b408-27d0828e3053"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:40Z"
         }
       ]
     },
@@ -7138,7 +8337,7 @@
       "id": "awb_3461835dfd861bca0ca5",
       "name": "SPIN South West",
       "country": "IE",
-      "subdivision": "Limerick",
+      "subdivision": "Dublin",
       "languages": [
         "en"
       ],
@@ -7150,8 +8349,8 @@
         "top 40",
         "top-40"
       ],
-      "homepage": "https://www.spinsouthwest.com/",
-      "favicon": "https://www.spinsouthwest.com/images/logo.svg",
+      "homepage": "http://www.spinsouthwest.com/",
+      "favicon": "https://www.spinsouthwest.com/i/android-icon-192x192.png",
       "type": null,
       "sourceCount": 3,
       "updatedAt": "2026-08-24",
@@ -7175,7 +8374,7 @@
             "IE:spin-south-west"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:14:11Z"
+          "lastCheckedAt": "2026-12-02T03:14:10Z"
         },
         {
           "id": "aws_14df9e22bf9fc5ee94c1",
@@ -7194,7 +8393,7 @@
             "3ac008d7-552e-4b38-a00c-5cf418ead540"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:52:20Z"
+          "lastCheckedAt": "2026-12-02T07:01:34Z"
         }
       ]
     },
@@ -7231,7 +8430,7 @@
             "IE:spin1038"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:28:38Z"
+          "lastCheckedAt": "2026-12-02T10:55:08Z"
         }
       ]
     },
@@ -7257,8 +8456,8 @@
           "name": "St. Ita's Hospital Radio",
           "country": "IE",
           "url": "http://uk2.streamingpulse.com:8042/stream",
-          "codec": "aac+",
-          "bitrate": 128,
+          "codec": "mp3",
+          "bitrate": 320,
           "protocol": "http",
           "hls": false,
           "sources": [
@@ -7268,7 +8467,7 @@
             "79275323-ea2c-11e9-a96c-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:28:51Z"
+          "lastCheckedAt": "2026-12-02T02:04:20Z"
         },
         {
           "id": "aws_79ddacbf16a74c23f058",
@@ -7276,8 +8475,8 @@
           "name": "St. Ita’s Hospital Radio",
           "country": "IE",
           "url": "https://de2.streamingpulse.com/ssl/8042",
-          "codec": "aac+",
-          "bitrate": 128,
+          "codec": "mp3",
+          "bitrate": 320,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -7289,7 +8488,7 @@
             "IE:st-ita-s-hospital-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:40:16Z"
+          "lastCheckedAt": "2026-12-02T01:15:09Z"
         }
       ]
     },
@@ -7329,7 +8528,84 @@
             "89df4070-7e0b-407d-9fc7-b4afeb9561ec"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:26:26Z"
+          "lastCheckedAt": "2026-12-02T01:48:42Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_01bc88d249bdd08d2a0d",
+      "name": "Storm North East Ireland",
+      "country": "IE",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://stormnortheast.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-08T17:50:19Z",
+      "streams": [
+        {
+          "id": "aws_fe6b6758e54cf3613582",
+          "stationId": "awb_01bc88d249bdd08d2a0d",
+          "name": "Storm North East Ireland",
+          "country": "IE",
+          "url": "https://stormnortheast.com:8443/storm",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ba03ebeb-2dc2-41d2-bf07-093e4fe72a6d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-28T21:36:57Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_56ab67b6d4873c2a08ce",
+      "name": "Studio 15 - Stradbally",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Studio+15+-+Stradbally&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:41Z",
+      "streams": [
+        {
+          "id": "aws_304ec16e38b008d0c1e6",
+          "stationId": "awb_56ab67b6d4873c2a08ce",
+          "name": "Studio 15 - Stradbally",
+          "country": "IE",
+          "url": "https://stream.zeno.fm/ny52cgqpdg8uv",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e8e68607-d157-4fdb-8efe-d6f73e3b1f05"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:41Z"
         }
       ]
     },
@@ -7366,7 +8642,7 @@
             "IE:sunshine-106-8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:21:06Z"
+          "lastCheckedAt": "2026-12-01T21:33:27Z"
         }
       ]
     },
@@ -7403,7 +8679,7 @@
             "IE:sunshine-soul"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:38:55Z"
+          "lastCheckedAt": "2026-12-02T04:39:09Z"
         }
       ]
     },
@@ -7448,7 +8724,54 @@
             "d642f94f-cd58-4f64-bd7a-5e6359b2512c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:23:05Z"
+          "lastCheckedAt": "2026-12-02T05:16:40Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d5d75d483394efee2571",
+      "name": "The Best Mix WNSR",
+      "country": "IE",
+      "subdivision": "Wexford",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "oldies",
+        "rock"
+      ],
+      "tags": [
+        "60s",
+        "70s",
+        "80s",
+        "90s",
+        "classic rock",
+        "gold"
+      ],
+      "homepage": "https://www.wnsr.ie/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-17T15:24:11Z",
+      "streams": [
+        {
+          "id": "aws_a276259dc4df889b0faa",
+          "stationId": "awb_d5d75d483394efee2571",
+          "name": "The Best Mix WNSR",
+          "country": "IE",
+          "url": "https://streams.radiomast.io/7b61283b-ea0b-49d1-8045-1680591e8558",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6017a8c8-d8e6-4d59-98a2-f1c4ca7f82b0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T16:23:34Z"
         }
       ]
     },
@@ -7495,7 +8818,7 @@
             "IE:the-zone-dublin"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:02:20Z"
+          "lastCheckedAt": "2026-12-02T05:56:17Z"
         }
       ]
     },
@@ -7532,7 +8855,7 @@
             "e596d6e2-8acb-4cf2-b9aa-f3727f7a1252"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:30:51Z"
+          "lastCheckedAt": "2026-12-02T02:09:55Z"
         }
       ]
     },
@@ -7577,7 +8900,7 @@
             "dc799d91-c6d6-4c8d-87c1-3e06e87c50df"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:41:43Z"
+          "lastCheckedAt": "2026-12-02T05:43:46Z"
         }
       ]
     },
@@ -7621,7 +8944,7 @@
             "IE:tipperary-hospital-radio-clonmel"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T08:23:52Z"
+          "lastCheckedAt": "2026-12-02T03:53:00Z"
         }
       ]
     },
@@ -7658,7 +8981,49 @@
             "IE:tipperary-mid-west-community-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:05:28Z"
+          "lastCheckedAt": "2026-12-01T22:03:56Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_5dbfe49d049c6cda272d",
+      "name": "today evangelho line online",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://stream2.svrdedicado.org/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstream2.svrdedicado.org&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:41Z",
+      "streams": [
+        {
+          "id": "aws_4a567c68f6368531470d",
+          "stationId": "awb_5dbfe49d049c6cda272d",
+          "name": "today evangelho line online",
+          "country": "IE",
+          "url": "https://stream2.svrdedicado.org/8474/stream",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "9f961ab6-37a5-4cbd-9ac4-ab8b49cd2d82"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:41Z"
         }
       ]
     },
@@ -7702,7 +9067,7 @@
             "6ee57601-3752-4031-8155-28f67ca9db43"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:03:05Z"
+          "lastCheckedAt": "2026-12-02T13:09:15Z"
         },
         {
           "id": "aws_7054385d3b6f65e30b91",
@@ -7723,7 +9088,7 @@
             "d0a1da9f-46b3-11e9-aa55-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:15:02Z"
+          "lastCheckedAt": "2026-12-01T23:54:32Z"
         }
       ]
     },
@@ -7764,7 +9129,7 @@
             "IE:today-fm-80-s"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:29:16Z"
+          "lastCheckedAt": "2026-12-02T11:12:52Z"
         }
       ]
     },
@@ -7805,7 +9170,7 @@
             "d63753bc-0514-4bb4-8559-7be104fa189e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:12:50Z"
+          "lastCheckedAt": "2026-12-01T22:07:02Z"
         }
       ]
     },
@@ -7848,7 +9213,7 @@
             "IE:today-fm-90s"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:45:34Z"
+          "lastCheckedAt": "2026-12-02T03:20:50Z"
         }
       ]
     },
@@ -7889,7 +9254,7 @@
             "124b8ece-53b7-11ea-be63-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:23:53Z"
+          "lastCheckedAt": "2026-12-02T04:02:13Z"
         },
         {
           "id": "aws_39de9e22d9c2b72f96e6",
@@ -7910,7 +9275,7 @@
             "IE:todayfm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:16:16Z"
+          "lastCheckedAt": "2026-12-02T02:04:15Z"
         }
       ]
     },
@@ -7947,7 +9312,7 @@
             "915bd41e-6637-4d3d-87ef-1ab70b38829e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:52:51Z"
+          "lastCheckedAt": "2026-12-02T04:59:16Z"
         }
       ]
     },
@@ -7984,7 +9349,7 @@
             "IE:total-country-inchicore"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T22:05:09Z"
+          "lastCheckedAt": "2026-12-02T03:11:43Z"
         }
       ]
     },
@@ -8013,7 +9378,7 @@
           "country": "IE",
           "url": "http://stream.trance.ie:8000/tpmixes",
           "codec": "ogg",
-          "bitrate": 1430,
+          "bitrate": 700,
           "protocol": "http",
           "hls": false,
           "sources": [
@@ -8023,7 +9388,7 @@
             "95d11361-31e0-4822-8204-5a0e05acfbfa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:43:14Z"
+          "lastCheckedAt": "2026-12-02T04:54:46Z"
         }
       ]
     },
@@ -8036,9 +9401,9 @@
       "categories": [],
       "tags": [],
       "homepage": "https://trancepulsefm.ie/",
-      "favicon": "https://trancepulsefm.ie/wp-content/uploads/elementor/thumbs/Trancepulse-1-qhvmeannx5ha8zqboniuwvif323gi2k5pqrpcwjovs.png",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -8047,20 +9412,18 @@
           "name": "TrancePulse Dublin",
           "country": "IE",
           "url": "https://stream.trance.ie:8443/stream",
-          "codec": "aac+",
+          "codec": "aac",
           "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "79f786a8-0f1b-494c-a965-1fd4f90bfb73",
             "IE:trancepulse-dublin"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:42:10Z"
+          "lastCheckedAt": "2026-08-24"
         }
       ]
     },
@@ -8095,7 +9458,7 @@
             "4303734f-8ddd-4ecf-b78b-cc5a1c3347a7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:28:07Z"
+          "lastCheckedAt": "2026-12-02T00:19:05Z"
         }
       ]
     },
@@ -8134,7 +9497,7 @@
             "IE:ucbi-worship"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:50:51Z"
+          "lastCheckedAt": "2026-12-02T05:28:41Z"
         }
       ]
     },
@@ -8174,7 +9537,7 @@
             "65f29258-bc0a-4e9d-877d-6a6ef688e1a9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:05:20Z"
+          "lastCheckedAt": "2026-12-02T04:39:19Z"
         }
       ]
     },
@@ -8213,7 +9576,7 @@
             "7a4a6299-f388-4e11-a8ba-b2a4002ea927"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:45:20Z"
+          "lastCheckedAt": "2026-12-02T10:00:44Z"
         }
       ]
     },
@@ -8248,7 +9611,7 @@
             "91f28d4c-e1ce-48b6-a7a0-3f56f8385e4f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:51:24Z"
+          "lastCheckedAt": "2026-12-02T03:43:43Z"
         }
       ]
     },
@@ -8261,16 +9624,11 @@
         "en"
       ],
       "categories": [],
-      "tags": [
-        "college",
-        "education",
-        "science",
-        "technology"
-      ],
+      "tags": [],
       "homepage": "http://www.wiredfm.ie/",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-24",
       "streams": [
         {
@@ -8284,15 +9642,55 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "04cf4250-cc1b-4a50-98e9-886058ab3096",
             "IE:wired-fm-fm-99-9-limerick-ireland"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T03:05:42Z"
+          "lastCheckedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "awb_a5871314e102faa79013",
+      "name": "Wmr Radio Online",
+      "country": "IE",
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "categories": [],
+      "tags": [
+        "ie",
+        "ireland",
+        "western-europe"
+      ],
+      "homepage": "https://c2.radioboss.fm/",
+      "favicon": "https://ui-avatars.com/api/?name=Wmr+Radio+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:01:41Z",
+      "streams": [
+        {
+          "id": "aws_9ac85f07b5be44ae40f8",
+          "stationId": "awb_a5871314e102faa79013",
+          "name": "Wmr Radio Online",
+          "country": "IE",
+          "url": "https://c2.radioboss.fm:18291/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0fef437e-7320-4506-97a4-10c48710e981"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:01:41Z"
         }
       ]
     },
@@ -8341,7 +9739,7 @@
             "8f4d9243-18e1-466f-ab9d-ccb0f3eef312"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:39:52Z"
+          "lastCheckedAt": "2026-12-02T09:55:56Z"
         }
       ]
     },
@@ -8381,42 +9779,38 @@
             "de9ea92b-48a3-43c8-8dba-10e6e18a5e57"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:16:42Z"
+          "lastCheckedAt": "2026-12-02T09:49:37Z"
         }
       ]
     },
     {
-      "id": "awb_090d1a133992d11c6fc1",
-      "name": "XT Independent Alternative",
+      "id": "awb_d363190346e22d4865a4",
+      "name": "Zenith Classic Rock",
       "country": "IE",
-      "subdivision": null,
-      "languages": [],
-      "categories": [
-        "pop",
-        "rock"
+      "subdivision": "Ireland",
+      "languages": [
+        "en",
+        "ga"
       ],
+      "categories": [],
       "tags": [
-        "alternative",
-        "alternative / indie",
-        "alternative indie rock",
-        "independent radio",
-        "indie",
-        "indie pop",
-        "indie rock"
+        "ie",
+        "ireland",
+        "western-europe"
       ],
-      "homepage": "http://xt.ie/",
-      "favicon": "https://pri.ie/wp-content/uploads/2025/01/5b80707a-6c35-40eb-98bb-f1f29938c3cd_small.png",
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Zenith+Classic+Rock&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-27T22:51:08Z",
+      "updatedAt": "2026-12-01T14:01:41Z",
       "streams": [
         {
-          "id": "aws_83327d7d63333652a4ad",
-          "stationId": "awb_090d1a133992d11c6fc1",
-          "name": "XT Independent Alternative",
+          "id": "aws_f1882ba1cb8fa1cb78c4",
+          "stationId": "awb_d363190346e22d4865a4",
+          "name": "Zenith Classic Rock",
           "country": "IE",
-          "url": "http://xt.stream.ie/xt",
-          "codec": "aac+",
+          "url": "http://91.189.64.188:3644/zenith64",
+          "codec": "aac",
           "bitrate": 64,
           "protocol": "http",
           "hls": false,
@@ -8424,53 +9818,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "adeb719c-d5de-4f81-9a5c-64685e30d53b"
+            "fae7cafa-8061-4d91-acbb-3bd5c950f904"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:23:45Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_f0da4cfdecbe39d5ae15",
-      "name": "Zenith Classic Rock",
-      "country": "IE",
-      "subdivision": null,
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "rock"
-      ],
-      "tags": [
-        "album tracks",
-        "classic rock",
-        "progressive rock"
-      ],
-      "homepage": "https://www.zenithclassicrock.com/",
-      "favicon": "https://static.wixstatic.com/media/f5bab3e87742efe1e8c84b863e6cac36.wix_mp/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/f5bab3e87742efe1e8c84b863e6cac36.wix_mp",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T05:11:51Z",
-      "streams": [
-        {
-          "id": "aws_a1eeb75bff4449958c37",
-          "stationId": "awb_f0da4cfdecbe39d5ae15",
-          "name": "Zenith Classic Rock",
-          "country": "IE",
-          "url": "http://91.189.64.188:3644/zenith128mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "609877aa-a68d-44d9-b2d2-65986c55ae1f"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:28:46Z"
+          "lastCheckedAt": "2026-12-01T14:01:41Z"
         }
       ]
     }

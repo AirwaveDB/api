@@ -1,6 +1,6 @@
 {
   "code": "eu",
-  "stationCount": 25,
+  "stationCount": 54,
   "stations": [
     {
       "id": "awb_bdc2c3cdff7cb63b0c1c",
@@ -42,7 +42,7 @@
             "ef29a646-a92d-470c-8762-4f75d7bbd51b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:55:58Z"
+          "lastCheckedAt": "2026-12-02T06:59:16Z"
         }
       ]
     },
@@ -57,10 +57,10 @@
       "categories": [],
       "tags": [],
       "homepage": "https://www.arraio.eus/",
-      "favicon": null,
+      "favicon": "https://www.arraio.eus/Argazkiak/web-3.png",
       "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T02:18:30Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-11-28T02:15:47Z",
       "streams": [
         {
           "id": "aws_795a1c73f83d4a6611a0",
@@ -79,7 +79,26 @@
             "8817be8e-94b7-4950-9d75-de68ba5ce880"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:09:37Z"
+          "lastCheckedAt": "2026-12-02T05:29:46Z"
+        },
+        {
+          "id": "aws_c142d1d4e0731b15639d",
+          "stationId": "awb_3862cda67bc0827f77a9",
+          "name": "Arraio Irratia",
+          "country": "ES",
+          "url": "https://irratia.arraio.eus/irratia.ogg?_=6",
+          "codec": "ogg",
+          "bitrate": 48,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4f7d271a-3850-42c4-8694-83e2b87e83b0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-03T02:16:29Z"
         }
       ]
     },
@@ -123,7 +142,427 @@
             "bfb22770-d216-431f-b3bb-1bb34c1971bb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:36:04Z"
+          "lastCheckedAt": "2026-12-02T15:30:52Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_5a1c0f5ea9478897fb07",
+      "name": "Bizkaia Irratia",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://www.bizkaiairratia.eus/",
+      "favicon": "https://graph.facebook.com/BizkaiaIrratia/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:08:03Z",
+      "streams": [
+        {
+          "id": "aws_66f0993a02c2ab8be9fa",
+          "stationId": "awb_5a1c0f5ea9478897fb07",
+          "name": "Bizkaia Irratia",
+          "country": "ES",
+          "url": "https://stream.mediasector.es/radio/8230/bizkaiairratia.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "94bc7f5d-e64e-4f53-83d1-578b8185ebf1"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:08:03Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_391d3f4d17e48bc0693b",
+      "name": "Cadena 100 Estella",
+      "country": "ES",
+      "subdivision": "Comunidad Foral de Navarra",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "c foral de navarra",
+        "local",
+        "spain"
+      ],
+      "homepage": "https://radioestella.com/",
+      "favicon": "https://graph.facebook.com/CADENA100/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:08:03Z",
+      "streams": [
+        {
+          "id": "aws_66ee509ae17c70a0b2be",
+          "stationId": "awb_391d3f4d17e48bc0693b",
+          "name": "Cadena 100 Estella",
+          "country": "ES",
+          "url": "https://server9.emitironline.com:9373/radio",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "22c5035f-13b0-4c1f-92a8-5e3d2d68d5d7"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:08:03Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_45fb7dc1e0aad9ad6dad",
+      "name": "Cadena 100 Gipuzkoa",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "http://www.cadena100guipuzcoa.es/",
+      "favicon": "https://graph.facebook.com/CADENA100/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:08:25Z",
+      "streams": [
+        {
+          "id": "aws_2a7677af48e2955fc6bc",
+          "stationId": "awb_45fb7dc1e0aad9ad6dad",
+          "name": "Cadena 100 Gipuzkoa",
+          "country": "ES",
+          "url": "https://stream.zeno.fm/129gp05ccchvv",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2e036a81-53bd-4162-9235-3784dda385b0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:08:25Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_8c6df6fcfdc451cdad6c",
+      "name": "COPE Bilbao",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://www.cope.es/directos/bilbao",
+      "favicon": "https://graph.facebook.com/CopeEuskadi/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:19:07Z",
+      "streams": [
+        {
+          "id": "aws_f34967532df7fbe8a562",
+          "stationId": "awb_8c6df6fcfdc451cdad6c",
+          "name": "COPE Bilbao",
+          "country": "ES",
+          "url": "https://wecast-bl01.flumotion.com/copesedes/bilbao.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "de0b82eb-251f-453d-8053-d510820d946d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:19:07Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_7fa219d9e0193d90c181",
+      "name": "COPE Pamplona",
+      "country": "ES",
+      "subdivision": "Comunidad Foral de Navarra",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "c foral de navarra",
+        "local",
+        "spain"
+      ],
+      "homepage": "https://www.cope.es/directos/pamplona",
+      "favicon": "https://graph.facebook.com/lacopeennavarra/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:19:48Z",
+      "streams": [
+        {
+          "id": "aws_e6b759753203b9dfede3",
+          "stationId": "awb_7fa219d9e0193d90c181",
+          "name": "COPE Pamplona",
+          "country": "ES",
+          "url": "https://wecast-bl01.flumotion.com/copesedes/pamplona.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d31170f3-ee8b-4a9a-a6bb-8aac5330c4ff"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:19:48Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_843e6b69e3986531c590",
+      "name": "COPE San Sebastián",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://www.cope.es/directos/san-sebastian",
+      "favicon": "https://graph.facebook.com/CopeEuskadi/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:24:50Z",
+      "streams": [
+        {
+          "id": "aws_07801d2f0f0b55ec61e6",
+          "stationId": "awb_843e6b69e3986531c590",
+          "name": "COPE San Sebastián",
+          "country": "ES",
+          "url": "https://wecast-bl01.flumotion.com/copesedes/ssebastian.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "01539f9b-ec69-4fa5-b9f1-d37489e61f3c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:24:50Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_22a39edee0f9631fbaf0",
+      "name": "Cope Tierra Estella",
+      "country": "ES",
+      "subdivision": "Comunidad Foral de Navarra",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "c foral de navarra",
+        "local",
+        "spain"
+      ],
+      "homepage": "https://radioestella.com/inicio/",
+      "favicon": "https://pbs.twimg.com/profile_images/3722393260/a28c650e8db40bef24f20a2a184d2b8e_200x200.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:25:04Z",
+      "streams": [
+        {
+          "id": "aws_3ab973f5aad82aaba80f",
+          "stationId": "awb_22a39edee0f9631fbaf0",
+          "name": "Cope Tierra Estella",
+          "country": "ES",
+          "url": "https://server8.emitironline.com:9866/radio",
+          "codec": "mp3",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "72972482-6130-463a-ab84-0e33e55e481c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:25:04Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_274664e378159763efe1",
+      "name": "COPE Tudela",
+      "country": "ES",
+      "subdivision": "Comunidad Foral de Navarra",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "c foral de navarra",
+        "local",
+        "spain"
+      ],
+      "homepage": "https://www.cope.es/directos/tudela",
+      "favicon": "https://graph.facebook.com/lacopeennavarra/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:25:03Z",
+      "streams": [
+        {
+          "id": "aws_cfbba07f73d3b3c5fdca",
+          "stationId": "awb_274664e378159763efe1",
+          "name": "COPE Tudela",
+          "country": "ES",
+          "url": "https://wecast-bl01.flumotion.com/copesedes/tudela.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6804ee95-cc44-4c01-8af0-d8e98941445d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:25:04Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f4010f7f739d3e2463aa",
+      "name": "COPE Vitoria",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://www.cope.es/directos/vitoria",
+      "favicon": "https://graph.facebook.com/CopeEuskadi/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:25:04Z",
+      "streams": [
+        {
+          "id": "aws_32d5dabd0e6b82f05a58",
+          "stationId": "awb_f4010f7f739d3e2463aa",
+          "name": "COPE Vitoria",
+          "country": "ES",
+          "url": "https://wecast-bl01.flumotion.com/copesedes/vitoria.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2ca19986-f4f8-4d02-a3e6-bb4fbfb462f8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:25:04Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_2caf9cfa79b8dbbf197c",
+      "name": "Donostia Kultura Irratia",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://irratia.donostiakultura.eus/",
+      "favicon": "https://graph.facebook.com/DKirratia/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:25:26Z",
+      "streams": [
+        {
+          "id": "aws_a73e006ba551b72fc030",
+          "stationId": "awb_2caf9cfa79b8dbbf197c",
+          "name": "Donostia Kultura Irratia",
+          "country": "ES",
+          "url": "https://s35.myradiostream.com:26101/listen.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e1ea5797-421b-4188-958c-7bf9c1515796"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:25:27Z"
         }
       ]
     },
@@ -168,7 +607,7 @@
             "4c7d2caf-b39e-445f-8530-c3b14b2f31da"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:20:44Z"
+          "lastCheckedAt": "2026-12-02T02:59:56Z"
         }
       ]
     },
@@ -201,7 +640,7 @@
           "country": "ES",
           "url": "https://streaming.eguzki.eus/eguzki.mp3",
           "codec": "mp3",
-          "bitrate": 170,
+          "bitrate": 0,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -211,127 +650,49 @@
             "146686da-8aa7-48aa-97c5-8716e716e177"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:07:14Z"
+          "lastCheckedAt": "2026-12-02T03:41:58Z"
         }
       ]
     },
     {
-      "id": "awb_ab4a4aa9a8ffee76c595",
-      "name": "EITB Euskal Kantak",
+      "id": "awb_0475e7220f2c3c5f2763",
+      "name": "EITB Musika",
       "country": "ES",
-      "subdivision": "Basque Country",
+      "subdivision": "País Vasco",
       "languages": [
+        "es",
         "eu"
       ],
       "categories": [],
       "tags": [
-        "basque music"
+        "local",
+        "país vasco",
+        "spain"
       ],
-      "homepage": "https://www.eitb.eus/eu/irratia/eitb-euskal-kantak/",
-      "favicon": "https://images14.eitb.eus/multimedia/recursos/generales/streaming/logo_zuzenean_euskal_kantak.png",
+      "homepage": "https://guau.eus/",
+      "favicon": "https://graph.facebook.com/eitb/picture?width=200&height=200",
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-01-15T00:29:13Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:25:27Z",
       "streams": [
         {
-          "id": "aws_aba43014ee0f14bbf21c",
-          "stationId": "awb_ab4a4aa9a8ffee76c595",
-          "name": "EITB Euskal Kantak",
+          "id": "aws_081c3fd8e32b82f95b97",
+          "stationId": "awb_0475e7220f2c3c5f2763",
+          "name": "EITB Musika",
           "country": "ES",
-          "url": "http://multimedia.eitb.eus/live-content/eitbeuskalkantak-hls/master.m3u8",
+          "url": "https://multimedia.eitb.eus/live-content/eitbmusika-hls/master.m3u8",
           "codec": "aac",
           "bitrate": 128,
-          "protocol": "http",
+          "protocol": "https",
           "hls": true,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "3f2a6ef5-9a1c-4e0f-b447-ed7424d0f8a4",
-            "f4c5c633-f289-4045-a72c-b3827f665324"
+            "2f900be8-f540-4829-bb28-a30ee260683b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:40:29Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_218ed255945a0e34d43b",
-      "name": "Euskadi irratia",
-      "country": "ES",
-      "subdivision": "Basque Country",
-      "languages": [
-        "eu"
-      ],
-      "categories": [
-        "pop"
-      ],
-      "tags": [
-        "m3u8",
-        "pop"
-      ],
-      "homepage": "http://www.eitb.eus/eu/irratia/euskadi-irratia/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T07:04:00Z",
-      "streams": [
-        {
-          "id": "aws_f2fafcbe04af4d2c831d",
-          "stationId": "awb_218ed255945a0e34d43b",
-          "name": "Euskadi irratia",
-          "country": "ES",
-          "url": "http://mp3-eitb.stream.flumotion.com/eitb/euskadiirratia.mp3",
-          "codec": "mp3",
-          "bitrate": 125,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "96273192-0601-11e8-ae97-52543be04c81"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:26:00Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_dfd0dbb495dbed0149a0",
-      "name": "Euskadi Irratia",
-      "country": "ES",
-      "subdivision": null,
-      "languages": [
-        "eu"
-      ],
-      "categories": [],
-      "tags": [],
-      "homepage": "https://guau.eus/st/euskadi-irratia",
-      "favicon": "https://cdnstorage.primeran.eus/directus/eitb/ba5eb9f4-585a-46dd-bbae-af9b145ee12f.jpg",
-      "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-06-04T07:36:09Z",
-      "streams": [
-        {
-          "id": "aws_ec74d5a2f1ae3029fc17",
-          "stationId": "awb_dfd0dbb495dbed0149a0",
-          "name": "Euskadi Irratia",
-          "country": "ES",
-          "url": "http://mp3-eitb.stream.flumotion.com/eitb/euskadiirratia.mp3",
-          "codec": "mp3",
-          "bitrate": 125,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "007f961c-5dd6-4b34-9e84-f26b35b09853",
-            "a2efa2d9-f9b6-456f-b499-fe4f6ac82746"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:18:50Z"
+          "lastCheckedAt": "2026-12-01T09:25:27Z"
         }
       ]
     },
@@ -372,7 +733,7 @@
             "875b8123-cfad-4f2e-bc36-5ccd70431278"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:23:20Z"
+          "lastCheckedAt": "2026-12-02T08:22:38Z"
         }
       ]
     },
@@ -414,7 +775,49 @@
             "2090c69c-43b3-11ea-a860-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:52:28Z"
+          "lastCheckedAt": "2026-12-02T04:13:19Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_478d3e1e69d5e9073d96",
+      "name": "FM Musical, Mágicamente Especial",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://fm-musical.com/",
+      "favicon": "https://graph.facebook.com/99fmmusical/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:26:55Z",
+      "streams": [
+        {
+          "id": "aws_3628cc4f9d864de7ae23",
+          "stationId": "awb_478d3e1e69d5e9073d96",
+          "name": "FM Musical, Mágicamente Especial",
+          "country": "ES",
+          "url": "https://sonic.mediatelekom.net/8476/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a3e8a7e3-2db1-4c61-bb02-fdcd58102cd9"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:26:56Z"
         }
       ]
     },
@@ -467,7 +870,7 @@
             "37208137-157d-4fd3-93ca-d7de39539012"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:32:38Z"
+          "lastCheckedAt": "2026-12-02T01:48:44Z"
         }
       ]
     },
@@ -506,54 +909,49 @@
             "9621c7fa-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:24:52Z"
+          "lastCheckedAt": "2026-12-02T03:25:02Z"
         }
       ]
     },
     {
-      "id": "awb_e29ed84e04506f39555d",
-      "name": "Mozoilo Irratia",
+      "id": "awb_4345b55fa097ab8c74f8",
+      "name": "Habla Radio",
       "country": "ES",
-      "subdivision": "Bizkaia",
+      "subdivision": "País Vasco",
       "languages": [
+        "es",
         "eu"
       ],
-      "categories": [
-        "news",
-        "talk"
-      ],
+      "categories": [],
       "tags": [
-        "local news",
-        "music",
-        "politics",
-        "regional",
-        "talk"
+        "local",
+        "país vasco",
+        "spain"
       ],
-      "homepage": "https://mozoiloirratia.eus/",
-      "favicon": "https://mozoiloirratia.eus/wp-content/uploads/2020/07/freepik_br_881d32e0-1db0-477c-8b8b-729e907342ac-320x320.png",
+      "homepage": "https://hablaradio.com/",
+      "favicon": "https://graph.facebook.com/HablaRadioSS/picture?width=200&height=200",
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-09-05T21:45:39Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:27:18Z",
       "streams": [
         {
-          "id": "aws_26a98c4c86c0ec68be91",
-          "stationId": "awb_e29ed84e04506f39555d",
-          "name": "Mozoilo Irratia",
+          "id": "aws_fcf68ef8071ecc5d279b",
+          "stationId": "awb_4345b55fa097ab8c74f8",
+          "name": "Habla Radio",
           "country": "ES",
-          "url": "https://a10.asurahosting.com:9060/radio.mp3",
+          "url": "https://s33.myradiostream.com/15294/;stream.mp3",
           "codec": "mp3",
-          "bitrate": 192,
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "8ea6b3ba-65a7-4171-8091-9e7aa169a3f3",
-            "d65f451f-6abf-4d8a-a67c-49469b97be7d"
+            "ccf66642-1b69-4d1c-9e33-3534a6bfb8fb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:37:07Z"
+          "lastCheckedAt": "2026-12-01T09:27:18Z"
         }
       ]
     },
@@ -572,8 +970,8 @@
       "homepage": "https://irratia.naiz.eus/eu",
       "favicon": "https://irratia.naiz.eus/assets/favicon-4233dd9f9a29c4aa3d6c77b379b2ee2141dd9a5ff891e1d8955e3d14498cd6fe.ico",
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-08-30T10:27:37Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-07-24T09:10:45Z",
       "streams": [
         {
           "id": "aws_280e511d3b3fed72c4d9",
@@ -589,11 +987,136 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "44203a70-a4dd-4290-80f7-f4b4bd352988",
-            "7eed07e1-5916-4a3f-a44e-7099ece65422"
+            "44203a70-a4dd-4290-80f7-f4b4bd352988"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:29:53Z"
+          "lastCheckedAt": "2026-12-02T01:27:46Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d87ff1717d6757ad3c8f",
+      "name": "Onda Cero Pamplona",
+      "country": "ES",
+      "subdivision": "Comunidad Foral de Navarra",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "c foral de navarra",
+        "local",
+        "spain"
+      ],
+      "homepage": "https://www.ondacero.es/emisoras/navarra/pamplona/directo/",
+      "favicon": "https://graph.facebook.com/ocrnavarra/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:39:40Z",
+      "streams": [
+        {
+          "id": "aws_c0e8d16a7d991d112284",
+          "stationId": "awb_d87ff1717d6757ad3c8f",
+          "name": "Onda Cero Pamplona",
+          "country": "ES",
+          "url": "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_PAMPLONAAAC.m3u8",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "9ebbd43b-ef55-4b17-ab96-5a5368e238c2"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:39:40Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ffb1b5acba60b737c6d0",
+      "name": "Onda Cero San Sebastián",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://www.ondacero.es/emisoras/pais-vasco/san-sebastian/directo/",
+      "favicon": "https://pbs.twimg.com/profile_images/1524656163933065216/5GVX9A8E_200x200.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:39:40Z",
+      "streams": [
+        {
+          "id": "aws_092972b094da5c371e54",
+          "stationId": "awb_ffb1b5acba60b737c6d0",
+          "name": "Onda Cero San Sebastián",
+          "country": "ES",
+          "url": "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_SSEBASTIANAAC.m3u8",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0b4e18b1-41cb-47b3-8ef0-a82680aeb766"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:39:40Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_3eea1bfd0339a7d2eb90",
+      "name": "Onda Cero Vitoria",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://www.ondacero.es/emisoras/pais-vasco/vitoria/directo/",
+      "favicon": "https://pbs.twimg.com/profile_images/1996158212043612160/BSP3fI2G_200x200.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:39:57Z",
+      "streams": [
+        {
+          "id": "aws_1ac23ecd24b291299181",
+          "stationId": "awb_3eea1bfd0339a7d2eb90",
+          "name": "Onda Cero Vitoria",
+          "country": "ES",
+          "url": "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_VITORIAAAC.m3u8",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "72875cfd-e923-4418-9145-97d5fae5828f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:39:57Z"
         }
       ]
     },
@@ -631,7 +1154,7 @@
             "9618c431-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:57:28Z"
+          "lastCheckedAt": "2026-12-02T07:30:48Z"
         }
       ]
     },
@@ -673,7 +1196,7 @@
             "962a5854-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T21:40:03Z"
+          "lastCheckedAt": "2026-12-02T02:30:54Z"
         }
       ]
     },
@@ -697,8 +1220,8 @@
       "homepage": "https://punkirratia.net/",
       "favicon": "https://punkirratia.net/punkirratia.jpg",
       "type": null,
-      "sourceCount": 3,
-      "updatedAt": "2026-10-27T23:07:49Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-02T05:43:51Z",
       "streams": [
         {
           "id": "aws_905fc32f93fcf8eddddb",
@@ -719,7 +1242,7 @@
             "ES:punk-irratia"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:07:52Z"
+          "lastCheckedAt": "2026-12-02T05:43:51Z"
         }
       ]
     },
@@ -771,7 +1294,636 @@
             "defa2299-abff-4130-87be-47ba40b45fab"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:47:25Z"
+          "lastCheckedAt": "2026-12-02T07:20:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_62d118814d7713437285",
+      "name": "Radio Donosti",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://www.radiodonosti.com/",
+      "favicon": "https://graph.facebook.com/radiodonosti/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:45:35Z",
+      "streams": [
+        {
+          "id": "aws_bd58a18b2350549ae20d",
+          "stationId": "awb_62d118814d7713437285",
+          "name": "Radio Donosti",
+          "country": "ES",
+          "url": "https://cdn-peer011.streaming-pro.com:6139/radiodonosti.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "084451aa-0492-47a7-83a6-0fe38c2f0d6e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:45:35Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_928341ba9a15a3498a21",
+      "name": "Radio Gorbea",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://www.radiogorbea.com/",
+      "favicon": "https://graph.facebook.com/radiogorbea/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:45:58Z",
+      "streams": [
+        {
+          "id": "aws_37ec2a50f61bfe3ff85b",
+          "stationId": "awb_928341ba9a15a3498a21",
+          "name": "Radio Gorbea",
+          "country": "ES",
+          "url": "https://cdn-peer021.streaming-pro.com:6135/radiogorbea.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8a2be3c9-e825-4abb-8382-0e654b4bbe76"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:45:58Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_1eb9170f1bb07bedc3e2",
+      "name": "Radio Líder",
+      "country": "ES",
+      "subdivision": "Galicia",
+      "languages": [
+        "es",
+        "eu",
+        "gl"
+      ],
+      "categories": [
+        "latin"
+      ],
+      "tags": [
+        "galicia",
+        "latin music",
+        "local",
+        "music",
+        "p de asturias",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "http://www.radiolider.com/inicio",
+      "favicon": "https://graph.facebook.com/radiolidergalicia/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 4,
+      "updatedAt": "2026-12-01T09:46:12Z",
+      "streams": [
+        {
+          "id": "aws_9f8e8700c32673702f4b",
+          "stationId": "awb_1eb9170f1bb07bedc3e2",
+          "name": "Radio Líder",
+          "country": "ES",
+          "url": "http://server9.emitironline.com:8200/stream",
+          "codec": "aac",
+          "bitrate": 64,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "352e8751-e922-428c-8e76-89a623e44ad0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T02:29:59Z"
+        },
+        {
+          "id": "aws_853cab3eff0632a11c87",
+          "stationId": "awb_1eb9170f1bb07bedc3e2",
+          "name": "Radio Líder",
+          "country": "ES",
+          "url": "https://server8.emitironline.com:18462/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "491a30b0-6a2e-4724-8262-8a9a664c3ceb"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:46:12Z"
+        },
+        {
+          "id": "aws_3bbd6cdfc7a3adc65a88",
+          "stationId": "awb_1eb9170f1bb07bedc3e2",
+          "name": "Radio Líder",
+          "country": "ES",
+          "url": "https://server8.emitironline.com:18520/",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c38165ff-e904-44cd-908b-277fa7d12e1a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:46:12Z"
+        },
+        {
+          "id": "aws_de4db90be25144b48d63",
+          "stationId": "awb_1eb9170f1bb07bedc3e2",
+          "name": "Radio Líder",
+          "country": "ES",
+          "url": "https://server8.emitironline.com:18792/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2911e680-0cfc-4017-8947-cc5d105a6736"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:46:12Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_1977f7e8a6bfc753c6b8",
+      "name": "Radio MARCA Bilbao",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://www.radiomarcabilbao.com/",
+      "favicon": "https://pbs.twimg.com/profile_images/1784935605413027840/1f0320Jw_200x200.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:46:12Z",
+      "streams": [
+        {
+          "id": "aws_5886b7c2fb09e25e2068",
+          "stationId": "awb_1977f7e8a6bfc753c6b8",
+          "name": "Radio MARCA Bilbao",
+          "country": "ES",
+          "url": "https://server8.emitironline.com:18475/stream",
+          "codec": "mp3",
+          "bitrate": 48,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "45193fbf-074f-461b-ba91-dd2a426f3520"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:46:12Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_07b14453a759a00034ba",
+      "name": "Radio MARCA, escucha la radio que hace afición",
+      "country": "ES",
+      "subdivision": "Comunidad Valenciana",
+      "languages": [
+        "es",
+        "eu",
+        "gl"
+      ],
+      "categories": [],
+      "tags": [
+        "andalucía",
+        "c valenciana",
+        "galicia",
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://www.marca.com/radio.html",
+      "favicon": "https://pbs.twimg.com/profile_images/1762418471361482752/einJVrWq_200x200.jpg",
+      "type": null,
+      "sourceCount": 4,
+      "updatedAt": "2026-12-01T09:51:56Z",
+      "streams": [
+        {
+          "id": "aws_3568842683e85c1b1c69",
+          "stationId": "awb_07b14453a759a00034ba",
+          "name": "Radio MARCA, escucha la radio que hace afición",
+          "country": "ES",
+          "url": "https://control.streaming-pro.com:6014/marcavitoria.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b932033e-8eba-4737-9721-02d2e98ffd64"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:51:55Z"
+        },
+        {
+          "id": "aws_5b439ccbc9ddaa57cd76",
+          "stationId": "awb_07b14453a759a00034ba",
+          "name": "Radio MARCA, escucha la radio que hace afición",
+          "country": "ES",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_SEVILLA.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "02ec3568-c053-4063-88a6-cdb7c4d3be3a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:46:12Z"
+        },
+        {
+          "id": "aws_123cae0ac8e7439a6eae",
+          "stationId": "awb_07b14453a759a00034ba",
+          "name": "Radio MARCA, escucha la radio que hace afición",
+          "country": "ES",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_VALENCIA.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b5c9d361-4ba5-4524-a349-694e09e43313"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:51:56Z"
+        },
+        {
+          "id": "aws_c9606498d14520a85a03",
+          "stationId": "awb_07b14453a759a00034ba",
+          "name": "Radio MARCA, escucha la radio que hace afición",
+          "country": "ES",
+          "url": "https://streaming.enacast.com/radiomarcavigoHD.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c98d4072-af71-4d56-bc55-6ced1c45eea0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:46:13Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_5b5cdc650e51a1c70c23",
+      "name": "Radio Nacional Navarra",
+      "country": "ES",
+      "subdivision": "Comunidad Foral de Navarra",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "c foral de navarra",
+        "local",
+        "spain"
+      ],
+      "homepage": "https://www.rtve.es/play/audios/programa/rne_nav-live/3893551/",
+      "favicon": "https://graph.facebook.com/radionacionalrne/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:52:26Z",
+      "streams": [
+        {
+          "id": "aws_44bda3025ae721d7efd2",
+          "stationId": "awb_5b5cdc650e51a1c70c23",
+          "name": "Radio Nacional Navarra",
+          "country": "ES",
+          "url": "https://dispatcher.rndfnk.com/crtve/rne1/nav/mp3/high",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2e45c621-13a6-4466-b0dd-22b8d752f80b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:52:26Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_653db091f7b6580cbc12",
+      "name": "Radio Nacional País Vasco",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://www.rtve.es/play/audios/programa/rne_eus-live/3893548/",
+      "favicon": "https://graph.facebook.com/radionacionalrne/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:52:27Z",
+      "streams": [
+        {
+          "id": "aws_39bb389ef3df12e10a71",
+          "stationId": "awb_653db091f7b6580cbc12",
+          "name": "Radio Nacional País Vasco",
+          "country": "ES",
+          "url": "https://d131.rndfnk.com/star/crtve/rne1/eus/mp3/128/stream.mp3?cid=01GENYVSBD03REXB8Q7AN9WAMB&sid=3Mrps5ItW2g7XU3ctnOwBSG280v&token=9Se2ranvnuvPW2D6aFxjrjQtlOBc1gjwmqvgMAnn41k&tvf=nXziSyAs7RhkMTMxLnJuZGZuay5jb20",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3d04ba39-09f0-4c88-874e-23847e4fbbbb"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:52:27Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_fd398f15e8f790d5d839",
+      "name": "Radio Tierra Estella",
+      "country": "ES",
+      "subdivision": "Comunidad Foral de Navarra",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "c foral de navarra",
+        "local",
+        "spain"
+      ],
+      "homepage": "https://radioestella.com/",
+      "favicon": "https://graph.facebook.com/estellalizarrafm/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:52:50Z",
+      "streams": [
+        {
+          "id": "aws_f47a51154e1859b800fa",
+          "stationId": "awb_fd398f15e8f790d5d839",
+          "name": "Radio Tierra Estella",
+          "country": "ES",
+          "url": "https://server9.emitironline.com:19512/radio",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "873aa718-2cdb-42b4-bf85-40967bc8de8a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:52:50Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_adbac8b3d3e1299f1027",
+      "name": "Radio Tudela esRadio 96.0 Fm",
+      "country": "ES",
+      "subdivision": "Comunidad Foral de Navarra",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "c foral de navarra",
+        "local",
+        "spain"
+      ],
+      "homepage": "https://www.tudelahoy.com/estaticas/radio-tudela-esradio-960-fm.html",
+      "favicon": "https://graph.facebook.com/esradio/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:52:50Z",
+      "streams": [
+        {
+          "id": "aws_2b68edb83d7758c46477",
+          "stationId": "awb_adbac8b3d3e1299f1027",
+          "name": "Radio Tudela esRadio 96.0 Fm",
+          "country": "ES",
+          "url": "https://azura.abcorp.es/radio/8110/stream",
+          "codec": "aac",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a0d9a9bd-c35e-4bfc-8e59-ab6cab1de28a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:52:50Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_2f1371c7f6da1d198329",
+      "name": "radio5 Navarra",
+      "country": "ES",
+      "subdivision": "Comunidad Foral de Navarra",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "c foral de navarra",
+        "local",
+        "spain"
+      ],
+      "homepage": "https://www.rtve.es/play/audios/programa/rne5_nav-live/3894787/",
+      "favicon": "https://pbs.twimg.com/profile_images/2116820353640964096/JDGVKMUL_200x200.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:58:07Z",
+      "streams": [
+        {
+          "id": "aws_d74d0dbe43e538cd8ec6",
+          "stationId": "awb_2f1371c7f6da1d198329",
+          "name": "radio5 Navarra",
+          "country": "ES",
+          "url": "https://dispatcher.rndfnk.com/crtve/rne5/nav/mp3/high",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e6b9cb43-d82d-4cdb-a711-db9aa1c979f8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:58:07Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_39c3cc7be14c077fa0f9",
+      "name": "radio5 País Vasco",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://www.rtve.es/play/audios/programa/rne5_eus-live/3894782/",
+      "favicon": "https://pbs.twimg.com/profile_images/2116820353640964096/JDGVKMUL_200x200.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:58:07Z",
+      "streams": [
+        {
+          "id": "aws_fa3a8c5c4651f1a06eae",
+          "stationId": "awb_39c3cc7be14c077fa0f9",
+          "name": "radio5 País Vasco",
+          "country": "ES",
+          "url": "https://dispatcher.rndfnk.com/crtve/rne5/vit/mp3/high",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "19d67b9a-179d-401c-bd92-3478c1b505d9"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:58:07Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_5ec7427d6115bb037077",
+      "name": "Santurtzi Irratia",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://www.stzirratia.com/",
+      "favicon": "https://graph.facebook.com/StzGrupo/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T09:58:52Z",
+      "streams": [
+        {
+          "id": "aws_1c48b8ae1596a3a27692",
+          "stationId": "awb_5ec7427d6115bb037077",
+          "name": "Santurtzi Irratia",
+          "country": "ES",
+          "url": "https://one.cloudstreaming.eu/proxy/stzradio/stream",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "594604b2-7e83-4d18-8451-5ef28afb9830"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T09:58:52Z"
         }
       ]
     },
@@ -791,7 +1943,7 @@
       "homepage": "https://segurairratia.eus/",
       "favicon": "https://segurairratia.eus/wp-content/uploads/2017/05/cropped-icon_segura-4-180x180.png",
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-01-15T06:40:24Z",
       "streams": [
         {
@@ -808,11 +1960,220 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "654d7bf2-4364-41c2-95ce-5a7ddbca3764",
-            "f4c2a4ad-5aa7-495a-b090-ccd07ac398f9"
+            "654d7bf2-4364-41c2-95ce-5a7ddbca3764"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:23:41Z"
+          "lastCheckedAt": "2026-12-01T23:05:59Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_362da21375cecf26054a",
+      "name": "SER Eibar",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://cadenaser.com/radio-eibar/",
+      "favicon": "https://graph.facebook.com/RadioEibar/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T10:04:34Z",
+      "streams": [
+        {
+          "id": "aws_370c061b1ddae7b186e1",
+          "stationId": "awb_362da21375cecf26054a",
+          "name": "SER Eibar",
+          "country": "ES",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_EIBAR.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "19a4756f-0e19-4f11-9f20-5a219d4cb803"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T10:04:34Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_8fc6317cb0450112aaf3",
+      "name": "SER Irun",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://cadenaser.com/radio-irun/",
+      "favicon": "https://graph.facebook.com/RadioIrunCadenaSER/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T10:04:35Z",
+      "streams": [
+        {
+          "id": "aws_7f783fbecd0763caac92",
+          "stationId": "awb_8fc6317cb0450112aaf3",
+          "name": "SER Irun",
+          "country": "ES",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_IRUN.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4b932e35-2eaf-4cf0-8cf9-f15ea0be4c62"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T10:04:35Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d794a7a8b978a240f910",
+      "name": "SER Tafalla",
+      "country": "ES",
+      "subdivision": "Comunidad Foral de Navarra",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "c foral de navarra",
+        "local",
+        "spain"
+      ],
+      "homepage": "https://cadenaser.com/radio-tafalla/",
+      "favicon": "https://graph.facebook.com/SERNavarra/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T10:10:36Z",
+      "streams": [
+        {
+          "id": "aws_b359178b866714728be0",
+          "stationId": "awb_d794a7a8b978a240f910",
+          "name": "SER Tafalla",
+          "country": "ES",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_TAFALLA.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "05f62710-85c3-4f50-86b2-6d6593ca5492"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T10:10:38Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_2877ccc8a5db1c491e06",
+      "name": "SER Tudela",
+      "country": "ES",
+      "subdivision": "Comunidad Foral de Navarra",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "c foral de navarra",
+        "local",
+        "spain"
+      ],
+      "homepage": "https://cadenaser.com/ser-tudela/",
+      "favicon": "https://graph.facebook.com/SERNavarra/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T10:10:38Z",
+      "streams": [
+        {
+          "id": "aws_5cd2090ddf5a3ac9424f",
+          "stationId": "awb_2877ccc8a5db1c491e06",
+          "name": "SER Tudela",
+          "country": "ES",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_TUDELA.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ae1407cc-ab17-41af-a802-afb0ecc8e262"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T10:10:39Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4ee7b408fba53dcc53bc",
+      "name": "SER Vitoria",
+      "country": "ES",
+      "subdivision": "País Vasco",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "local",
+        "país vasco",
+        "spain"
+      ],
+      "homepage": "https://cadenaser.com/ser-vitoria/",
+      "favicon": "https://graph.facebook.com/servitoria/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T10:10:39Z",
+      "streams": [
+        {
+          "id": "aws_6256833716160b6feab5",
+          "stationId": "awb_4ee7b408fba53dcc53bc",
+          "name": "SER Vitoria",
+          "country": "ES",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_VITORIA.mp3",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2a7b08fa-1dc6-4855-ad81-a0ac2fced980"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T10:10:39Z"
         }
       ]
     },
@@ -857,7 +2218,49 @@
             "4204941a-fd31-403c-aaff-36acc6f83421"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:26:17Z"
+          "lastCheckedAt": "2026-12-02T02:36:15Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_8bef6cb3d1aecd46009a",
+      "name": "Trak FM 101.6",
+      "country": "ES",
+      "subdivision": "Comunidad Foral de Navarra",
+      "languages": [
+        "es",
+        "eu"
+      ],
+      "categories": [],
+      "tags": [
+        "c foral de navarra",
+        "local",
+        "spain"
+      ],
+      "homepage": "https://trakfm.com/",
+      "favicon": "https://graph.facebook.com/trakfmpamplona/picture?width=200&height=200",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T10:12:33Z",
+      "streams": [
+        {
+          "id": "aws_ec0d6bd253d01ccd90d1",
+          "stationId": "awb_8bef6cb3d1aecd46009a",
+          "name": "Trak FM 101.6",
+          "country": "ES",
+          "url": "https://pr1cen101.emisionlocal.com/proxy/trakfm?mp=/stream",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "73191be3-4728-4331-8ba2-3055d10efe74"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T10:12:33Z"
         }
       ]
     },
@@ -901,7 +2304,7 @@
             "67129da0-2b12-472d-beac-1853008f5f94"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:07:45Z"
+          "lastCheckedAt": "2026-12-02T07:16:19Z"
         }
       ]
     },
@@ -921,7 +2324,7 @@
         "regional"
       ],
       "homepage": "https://www.zintzilik.net/",
-      "favicon": "https://www.zintzilik.net/files/2025/10/cropped-zintzilik_burua_2025_2026-768x186.jpg",
+      "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV3vMNatPA5rYMqc_2JYTK7LqwaN2xuYLJxdfBOtJpnw&s=10",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-09-05T21:48:33Z",
@@ -943,7 +2346,7 @@
             "1d1af1f2-9c90-4ba6-96f6-35852e7284dc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:10:00Z"
+          "lastCheckedAt": "2026-12-02T01:38:39Z"
         },
         {
           "id": "aws_b8cb89bcd9296d67570b",
@@ -962,7 +2365,7 @@
             "54586fb0-30c9-4385-8137-5e6eded10f04"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:49:25Z"
+          "lastCheckedAt": "2026-12-02T06:55:02Z"
         }
       ]
     },
@@ -1007,7 +2410,7 @@
             "2c8ee373-4f48-4319-b9a2-09208b5fc24c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:41:22Z"
+          "lastCheckedAt": "2026-12-02T01:49:57Z"
         }
       ]
     },
@@ -1031,7 +2434,7 @@
       "favicon": "https://www.lapurdi.net/squelettes/img/logo_web_small.png",
       "type": null,
       "sourceCount": 2,
-      "updatedAt": "2026-11-01T08:33:08Z",
+      "updatedAt": "2026-12-02T10:17:49Z",
       "streams": [
         {
           "id": "aws_c1a8df853976dc485205",
@@ -1050,7 +2453,7 @@
             "96150fa2-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:58:14Z"
+          "lastCheckedAt": "2026-12-02T08:22:40Z"
         },
         {
           "id": "aws_8b9f84db64d8515ce02e",
@@ -1069,52 +2472,7 @@
             "9a118736-445c-40cb-9bd4-3a73a4a34dfc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:33:10Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_3d8ed89c9732adb74670",
-      "name": "Xiberoko Botza Irratia",
-      "country": "FR",
-      "subdivision": null,
-      "languages": [
-        "eu"
-      ],
-      "categories": [
-        "news",
-        "sports"
-      ],
-      "tags": [
-        "music",
-        "news",
-        "regional",
-        "sports"
-      ],
-      "homepage": "https://xiberokobotza.eus/",
-      "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLzfeWq_scvLlJbRq2KPrIQVphKOMrzcNsUt8HqKSw1Q&s=10",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-09-05T20:21:43Z",
-      "streams": [
-        {
-          "id": "aws_b86ff18e48df81307f37",
-          "stationId": "awb_3d8ed89c9732adb74670",
-          "name": "Xiberoko Botza Irratia",
-          "country": "FR",
-          "url": "https://hosting.studioradiomedia.fr:2975/stream",
-          "codec": "mp3",
-          "bitrate": 320,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "618654d6-66ae-4cf7-a5a3-348521299b85"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:48:39Z"
+          "lastCheckedAt": "2026-12-02T10:17:49Z"
         }
       ]
     }

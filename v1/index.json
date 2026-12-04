@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-11-01T11:16:44.171Z",
+  "generatedAt": "2026-12-04T01:36:23.275Z",
   "schemaVersion": 1,
-  "stationCount": 55707,
-  "streamCount": 58833,
-  "countryCount": 228,
-  "languageCount": 152,
+  "stationCount": 65735,
+  "streamCount": 68551,
+  "countryCount": 234,
+  "languageCount": 162,
   "categoryCount": 25,
-  "databaseGeneratedAt": "2026-11-01T09:17:05.210Z",
-  "streamsGeneratedAt": "2026-11-01T10:36:31.349Z",
+  "databaseGeneratedAt": "2026-12-04T01:25:54.793Z",
+  "streamsGeneratedAt": "2026-12-04T01:31:58.431Z",
   "databaseSchemaVersion": 1,
   "streamsSchemaVersion": 1,
   "sourceSnapshots": {
     "database": {
-      "commit": "daab3baa0fe5f271728313894d3df598afc4e633",
-      "generatedAt": "2026-11-01T09:17:05.210Z",
+      "commit": "0a8e528f14179cc08f77e44113be153db660552d",
+      "generatedAt": "2026-12-04T01:25:54.793Z",
       "schemaVersion": 1
     },
     "streams": {
-      "commit": "3dea5739268e761e48a81de3fadf420ee2a33c85",
-      "generatedAt": "2026-11-01T10:36:31.349Z",
+      "commit": "6d5837f51608af4caec63886efeabd23f577fb5e",
+      "generatedAt": "2026-12-04T01:31:58.431Z",
       "schemaVersion": 1,
-      "databaseGeneratedAt": "2026-11-01T09:17:05.210Z",
+      "databaseGeneratedAt": "2026-12-04T01:25:54.793Z",
       "idStrategy": "source-provenance-v1"
     }
   },
   "quality": {
     "database": {
-      "withHomepage": 53141,
-      "withFavicon": 34265,
-      "withLanguage": 35462,
-      "withCategory": 27706,
-      "unknownCountry": 1095,
-      "withType": 2653,
-      "normalizedLanguageValues": 513
+      "withHomepage": 56733,
+      "withFavicon": 42758,
+      "withLanguage": 46934,
+      "withCategory": 26634,
+      "unknownCountry": 1019,
+      "withType": 2454,
+      "normalizedLanguageValues": 547
     },
     "streams": {
-      "withCodec": 58833,
-      "withBitrate": 49741,
-      "hls": 3885,
-      "sourceCheckOk": 58833,
-      "unknownCountry": 1205,
-      "identityReused": 58719,
-      "identityNew": 114
+      "withCodec": 68550,
+      "withBitrate": 59488,
+      "hls": 3970,
+      "sourceCheckOk": 68551,
+      "unknownCountry": 1135,
+      "identityReused": 68454,
+      "identityNew": 97
     }
   },
   "routes": {
@@ -50,5 +50,5 @@
     "category": "/v1/categories/:id",
     "language": "/v1/languages/:code"
   },
-  "languageAliasCount": 94
+  "languageAliasCount": 95
 }

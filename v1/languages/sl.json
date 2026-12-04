@@ -1,50 +1,7 @@
 {
   "code": "sl",
-  "stationCount": 80,
+  "stationCount": 87,
   "stations": [
-    {
-      "id": "awb_8aeb16ac14ac26d76437",
-      "name": "ORF Slovenski spored",
-      "country": "AT",
-      "subdivision": "Kärnten",
-      "languages": [
-        "de",
-        "en",
-        "sl"
-      ],
-      "categories": [],
-      "tags": [
-        "ethnic programming",
-        "minority",
-        "orf"
-      ],
-      "homepage": "https://slovenci.orf.at/",
-      "favicon": "https://orf.at/favicon.ico",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-10-27T14:27:04Z",
-      "streams": [
-        {
-          "id": "aws_f7aa4552bcdc10d429fd",
-          "stationId": "awb_8aeb16ac14ac26d76437",
-          "name": "ORF Slovenski spored",
-          "country": "AT",
-          "url": "http://orf-live.ors-shoutcast.at/wie-q1a",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "e682fba7-e9ed-4797-af81-eab5658fe2e5"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:27:07Z"
-        }
-      ]
-    },
     {
       "id": "awb_983cd13dc1eaa02a10da",
       "name": "ORF Slovenski spored | HQ",
@@ -65,7 +22,7 @@
       "favicon": "https://orf.at/favicon.ico",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-11-01T05:54:43Z",
+      "updatedAt": "2026-12-02T03:38:47Z",
       "streams": [
         {
           "id": "aws_4b23f58687318c4e2996",
@@ -84,7 +41,7 @@
             "0e668f97-0f9e-4b92-9f96-0351f28dca17"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:54:45Z"
+          "lastCheckedAt": "2026-12-02T03:38:47Z"
         }
       ]
     },
@@ -136,52 +93,46 @@
             "ce2b6ae2-7650-461a-8324-a36a39631bd7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T02:28:30Z"
+          "lastCheckedAt": "2026-12-02T05:43:53Z"
         }
       ]
     },
     {
-      "id": "awb_232527de7b8bf8fd38b7",
-      "name": "Ars",
-      "country": "SI",
-      "subdivision": null,
+      "id": "awb_d1bf3bf788664f88176a",
+      "name": "Radio Trst A",
+      "country": "IT",
+      "subdivision": "FTT A zone",
       "languages": [
         "sl"
       ],
-      "categories": [
-        "classical",
-        "public"
-      ],
+      "categories": [],
       "tags": [
-        "classical",
-        "cultural",
-        "public radio",
-        "rtvslo"
+        "various"
       ],
-      "homepage": "http://ars.rtvslo.si/",
-      "favicon": "https://img.rtvslo.si/_static/novi/bootstrap/public/themes/raars/icons/apple-touch-icon.png",
-      "type": "public",
+      "homepage": "https://www.raiplaysound.it/radiotrsta",
+      "favicon": null,
+      "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-15T03:05:57Z",
+      "updatedAt": "2026-11-17T22:36:22Z",
       "streams": [
         {
-          "id": "aws_c7467bc14f04bc2a7ca2",
-          "stationId": "awb_232527de7b8bf8fd38b7",
-          "name": "Ars",
-          "country": "SI",
-          "url": "http://mp3.rtvslo.si/ars",
-          "codec": "aac",
-          "bitrate": 192,
-          "protocol": "http",
-          "hls": false,
+          "id": "aws_4ca8c40de9c0788be3f8",
+          "stationId": "awb_d1bf3bf788664f88176a",
+          "name": "Radio Trst A",
+          "country": "IT",
+          "url": "https://streamcdnr7-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/friuliaudio1/hls/friuliaudio_320/chunklist.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "960fc643-0601-11e8-ae97-52543be04c81"
+            "3c51c984-5b6b-411f-a239-e385b5c08abe"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:34:07Z"
+          "lastCheckedAt": "2026-12-02T22:38:18Z"
         }
       ]
     },
@@ -218,47 +169,48 @@
             "5c13ca01-292c-448a-99f9-127a85deffc9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:50:07Z"
+          "lastCheckedAt": "2026-12-02T07:16:18Z"
         }
       ]
     },
     {
-      "id": "awb_9eea1fd9c64b88b42ae3",
-      "name": "BestFM",
+      "id": "awb_5a7a94e2e29f0c7ff079",
+      "name": "Bumradio.live",
       "country": "SI",
-      "subdivision": null,
+      "subdivision": "Slovenia",
       "languages": [
         "sl"
       ],
       "categories": [],
       "tags": [
-        "balkan",
+        "central-europe",
+        "si",
         "slovenia"
       ],
-      "homepage": "https://bestfm.si/",
-      "favicon": "https://bestfm.si/icons/apple-touch-icon.png",
+      "homepage": null,
+      "favicon": null,
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-15T06:50:58Z",
+      "updatedAt": "2026-12-01T12:19:48Z",
       "streams": [
         {
-          "id": "aws_b7477bd58550e56570a8",
-          "stationId": "awb_9eea1fd9c64b88b42ae3",
-          "name": "BestFM",
+          "id": "aws_766267ef0790cd5ea05d",
+          "stationId": "awb_5a7a94e2e29f0c7ff079",
+          "name": "Bumradio.live",
           "country": "SI",
-          "url": "https://live.radio.si/BestFM",
+          "url": "https://cast4.my-control-panel.com/proxy/ekogeado/stream",
           "codec": "mp3",
-          "bitrate": 0,
+          "bitrate": 192,
           "protocol": "https",
           "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "a96ef484-3430-4148-acc3-d135f412b7e6"
+            "66dc39f6-b0cf-4552-9848-80bed04dcefa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:04:49Z"
+          "lastCheckedAt": "2026-12-01T12:19:49Z"
         }
       ]
     },
@@ -301,7 +253,7 @@
             "28264a49-d9bd-4d81-a366-cbf5c7fc2328"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:49:41Z"
+          "lastCheckedAt": "2026-12-02T14:20:11Z"
         }
       ]
     },
@@ -345,7 +297,7 @@
             "07450589-fad3-485d-8a49-294ff3038bef"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:39:52Z"
+          "lastCheckedAt": "2026-12-02T01:35:14Z"
         }
       ]
     },
@@ -387,7 +339,7 @@
             "6a22a9cb-3ca8-11ea-8dd7-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:20:55Z"
+          "lastCheckedAt": "2026-12-02T10:29:46Z"
         }
       ]
     },
@@ -429,7 +381,7 @@
             "3838076b-3ca7-11ea-8dd7-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:33:04Z"
+          "lastCheckedAt": "2026-12-01T23:48:28Z"
         }
       ]
     },
@@ -466,7 +418,7 @@
             "f3e61ba2-c0e0-498b-9957-016b67783a9c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:52:16Z"
+          "lastCheckedAt": "2026-12-02T05:52:28Z"
         }
       ]
     },
@@ -474,25 +426,17 @@
       "id": "awb_03fd749ded6c5960b78f",
       "name": "Radio 1",
       "country": "SI",
-      "subdivision": "Osrednjeslovenska",
+      "subdivision": null,
       "languages": [
         "sl"
       ],
-      "categories": [
-        "news",
-        "pop"
-      ],
-      "tags": [
-        "entertainment",
-        "music",
-        "news",
-        "pop"
-      ],
+      "categories": [],
+      "tags": [],
       "homepage": "https://www.radio1.si/",
       "favicon": "https://media.radio1.si/ico/32.png",
       "type": null,
-      "sourceCount": 3,
-      "updatedAt": "2026-01-15T04:21:20Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-01-15T02:58:06Z",
       "streams": [
         {
           "id": "aws_90b5c0c022d5257f11a8",
@@ -508,30 +452,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "2fc307a0-1ac8-4f92-b988-7c9456fbb440",
             "51db6f1f-9f5c-4c5e-b85e-15f939d1a78a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:41:35Z"
-        },
-        {
-          "id": "aws_f2dadc3535729c6a8cce",
-          "stationId": "awb_03fd749ded6c5960b78f",
-          "name": "Radio 1",
-          "country": "SI",
-          "url": "https://live.radio1.si/Radio1",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "474c879b-b337-4cdc-a68f-d43152f5b64a"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:06:28Z"
+          "lastCheckedAt": "2026-12-02T06:25:19Z"
         }
       ]
     },
@@ -544,22 +468,16 @@
         "sl"
       ],
       "categories": [
-        "news",
-        "pop",
-        "talk"
+        "pop"
       ],
       "tags": [
-        "commercial",
         "hits",
-        "news",
-        "pop",
-        "slovenia",
-        "talk"
+        "pop"
       ],
       "homepage": "https://radio1.svet24.si/",
-      "favicon": "https://media.radio1.si/ico/192.png",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -573,15 +491,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "SI:radio-1",
-            "caf0f3e6-d900-4045-871d-7da384101151"
+            "SI:radio-1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:18:08Z"
+          "lastCheckedAt": "2026-08-23"
         }
       ]
     },
@@ -620,7 +536,7 @@
             "f8556371-69ef-4477-a469-a45ee305b714"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:47:21Z"
+          "lastCheckedAt": "2026-12-02T08:52:10Z"
         }
       ]
     },
@@ -657,7 +573,7 @@
             "6c3e75da-48e6-46ea-b97c-10453fcd3d72"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:33:25Z"
+          "lastCheckedAt": "2026-12-01T23:46:35Z"
         }
       ]
     },
@@ -700,7 +616,7 @@
             "b70b375d-ec53-409e-ab23-7be73603ecc8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:50:53Z"
+          "lastCheckedAt": "2026-12-02T04:28:47Z"
         }
       ]
     },
@@ -737,7 +653,7 @@
             "827b993a-a1f7-4384-b7e8-53d9a1825d31"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:47:47Z"
+          "lastCheckedAt": "2026-12-01T23:43:28Z"
         },
         {
           "id": "aws_19563916d564464a4637",
@@ -756,7 +672,7 @@
             "8f178445-f27b-4cad-bf72-2bfe863204c2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:07:28Z"
+          "lastCheckedAt": "2026-12-02T03:42:51Z"
         }
       ]
     },
@@ -793,48 +709,7 @@
             "29b1e6c9-28aa-4b37-a527-b3fc71e8a6e1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:00:12Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_3436c5f80487e5c97d98",
-      "name": "Radio Aktual",
-      "country": "SI",
-      "subdivision": null,
-      "languages": [
-        "sl"
-      ],
-      "categories": [],
-      "tags": [
-        "dalmatia",
-        "ex-yu music",
-        "slovenian music"
-      ],
-      "homepage": "http://www.radioaktual.si/",
-      "favicon": "http://radioaktual.si/img/logo.png",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T05:56:44Z",
-      "streams": [
-        {
-          "id": "aws_b50df91420f64a52e5ae",
-          "stationId": "awb_3436c5f80487e5c97d98",
-          "name": "Radio Aktual",
-          "country": "SI",
-          "url": "http://195.95.158.131:9080/",
-          "codec": "mp3",
-          "bitrate": 0,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "ddf8e7fa-42bb-11e9-aa55-52543be04c81"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:55:06Z"
+          "lastCheckedAt": "2026-12-02T02:55:34Z"
         }
       ]
     },
@@ -879,7 +754,7 @@
             "98891987-b5cd-4436-8711-772e12f0db28"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T08:38:14Z"
+          "lastCheckedAt": "2026-11-30T11:09:51Z"
         }
       ]
     },
@@ -921,7 +796,7 @@
             "6c491004-2474-11e8-91bf-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T22:21:46Z"
+          "lastCheckedAt": "2026-12-02T02:51:34Z"
         }
       ]
     },
@@ -968,7 +843,89 @@
             "SI:radio-antena-105-2mhz"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:30:29Z"
+          "lastCheckedAt": "2026-12-01T23:26:51Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_83777ff370411918a6e4",
+      "name": "Radio Brežice Eu",
+      "country": "SI",
+      "subdivision": "Slovenia",
+      "languages": [
+        "sl"
+      ],
+      "categories": [],
+      "tags": [
+        "central-europe",
+        "si",
+        "slovenia"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T12:19:47Z",
+      "streams": [
+        {
+          "id": "aws_cba957e4fc6074dce104",
+          "stationId": "awb_83777ff370411918a6e4",
+          "name": "Radio Brežice Eu",
+          "country": "SI",
+          "url": "https://stream.radiojar.com/a62vxp5uvueuv",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8920f9d3-2594-4bab-9482-6e8af93e69bc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T12:19:48Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_dba7addf9af12dbc30ec",
+      "name": "Radio Capris",
+      "country": "SI",
+      "subdivision": "Slovenia",
+      "languages": [
+        "sl"
+      ],
+      "categories": [],
+      "tags": [
+        "central-europe",
+        "si",
+        "slovenia"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T12:19:48Z",
+      "streams": [
+        {
+          "id": "aws_e7ecff83e098e9485e71",
+          "stationId": "awb_dba7addf9af12dbc30ec",
+          "name": "Radio Capris",
+          "country": "SI",
+          "url": "https://stream.exit.si/live",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "18cecccb-5509-4201-81fc-709f73019fe4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T12:19:48Z"
         }
       ]
     },
@@ -1005,7 +962,7 @@
             "664a651a-b3ed-42c2-ae4d-111992f775f9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:01:37Z"
+          "lastCheckedAt": "2026-12-02T05:33:53Z"
         }
       ]
     },
@@ -1042,7 +999,7 @@
             "1834eb5b-a374-4f57-94bf-c63fa80dc30c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:34:30Z"
+          "lastCheckedAt": "2026-12-02T01:46:42Z"
         }
       ]
     },
@@ -1079,7 +1036,7 @@
             "0d359d83-3e6f-4065-b98b-3197c1754744"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:13:38Z"
+          "lastCheckedAt": "2026-12-02T14:40:17Z"
         }
       ]
     },
@@ -1116,7 +1073,7 @@
             "640c14bc-6cba-4b45-b6f0-e5bfad517a56"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:11:33Z"
+          "lastCheckedAt": "2026-12-02T07:30:44Z"
         }
       ]
     },
@@ -1153,7 +1110,7 @@
             "06cb136d-a09b-4eac-adbe-e3578e5f5527"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:40:03Z"
+          "lastCheckedAt": "2026-12-02T04:33:06Z"
         }
       ]
     },
@@ -1190,7 +1147,7 @@
             "42de32e1-a8d7-422d-8ee3-945efcaf8bc8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:31:54Z"
+          "lastCheckedAt": "2026-12-02T13:11:08Z"
         }
       ]
     },
@@ -1227,7 +1184,7 @@
             "3e431664-f4c4-4c73-af45-942865a85f55"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:06:23Z"
+          "lastCheckedAt": "2026-12-02T03:10:09Z"
         }
       ]
     },
@@ -1266,7 +1223,7 @@
             "4d349aac-a6b3-40a1-91e7-5c2360d5922a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:05:20Z"
+          "lastCheckedAt": "2026-12-02T06:35:54Z"
         }
       ]
     },
@@ -1303,7 +1260,7 @@
             "2e9820c7-82d8-4f51-a12a-712e56a1e932"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:01:02Z"
+          "lastCheckedAt": "2026-12-02T03:15:19Z"
         }
       ]
     },
@@ -1340,7 +1297,7 @@
             "ad71c3b2-31e5-4ed8-b4c3-aca5e0f77f1a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:21:06Z"
+          "lastCheckedAt": "2026-12-02T03:32:47Z"
         }
       ]
     },
@@ -1381,7 +1338,7 @@
             "d560008c-dcc0-4049-8186-29f22d0fbca8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:11:53Z"
+          "lastCheckedAt": "2026-12-02T10:12:28Z"
         }
       ]
     },
@@ -1418,7 +1375,7 @@
             "295da81e-0cd6-49f9-bc9f-8cccc2b78f58"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:51:26Z"
+          "lastCheckedAt": "2026-12-02T00:33:18Z"
         }
       ]
     },
@@ -1455,7 +1412,7 @@
             "9030dc2d-5d4a-4a9e-9323-22e4f163b0d2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:16:31Z"
+          "lastCheckedAt": "2026-12-02T06:39:26Z"
         }
       ]
     },
@@ -1500,7 +1457,7 @@
             "291a9b8a-31f6-4865-b319-ef473b623e3d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:17:32Z"
+          "lastCheckedAt": "2026-12-02T14:32:35Z"
         }
       ]
     },
@@ -1543,7 +1500,7 @@
             "b6b3f028-6991-4d2b-8d1e-709ee7654cd0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:42:33Z"
+          "lastCheckedAt": "2026-12-02T04:31:00Z"
         }
       ]
     },
@@ -1585,7 +1542,7 @@
             "961b7d40-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:11:53Z"
+          "lastCheckedAt": "2026-12-02T06:37:04Z"
         }
       ]
     },
@@ -1624,7 +1581,48 @@
             "6f142546-508b-11ea-b877-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:16:16Z"
+          "lastCheckedAt": "2026-12-02T04:24:34Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4ed48e13307917259bb0",
+      "name": "Radio Fantasy",
+      "country": "SI",
+      "subdivision": "Slovenia",
+      "languages": [
+        "sl"
+      ],
+      "categories": [],
+      "tags": [
+        "central-europe",
+        "si",
+        "slovenia"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T12:20:02Z",
+      "streams": [
+        {
+          "id": "aws_cd2a7aa8babc08305011",
+          "stationId": "awb_4ed48e13307917259bb0",
+          "name": "Radio Fantasy",
+          "country": "SI",
+          "url": "https://live.radio.si/Fantasy",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "520be63b-1e10-488e-8a9b-4f36f9a9ec8d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T12:20:02Z"
         }
       ]
     },
@@ -1667,7 +1665,7 @@
             "2d2f546f-a309-496a-b31a-6b3aac72c7b3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:58:49Z"
+          "lastCheckedAt": "2026-12-02T04:58:02Z"
         }
       ]
     },
@@ -1684,7 +1682,7 @@
       "homepage": "https://www.radiogorenc.si/",
       "favicon": "http://cdn-radiotime-logos.tunein.com/s9953q.png",
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-01-15T07:59:11Z",
       "streams": [
         {
@@ -1701,11 +1699,92 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "4fd1a5de-bc98-4b1f-a956-cb437a131c11",
             "d4e023b0-d966-477f-9d4f-c51e329c04de"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:37:12Z"
+          "lastCheckedAt": "2026-12-02T04:02:24Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b223dc53a3e221f9b98b",
+      "name": "Radio Jugoslavija",
+      "country": "SI",
+      "subdivision": "Slovenia",
+      "languages": [
+        "sl"
+      ],
+      "categories": [],
+      "tags": [
+        "central-europe",
+        "si",
+        "slovenia"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T12:20:03Z",
+      "streams": [
+        {
+          "id": "aws_fd49651711da7637e7fc",
+          "stationId": "awb_b223dc53a3e221f9b98b",
+          "name": "Radio Jugoslavija",
+          "country": "SI",
+          "url": "https://s5.radio.co/s5f6124412/listen",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a0df5b5d-b4ce-4e9f-a040-60d1601dad52"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T12:20:03Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_904c6019370d018399fc",
+      "name": "Radio Klopotec",
+      "country": "SI",
+      "subdivision": "Slovenia",
+      "languages": [
+        "sl"
+      ],
+      "categories": [],
+      "tags": [
+        "central-europe",
+        "si",
+        "slovenia"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T12:20:03Z",
+      "streams": [
+        {
+          "id": "aws_39e3eefab85a4cbc129b",
+          "stationId": "awb_904c6019370d018399fc",
+          "name": "Radio Klopotec",
+          "country": "SI",
+          "url": "https://listen.radioking.com/radio/284119/stream/330022",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8a181a7c-495f-4abc-9962-995aa2ab25d6"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T12:20:03Z"
         }
       ]
     },
@@ -1748,7 +1827,7 @@
             "9627e64c-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:20:02Z"
+          "lastCheckedAt": "2026-12-02T09:44:08Z"
         }
       ]
     },
@@ -1795,7 +1874,7 @@
             "fd7d0ef0-3227-4215-bfb8-a82ec4fa420a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:26:21Z"
+          "lastCheckedAt": "2026-12-02T07:15:06Z"
         }
       ]
     },
@@ -1837,46 +1916,7 @@
             "SI:radio-maribor"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:17:21Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_7617d6a78a187d5d6ab8",
-      "name": "Radio MARŠ",
-      "country": "SI",
-      "subdivision": null,
-      "languages": [
-        "sl"
-      ],
-      "categories": [],
-      "tags": [
-        "student radio"
-      ],
-      "homepage": "http://radiomars.si/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-14T23:45:01Z",
-      "streams": [
-        {
-          "id": "aws_68e9a7f419788a78e1ac",
-          "stationId": "awb_7617d6a78a187d5d6ab8",
-          "name": "Radio MARŠ",
-          "country": "SI",
-          "url": "http://frekvenca.eu:8000/radiomars.mp3",
-          "codec": "mp3",
-          "bitrate": 320,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "96378d71-0601-11e8-ae97-52543be04c81"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:24:53Z"
+          "lastCheckedAt": "2026-12-02T07:06:05Z"
         }
       ]
     },
@@ -1899,7 +1939,7 @@
       "favicon": "https://www.radiometeor.si/_branding/logo.png",
       "type": null,
       "sourceCount": 2,
-      "updatedAt": "2026-11-01T07:09:44Z",
+      "updatedAt": "2026-12-02T18:30:17Z",
       "streams": [
         {
           "id": "aws_48a183757b419fc29dbd",
@@ -1916,11 +1956,52 @@
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "SI:radio-meteor-si",
-            "e27dfe0a-1b8f-4099-a460-4b742ecd964d"
+            "654b4587-c4d5-44cb-a7bb-86120d6debbf",
+            "SI:radio-meteor-si"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:09:46Z"
+          "lastCheckedAt": "2026-12-02T18:30:20Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_105e1d6c2a06d14542f4",
+      "name": "Radio MIR Slovenija",
+      "country": "SI",
+      "subdivision": "Slovenia",
+      "languages": [
+        "sl"
+      ],
+      "categories": [],
+      "tags": [
+        "central-europe",
+        "si",
+        "slovenia"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T12:20:03Z",
+      "streams": [
+        {
+          "id": "aws_b101f778871096432ef1",
+          "stationId": "awb_105e1d6c2a06d14542f4",
+          "name": "Radio MIR Slovenija",
+          "country": "SI",
+          "url": "https://listen.radioking.com/radio/84823/stream/123070",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1bc288b4-550d-4843-b8f3-b198f2a5b0ea"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T12:20:03Z"
         }
       ]
     },
@@ -1965,7 +2046,48 @@
             "e163dfb7-3867-4ea6-a37e-86a10fa22941"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:49:25Z"
+          "lastCheckedAt": "2026-12-02T11:32:44Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_685661d5d2abec2be1d8",
+      "name": "Radio Murski Val",
+      "country": "SI",
+      "subdivision": "Slovenia",
+      "languages": [
+        "sl"
+      ],
+      "categories": [],
+      "tags": [
+        "central-europe",
+        "si",
+        "slovenia"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T12:20:03Z",
+      "streams": [
+        {
+          "id": "aws_ab2545fcbca3060f7d33",
+          "stationId": "awb_685661d5d2abec2be1d8",
+          "name": "Radio Murski Val",
+          "country": "SI",
+          "url": "https://stream.murskival.si/",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ff8c13e5-22b3-49e8-9e28-c561361b6176"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T12:20:03Z"
         }
       ]
     },
@@ -2010,7 +2132,7 @@
             "96506a4b-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:11:53Z"
+          "lastCheckedAt": "2026-12-01T22:59:00Z"
         }
       ]
     },
@@ -2054,7 +2176,48 @@
             "9627e3dd-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:51:46Z"
+          "lastCheckedAt": "2026-12-02T09:03:50Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_311706dd4ac3ca99cfbb",
+      "name": "Radio Put Srece",
+      "country": "SI",
+      "subdivision": "Slovenia",
+      "languages": [
+        "sl"
+      ],
+      "categories": [],
+      "tags": [
+        "central-europe",
+        "si",
+        "slovenia"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T12:20:03Z",
+      "streams": [
+        {
+          "id": "aws_09ea3f41df47e20ac5ab",
+          "stationId": "awb_311706dd4ac3ca99cfbb",
+          "name": "Radio Put Srece",
+          "country": "SI",
+          "url": "https://solid55.streamupsolutions.com/proxy/jtnpkssu/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0585f7e1-3b12-46e4-8646-d3b0046dfab5"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T12:20:03Z"
         }
       ]
     },
@@ -2100,7 +2263,7 @@
             "SI:radio-robin"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:21:24Z"
+          "lastCheckedAt": "2026-12-01T22:27:17Z"
         }
       ]
     },
@@ -2143,7 +2306,7 @@
             "6ef88e96-e75b-4392-b95b-0cda1e4f0c83"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:53:39Z"
+          "lastCheckedAt": "2026-12-02T01:57:43Z"
         }
       ]
     },
@@ -2186,7 +2349,7 @@
             "414582d1-7144-4379-8d64-b6363d9118bb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:33:09Z"
+          "lastCheckedAt": "2026-12-02T00:45:28Z"
         }
       ]
     },
@@ -2230,7 +2393,48 @@
             "899754f4-2014-11e9-a80b-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:36:43Z"
+          "lastCheckedAt": "2026-12-01T22:06:19Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_835dc829f93f9c5d5ee6",
+      "name": "Radio Si",
+      "country": "SI",
+      "subdivision": "Slovenia",
+      "languages": [
+        "sl"
+      ],
+      "categories": [],
+      "tags": [
+        "central-europe",
+        "si",
+        "slovenia"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T12:20:03Z",
+      "streams": [
+        {
+          "id": "aws_fd1283e3e80fcb7c20a0",
+          "stationId": "awb_835dc829f93f9c5d5ee6",
+          "name": "Radio Si",
+          "country": "SI",
+          "url": "https://mp3.rtvslo.si/rsi",
+          "codec": "aac",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "888661e4-7693-4fb6-9133-bf9d1a889a36"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T12:20:03Z"
         }
       ]
     },
@@ -2276,7 +2480,7 @@
             "19263bbb-87b5-4812-a302-55aff1b59a8b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:31:09Z"
+          "lastCheckedAt": "2026-12-02T05:25:13Z"
         }
       ]
     },
@@ -2317,7 +2521,7 @@
             "963f1014-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:41:54Z"
+          "lastCheckedAt": "2026-12-02T05:33:51Z"
         }
       ]
     },
@@ -2359,7 +2563,7 @@
             "964a03da-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:40:16Z"
+          "lastCheckedAt": "2026-12-02T02:11:55Z"
         }
       ]
     },
@@ -2405,7 +2609,7 @@
             "fc1ed7c2-61cc-446c-9dbb-89f0080b80a4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:21:33Z"
+          "lastCheckedAt": "2026-12-02T00:39:44Z"
         }
       ]
     },
@@ -2447,7 +2651,7 @@
             "96154f98-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:41:40Z"
+          "lastCheckedAt": "2026-12-02T03:50:03Z"
         },
         {
           "id": "aws_6254f4627e1da0ce6402",
@@ -2466,7 +2670,7 @@
             "96474f16-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:26:41Z"
+          "lastCheckedAt": "2026-12-02T02:14:23Z"
         }
       ]
     },
@@ -2508,7 +2712,7 @@
             "b3efdf8f-dba0-11e9-a8ba-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:07:34Z"
+          "lastCheckedAt": "2026-12-02T04:32:58Z"
         }
       ]
     },
@@ -2554,7 +2758,7 @@
             "c8f00dda-0149-4f77-91ef-0bbb4d29fa5c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:39:36Z"
+          "lastCheckedAt": "2026-12-02T01:20:47Z"
         }
       ]
     },
@@ -2599,7 +2803,7 @@
             "4c9c0230-bf6f-421f-970e-71573611bd52"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:27:41Z"
+          "lastCheckedAt": "2026-12-02T00:36:32Z"
         }
       ]
     },
@@ -2636,7 +2840,7 @@
             "961fc154-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:03:12Z"
+          "lastCheckedAt": "2026-12-02T05:10:51Z"
         }
       ]
     },
@@ -2677,7 +2881,48 @@
             "9611db09-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:50:53Z"
+          "lastCheckedAt": "2026-12-02T15:29:40Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_01bfc90cad81a174e4a3",
+      "name": "Radio Zeleni",
+      "country": "SI",
+      "subdivision": "Slovenia",
+      "languages": [
+        "sl"
+      ],
+      "categories": [],
+      "tags": [
+        "central-europe",
+        "si",
+        "slovenia"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T12:20:02Z",
+      "streams": [
+        {
+          "id": "aws_ac1895a26e66d8466946",
+          "stationId": "awb_01bfc90cad81a174e4a3",
+          "name": "Radio Zeleni",
+          "country": "SI",
+          "url": "https://jurepeterka.radioca.st/",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "02a5b599-8a81-4a9e-a89f-c6d8802c8ac7"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T12:20:02Z"
         }
       ]
     },
@@ -2725,7 +2970,7 @@
             "121b4078-33b4-11e9-8f31-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:21:33Z"
+          "lastCheckedAt": "2026-12-02T03:17:32Z"
         }
       ]
     },
@@ -2768,7 +3013,7 @@
             "SI:retro-radio-2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:44:24Z"
+          "lastCheckedAt": "2026-12-02T10:11:43Z"
         }
       ]
     },
@@ -2809,7 +3054,7 @@
             "961b7e55-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:31:09Z"
+          "lastCheckedAt": "2026-12-02T05:16:34Z"
         },
         {
           "id": "aws_d8136f4a16b07215a483",
@@ -2830,7 +3075,7 @@
             "aca62f9e-6ab6-4959-a82a-8c6a8dc561e3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:13:00Z"
+          "lastCheckedAt": "2026-12-02T09:25:51Z"
         }
       ]
     },
@@ -2861,7 +3106,7 @@
           "country": "SI",
           "url": "http://stream3.radiocenter.si:9032/;",
           "codec": "aac+",
-          "bitrate": 160,
+          "bitrate": 144,
           "protocol": "http",
           "hls": false,
           "sources": [
@@ -2871,7 +3116,7 @@
             "9643d792-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:50:58Z"
+          "lastCheckedAt": "2026-12-02T08:16:20Z"
         },
         {
           "id": "aws_8e5827bf5cacbb80f25d",
@@ -2892,7 +3137,7 @@
             "SI:rock-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:27:01Z"
+          "lastCheckedAt": "2026-12-02T05:10:54Z"
         }
       ]
     },
@@ -2937,7 +3182,7 @@
             "fc5a13e6-11a6-4761-b2f4-d6a5be02c9d4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:55:06Z"
+          "lastCheckedAt": "2026-12-02T03:15:13Z"
         }
       ]
     },
@@ -2978,7 +3223,7 @@
             "aa1baab7-c967-478a-84e2-db318443ec90"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:18:40Z"
+          "lastCheckedAt": "2026-12-02T14:07:55Z"
         },
         {
           "id": "aws_2d35d797e410590c0ec4",
@@ -2997,7 +3242,7 @@
             "709947f6-f1d5-4bf8-b9eb-0498d0ef15e1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:50:07Z"
+          "lastCheckedAt": "2026-12-01T22:52:41Z"
         }
       ]
     },
@@ -3044,7 +3289,7 @@
             "a4725ec1-fc58-483b-bcf1-0344a379d1f3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:20:27Z"
+          "lastCheckedAt": "2026-12-02T00:41:44Z"
         }
       ]
     },
@@ -3091,7 +3336,7 @@
             "f385b04f-6882-4cb4-8a96-58d2c90b5fbc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:16:14Z"
+          "lastCheckedAt": "2026-12-02T02:13:41Z"
         }
       ]
     },
@@ -3132,7 +3377,7 @@
             "961b7fdb-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:12:24Z"
+          "lastCheckedAt": "2026-12-02T01:51:08Z"
         }
       ]
     },
@@ -3181,7 +3426,7 @@
             "cd38e3f6-038d-4a22-8661-2d20108f5235"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:36:38Z"
+          "lastCheckedAt": "2026-12-02T00:40:41Z"
         },
         {
           "id": "aws_114f47d03c41aafb937e",
@@ -3200,7 +3445,7 @@
             "ae10df4c-fef2-459d-9057-722fd4ae07a0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:17:20Z"
+          "lastCheckedAt": "2026-12-02T09:21:00Z"
         }
       ]
     },
@@ -3224,28 +3469,9 @@
       "homepage": "http://val202.rtvslo.si/",
       "favicon": "https://img.rtvslo.si/_static/novi/bootstrap/public/themes/raval202/icons/apple-touch-icon.png",
       "type": "public",
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-01-15T02:27:53Z",
       "streams": [
-        {
-          "id": "aws_e32c8ffb3c379138eb69",
-          "stationId": "awb_e509ced1161baeadae45",
-          "name": "VAL 202",
-          "country": "SI",
-          "url": "http://mp3.rtvslo.si:8000/val202",
-          "codec": "aac",
-          "bitrate": 192,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "8c2d0d0c-7d26-4797-b4c0-1e81c1090d00"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:57:25Z"
-        },
         {
           "id": "aws_1e0fb28f3d855e5bf580",
           "stationId": "awb_e509ced1161baeadae45",
@@ -3263,7 +3489,7 @@
             "961b5706-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:30:40Z"
+          "lastCheckedAt": "2026-12-02T09:45:56Z"
         }
       ]
     },
@@ -3304,7 +3530,7 @@
             "SI:zeleni-val"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:24:02Z"
+          "lastCheckedAt": "2026-12-02T10:05:27Z"
         }
       ]
     },
@@ -3341,7 +3567,7 @@
             "3769c6d7-f6e2-11e8-a471-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:54:06Z"
+          "lastCheckedAt": "2026-12-02T04:14:28Z"
         }
       ]
     },
@@ -3386,7 +3612,7 @@
             "VA:radio-vaticana-slovenscina"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:29:38Z"
+          "lastCheckedAt": "2026-12-02T01:29:45Z"
         }
       ]
     },
@@ -3425,7 +3651,7 @@
             "e0d802c3-19c6-11ea-a620-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:03:05Z"
+          "lastCheckedAt": "2026-12-01T23:49:42Z"
         }
       ]
     },
@@ -3462,7 +3688,7 @@
             "1124f6ac-f6bf-44c7-a262-b164df72311d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:06:06Z"
+          "lastCheckedAt": "2026-12-02T12:27:06Z"
         }
       ]
     },
@@ -3499,7 +3725,7 @@
             "652bc6aa-49a1-4b34-a5c0-252398e0468e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:12:19Z"
+          "lastCheckedAt": "2026-12-02T15:43:24Z"
         }
       ]
     }

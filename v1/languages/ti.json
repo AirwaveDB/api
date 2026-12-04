@@ -1,7 +1,50 @@
 {
   "code": "ti",
-  "stationCount": 1,
+  "stationCount": 3,
   "stations": [
+    {
+      "id": "awb_c25b333f1134aad07999",
+      "name": "Antenna Web Massaua",
+      "country": "ER",
+      "subdivision": "Eritrea",
+      "languages": [
+        "ar",
+        "en",
+        "ti"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "er",
+        "eritrea"
+      ],
+      "homepage": "https://tinyurl.com/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:23:01Z",
+      "streams": [
+        {
+          "id": "aws_d01c39e0bf6a301e9afc",
+          "stationId": "awb_c25b333f1134aad07999",
+          "name": "Antenna Web Massaua",
+          "country": "ER",
+          "url": "https://tinyurl.com/AntennaWebEritrea",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "760fb8e4-3262-43a2-8397-19ec579eed63"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:23:02Z"
+        }
+      ]
+    },
     {
       "id": "awb_afce12a1858ec4bc9550",
       "name": "Eri-TV",
@@ -40,7 +83,50 @@
             "eb9c8d79-43a1-4255-9bc9-38dc3a70daef"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T02:18:59Z"
+          "lastCheckedAt": "2026-12-02T03:21:56Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_08204847b1c0631f0c57",
+      "name": "Hero Radio (Eritrea)",
+      "country": "ER",
+      "subdivision": "Eritrea",
+      "languages": [
+        "ar",
+        "en",
+        "ti"
+      ],
+      "categories": [],
+      "tags": [
+        "africa",
+        "er",
+        "eritrea"
+      ],
+      "homepage": "https://a2.asurahosting.com/",
+      "favicon": "https://ui-avatars.com/api/?name=Hero+Radio+%28Eritrea%29&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T08:30:34Z",
+      "streams": [
+        {
+          "id": "aws_fd929cad11356823a6db",
+          "stationId": "awb_08204847b1c0631f0c57",
+          "name": "Hero Radio (Eritrea)",
+          "country": "ER",
+          "url": "https://a2.asurahosting.com:6790/eritrea.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "35d32144-cf32-4eda-b829-15eaa0c5f884"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:30:34Z"
         }
       ]
     }

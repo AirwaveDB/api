@@ -1,7 +1,7 @@
 {
   "code": "CU",
-  "stationCount": 26,
-  "streamCount": 27,
+  "stationCount": 32,
+  "streamCount": 33,
   "stations": [
     {
       "id": "awb_6dd8df9bd5e00373ee15",
@@ -52,7 +52,7 @@
             "fe653321-02bc-47ed-9102-f50e1abc5479"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:58:55Z"
+          "lastCheckedAt": "2026-12-02T06:14:30Z"
         }
       ]
     },
@@ -116,7 +116,7 @@
           "stationId": "awb_211762389d4b529bbdb2",
           "name": "AFN 360 Guantanamo Bay",
           "country": "CU",
-          "url": "http://22653.live.streamtheworld.com:3690/AFNE_GMO_SC",
+          "url": "http://27783.live.streamtheworld.com:3690/AFNE_GMO_SC",
           "codec": "mp3",
           "bitrate": 96,
           "protocol": "http",
@@ -128,7 +128,48 @@
             "963c3b35-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:30:15Z"
+          "lastCheckedAt": "2026-12-02T11:06:58Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_5bd2b9493ebb4dc22040",
+      "name": "Antenna Web Havana",
+      "country": "CU",
+      "subdivision": "Cuba",
+      "languages": [
+        "es"
+      ],
+      "categories": [],
+      "tags": [
+        "central-america",
+        "cu",
+        "cuba"
+      ],
+      "homepage": "https://cuba.radioantennaweb.com/",
+      "favicon": "https://ui-avatars.com/api/?name=Antenna+Web+Havana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T09:04:33Z",
+      "streams": [
+        {
+          "id": "aws_b4b83d5011e6405e493b",
+          "stationId": "awb_5bd2b9493ebb4dc22040",
+          "name": "Antenna Web Havana",
+          "country": "CU",
+          "url": "https://cuba.radioantennaweb.com/havana",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b6bbd2c4-8299-4dc8-8986-8b61f7ab50a4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T09:04:33Z"
         }
       ]
     },
@@ -167,7 +208,7 @@
             "c486f7d9-0033-476c-aeba-7110cafbb774"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:11:21Z"
+          "lastCheckedAt": "2026-12-02T06:38:31Z"
         }
       ]
     },
@@ -176,15 +217,13 @@
       "name": "Canal Radio Cruces Cienfuegos",
       "country": "CU",
       "subdivision": null,
-      "languages": [
-        "es"
-      ],
+      "languages": [],
       "categories": [],
       "tags": [],
       "homepage": "https://canalradio.caster.fm/",
       "favicon": null,
       "type": null,
-      "sourceCount": 4,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -198,15 +237,52 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "CU:canal-radio-cruces-cienfuegos",
-            "ba490e3e-bff5-4702-89a7-0015cbe2d1b1"
+            "CU:canal-radio-cruces-cienfuegos"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:30:56Z"
+          "lastCheckedAt": "2026-08-23"
+        }
+      ]
+    },
+    {
+      "id": "awb_131942fef321e96e5870",
+      "name": "CMBF – Radio Musical Nacional",
+      "country": "CU",
+      "subdivision": null,
+      "languages": [
+        "es"
+      ],
+      "categories": [],
+      "tags": [
+        "cuban music"
+      ],
+      "homepage": "https://www.cmbfradio.cu/",
+      "favicon": "https://beta.uyl.me/lab/img.php?image=5538_cmbf-radio-musical-de-cuba.b4b9f620_4emg.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-19T19:40:22Z",
+      "streams": [
+        {
+          "id": "aws_4245b100d2d23109fdb1",
+          "stationId": "awb_131942fef321e96e5870",
+          "name": "CMBF – Radio Musical Nacional",
+          "country": "CU",
+          "url": "https://securestreams7.autopo.st/?uri=https://icecast.teveo.cu/Nbtz7HT3",
+          "codec": "mp3",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "995d2b4f-bf51-45df-89bf-9a50be55f3d5"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-29T19:42:09Z"
         }
       ]
     },
@@ -253,7 +329,7 @@
             "bd958dc1-2c06-41e1-b737-6dc864375a62"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:26:49Z"
+          "lastCheckedAt": "2026-12-02T03:54:09Z"
         }
       ]
     },
@@ -299,7 +375,7 @@
             "b85c9947-7b10-4656-a08a-f0579b4a1e40"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:46:15Z"
+          "lastCheckedAt": "2026-12-02T04:36:32Z"
         }
       ]
     },
@@ -372,7 +448,7 @@
             "d6de5e49-71b0-4db7-9f33-f2fde8a0044b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:58:59Z"
+          "lastCheckedAt": "2026-12-02T14:06:20Z"
         }
       ]
     },
@@ -415,7 +491,7 @@
             "c0500a45-1322-4020-b45b-a9dd680a2787"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:28:49Z"
+          "lastCheckedAt": "2026-12-02T02:36:18Z"
         }
       ]
     },
@@ -464,6 +540,47 @@
       ]
     },
     {
+      "id": "awb_f7f1674f666d271c1298",
+      "name": "Holguín en vivo",
+      "country": "CU",
+      "subdivision": "Cuba",
+      "languages": [
+        "es"
+      ],
+      "categories": [],
+      "tags": [
+        "central-america",
+        "cu",
+        "cuba"
+      ],
+      "homepage": "https://stream1.svrdedicado.org/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstream1.svrdedicado.org&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T09:15:32Z",
+      "streams": [
+        {
+          "id": "aws_c4f0a4bf741187513112",
+          "stationId": "awb_f7f1674f666d271c1298",
+          "name": "Holguín en vivo",
+          "country": "CU",
+          "url": "https://stream1.svrdedicado.org/8334/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "46810cb9-705f-4929-9fe9-8536d4f0efd9"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T09:15:33Z"
+        }
+      ]
+    },
+    {
       "id": "awb_dd94ec2fe48e1e962e3b",
       "name": "Hostal Azul Radio",
       "country": "CU",
@@ -506,7 +623,7 @@
             "b1f7984f-d33a-45f0-bebe-83e3b12a75e1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T02:18:59Z"
+          "lastCheckedAt": "2026-12-02T07:51:59Z"
         }
       ]
     },
@@ -543,7 +660,7 @@
             "629c4148-251f-4de9-8f67-d6f255968eea"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:17:17Z"
+          "lastCheckedAt": "2026-12-02T14:31:04Z"
         }
       ]
     },
@@ -584,7 +701,7 @@
             "46012a3d-b1da-4bf8-903b-1ee003353fc6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:13:00Z"
+          "lastCheckedAt": "2026-12-01T23:39:52Z"
         }
       ]
     },
@@ -623,7 +740,7 @@
             "80b438a6-537d-468f-b365-1e376289247b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:03:01Z"
+          "lastCheckedAt": "2026-12-02T03:17:25Z"
         }
       ]
     },
@@ -668,7 +785,7 @@
             "6a4e16db-a938-4288-afc5-d5779e4ae035"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:40:15Z"
+          "lastCheckedAt": "2026-12-02T08:15:52Z"
         }
       ]
     },
@@ -713,7 +830,7 @@
             "869f7609-c8bf-4785-9b7f-64ab09908999"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T00:49:08Z"
+          "lastCheckedAt": "2026-11-29T01:49:29Z"
         }
       ]
     },
@@ -762,7 +879,7 @@
           "stationId": "awb_db9fe306457094cf569a",
           "name": "Radio Campesina Cubana",
           "country": "CU",
-          "url": "https://radiocampesinacubana.stream.laut.fm/radiocampesinacubana?t302=2026-10-27_23-15-23&uuid=60208d29-bfb6-22d2-e3a4-9521c1f7a0ec",
+          "url": "https://radiocampesinacubana.stream.laut.fm/radiocampesinacubana?uuid=87ae4d96-fa4b-40b1-b2e8-fae768b0cca2&t302=2026-12-02_08-47-59",
           "codec": "mp3",
           "bitrate": 128,
           "protocol": "https",
@@ -774,7 +891,52 @@
             "aefb9ed3-da01-4a43-94f7-4ba2ae1b5dcf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T22:17:13Z"
+          "lastCheckedAt": "2026-12-02T07:49:59Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b78b3c682e1a7f4fcd88",
+      "name": "Radio Caribe 101.7 MHz",
+      "country": "CU",
+      "subdivision": "Isla De La Juventud",
+      "languages": [
+        "es"
+      ],
+      "categories": [],
+      "tags": [
+        "101.7 fm",
+        "1220 am",
+        "cmby",
+        "icrt",
+        "radio caribe",
+        "radiocuba",
+        "revolución"
+      ],
+      "homepage": "https://www.radiocaribe.icrt.cu/",
+      "favicon": "https://cdn-profiles.tunein.com/s362470/images/bannerx.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-07T02:59:10Z",
+      "streams": [
+        {
+          "id": "aws_f7d56c394f92c03a466c",
+          "stationId": "awb_b78b3c682e1a7f4fcd88",
+          "name": "Radio Caribe 101.7 MHz",
+          "country": "CU",
+          "url": "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/dXhtHs4P",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "20a75d8f-691c-478d-82e9-a72ac9026db8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:05:13Z"
         }
       ]
     },
@@ -809,7 +971,7 @@
             "e96afa15-0e55-4389-a3de-45af37b46e00"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:28:57Z"
+          "lastCheckedAt": "2026-12-01T22:06:16Z"
         }
       ]
     },
@@ -822,9 +984,9 @@
       "categories": [],
       "tags": [],
       "homepage": "https://radio.archipielago.uno/",
-      "favicon": "https://archipielago.uno/fotos/mangle.ico",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -838,15 +1000,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "CU:radio-costa-archipielago-uno",
-            "e295f5e9-76c9-46f8-85f9-e95f4d453b8e"
+            "CU:radio-costa-archipielago-uno"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:19:27Z"
+          "lastCheckedAt": "2026-08-23"
         }
       ]
     },
@@ -891,18 +1051,84 @@
       ]
     },
     {
+      "id": "awb_74a61af9f43adc6743c7",
+      "name": "Radio Habana Cuba 102.5 MHz",
+      "country": "CU",
+      "subdivision": "La Habana",
+      "languages": [
+        "en",
+        "eo",
+        "es",
+        "fr",
+        "pt"
+      ],
+      "categories": [
+        "news",
+        "sports"
+      ],
+      "tags": [
+        "102.5 fm",
+        "11760 khz",
+        "15140 khz",
+        "6000 khz",
+        "deportes",
+        "fidel castro",
+        "news",
+        "noticias",
+        "radio habana cuba",
+        "revolución",
+        "shortwave",
+        "shortwave radio"
+      ],
+      "homepage": "https://radiohc.cu/",
+      "favicon": "https://static2.mytuner.mobi/media/tvos_radios/wBFBCeE72A.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-11T21:54:07Z",
+      "streams": [
+        {
+          "id": "aws_7b6549e85c36eb205e8a",
+          "stationId": "awb_74a61af9f43adc6743c7",
+          "name": "Radio Habana Cuba 102.5 MHz",
+          "country": "CU",
+          "url": "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/McW3fLhs",
+          "codec": "mp3",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "23f98d74-519d-4f3b-8d69-5e5a652070ef"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T22:07:07Z"
+        }
+      ]
+    },
+    {
       "id": "awb_0e05f06bba4430582c9b",
       "name": "Radio María de la Caridad",
       "country": "CU",
       "subdivision": "Santiago de Cuba",
-      "languages": [],
-      "categories": [],
-      "tags": [],
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "catholic radio",
+        "christian-gospel",
+        "cuban",
+        "roman catholic church"
+      ],
       "homepage": "https://soloist.ai/radiomariadelacaridad",
-      "favicon": null,
+      "favicon": "https://static2.mytuner.mobi/media/tvos_radios/281/radio-maria-de-la-caridad.a68835c2.png",
       "type": null,
       "sourceCount": 2,
-      "updatedAt": "2026-08-23",
+      "updatedAt": "2026-11-17T02:36:50Z",
       "streams": [
         {
           "id": "aws_ecee67861359f3f542c9",
@@ -923,7 +1149,7 @@
             "CU:radio-maria-de-la-caridad"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:52:09Z"
+          "lastCheckedAt": "2026-12-02T02:48:42Z"
         }
       ]
     },
@@ -969,7 +1195,48 @@
             "CU:radio-progreso-90-3-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T15:32:02Z"
+          "lastCheckedAt": "2026-12-02T05:51:33Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c116b211d3aafc188875",
+      "name": "Radio rdmg line",
+      "country": "CU",
+      "subdivision": "Cuba",
+      "languages": [
+        "es"
+      ],
+      "categories": [],
+      "tags": [
+        "central-america",
+        "cu",
+        "cuba"
+      ],
+      "homepage": "https://stream1.svrdedicado.org/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstream1.svrdedicado.org&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T09:57:51Z",
+      "streams": [
+        {
+          "id": "aws_71c4d874840df1eee04a",
+          "stationId": "awb_c116b211d3aafc188875",
+          "name": "Radio rdmg line",
+          "country": "CU",
+          "url": "https://stream1.svrdedicado.org:7175/",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "de330e62-7749-4caf-8ed7-7a9671777b87"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T09:57:51Z"
         }
       ]
     },
@@ -1013,7 +1280,7 @@
             "CU:radio-rebelde-1180-am"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:11:09Z"
+          "lastCheckedAt": "2026-12-02T07:30:47Z"
         }
       ]
     },
@@ -1059,7 +1326,7 @@
             "1e52cbd5-ab20-4f17-9096-caa715db1ba1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:07:18Z"
+          "lastCheckedAt": "2026-12-01T21:40:50Z"
         }
       ]
     },
@@ -1096,7 +1363,7 @@
             "aaec305b-cd90-4cd8-b4c1-f7db3df6ef6d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:15:20Z"
+          "lastCheckedAt": "2026-12-02T07:58:51Z"
         }
       ]
     }

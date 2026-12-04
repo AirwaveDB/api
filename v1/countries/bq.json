@@ -1,7 +1,7 @@
 {
   "code": "BQ",
-  "stationCount": 13,
-  "streamCount": 13,
+  "stationCount": 14,
+  "streamCount": 14,
   "stations": [
     {
       "id": "awb_9a17f95317866fe4af07",
@@ -71,7 +71,7 @@
           "country": "BQ",
           "url": "http://kadushi.westream.cloud:8100/xstream",
           "codec": "mp3",
-          "bitrate": 0,
+          "bitrate": 100,
           "protocol": "http",
           "hls": false,
           "sources": [
@@ -81,7 +81,7 @@
             "3e84059f-d864-4e15-bc25-05d3281869fc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:28:36Z"
+          "lastCheckedAt": "2026-12-02T01:45:26Z"
         }
       ]
     },
@@ -121,7 +121,7 @@
             "963327f1-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:22:15Z"
+          "lastCheckedAt": "2026-12-01T23:05:58Z"
         }
       ]
     },
@@ -158,7 +158,7 @@
             "23abc80c-ae6b-4dab-8998-28e08cca4d54"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:05:20Z"
+          "lastCheckedAt": "2026-12-02T07:52:02Z"
         }
       ]
     },
@@ -195,7 +195,7 @@
             "BQ:club-de-daltons"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:48:54Z"
+          "lastCheckedAt": "2026-12-02T07:27:42Z"
         }
       ]
     },
@@ -242,7 +242,7 @@
             "deee9775-41ff-4e36-8b1f-2b8e601eb3e7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:50:53Z"
+          "lastCheckedAt": "2026-12-02T07:56:42Z"
         }
       ]
     },
@@ -260,14 +260,13 @@
       ],
       "tags": [
         "pop",
-        "top 40",
         "top hit 40",
         "top-40"
       ],
       "homepage": "https://www.megahitfm.com/",
-      "favicon": "https://www.megahitfm.com/img/logo.png",
+      "favicon": null,
       "type": null,
-      "sourceCount": 3,
+      "sourceCount": 2,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -289,7 +288,7 @@
             "BQ:mega-hit-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:22:04Z"
+          "lastCheckedAt": "2026-12-02T00:55:26Z"
         }
       ]
     },
@@ -310,9 +309,9 @@
         "hits"
       ],
       "homepage": "https://laut.fm/radioalexfm",
-      "favicon": "https://assets.laut.fm/a06fa03c8f781b6ea0fbc821d8f55b0f?t=_640x640",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -326,15 +325,50 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "85299179-2540-4518-ae52-df930f1d9c29",
             "BQ:non-stop-hits-alex-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:11:59Z"
+          "lastCheckedAt": "2026-08-23"
+        }
+      ]
+    },
+    {
+      "id": "awb_fe686689800c40503fdd",
+      "name": "Radio Atletico Stream",
+      "country": "BQ",
+      "subdivision": "zuidholland",
+      "languages": [],
+      "categories": [],
+      "tags": [
+        "nederpop"
+      ],
+      "homepage": "https://radioatleticostream.nl/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-28T09:11:00Z",
+      "streams": [
+        {
+          "id": "aws_40ab0e4f770525e01fda",
+          "stationId": "awb_fe686689800c40503fdd",
+          "name": "Radio Atletico Stream",
+          "country": "BQ",
+          "url": "https://caster.hosting078.nl:1650/stream",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6f34f732-a350-4677-b112-07aab239bab0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-03T09:11:28Z"
         }
       ]
     },
@@ -346,18 +380,12 @@
       "languages": [
         "es"
       ],
-      "categories": [
-        "religious"
-      ],
-      "tags": [
-        "christian",
-        "cristiana",
-        "musica cristiana"
-      ],
+      "categories": [],
+      "tags": [],
       "homepage": "https://www.twr360.org/",
-      "favicon": "https://cdn.onlineradiobox.com/img/l/9/17299.v3.png",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -371,15 +399,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "24d57937-7c9a-4aa8-b3a8-3355f2b212a4",
             "BQ:radio-transmundial-bonaire-800-khz"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:56:50Z"
+          "lastCheckedAt": "2026-08-23"
         }
       ]
     },
@@ -414,7 +440,7 @@
             "ec72b9a1-6260-4671-8cf2-847292131b5f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:15:03Z"
+          "lastCheckedAt": "2026-12-02T00:39:44Z"
         }
       ]
     },
@@ -451,7 +477,7 @@
             "b04fd5c7-8f94-406f-b9ff-1c1fea28e3da"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:14:53Z"
+          "lastCheckedAt": "2026-12-01T23:48:27Z"
         }
       ]
     },
@@ -462,13 +488,11 @@
       "subdivision": "Dalfsen",
       "languages": [],
       "categories": [],
-      "tags": [
-        "piratenhits"
-      ],
+      "tags": [],
       "homepage": "https://www.studiodegroeneknuppel.nl/",
-      "favicon": "https://i.imgur.com/6ITWtFt.jpeg",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -482,15 +506,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "2ce4619e-d805-469f-9519-e25dbb7dc273",
             "BQ:studio-de-groene-knuppel"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:23:06Z"
+          "lastCheckedAt": "2026-08-23"
         }
       ]
     },
@@ -527,7 +549,7 @@
             "BQ:tropical-spice-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:38:02Z"
+          "lastCheckedAt": "2026-12-02T13:38:40Z"
         }
       ]
     }

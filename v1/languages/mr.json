@@ -1,6 +1,6 @@
 {
   "code": "mr",
-  "stationCount": 3,
+  "stationCount": 2,
   "stations": [
     {
       "id": "awb_470953329a6a8f1db63a",
@@ -43,85 +43,50 @@
             "1b118e06-bec2-404e-88e7-a5927cb6a4fc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:28:51Z"
+          "lastCheckedAt": "2026-12-02T04:16:38Z"
         }
       ]
     },
     {
-      "id": "awb_679425607fc31c8d289f",
-      "name": "FM Rainbow Mumbai",
+      "id": "awb_90fa4b435076373f3648",
+      "name": "Akashvani Pune",
       "country": "IN",
-      "subdivision": null,
+      "subdivision": "Mahārāshtra",
       "languages": [
         "hi",
         "mr"
       ],
       "categories": [],
-      "tags": [],
-      "homepage": null,
-      "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/07/fm-rainbow-mumbai.jpg",
+      "tags": [
+        "air pune",
+        "akashvani",
+        "marathi",
+        "pune"
+      ],
+      "homepage": "https://akashvani.gov.in/radio/live.php",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-01-15T06:40:24Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-11-29T16:06:01Z",
       "streams": [
         {
-          "id": "aws_80580c2749f6460054da",
-          "stationId": "awb_679425607fc31c8d289f",
-          "name": "FM Rainbow Mumbai",
+          "id": "aws_d7e97d00c64d7ca8aecf",
+          "stationId": "awb_90fa4b435076373f3648",
+          "name": "Akashvani Pune",
           "country": "IN",
-          "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio008/hlspbaudio008_Auto.m3u8",
-          "codec": "aac+",
-          "bitrate": 32,
+          "url": "https://d3hrxqn1tritdh.cloudfront.net/39d650ca0476a1fe/39d650ca0476a1fe.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
           "protocol": "https",
           "hls": true,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "04660aec-e76a-45af-a1f4-a2583b39518d",
-            "058dcaa3-ee6d-4614-9bce-0cebb25b58c8"
+            "cab7bd3c-5fad-4a33-a90a-b04ce0735e75"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:15:03Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_8a97f60eb9d2e8eceb2a",
-      "name": "Radio 4 Public Health",
-      "country": "IN",
-      "subdivision": null,
-      "languages": [
-        "hi",
-        "mr"
-      ],
-      "categories": [],
-      "tags": [],
-      "homepage": null,
-      "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/12/radio4-public-health.jpg",
-      "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-01-15T06:23:20Z",
-      "streams": [
-        {
-          "id": "aws_fbdab451467377998112",
-          "stationId": "awb_8a97f60eb9d2e8eceb2a",
-          "name": "Radio 4 Public Health",
-          "country": "IN",
-          "url": "https://cast4.my-control-panel.com/proxy/demo4usv/live",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "5485c029-a6eb-4737-9c31-2773c6ba2a39",
-            "86761f74-b2b8-4159-8122-e62dadf4937d"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:25:16Z"
+          "lastCheckedAt": "2026-11-29T16:06:02Z"
         }
       ]
     }

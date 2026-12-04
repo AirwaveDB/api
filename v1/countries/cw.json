@@ -1,7 +1,7 @@
 {
   "code": "CW",
-  "stationCount": 21,
-  "streamCount": 21,
+  "stationCount": 25,
+  "streamCount": 25,
   "stations": [
     {
       "id": "awb_f74df3de73587c97a7f9",
@@ -37,6 +37,43 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-08-23"
+        }
+      ]
+    },
+    {
+      "id": "awb_5077adf0216eb740aa96",
+      "name": "Curacao.nu",
+      "country": "CW",
+      "subdivision": null,
+      "languages": [
+        "nl"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://www.curacao.nu/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T03:02:29Z",
+      "streams": [
+        {
+          "id": "aws_3c1e43ea40f487288888",
+          "stationId": "awb_5077adf0216eb740aa96",
+          "name": "Curacao.nu",
+          "country": "CW",
+          "url": "https://media.hostin.live/audio/curacaonu.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6502f701-0950-4c90-906a-5ef1511fdfb3"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T03:02:29Z"
         }
       ]
     },
@@ -81,7 +118,7 @@
             "961f6e31-0e80-4f8a-87b3-721592fcda2e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:07:43Z"
+          "lastCheckedAt": "2026-12-02T04:44:04Z"
         }
       ]
     },
@@ -127,7 +164,7 @@
             "bf623240-80f1-42cb-ae81-b1fd2e7e9969"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:26:26Z"
+          "lastCheckedAt": "2026-12-01T23:34:53Z"
         }
       ]
     },
@@ -169,7 +206,121 @@
             "09e12efd-f96c-4f70-a407-64be9eca4747"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:20:31Z"
+          "lastCheckedAt": "2026-12-02T02:20:50Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_55e2ac8d26c61b1f3a37",
+      "name": "Hype Ambiente",
+      "country": "CW",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://hyperadio.nl/ambiente",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T12:38:28Z",
+      "streams": [
+        {
+          "id": "aws_be5577c425dae5c10c3b",
+          "stationId": "awb_55e2ac8d26c61b1f3a37",
+          "name": "Hype Ambiente",
+          "country": "CW",
+          "url": "https://stream.hyperadio.nl/ambiente.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "74f523bc-4d06-4699-bd66-91842318fe12"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T12:57:41Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_efd2062fed2aa5965d2f",
+      "name": "Hype Latina",
+      "country": "CW",
+      "subdivision": null,
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "latin"
+      ],
+      "tags": [
+        "latin",
+        "latin music"
+      ],
+      "homepage": "https://hyperadio.nl/latina",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T13:00:28Z",
+      "streams": [
+        {
+          "id": "aws_43854c6225c62f222b29",
+          "stationId": "awb_efd2062fed2aa5965d2f",
+          "name": "Hype Latina",
+          "country": "CW",
+          "url": "https://stream.hyperadio.nl/latina.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "aeddeaef-590f-4e21-ad86-2c29c53c004b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T13:00:28Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_a98b423727f491e3ab0e",
+      "name": "Hype Radio",
+      "country": "CW",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [
+        "urban"
+      ],
+      "homepage": "https://hyperadio.nl/",
+      "favicon": "https://www.hyperadio.nl/wp-content/uploads/2025/02/cropped-New_Transparent-020-scaled-1.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-02T12:34:47Z",
+      "streams": [
+        {
+          "id": "aws_81b094dcd5e4bc1e6bad",
+          "stationId": "awb_a98b423727f491e3ab0e",
+          "name": "Hype Radio",
+          "country": "CW",
+          "url": "https://stream.hyperadio.nl/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1584cdc3-7e41-4468-982f-11942404f54d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T13:00:27Z"
         }
       ]
     },
@@ -213,7 +364,7 @@
             "a9165cd1-44df-4eb0-a330-c3b3b01258ed"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:20:27Z"
+          "lastCheckedAt": "2026-12-02T04:34:08Z"
         }
       ]
     },
@@ -250,7 +401,7 @@
             "c895652a-090e-4908-86dd-d2feffef9a27"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:34:07Z"
+          "lastCheckedAt": "2026-12-02T00:19:51Z"
         }
       ]
     },
@@ -294,7 +445,7 @@
             "a2ae6442-1297-4676-95ab-4fbf8d1a5ccb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:47:03Z"
+          "lastCheckedAt": "2026-12-02T15:40:26Z"
         }
       ]
     },
@@ -336,7 +487,7 @@
             "a393b4b5-4964-4d81-bdff-9b3bc9f23081"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:36:45Z"
+          "lastCheckedAt": "2026-12-02T07:09:28Z"
         }
       ]
     },
@@ -381,7 +532,7 @@
             "CW:paradise-fm-60s-70s"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:23:09Z"
+          "lastCheckedAt": "2026-12-02T02:45:34Z"
         }
       ]
     },
@@ -426,7 +577,7 @@
             "CW:paradise-fm-80-s-90-s"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:39:36Z"
+          "lastCheckedAt": "2026-12-01T23:31:39Z"
         }
       ]
     },
@@ -470,7 +621,7 @@
             "CW:paradise-fm-disco-inferno"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:20:27Z"
+          "lastCheckedAt": "2026-12-02T07:27:39Z"
         }
       ]
     },
@@ -514,7 +665,7 @@
             "CW:paradise-fm-latin"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:35:22Z"
+          "lastCheckedAt": "2026-12-02T00:16:27Z"
         }
       ]
     },
@@ -557,7 +708,7 @@
             "a8d28ee6-dcb3-4ce9-a6ea-0ca0bfc7f721"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:40:19Z"
+          "lastCheckedAt": "2026-12-02T03:29:21Z"
         }
       ]
     },
@@ -589,7 +740,7 @@
           "country": "CW",
           "url": "http://162.243.94.61:8028/;stream.mp3",
           "codec": "mp3",
-          "bitrate": 100,
+          "bitrate": 140,
           "protocol": "http",
           "hls": false,
           "sources": [
@@ -599,7 +750,7 @@
             "960c3d38-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:57:31Z"
+          "lastCheckedAt": "2026-12-02T08:46:15Z"
         }
       ]
     },
@@ -644,7 +795,7 @@
             "dfd8b19d-76bc-4d6b-bb41-d5b452d01cdc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:36:50Z"
+          "lastCheckedAt": "2026-12-02T02:52:22Z"
         }
       ]
     },
@@ -688,7 +839,7 @@
             "CW:radio-deltha-92-7-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:54:38Z"
+          "lastCheckedAt": "2026-12-02T09:39:03Z"
         }
       ]
     },
@@ -703,7 +854,7 @@
       "homepage": "https://directmediacuracao.com/",
       "favicon": null,
       "type": null,
-      "sourceCount": 3,
+      "sourceCount": 2,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -721,11 +872,11 @@
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "14d27103-67e2-440d-bcfa-06a9b4a55150",
+            "6ab69153-2be2-48b4-bb0c-657c6edbbf22",
             "CW:radio-direct-107-1fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T02:10:17Z"
+          "lastCheckedAt": "2026-12-02T01:20:47Z"
         }
       ]
     },
@@ -760,7 +911,7 @@
             "32182b4e-cd2c-4291-821d-6a969eb7b37f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:50:18Z"
+          "lastCheckedAt": "2026-12-02T07:24:48Z"
         }
       ]
     },
@@ -795,7 +946,7 @@
             "63eba272-1614-40f4-a8b3-dee50a79cb69"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:54:00Z"
+          "lastCheckedAt": "2026-12-02T00:21:59Z"
         }
       ]
     },
@@ -839,7 +990,7 @@
             "da169b36-d453-450e-90c9-274c65c15b2c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:24:53Z"
+          "lastCheckedAt": "2026-12-02T06:03:23Z"
         }
       ]
     },
@@ -886,7 +1037,7 @@
             "CW:ritmo-antiyano-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:28:49Z"
+          "lastCheckedAt": "2026-12-02T08:51:21Z"
         }
       ]
     }

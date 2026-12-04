@@ -1,7 +1,7 @@
 {
   "code": "AL",
-  "stationCount": 107,
-  "streamCount": 108,
+  "stationCount": 115,
+  "streamCount": 116,
   "stations": [
     {
       "id": "awb_1f3279b6c4be28e9a2f8",
@@ -67,7 +67,7 @@
           "stationId": "awb_29bcc075d84e7370b240",
           "name": "93 FM",
           "country": "AL",
-          "url": "https://stream-286.surfernetwork.com/nxlpc8voddftv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJueGxwYzh2b2RkZnR2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im5oU3QtallSVE5pbGN2ZkV4Q21aRUEiLCJpYXQiOjE3OTI5Njk5NjksImV4cCI6MTc5Mjk3MDAyOX0.t5KRH4Wli9wiyYO9-byOEpAZab-Q6h_Wn8R179ujteE",
+          "url": "https://stream-179.surfernetwork.com/nxlpc8voddftv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJueGxwYzh2b2RkZnR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJJdWVIR2M3ZlJQaXhZNHFJY2Mtc3V3IiwiaWF0IjoxNzk1OTk4NjY0LCJleHAiOjE3OTU5OTg3MjR9.cjJ-93DATy4rISDCFgQRwxCw0iHUvDuTshdn19_y4bI",
           "codec": "mp3",
           "bitrate": 128,
           "protocol": "https",
@@ -79,7 +79,7 @@
             "8bc784c3-ddc2-4891-82a5-5304abee793a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T23:17:52Z"
+          "lastCheckedAt": "2026-11-30T00:31:39Z"
         }
       ]
     },
@@ -125,26 +125,13 @@
       "name": "Albania 360 Radio",
       "country": "AL",
       "subdivision": null,
-      "languages": [
-        "en",
-        "it",
-        "sq"
-      ],
-      "categories": [
-        "news",
-        "talk"
-      ],
-      "tags": [
-        "albania",
-        "culture",
-        "local talk",
-        "music",
-        "news"
-      ],
+      "languages": [],
+      "categories": [],
+      "tags": [],
       "homepage": "https://albania360.net/",
       "favicon": "https://albania360.net/wp-content/uploads/2026/07/Logo-albania360.png",
       "type": null,
-      "sourceCount": 4,
+      "sourceCount": 2,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -162,11 +149,11 @@
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "169816a6-bfd1-4843-9b38-4e7aa8db96e5",
-            "AL:albania-360-radio"
+            "AL:albania-360-radio",
+            "dce1275f-7c1b-4b34-b56b-e710e19a9259"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:37:47Z"
+          "lastCheckedAt": "2026-12-02T12:17:40Z"
         }
       ]
     },
@@ -193,7 +180,7 @@
           "country": "AL",
           "url": "http://tv.balkanweb.com:8081/news24/livestream/playlist.m3u8",
           "codec": "aac,h.264",
-          "bitrate": 674,
+          "bitrate": 692,
           "protocol": "http",
           "hls": true,
           "sources": [
@@ -203,7 +190,7 @@
             "4a75dd5d-f636-11e8-a471-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T22:37:52Z"
+          "lastCheckedAt": "2026-12-01T21:36:26Z"
         }
       ]
     },
@@ -245,7 +232,48 @@
             "7b3dc0e8-5aa2-43bb-8f0d-8a7e5f8c6597"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:25:44Z"
+          "lastCheckedAt": "2026-12-02T14:42:50Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_1d44ca615ee22d4e93db",
+      "name": "Albtimes Radio",
+      "country": "AL",
+      "subdivision": "Albania",
+      "languages": [
+        "sq"
+      ],
+      "categories": [],
+      "tags": [
+        "al",
+        "albania",
+        "eastern-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Albtimes+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:31:55Z",
+      "streams": [
+        {
+          "id": "aws_3016e3a901b742a9e7b0",
+          "stationId": "awb_1d44ca615ee22d4e93db",
+          "name": "Albtimes Radio",
+          "country": "AL",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_SC",
+          "codec": "mp3",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0c8e80d8-988e-4d82-a8b2-63d7a7fb92db"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:31:55Z"
         }
       ]
     },
@@ -288,7 +316,7 @@
             "611f262c-ce41-4722-a4a2-ae7f48582032"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:34:13Z"
+          "lastCheckedAt": "2026-11-30T01:01:18Z"
         }
       ]
     },
@@ -333,7 +361,48 @@
             "dace8d1a-c1f7-42f4-b88d-e44183af25e3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T08:38:14Z"
+          "lastCheckedAt": "2026-11-30T11:09:56Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b115685536e4211f37f9",
+      "name": "Antenna Web Tirana",
+      "country": "AL",
+      "subdivision": "Albania",
+      "languages": [
+        "sq"
+      ],
+      "categories": [],
+      "tags": [
+        "al",
+        "albania",
+        "eastern-europe"
+      ],
+      "homepage": "https://albania.radioantennaweb.com/",
+      "favicon": "https://ui-avatars.com/api/?name=Antenna+Web+Tirana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:31:56Z",
+      "streams": [
+        {
+          "id": "aws_83fce665ab3f7bb1f8c3",
+          "stationId": "awb_b115685536e4211f37f9",
+          "name": "Antenna Web Tirana",
+          "country": "AL",
+          "url": "https://albania.radioantennaweb.com/Tirana",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6faeb80f-8437-4145-b0fd-33704d0e4849"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:31:56Z"
         }
       ]
     },
@@ -377,7 +446,89 @@
             "b87b9635-7424-4643-aa1b-3cb7246608ab"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:36:32Z"
+          "lastCheckedAt": "2026-12-02T09:51:14Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6254769f1f3d62a43f69",
+      "name": "Arnisa Radio HD",
+      "country": "AL",
+      "subdivision": "Albania",
+      "languages": [
+        "sq"
+      ],
+      "categories": [],
+      "tags": [
+        "al",
+        "albania",
+        "eastern-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Arnisa+Radio+HD&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:31:55Z",
+      "streams": [
+        {
+          "id": "aws_dc06b224c062281ee270",
+          "stationId": "awb_6254769f1f3d62a43f69",
+          "name": "Arnisa Radio HD",
+          "country": "AL",
+          "url": "https://stream.zeno.fm/7vdpuvp57zhvv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8fa29366-7d1b-4047-a79c-021cc88f3f6e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:31:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b7f6d6da58c8b7e26a20",
+      "name": "AW Elbasan",
+      "country": "AL",
+      "subdivision": "Albania",
+      "languages": [
+        "sq"
+      ],
+      "categories": [],
+      "tags": [
+        "al",
+        "albania",
+        "eastern-europe"
+      ],
+      "homepage": "https://albania.radioantennaweb.com/",
+      "favicon": "https://ui-avatars.com/api/?name=AW+Elbasan&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:31:56Z",
+      "streams": [
+        {
+          "id": "aws_773f12fa3744b2a457aa",
+          "stationId": "awb_b7f6d6da58c8b7e26a20",
+          "name": "AW Elbasan",
+          "country": "AL",
+          "url": "https://albania.radioantennaweb.com/Elbasan",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8e193cf5-28f3-4035-a942-a326487a8d4d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:31:56Z"
         }
       ]
     },
@@ -422,7 +573,7 @@
             "9bb88d8d-e223-4c80-8ca2-8d6d3a3be2c7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T04:36:48Z"
+          "lastCheckedAt": "2026-11-30T04:48:46Z"
         }
       ]
     },
@@ -468,7 +619,7 @@
             "d074385f-1061-486d-95ab-aeaa51b7778d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:09:10Z"
+          "lastCheckedAt": "2026-12-02T06:39:22Z"
         }
       ]
     },
@@ -513,7 +664,48 @@
             "ff62d370-9034-4d81-94c3-ec3533997e0a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T23:17:52Z"
+          "lastCheckedAt": "2026-11-29T23:46:49Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_376758d09c8ba9e8fb28",
+      "name": "Casino",
+      "country": "AL",
+      "subdivision": "Albania",
+      "languages": [
+        "sq"
+      ],
+      "categories": [],
+      "tags": [
+        "al",
+        "albania",
+        "eastern-europe"
+      ],
+      "homepage": "https://radioking.com/",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:31:56Z",
+      "streams": [
+        {
+          "id": "aws_810b6600e0515acfba8b",
+          "stationId": "awb_376758d09c8ba9e8fb28",
+          "name": "Casino",
+          "country": "AL",
+          "url": "https://listen.radioking.com/radio/261226/stream/306193",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "74fa8ec9-ac8a-4eb5-9cfa-1317b29f2ce5"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:31:56Z"
         }
       ]
     },
@@ -526,13 +718,11 @@
         "en"
       ],
       "categories": [],
-      "tags": [
-        "chilli"
-      ],
+      "tags": [],
       "homepage": "https://media-ssl.musicradio.com/ChillMP3",
-      "favicon": "https://media-ssl.musicradio.com/favicon.ico",
+      "favicon": null,
       "type": null,
-      "sourceCount": 4,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -596,7 +786,7 @@
             "43bbf2f7-e62f-4f6a-b586-f2b30a35a21f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T23:17:52Z"
+          "lastCheckedAt": "2026-11-29T23:46:48Z"
         }
       ]
     },
@@ -645,7 +835,7 @@
             "ec45d655-294e-4432-8788-bc46c80cfb59"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T13:03:54Z"
+          "lastCheckedAt": "2026-12-01T22:58:55Z"
         },
         {
           "id": "aws_0dddcb59670b60cca6e0",
@@ -666,42 +856,7 @@
             "d366167f-96ef-4c99-9214-b9a3ab4276f5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:04:29Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_e7db7260c2776aac5340",
-      "name": "CLUB FM",
-      "country": "AL",
-      "subdivision": null,
-      "languages": [],
-      "categories": [],
-      "tags": [],
-      "homepage": "https://clubfm.al/",
-      "favicon": "https://clubfm.al/wp-content/uploads/2022/01/Logo-Club-FM-768x432.png",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-14T22:54:06Z",
-      "streams": [
-        {
-          "id": "aws_c72ca6d6a9fa23ab9301",
-          "stationId": "awb_e7db7260c2776aac5340",
-          "name": "CLUB FM",
-          "country": "AL",
-          "url": "https://cp1.sednastream.com/proxy/clubfm?mp=/stream",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "51469310-07fd-466c-a001-32620a258859"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:30:40Z"
+          "lastCheckedAt": "2026-12-01T22:01:44Z"
         }
       ]
     },
@@ -738,7 +893,7 @@
             "AL:club-fm-kosova"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:28:31Z"
+          "lastCheckedAt": "2026-12-02T01:55:21Z"
         }
       ]
     },
@@ -779,7 +934,7 @@
             "9428cc33-cc53-45aa-b005-2b8f8a7ef918"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:13:50Z"
+          "lastCheckedAt": "2026-11-30T00:31:38Z"
         }
       ]
     },
@@ -822,7 +977,7 @@
             "25133d52-0d3f-4df8-850d-2ffd594ba2ff"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T10:59:05Z"
+          "lastCheckedAt": "2026-11-30T11:20:33Z"
         }
       ]
     },
@@ -855,7 +1010,7 @@
           "country": "AL",
           "url": "http://80.90.86.194:1935/live/inradio/playlist.m3u8",
           "codec": "unknown",
-          "bitrate": 1994,
+          "bitrate": 1995,
           "protocol": "http",
           "hls": true,
           "sources": [
@@ -865,7 +1020,7 @@
             "cdad92e5-3745-4889-a433-8e86efa97602"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T08:38:14Z"
+          "lastCheckedAt": "2026-11-30T08:47:55Z"
         }
       ]
     },
@@ -938,7 +1093,7 @@
           "country": "AL",
           "url": "https://stream.zeno.fm/1nykd3t9f7qtv",
           "codec": "mp3",
-          "bitrate": 192,
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -948,7 +1103,7 @@
             "8863977c-6c4c-4398-9eab-8da32f93fc0a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:13:50Z"
+          "lastCheckedAt": "2026-11-30T00:31:43Z"
         }
       ]
     },
@@ -987,7 +1142,7 @@
             "c466015c-9df7-4e41-af5d-437461ff310d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:58:49Z"
+          "lastCheckedAt": "2026-12-02T02:29:58Z"
         }
       ]
     },
@@ -1030,7 +1185,7 @@
             "12e1505e-886d-4085-af77-3aa4f8a98b49"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T08:38:14Z"
+          "lastCheckedAt": "2026-11-30T11:20:41Z"
         }
       ]
     },
@@ -1073,7 +1228,7 @@
             "4271d7ec-504d-4dfa-b570-3ce0127c567d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T11:05:10Z"
+          "lastCheckedAt": "2026-11-30T11:20:36Z"
         }
       ]
     },
@@ -1116,7 +1271,7 @@
             "5dcb4c0a-c268-40af-a4a9-d11992034ba7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:13:50Z"
+          "lastCheckedAt": "2026-11-30T01:00:43Z"
         }
       ]
     },
@@ -1162,7 +1317,7 @@
             "43779f66-347f-44c2-aabd-4c1936bdfc7b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T08:38:14Z"
+          "lastCheckedAt": "2026-11-30T08:48:03Z"
         }
       ]
     },
@@ -1206,7 +1361,48 @@
             "15f7df1a-4936-428e-b4ac-970e2574a312"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:34:13Z"
+          "lastCheckedAt": "2026-11-30T01:00:44Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_cadff861aa78da7987c2",
+      "name": "Mango HD Radio Albania",
+      "country": "AL",
+      "subdivision": "Albania",
+      "languages": [
+        "sq"
+      ],
+      "categories": [],
+      "tags": [
+        "al",
+        "albania",
+        "eastern-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Mango+HD+Radio+Albania&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:31:56Z",
+      "streams": [
+        {
+          "id": "aws_5a25a98b46eb9ed2a041",
+          "stationId": "awb_cadff861aa78da7987c2",
+          "name": "Mango HD Radio Albania",
+          "country": "AL",
+          "url": "https://stream.zeno.fm/5mhd9qdksg8uv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ec774273-0783-4aa6-b03d-9490949fa8ca"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:31:56Z"
         }
       ]
     },
@@ -1249,7 +1445,7 @@
             "9e9507a8-751b-4b9c-8e29-fd3f0ca3fd26"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T08:38:14Z"
+          "lastCheckedAt": "2026-11-30T17:39:48Z"
         }
       ]
     },
@@ -1284,7 +1480,7 @@
             "4ddec43d-5354-4b79-a86a-f12ed37fdf7b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:43:50Z"
+          "lastCheckedAt": "2026-12-02T06:20:28Z"
         }
       ]
     },
@@ -1326,7 +1522,7 @@
             "84b1fd3c-d636-4c1f-a802-6a8442563611"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T14:16:25Z"
+          "lastCheckedAt": "2026-11-30T18:08:56Z"
         }
       ]
     },
@@ -1363,7 +1559,7 @@
             "fc1d94ce-d7bf-4953-aac8-1180c5372f19"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:05:52Z"
+          "lastCheckedAt": "2026-12-02T16:25:06Z"
         }
       ]
     },
@@ -1408,7 +1604,7 @@
             "f9a5c912-b3e0-4c11-92c2-fd8b136543d3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:14:11Z"
+          "lastCheckedAt": "2026-12-02T08:29:59Z"
         }
       ]
     },
@@ -1451,7 +1647,7 @@
             "c2caf164-c2bf-4eac-a719-ce6bd6cf25cb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T04:36:48Z"
+          "lastCheckedAt": "2026-11-30T08:48:02Z"
         }
       ]
     },
@@ -1497,7 +1693,7 @@
             "abb8a6de-bb44-4a40-8e60-6a21c92dd6b2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:34:13Z"
+          "lastCheckedAt": "2026-11-30T11:20:35Z"
         }
       ]
     },
@@ -1541,7 +1737,7 @@
             "b70ed344-6abc-4418-826b-5e8c502fc506"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T12:07:19Z"
+          "lastCheckedAt": "2026-12-02T02:26:05Z"
         }
       ]
     },
@@ -1584,7 +1780,7 @@
             "AL:phish-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:06:50Z"
+          "lastCheckedAt": "2026-12-02T02:49:38Z"
         }
       ]
     },
@@ -1630,7 +1826,7 @@
             "1b50cb68-e626-4ae5-8552-45502e50d9c1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T23:17:52Z"
+          "lastCheckedAt": "2026-11-29T23:47:15Z"
         }
       ]
     },
@@ -1665,7 +1861,7 @@
             "57e773b8-aacb-419e-83bb-1d169844dcbe"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:47:19Z"
+          "lastCheckedAt": "2026-12-02T00:49:53Z"
         }
       ]
     },
@@ -1710,7 +1906,7 @@
             "3b8149aa-f2d8-4e1e-b148-6febd7d59f88"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T23:17:52Z"
+          "lastCheckedAt": "2026-11-29T23:46:48Z"
         }
       ]
     },
@@ -1753,7 +1949,7 @@
             "3f58a25b-02ca-4adb-9d33-7fc1a14e087c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:13:59Z"
+          "lastCheckedAt": "2026-12-02T05:58:52Z"
         }
       ]
     },
@@ -1798,7 +1994,7 @@
             "ce353a1c-9cc3-4fa6-9436-ce95b93ae85b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T11:05:10Z"
+          "lastCheckedAt": "2026-11-30T11:20:37Z"
         }
       ]
     },
@@ -1840,7 +2036,7 @@
             "85931f6b-c03d-44bf-8457-92f9487d74f2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:34:13Z"
+          "lastCheckedAt": "2026-11-30T01:00:42Z"
         }
       ]
     },
@@ -1885,7 +2081,7 @@
             "207b21a1-b67e-4b52-9582-0db71b29fcdc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T04:36:48Z"
+          "lastCheckedAt": "2026-11-30T04:48:21Z"
         }
       ]
     },
@@ -1929,7 +2125,7 @@
             "2775806b-43af-48ae-bec6-2ae0d60440c8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T04:36:48Z"
+          "lastCheckedAt": "2026-11-30T04:47:45Z"
         }
       ]
     },
@@ -1974,7 +2170,7 @@
             "5467258b-6b33-4fe6-8133-cfe84b0de9d1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:13:50Z"
+          "lastCheckedAt": "2026-11-30T00:31:36Z"
         }
       ]
     },
@@ -2018,7 +2214,7 @@
             "9f61b80d-13dd-404f-909f-a8e2e75b1d06"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:13:50Z"
+          "lastCheckedAt": "2026-11-30T00:31:35Z"
         }
       ]
     },
@@ -2026,26 +2222,17 @@
       "id": "awb_225544267bbc61c4ede4",
       "name": "Radio Aksa",
       "country": "AL",
-      "subdivision": "Tirana",
+      "subdivision": "ALBANIA",
       "languages": [
         "sq"
       ],
-      "categories": [
-        "pop",
-        "rock"
-      ],
-      "tags": [
-        "balkan",
-        "classic hits pop rock",
-        "contemporary hits radio",
-        "hits",
-        "pop music"
-      ],
+      "categories": [],
+      "tags": [],
       "homepage": "https://xat.com/radioaksa",
-      "favicon": "https://u.cubeupload.com/meggi/image1778700354937.jpeg",
+      "favicon": "https://xatimg.com/image/95tgu6U2Wgkp.jpg",
       "type": null,
-      "sourceCount": 4,
-      "updatedAt": "2026-06-10T07:53:37Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-06-05T09:23:23Z",
       "streams": [
         {
           "id": "aws_04cbde965c24e5ff1f52",
@@ -2061,11 +2248,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "53e22c4d-f363-4067-95a6-40995b24c7e6",
-            "9c1346b1-1c3d-4376-85c2-c6b547e4aab0"
+            "c5fa2e7d-288a-4ce1-82cd-fc9ac101d3a1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:48:54Z"
+          "lastCheckedAt": "2026-12-02T04:34:11Z"
         }
       ]
     },
@@ -2107,7 +2293,7 @@
             "1b0feabd-d3a5-4a4f-86ee-d2b4e13d8ca1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:25:44Z"
+          "lastCheckedAt": "2026-12-02T11:27:03Z"
         }
       ]
     },
@@ -2151,7 +2337,7 @@
             "b217f64e-dde8-419b-96a2-edc302e208ab"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:13:50Z"
+          "lastCheckedAt": "2026-11-30T00:31:41Z"
         }
       ]
     },
@@ -2195,7 +2381,7 @@
             "33a078ae-dd5a-4cf5-9fd3-fcc264b9b60f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:13:50Z"
+          "lastCheckedAt": "2026-11-30T00:31:40Z"
         }
       ]
     },
@@ -2232,7 +2418,7 @@
             "AL:radio-club-fm-tirana-100-4-mhz"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:26:46Z"
+          "lastCheckedAt": "2026-12-02T04:52:26Z"
         }
       ]
     },
@@ -2277,7 +2463,7 @@
             "d93585ea-f237-4102-b37a-3ef38fb1cd6f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T04:36:48Z"
+          "lastCheckedAt": "2026-11-30T04:48:45Z"
         }
       ]
     },
@@ -2322,7 +2508,7 @@
             "393b5475-6848-47f6-b5df-c2c42f0bb02e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T23:17:52Z"
+          "lastCheckedAt": "2026-11-30T00:31:38Z"
         }
       ]
     },
@@ -2373,7 +2559,7 @@
             "ae3bf2c4-16bd-45cf-b2cb-804ca470b5a1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T14:16:25Z"
+          "lastCheckedAt": "2026-11-30T14:49:17Z"
         }
       ]
     },
@@ -2418,7 +2604,7 @@
             "f9cd3240-6f05-45a3-b7fd-1fecd2c47d1d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T04:36:48Z"
+          "lastCheckedAt": "2026-11-30T08:47:59Z"
         }
       ]
     },
@@ -2461,7 +2647,7 @@
             "db7b2459-9183-4cca-aa4e-699b820c468d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:34:13Z"
+          "lastCheckedAt": "2026-11-30T01:00:45Z"
         }
       ]
     },
@@ -2507,7 +2693,7 @@
             "1d035380-686a-4418-8ec1-e62dcf41f9bc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T23:17:52Z"
+          "lastCheckedAt": "2026-11-30T01:01:18Z"
         }
       ]
     },
@@ -2550,7 +2736,7 @@
             "e87c2e39-388e-4b4b-81ad-c07322a09795"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:13:50Z"
+          "lastCheckedAt": "2026-11-30T00:32:06Z"
         }
       ]
     },
@@ -2595,7 +2781,7 @@
             "df0057a2-3384-439b-8ae7-be4a2c675dbc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T23:17:52Z"
+          "lastCheckedAt": "2026-11-30T00:31:40Z"
         }
       ]
     },
@@ -2642,7 +2828,7 @@
             "dae10605-42ea-4f5b-b729-624ad540262d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:34:13Z"
+          "lastCheckedAt": "2026-11-30T01:01:19Z"
         }
       ]
     },
@@ -2687,7 +2873,7 @@
             "a2c21955-836f-4495-a4c5-8c3880f234ea"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:34:13Z"
+          "lastCheckedAt": "2026-11-30T01:00:41Z"
         }
       ]
     },
@@ -2721,7 +2907,7 @@
           "country": "AL",
           "url": "http://uk21freenew.listen2myradio.com:23300/;",
           "codec": "mp3",
-          "bitrate": 128,
+          "bitrate": 96,
           "protocol": "http",
           "hls": false,
           "sources": [
@@ -2731,7 +2917,7 @@
             "face265e-8a7c-44ba-9bc8-e38452c86a3c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:34:13Z"
+          "lastCheckedAt": "2026-11-30T01:01:21Z"
         }
       ]
     },
@@ -2776,7 +2962,7 @@
             "106c6a64-a440-4619-8e98-9717a1c6899c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T23:17:52Z"
+          "lastCheckedAt": "2026-11-30T01:00:42Z"
         }
       ]
     },
@@ -2819,7 +3005,7 @@
             "d4f39e60-173e-468c-9560-646541b7ea1f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T08:38:14Z"
+          "lastCheckedAt": "2026-12-02T14:36:20Z"
         }
       ]
     },
@@ -2862,7 +3048,7 @@
             "fe9f8d96-6e23-478e-8002-201edf955d77"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:13:50Z"
+          "lastCheckedAt": "2026-11-30T00:31:36Z"
         }
       ]
     },
@@ -2899,7 +3085,7 @@
             "AL:radio-logos"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:43:40Z"
+          "lastCheckedAt": "2026-12-02T04:58:05Z"
         }
       ]
     },
@@ -2945,7 +3131,7 @@
             "9ccfb431-4bc1-4cf6-a148-fd7d8bc10a4b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T10:59:05Z"
+          "lastCheckedAt": "2026-11-30T14:49:19Z"
         }
       ]
     },
@@ -2992,7 +3178,48 @@
             "815e9041-2a4b-41d2-b222-bea4d9b2f12e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T23:17:52Z"
+          "lastCheckedAt": "2026-11-29T23:47:16Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_972ea37c7dd48f6a8bf3",
+      "name": "Radio Maria",
+      "country": "AL",
+      "subdivision": "Albania",
+      "languages": [
+        "sq"
+      ],
+      "categories": [],
+      "tags": [
+        "al",
+        "albania",
+        "eastern-europe"
+      ],
+      "homepage": "https://dreamsiteradiocp2.com/",
+      "favicon": "https://ui-avatars.com/api/?name=Radio+Maria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:31:56Z",
+      "streams": [
+        {
+          "id": "aws_7a53129ea0d999156e1e",
+          "stationId": "awb_972ea37c7dd48f6a8bf3",
+          "name": "Radio Maria",
+          "country": "AL",
+          "url": "https://dreamsiteradiocp2.com/proxy/rmalbania2?mp=%2Fstream.mp3%3Fver%3D118223",
+          "codec": "mp3",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "14efcda8-9430-4bcb-9f30-b059ea9349f5"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:31:56Z"
         }
       ]
     },
@@ -3034,7 +3261,7 @@
             "3524ac56-5970-11e9-a622-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:33:25Z"
+          "lastCheckedAt": "2026-12-02T08:17:45Z"
         }
       ]
     },
@@ -3078,7 +3305,7 @@
             "b2852a34-8c19-4427-92ee-86c3c1c9fa45"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T23:17:52Z"
+          "lastCheckedAt": "2026-11-30T00:31:36Z"
         }
       ]
     },
@@ -3121,7 +3348,7 @@
             "b9769d73-d8e8-4be4-8978-43be54b2cad4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:34:13Z"
+          "lastCheckedAt": "2026-11-30T01:00:41Z"
         }
       ]
     },
@@ -3168,7 +3395,7 @@
             "d8436e8e-888d-490e-a59b-b91a2b042c9e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:34:13Z"
+          "lastCheckedAt": "2026-11-30T04:47:44Z"
         }
       ]
     },
@@ -3211,7 +3438,7 @@
             "b4e7d541-a86c-4759-8fd7-0dd73aa8bd85"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T08:38:14Z"
+          "lastCheckedAt": "2026-11-30T11:10:36Z"
         }
       ]
     },
@@ -3254,7 +3481,7 @@
             "b997e329-a7a4-4ece-9e54-d8917f67795a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:34:13Z"
+          "lastCheckedAt": "2026-11-30T01:01:19Z"
         }
       ]
     },
@@ -3299,7 +3526,7 @@
             "c82c8533-a3a2-4a6c-99d6-58a2f87fe236"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:34:13Z"
+          "lastCheckedAt": "2026-11-30T01:00:44Z"
         }
       ]
     },
@@ -3334,7 +3561,7 @@
             "bb7869b2-89f9-4b53-abe8-13530e1f67a5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:27:49Z"
+          "lastCheckedAt": "2026-12-02T03:29:14Z"
         }
       ]
     },
@@ -3378,7 +3605,7 @@
             "d8dc1854-2b4b-42c0-8a5c-f040a96786d2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T10:59:05Z"
+          "lastCheckedAt": "2026-11-30T11:20:32Z"
         }
       ]
     },
@@ -3391,9 +3618,9 @@
       "categories": [],
       "tags": [],
       "homepage": "https://www.radioplus.fm/",
-      "favicon": "https://www.radioplus.fm/Theme/Air/assets/img/radioplus.svg",
+      "favicon": null,
       "type": null,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -3407,15 +3634,13 @@
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "AL:radio-plus-102-2-fm",
-            "cce81735-f67e-47a8-8851-6ceb6c576e35"
+            "AL:radio-plus-102-2-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T00:12:34Z"
+          "lastCheckedAt": "2026-08-23"
         }
       ]
     },
@@ -3456,7 +3681,7 @@
             "57191e9d-ba42-4a45-9104-3964b27275d3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T00:49:08Z"
+          "lastCheckedAt": "2026-11-29T09:31:58Z"
         }
       ]
     },
@@ -3498,7 +3723,48 @@
             "43cdac35-c852-4322-9610-570459579d08"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T23:17:52Z"
+          "lastCheckedAt": "2026-11-29T23:47:17Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_fa83f95a07ba35888f81",
+      "name": "Radio Qyteza Cerme Sektor",
+      "country": "AL",
+      "subdivision": "Albania",
+      "languages": [
+        "sq"
+      ],
+      "categories": [],
+      "tags": [
+        "al",
+        "albania",
+        "eastern-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Radio+Qyteza+Cerme+Sektor&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:32:18Z",
+      "streams": [
+        {
+          "id": "aws_8266f682f530c1005037",
+          "stationId": "awb_fa83f95a07ba35888f81",
+          "name": "Radio Qyteza Cerme Sektor",
+          "country": "AL",
+          "url": "https://stream.radiocast.cc/listen/radio_cerma/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "20b34f94-107a-47c3-ad19-798d41d3b1a0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:32:18Z"
         }
       ]
     },
@@ -3532,7 +3798,7 @@
           "country": "AL",
           "url": "https://radiocast.ch:8000/stream",
           "codec": "mp3",
-          "bitrate": 96,
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -3542,7 +3808,7 @@
             "583302ac-b867-4cd1-9536-9a50843f7285"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T17:29:18Z"
+          "lastCheckedAt": "2026-11-30T17:40:26Z"
         }
       ]
     },
@@ -3562,13 +3828,12 @@
       ],
       "tags": [
         "electronic",
-        "pop",
-        "traditional"
+        "pop"
       ],
       "homepage": "https://radio.saranda.love/",
-      "favicon": "https://radio.saranda.love/wp-content/uploads/2024/12/cropped-radiosaranda-icon-192x192.png",
+      "favicon": null,
       "type": null,
-      "sourceCount": 3,
+      "sourceCount": 2,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -3586,11 +3851,11 @@
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "709ba5b8-276c-461e-975f-1b48fd98a64a",
+            "9e73347a-aba1-41b1-b584-112677c6a65f",
             "AL:radio-saranda"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:32:20Z"
+          "lastCheckedAt": "2026-12-02T02:46:25Z"
         }
       ]
     },
@@ -3627,7 +3892,7 @@
             "c2a284d3-1c1f-4eb8-b49c-4f5dff952d5a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:28:36Z"
+          "lastCheckedAt": "2026-12-01T22:01:38Z"
         }
       ]
     },
@@ -3668,7 +3933,7 @@
             "6bb5cffe-59ab-41e4-b57d-0dfadbb28a08"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:34:13Z"
+          "lastCheckedAt": "2026-11-30T01:01:21Z"
         }
       ]
     },
@@ -3713,7 +3978,7 @@
             "05950b1e-b836-44f8-bcd8-78fba5130e88"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T04:36:48Z"
+          "lastCheckedAt": "2026-11-30T04:48:45Z"
         }
       ]
     },
@@ -3756,7 +4021,7 @@
             "d1ba863e-b945-402a-960e-bff36a2e3416"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T04:36:48Z"
+          "lastCheckedAt": "2026-11-30T04:48:21Z"
         }
       ]
     },
@@ -3795,7 +4060,7 @@
             "654c01c2-d1a3-45dd-903e-b011e1e077b6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:09:34Z"
+          "lastCheckedAt": "2026-12-02T00:33:14Z"
         }
       ]
     },
@@ -3832,7 +4097,7 @@
             "a994c8b0-aaf3-4834-a145-4921b1cdd918"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:21:43Z"
+          "lastCheckedAt": "2026-12-02T14:46:15Z"
         }
       ]
     },
@@ -3877,7 +4142,7 @@
             "ad5bf88a-f015-4030-9ffc-588af393a5f0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T23:17:52Z"
+          "lastCheckedAt": "2026-11-30T00:31:38Z"
         }
       ]
     },
@@ -3918,7 +4183,7 @@
             "d38179cd-f111-46b2-8c95-54201ef94ce7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:13:50Z"
+          "lastCheckedAt": "2026-11-30T00:31:41Z"
         }
       ]
     },
@@ -3960,7 +4225,7 @@
             "79e8f1fa-a1cc-46af-8f0c-c1da6d8303d7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-30T23:17:52Z"
+          "lastCheckedAt": "2026-11-29T23:46:49Z"
         }
       ]
     },
@@ -4006,7 +4271,48 @@
             "ec51f6f2-e43b-4a58-8315-9e7275f41733"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T08:38:14Z"
+          "lastCheckedAt": "2026-11-30T11:10:35Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b67dac3a302c17025a96",
+      "name": "Radio Tradita",
+      "country": "AL",
+      "subdivision": "Albania",
+      "languages": [
+        "sq"
+      ],
+      "categories": [],
+      "tags": [
+        "al",
+        "albania",
+        "eastern-europe"
+      ],
+      "homepage": null,
+      "favicon": "https://ui-avatars.com/api/?name=Radio+Tradita&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:32:19Z",
+      "streams": [
+        {
+          "id": "aws_4b9a32acd437152ea784",
+          "stationId": "awb_b67dac3a302c17025a96",
+          "name": "Radio Tradita",
+          "country": "AL",
+          "url": "https://sonicpanel.totalstreaming.net:8016/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "14f584b9-f8e5-4bd1-8899-be6cbe518b9a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:32:19Z"
         }
       ]
     },
@@ -4049,7 +4355,7 @@
             "16e37948-5b12-4ce2-988b-dc687a562cc4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:13:50Z"
+          "lastCheckedAt": "2026-11-30T00:31:39Z"
         }
       ]
     },
@@ -4090,7 +4396,7 @@
             "30fc5234-78fc-4fce-a88e-e25e3e6de08d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:13:50Z"
+          "lastCheckedAt": "2026-11-30T00:31:38Z"
         }
       ]
     },
@@ -4131,7 +4437,7 @@
             "f64e4652-e4a3-4efa-9bc0-0b5885c47e0e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T00:13:50Z"
+          "lastCheckedAt": "2026-11-30T04:48:21Z"
         }
       ]
     },
@@ -4175,7 +4481,48 @@
             "c3ad851b-24c0-4db0-a34b-97df385e65f4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T08:38:14Z"
+          "lastCheckedAt": "2026-11-30T08:48:01Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_26bc5d5d9801cd3d7adb",
+      "name": "RadioDeqani",
+      "country": "AL",
+      "subdivision": "Albania",
+      "languages": [
+        "sq"
+      ],
+      "categories": [],
+      "tags": [
+        "al",
+        "albania",
+        "eastern-europe"
+      ],
+      "homepage": "https://mars.streamerr.co/",
+      "favicon": "https://ui-avatars.com/api/?name=RadioDeqani&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-01T14:32:18Z",
+      "streams": [
+        {
+          "id": "aws_5025d4c64d95533a2f5c",
+          "stationId": "awb_26bc5d5d9801cd3d7adb",
+          "name": "RadioDeqani",
+          "country": "AL",
+          "url": "https://mars.streamerr.co/8052/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "da743525-a1f7-493c-bc58-c7c8029416cf"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T14:32:18Z"
         }
       ]
     },
@@ -4218,7 +4565,7 @@
             "94c64c7f-fb62-41f3-9f00-e40ad0053377"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T04:36:48Z"
+          "lastCheckedAt": "2026-11-30T04:49:26Z"
         }
       ]
     },
@@ -4232,16 +4579,12 @@
         "it",
         "sq"
       ],
-      "categories": [
-        "public"
-      ],
-      "tags": [
-        "public radio"
-      ],
+      "categories": [],
+      "tags": [],
       "homepage": "https://radioone.al/",
       "favicon": null,
-      "type": "public",
-      "sourceCount": 2,
+      "type": null,
+      "sourceCount": 1,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -4250,20 +4593,18 @@
           "name": "RadioOne",
           "country": "AL",
           "url": "https://cp1.sednastream.com/proxy/radioone94?mp=/stream",
-          "codec": "aac+",
+          "codec": "aac",
           "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
-            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "26ff53d3-8f2f-4874-850f-3ae964e9712f",
             "AL:radioone"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:33:10Z"
+          "lastCheckedAt": "2026-08-23"
         }
       ]
     },
@@ -4298,7 +4639,7 @@
             "1203c965-72b0-44d9-93e8-0a77deb89b34"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:04:30Z"
+          "lastCheckedAt": "2026-12-02T00:36:32Z"
         }
       ]
     },
@@ -4335,44 +4676,7 @@
             "AL:sophie-caffe-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T18:48:05Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_5a02ce422ba4d159b788",
-      "name": "test",
-      "country": "AL",
-      "subdivision": null,
-      "languages": [],
-      "categories": [],
-      "tags": [
-        "djjd"
-      ],
-      "homepage": "https://ya.ru/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-14T22:54:09Z",
-      "streams": [
-        {
-          "id": "aws_2ab4c4072e2aaf0c060d",
-          "stationId": "awb_5a02ce422ba4d159b788",
-          "name": "test",
-          "country": "AL",
-          "url": "http://stream-uk1.radioparadise.com/aac-320",
-          "codec": "aac",
-          "bitrate": 320,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "8534a807-12bb-45c0-8f3c-2b4cb007c0be"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T19:27:02Z"
+          "lastCheckedAt": "2026-12-02T07:16:07Z"
         }
       ]
     },
@@ -4409,7 +4713,7 @@
             "AL:tirana-jazz-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T20:42:44Z"
+          "lastCheckedAt": "2026-12-02T01:35:16Z"
         }
       ]
     },
@@ -4446,7 +4750,7 @@
             "AL:top-albanian-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:06:50Z"
+          "lastCheckedAt": "2026-12-02T00:11:40Z"
         }
       ]
     },
@@ -4483,7 +4787,7 @@
             "ef1bc7cb-cc36-4bbd-a78b-4223f58c50e7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:26:57Z"
+          "lastCheckedAt": "2026-12-02T15:07:46Z"
         }
       ]
     },
@@ -4502,7 +4806,7 @@
       "homepage": "https://windowradio.de/",
       "favicon": "https://drive.google.com/file/d/1JXtjD91h8RmszpQiCtSsIagMsekMsj6f/view?usp=drive_link",
       "type": null,
-      "sourceCount": 3,
+      "sourceCount": 2,
       "updatedAt": "2026-08-23",
       "streams": [
         {
@@ -4524,7 +4828,7 @@
             "ea98467c-9c36-454b-9a95-7664c0e6fc34"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:22:02Z"
+          "lastCheckedAt": "2026-12-02T07:24:53Z"
         }
       ]
     },

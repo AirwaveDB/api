@@ -1,8 +1,56 @@
 {
   "code": "tel",
   "canonicalCode": "te",
-  "stationCount": 32,
+  "stationCount": 27,
   "stations": [
+    {
+      "id": "awb_9ba15c51a8ec9dbfb169",
+      "name": "Oye Radio",
+      "country": "AU",
+      "subdivision": "Queensland",
+      "languages": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ],
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "bollywood",
+        "desi",
+        "indian",
+        "news",
+        "punjabi"
+      ],
+      "homepage": "https://oye.radio/",
+      "favicon": "https://oye.radio/wp-content/uploads/2022/07/cropped-Oye-radio-logo-270x270.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-10T12:36:40Z",
+      "streams": [
+        {
+          "id": "aws_2144295707808956539a",
+          "stationId": "awb_9ba15c51a8ec9dbfb169",
+          "name": "Oye Radio",
+          "country": "AU",
+          "url": "https://stream.oye.radio/listen/oye_radio/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "022ee200-6337-418d-b497-530fb365191e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-30T14:49:16Z"
+        }
+      ]
+    },
     {
       "id": "awb_b065d36804b9c05ecb56",
       "name": "Live FM",
@@ -14,16 +62,15 @@
         "kn",
         "ml",
         "ta",
-        "te",
-        "ur"
+        "te"
       ],
       "categories": [],
       "tags": [],
       "homepage": "https://www.livefm.bh/",
       "favicon": null,
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-01-15T04:26:23Z",
+      "sourceCount": 1,
+      "updatedAt": "2026-11-17T08:46:47Z",
       "streams": [
         {
           "id": "aws_5a4880bb74d014a19c99",
@@ -39,92 +86,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "09cf6598-9899-4ff3-bb90-25bd517b7375",
             "104dc6c9-bfe7-464b-bf4f-e485a921c109"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:08:23Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_3611213331c6cf9ffcbe",
-      "name": "AIR Hyderabad A",
-      "country": "IN",
-      "subdivision": "hyderabad",
-      "languages": [
-        "te"
-      ],
-      "categories": [
-        "news",
-        "talk"
-      ],
-      "tags": [
-        "news talk"
-      ],
-      "homepage": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio032/playlist.m3u8",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T04:47:13Z",
-      "streams": [
-        {
-          "id": "aws_8459a86a1302b5d06442",
-          "stationId": "awb_3611213331c6cf9ffcbe",
-          "name": "AIR Hyderabad A",
-          "country": "IN",
-          "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio032/playlist.m3u8",
-          "codec": "aac",
-          "bitrate": 95,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "84338cd3-79a8-4da0-b454-b89ce588a89e"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T02:40:03Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_3652cb4b50c4656a089f",
-      "name": "Air radio",
-      "country": "IN",
-      "subdivision": "telangana and andhra pradesh",
-      "languages": [
-        "te"
-      ],
-      "categories": [],
-      "tags": [
-        "telugu"
-      ],
-      "homepage": "https://mintone.app/",
-      "favicon": "http://cast5.magicstreams.gr:8010/stream",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-02-09T19:19:45Z",
-      "streams": [
-        {
-          "id": "aws_dd9891a676cbd29cd0c5",
-          "stationId": "awb_3652cb4b50c4656a089f",
-          "name": "Air radio",
-          "country": "IN",
-          "url": "http://cast5.magicstreams.gr:8010/stream",
-          "codec": "mp3",
-          "bitrate": 192,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "e0c92d4d-2745-4cde-900a-67a96f1f9ebe"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:09:46Z"
+          "lastCheckedAt": "2026-12-02T11:03:01Z"
         }
       ]
     },
@@ -163,7 +128,7 @@
             "003e39e9-aee0-4941-951e-0b8441f647a6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:09:54Z"
+          "lastCheckedAt": "2026-12-01T21:44:54Z"
         }
       ]
     },
@@ -200,51 +165,7 @@
             "7907b276-d65a-46f5-bd3f-c04dadaef5ae"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T09:19:21Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_9342e92738ff955a6694",
-      "name": "Akashvani Anantapur",
-      "country": "IN",
-      "subdivision": "Andhra Pradesh",
-      "languages": [
-        "te"
-      ],
-      "categories": [
-        "news",
-        "public",
-        "talk"
-      ],
-      "tags": [
-        "news talk",
-        "public radio"
-      ],
-      "homepage": "https://newsonair.gov.in/regional-units/vijayawada/",
-      "favicon": null,
-      "type": "public",
-      "sourceCount": 1,
-      "updatedAt": "2026-08-22T07:25:52Z",
-      "streams": [
-        {
-          "id": "aws_a4264b45b409d89f342a",
-          "stationId": "awb_9342e92738ff955a6694",
-          "name": "Akashvani Anantapur",
-          "country": "IN",
-          "url": "https://radio.wavespb.com/live/3bcd83926d6c3cca/3bcd83926d6c3cca.m3u8",
-          "codec": "unknown",
-          "bitrate": 0,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "499639a1-0f5c-4d15-ac16-ce62c96b1c0a"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:15:27Z"
+          "lastCheckedAt": "2026-12-02T14:08:34Z"
         }
       ]
     },
@@ -288,7 +209,7 @@
             "32ee8080-f701-4f76-b8d2-baa4074436e0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:50:03Z"
+          "lastCheckedAt": "2026-12-02T07:03:50Z"
         }
       ]
     },
@@ -332,51 +253,7 @@
             "0bd31dcf-37aa-40bf-a553-f155dedb3fe1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:33:14Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_c1e093f8431a798e2189",
-      "name": "Akashvani Markapur",
-      "country": "IN",
-      "subdivision": "Andhra Pradesh",
-      "languages": [
-        "te"
-      ],
-      "categories": [
-        "news",
-        "public",
-        "talk"
-      ],
-      "tags": [
-        "news talk",
-        "public radio"
-      ],
-      "homepage": "https://newsonair.gov.in/regional-units/vijayawada/",
-      "favicon": null,
-      "type": "public",
-      "sourceCount": 1,
-      "updatedAt": "2026-08-22T04:46:32Z",
-      "streams": [
-        {
-          "id": "aws_58ba345d2ae84d118681",
-          "stationId": "awb_c1e093f8431a798e2189",
-          "name": "Akashvani Markapur",
-          "country": "IN",
-          "url": "https://radio.wavespb.com/live/b11784e3b37b7620/b11784e3b37b7620.m3u8",
-          "codec": "unknown",
-          "bitrate": 0,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "25eb6ac3-62c3-427a-a9d6-d6fc6c2d21cb"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T01:06:37Z"
+          "lastCheckedAt": "2026-12-02T01:36:57Z"
         }
       ]
     },
@@ -420,7 +297,7 @@
             "1d4a8127-ab20-4064-97b7-364a950bf233"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:37:40Z"
+          "lastCheckedAt": "2026-12-02T10:11:43Z"
         }
       ]
     },
@@ -464,7 +341,7 @@
             "ca9e9a51-1639-46ec-852c-4ffad6b15e66"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T03:39:36Z"
+          "lastCheckedAt": "2026-12-02T04:44:04Z"
         }
       ]
     },
@@ -508,7 +385,7 @@
             "d48b22cc-999d-44cc-80c1-22aa1f665e96"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-28T01:41:43Z"
+          "lastCheckedAt": "2026-12-02T03:06:39Z"
         }
       ]
     },
@@ -552,7 +429,7 @@
             "17adf752-cde5-45f3-a803-7ce15a60f849"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T06:43:15Z"
+          "lastCheckedAt": "2026-12-02T07:18:10Z"
         }
       ]
     },
@@ -595,7 +472,7 @@
             "b20ffe1c-edfa-4178-b4a8-268b5a5c13bf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T21:55:35Z"
+          "lastCheckedAt": "2026-12-02T04:58:02Z"
         }
       ]
     },
@@ -638,7 +515,7 @@
             "fef53827-b49b-4115-b2d9-259f8f9ff705"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:17:24Z"
+          "lastCheckedAt": "2026-12-02T07:30:33Z"
         }
       ]
     },
@@ -681,50 +558,7 @@
             "54389073-cd87-4a18-8a40-c502a2762dca"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T16:43:51Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_715c47013997bbb339ae",
-      "name": "FM Rainbow Visakhapatnam",
-      "country": "IN",
-      "subdivision": "Andhra Pradesh",
-      "languages": [
-        "te"
-      ],
-      "categories": [
-        "public"
-      ],
-      "tags": [
-        "fm rainbow",
-        "music",
-        "public radio"
-      ],
-      "homepage": "https://newsonair.gov.in/regional-units/vijayawada/",
-      "favicon": null,
-      "type": "public",
-      "sourceCount": 1,
-      "updatedAt": "2026-08-22T07:09:55Z",
-      "streams": [
-        {
-          "id": "aws_3aa044590411f3318904",
-          "stationId": "awb_715c47013997bbb339ae",
-          "name": "FM Rainbow Visakhapatnam",
-          "country": "IN",
-          "url": "https://radio.wavespb.com/live/147314c8aedf4389/147314c8aedf4389.m3u8",
-          "codec": "unknown",
-          "bitrate": 0,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "c5fd25fb-fcd0-4dc7-8b9d-0534d4ce496d"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T00:18:40Z"
+          "lastCheckedAt": "2026-12-02T02:51:28Z"
         }
       ]
     },
@@ -767,130 +601,7 @@
             "a1ca3c43-6694-46e9-830c-aa3e6d9545ef"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T23:57:10Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_ace4af2a9928dba8f35a",
-      "name": "Heartbeat FM",
-      "country": "IN",
-      "subdivision": "telangana and andhra pradesh",
-      "languages": [
-        "te"
-      ],
-      "categories": [],
-      "tags": [
-        "telugu"
-      ],
-      "homepage": "https://mintone.app/",
-      "favicon": "http://cast5.magicstreams.gr:8010/stream",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-02-09T19:13:52Z",
-      "streams": [
-        {
-          "id": "aws_afb0c9b1b2024963e90b",
-          "stationId": "awb_ace4af2a9928dba8f35a",
-          "name": "Heartbeat FM",
-          "country": "IN",
-          "url": "http://cast5.magicstreams.gr:8010/stream",
-          "codec": "mp3",
-          "bitrate": 192,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "70aea588-52c3-45f0-aad4-530fb57249d3"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:26:46Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_243c74407e362ced8988",
-      "name": "Heartbeat FM radio",
-      "country": "IN",
-      "subdivision": "telangana and andhra pradesh",
-      "languages": [
-        "te"
-      ],
-      "categories": [],
-      "tags": [
-        "telugu"
-      ],
-      "homepage": "https://mintone.app/",
-      "favicon": "http://cast5.magicstreams.gr:8010/stream",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-02-09T19:15:15Z",
-      "streams": [
-        {
-          "id": "aws_967c4f68299459a0693d",
-          "stationId": "awb_243c74407e362ced8988",
-          "name": "Heartbeat FM radio",
-          "country": "IN",
-          "url": "http://cast5.magicstreams.gr:8010/stream",
-          "codec": "mp3",
-          "bitrate": 192,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "4afc4fe4-28ce-46fd-a70a-8957dc0efc26"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T05:13:15Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_d42f38813ec3754d0122",
-      "name": "Raagam AIR 24*7",
-      "country": "IN",
-      "subdivision": "National",
-      "languages": [
-        "hi",
-        "kn",
-        "ml",
-        "ta",
-        "te",
-        "ur"
-      ],
-      "categories": [],
-      "tags": [
-        "carnatic",
-        "hindustani"
-      ],
-      "homepage": "https://newsonair.com/live/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T06:11:46Z",
-      "streams": [
-        {
-          "id": "aws_02c6f5e9d98082f9b690",
-          "stationId": "awb_d42f38813ec3754d0122",
-          "name": "Raagam AIR 24*7",
-          "country": "IN",
-          "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8",
-          "codec": "aac+",
-          "bitrate": 32,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "fdc1a164-b561-4288-b315-7e7362644d86"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:12:09Z"
+          "lastCheckedAt": "2026-12-02T11:28:10Z"
         }
       ]
     },
@@ -927,7 +638,7 @@
             "4b7b4751-4ece-4895-b108-040a890e0b30"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:08:30Z"
+          "lastCheckedAt": "2026-12-02T05:33:53Z"
         }
       ]
     },
@@ -972,44 +683,7 @@
             "f0fd4de8-46f2-44c6-aec9-1227f1366eaf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T17:17:24Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_c72bfd630f3a4a83f86d",
-      "name": "Radio Sai (Discourse Stream)",
-      "country": "IN",
-      "subdivision": null,
-      "languages": [
-        "te"
-      ],
-      "categories": [],
-      "tags": [],
-      "homepage": "https://archive.sssmediacentre.org/www/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T01:06:06Z",
-      "streams": [
-        {
-          "id": "aws_96f1ee7d8dda284dc961",
-          "stationId": "awb_c72bfd630f3a4a83f86d",
-          "name": "Radio Sai (Discourse Stream)",
-          "country": "IN",
-          "url": "http://stream.radiosai.net:8008/",
-          "codec": "mp3",
-          "bitrate": 24,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "69b161ca-519f-4756-9772-b4a95f2bf06b"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:58:30Z"
+          "lastCheckedAt": "2026-12-02T08:31:53Z"
         }
       ]
     },
@@ -1017,7 +691,7 @@
       "id": "awb_ff27f5a5555204bf1757",
       "name": "Shaiva Lahari",
       "country": "IN",
-      "subdivision": "Karnataka",
+      "subdivision": null,
       "languages": [
         "en",
         "hi",
@@ -1034,10 +708,10 @@
         "religion",
         "spirituals"
       ],
-      "homepage": "https://shaivam.org/",
+      "homepage": "https://shaivam.org/radio-shaivalahari/#gsc.tab=0",
       "favicon": "https://shaivam.org/images/shaivam-logo-2015.png",
       "type": null,
-      "sourceCount": 3,
+      "sourceCount": 2,
       "updatedAt": "2026-09-28T13:26:02Z",
       "streams": [
         {
@@ -1045,7 +719,7 @@
           "stationId": "awb_ff27f5a5555204bf1757",
           "name": "Shaiva Lahari",
           "country": "IN",
-          "url": "https://24293.live.streamtheworld.com/SP_R2925215_SC",
+          "url": "https://15113.live.streamtheworld.com/SP_R2925215_SC",
           "codec": "mp3",
           "bitrate": 128,
           "protocol": "https",
@@ -1057,7 +731,7 @@
             "da0c4636-963f-4e1e-bee0-236858201444"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-31T23:36:03Z"
+          "lastCheckedAt": "2026-12-02T14:11:06Z"
         },
         {
           "id": "aws_d89b6a8e8cd237df8e8c",
@@ -1073,11 +747,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "40c7733c-558c-498b-afa0-85262cbcc916",
-            "c31a923e-7677-4a80-bd4b-b33c1f4440c7"
+            "40c7733c-558c-498b-afa0-85262cbcc916"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T07:15:08Z"
+          "lastCheckedAt": "2026-12-02T01:29:40Z"
         }
       ]
     },
@@ -1123,7 +796,7 @@
             "b2de2f21-3619-4add-8e14-235c5589fcc1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T11:39:02Z"
+          "lastCheckedAt": "2026-12-02T00:41:48Z"
         }
       ]
     },
@@ -1171,7 +844,7 @@
             "eaf0b016-633a-11e9-a622-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T08:07:59Z"
+          "lastCheckedAt": "2026-12-02T05:33:00Z"
         }
       ]
     },
@@ -1213,7 +886,7 @@
             "964f8acd-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T14:38:51Z"
+          "lastCheckedAt": "2026-12-02T05:17:29Z"
         }
       ]
     },
@@ -1261,7 +934,7 @@
             "f09ea3fb-35a3-4683-9655-81bce09c8996"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T10:52:51Z"
+          "lastCheckedAt": "2026-12-02T04:17:22Z"
         }
       ]
     },
@@ -1303,7 +976,7 @@
             "585d5a8f-a080-44d0-8056-6305f7f7b857"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T10:25:19Z"
+          "lastCheckedAt": "2026-12-02T03:49:20Z"
         }
       ]
     },
@@ -1345,7 +1018,136 @@
             "4d0ffd4f-ad19-4f8a-8327-cd2ff889f5d3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-10-27T22:17:12Z"
+          "lastCheckedAt": "2026-12-02T05:21:52Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4aaa1e465160be72ad43",
+      "name": "Translation of the Quran in Telugu",
+      "country": "KW",
+      "subdivision": null,
+      "languages": [
+        "te"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "islam",
+        "islamic",
+        "quran",
+        "religion",
+        "telugu"
+      ],
+      "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%aa%d9%84%d8%ba%d9%88/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-03T06:37:08Z",
+      "streams": [
+        {
+          "id": "aws_0da5bd8319c93f1e3eda",
+          "stationId": "awb_4aaa1e465160be72ad43",
+          "name": "Translation of the Quran in Telugu",
+          "country": "KW",
+          "url": "https://serverkw.quran-uni.com:8130/;",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f6a516b9-fdb4-4930-b6c7-d88d389d3d07"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-03T06:51:05Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_198d1615cc20c9ebdd74",
+      "name": "SLBC Asia Service",
+      "country": "LK",
+      "subdivision": "Colombo",
+      "languages": [
+        "hi",
+        "ml",
+        "te"
+      ],
+      "categories": [],
+      "tags": [
+        "south asia service"
+      ],
+      "homepage": "https://www.slbc.lk/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-23T11:36:53Z",
+      "streams": [
+        {
+          "id": "aws_b0029424c17987c55478",
+          "stationId": "awb_198d1615cc20c9ebdd74",
+          "name": "SLBC Asia Service",
+          "country": "LK",
+          "url": "http://220.247.227.6:8000/Asiastream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6e3ced56-a215-43da-855e-0256b12b32a5"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-03T11:37:49Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_aff3aacf1ac0426132f4",
+      "name": "Voice of Truth Radio - Telugu",
+      "country": "US",
+      "subdivision": null,
+      "languages": [
+        "te"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "a cappella",
+        "christian preaching",
+        "christian teaching"
+      ],
+      "homepage": "https://truthfm.live/voice-of-truth/",
+      "favicon": "https://truth-fm.s3.amazonaws.com/wp-content/uploads/2018/08/24084818/telugu-logo-Square-1.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-11-03T01:52:32Z",
+      "streams": [
+        {
+          "id": "aws_b5a372843daadac78da9",
+          "stationId": "awb_aff3aacf1ac0426132f4",
+          "name": "Voice of Truth Radio - Telugu",
+          "country": "US",
+          "url": "https://radio.truth.fm:8000/telugu",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "37abd155-fe3b-4f48-8199-8f6d1c09e368"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-03T02:44:39Z"
         }
       ]
     },
@@ -1384,7 +1186,7 @@
             "c3e2614c-40b7-11ea-a9fa-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-01T04:09:45Z"
+          "lastCheckedAt": "2026-12-02T00:15:40Z"
         }
       ]
     }

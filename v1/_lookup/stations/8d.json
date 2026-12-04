@@ -38,7 +38,7 @@
           "AE:classical-radio-schubert"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T07:33:08Z"
+        "lastCheckedAt": "2026-12-01T23:46:38Z"
       }
     ]
   },
@@ -86,7 +86,7 @@
           "AE:exclusively-aerosmith"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T01:00:08Z"
+        "lastCheckedAt": "2026-12-02T09:50:34Z"
       }
     ]
   },
@@ -134,7 +134,7 @@
           "e8070b69-821c-408d-9f22-0fd643201c48"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T07:06:23Z"
+        "lastCheckedAt": "2026-12-02T01:37:48Z"
       }
     ]
   },
@@ -175,7 +175,7 @@
           "05b66c18-ee2d-4d54-af2c-38f221d6c7cc"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T08:23:53Z"
+        "lastCheckedAt": "2026-12-02T01:32:10Z"
       }
     ]
   },
@@ -223,7 +223,7 @@
           "AR:antena-1-91-5-fm"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T22:47:32Z"
+        "lastCheckedAt": "2026-12-02T07:10:19Z"
       }
     ]
   },
@@ -260,7 +260,7 @@
           "84348e51-d1d1-4382-8620-5de13b66c48a"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T08:35:22Z"
+        "lastCheckedAt": "2026-12-02T09:03:56Z"
       }
     ]
   },
@@ -297,7 +297,130 @@
           "82f4517e-0bc0-4f27-aa5b-9ee1f3890ed1"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T13:51:46Z"
+        "lastCheckedAt": "2026-12-02T02:49:36Z"
+      }
+    ]
+  },
+  "awb_8dbfddec84343c123c8d": {
+    "id": "awb_8dbfddec84343c123c8d",
+    "name": "Zero FM",
+    "country": "AR",
+    "subdivision": "Argentina",
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "ar",
+      "argentina",
+      "south-america"
+    ],
+    "homepage": "https://radiozero.com.ar/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiozero.com.ar&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T13:59:54Z",
+    "streams": [
+      {
+        "id": "aws_c8b815cb5e36ee2f4344",
+        "stationId": "awb_8dbfddec84343c123c8d",
+        "name": "Zero FM",
+        "country": "AR",
+        "url": "https://stream.radiozero.com.ar/default",
+        "codec": "aac+",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "c801db59-bebb-4219-8cdf-451f1779dfba"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T13:59:54Z"
+      }
+    ]
+  },
+  "awb_8d4b25b8f0317b08cf57": {
+    "id": "awb_8d4b25b8f0317b08cf57",
+    "name": "Radio Radieschen",
+    "country": "AT",
+    "subdivision": "Austria",
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "at",
+      "austria",
+      "central-europe"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T12:05:01Z",
+    "streams": [
+      {
+        "id": "aws_825645d806b8c96d9843",
+        "stationId": "awb_8d4b25b8f0317b08cf57",
+        "name": "Radio Radieschen",
+        "country": "AT",
+        "url": "https://radioradieschen.stream.kapper.net/radioradieschen",
+        "codec": "mp3",
+        "bitrate": 192,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "00267910-e18a-440c-9688-a18b6ed4ec0f"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T12:05:01Z"
+      }
+    ]
+  },
+  "awb_8dfbb9dd8ae8f59c081a": {
+    "id": "awb_8dfbb9dd8ae8f59c081a",
+    "name": "Radio Volksmusik",
+    "country": "AT",
+    "subdivision": "Austria",
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "at",
+      "austria",
+      "central-europe"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T12:04:59Z",
+    "streams": [
+      {
+        "id": "aws_abaa463f796efebb40b6",
+        "stationId": "awb_8dfbb9dd8ae8f59c081a",
+        "name": "Radio Volksmusik",
+        "country": "AT",
+        "url": "https://rautemusik-de-hz-fal-stream15.radiohost.de/volksmusik",
+        "codec": "mp3",
+        "bitrate": 192,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "6c66f5e7-3989-4836-85b9-ffcec7ba877b"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T12:04:59Z"
       }
     ]
   },
@@ -337,7 +460,7 @@
           "91df0c34-010a-4069-8e48-97a08a619deb"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T06:14:12Z"
+        "lastCheckedAt": "2026-12-01T23:32:49Z"
       }
     ]
   },
@@ -376,7 +499,48 @@
           "112660f3-120e-44ec-a701-46a6b2c7ca6d"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T08:33:10Z"
+        "lastCheckedAt": "2026-12-02T01:57:44Z"
+      }
+    ]
+  },
+  "awb_8da9ae7e5923b98f6c73": {
+    "id": "awb_8da9ae7e5923b98f6c73",
+    "name": "Free Angel 898",
+    "country": "AU",
+    "subdivision": "Australia",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "au",
+      "australia",
+      "oceania"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Free+Angel+898&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T07:25:24Z",
+    "streams": [
+      {
+        "id": "aws_ec8d62d503569000c58d",
+        "stationId": "awb_8da9ae7e5923b98f6c73",
+        "name": "Free Angel 898",
+        "country": "AU",
+        "url": "https://usa19.fastcast4u.com:9170/?type=http&nocache=1726130810",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "69ff4453-a474-4345-9c52-288ebcc9498a"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T07:25:24Z"
       }
     ]
   },
@@ -415,7 +579,7 @@
           "8e96e9b0-5dce-4156-a0eb-ca9f70a38513"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T11:04:29Z"
+        "lastCheckedAt": "2026-12-02T02:38:33Z"
       }
     ]
   },
@@ -458,7 +622,7 @@
           "905aee51-8f3a-40ec-8f13-111fe1201282"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T11:58:16Z"
+        "lastCheckedAt": "2026-12-02T01:51:06Z"
       }
     ]
   },
@@ -501,7 +665,7 @@
           "d092e2ec-e962-41d7-99c7-8ce545332561"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T14:27:07Z"
+        "lastCheckedAt": "2026-12-02T02:23:47Z"
       }
     ]
   },
@@ -542,7 +706,7 @@
           "87a7e714-a4a7-4ccb-8407-219771908a19"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T22:40:08Z"
+        "lastCheckedAt": "2026-12-02T03:01:20Z"
       }
     ]
   },
@@ -587,7 +751,7 @@
           "BA:radiopostaja-mir-me-ugorje"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T22:11:42Z"
+        "lastCheckedAt": "2026-12-02T06:25:17Z"
       }
     ]
   },
@@ -615,8 +779,8 @@
         "name": "Frequence Eghezee",
         "country": "BE",
         "url": "http://stream.fr-eghezee.be:8054/FE",
-        "codec": "aac",
-        "bitrate": 128,
+        "codec": "mp3",
+        "bitrate": 0,
         "protocol": "http",
         "hls": false,
         "sources": [
@@ -626,42 +790,7 @@
           "141a03e6-3905-4a57-979a-084c39ee301a"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T10:11:59Z"
-      }
-    ]
-  },
-  "awb_8d1d40ad0ac0434cda32": {
-    "id": "awb_8d1d40ad0ac0434cda32",
-    "name": "Radio Studio 22 Gullegem, be",
-    "country": "BE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "http://www.luister22.be/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-23T22:27:30Z",
-    "streams": [
-      {
-        "id": "aws_2df274f38c8ff84a0dbd",
-        "stationId": "awb_8d1d40ad0ac0434cda32",
-        "name": "Radio Studio 22 Gullegem, be",
-        "country": "BE",
-        "url": "http://stream.twinmedia.be:8010/;.pls",
-        "codec": "mp3",
-        "bitrate": 320,
-        "protocol": "http",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "58cae019-de8d-469a-ae31-dc60042d1d61"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T15:22:24Z"
+        "lastCheckedAt": "2026-12-02T14:24:04Z"
       }
     ]
   },
@@ -709,7 +838,7 @@
           "92e711ff-65fb-4c93-8525-a36b720c683c"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T05:49:26Z"
+        "lastCheckedAt": "2026-12-02T00:34:28Z"
       }
     ]
   },
@@ -748,7 +877,7 @@
           "32303d82-a603-413b-9b13-68a2b603f109"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T16:24:28Z"
+        "lastCheckedAt": "2026-12-02T00:09:48Z"
       }
     ]
   },
@@ -767,8 +896,8 @@
     "homepage": "https://radioplay.bg/",
     "favicon": "https://www.radioplay.bg/assets/logos/cafe.png",
     "type": null,
-    "sourceCount": 5,
-    "updatedAt": "2026-11-01T05:47:28Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-02T03:38:49Z",
     "streams": [
       {
         "id": "aws_74d9dde430e23bcd4fab",
@@ -785,11 +914,11 @@
           "verified-radio-streams"
         ],
         "sourceIds": [
-          "0cd0d5e4-41b6-485e-ad39-15250aaa18e1",
-          "BG:radioplay-cafe"
+          "BG:radioplay-cafe",
+          "d89f7a54-c6fa-4e60-a7ff-f787a4749576"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T05:47:30Z"
+        "lastCheckedAt": "2026-12-02T03:38:49Z"
       }
     ]
   },
@@ -829,7 +958,7 @@
           "666d0d87-f0fb-4b3b-8842-9753b817e3fd"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T10:26:17Z"
+        "lastCheckedAt": "2026-12-02T09:42:11Z"
       }
     ]
   },
@@ -864,7 +993,7 @@
           "ae53c96b-9b16-4036-a078-8b9169c7f30e"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T00:02:34Z"
+        "lastCheckedAt": "2026-12-02T00:17:14Z"
       }
     ]
   },
@@ -899,7 +1028,7 @@
           "e446a843-a337-4f69-93e4-547bdc63f277"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T04:58:30Z"
+        "lastCheckedAt": "2026-12-01T22:12:52Z"
       }
     ]
   },
@@ -934,42 +1063,7 @@
           "7360b558-8f9d-4397-9996-92c531d85b73"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-31T23:11:53Z"
-      }
-    ]
-  },
-  "awb_8d69a983f86b0a4359f5": {
-    "id": "awb_8d69a983f86b0a4359f5",
-    "name": "Imperial FM",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "http://www.imperial.fm.br/",
-    "favicon": "https://static-media.streema.com/media/cache/63/29/63291799869f7e4940704ef789f44219.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z",
-    "streams": [
-      {
-        "id": "aws_6daa240363b244b2f0d3",
-        "stationId": "awb_8d69a983f86b0a4359f5",
-        "name": "Imperial FM",
-        "country": "BR",
-        "url": "http://elle.martinspier.io/hls/imperial.m3u8",
-        "codec": "mp4",
-        "bitrate": 0,
-        "protocol": "http",
-        "hls": true,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "84723061-7f45-4ac6-b724-06eb68fdccfe"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T09:27:01Z"
+        "lastCheckedAt": "2026-12-02T05:29:42Z"
       }
     ]
   },
@@ -992,25 +1086,6 @@
     "updatedAt": "2026-08-24",
     "streams": [
       {
-        "id": "aws_7b3163ce1ff6ec71c003",
-        "stationId": "awb_8deddc4a495309e0b168",
-        "name": "Itapema FM Floreanopolis",
-        "country": "BR",
-        "url": "https://26493.live.streamtheworld.com/ITA_FLO.mp3",
-        "codec": "mp3",
-        "bitrate": 96,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "3e91e23a-bde5-43cc-a244-ce4d27cd0c2f"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T18:58:59Z"
-      },
-      {
         "id": "aws_6b3a1c14984df0cc5d58",
         "stationId": "awb_8deddc4a495309e0b168",
         "name": "Itapema FM Floreanopolis",
@@ -1021,53 +1096,15 @@
         "protocol": "https",
         "hls": false,
         "sources": [
+          "radio-browser",
           "verified-radio-streams"
         ],
         "sourceIds": [
+          "3e91e23a-bde5-43cc-a244-ce4d27cd0c2f",
           "BR:itapema-fm-floreanopolis"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-08-24"
-      }
-    ]
-  },
-  "awb_8d7c9c16c039cd5bca74": {
-    "id": "awb_8d7c9c16c039cd5bca74",
-    "name": "Jovem Pan FM - Sorocaba 91.1",
-    "country": "BR",
-    "subdivision": "São Paulo",
-    "languages": [],
-    "categories": [
-      "news"
-    ],
-    "tags": [
-      "local news",
-      "news"
-    ],
-    "homepage": "https://jovempan.com.br/afiliada/sorocaba-fm",
-    "favicon": "https://s.jpimg.com.br/wp-content/themes/jovempan/assets/build/images/favicons/apple-touch-icon.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z",
-    "streams": [
-      {
-        "id": "aws_d0a1eafe71daf79f6e2c",
-        "stationId": "awb_8d7c9c16c039cd5bca74",
-        "name": "Jovem Pan FM - Sorocaba 91.1",
-        "country": "BR",
-        "url": "https://cast2.hoost.com.br:8039/stream",
-        "codec": "mp3",
-        "bitrate": 128,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "fd792bab-3d55-4396-9c5d-81e122eb5edd"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T00:11:33Z"
+        "lastCheckedAt": "2026-12-01T22:25:44Z"
       }
     ]
   },
@@ -1102,7 +1139,7 @@
           "22476f57-1d03-4718-a56e-c3d1f58f2e0f"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T17:38:58Z"
+        "lastCheckedAt": "2026-12-02T02:31:36Z"
       }
     ]
   },
@@ -1147,7 +1184,7 @@
           "b30a4855-02c0-4fbf-95db-fde57d0fc06a"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T09:33:29Z"
+        "lastCheckedAt": "2026-12-02T11:02:55Z"
       }
     ]
   },
@@ -1186,42 +1223,48 @@
           "d003d1f3-380e-451d-ad8f-2810ec731c60"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T03:00:47Z"
+        "lastCheckedAt": "2026-12-02T01:11:29Z"
       }
     ]
   },
-  "awb_8d9cb68a02cdab33056f": {
-    "id": "awb_8d9cb68a02cdab33056f",
-    "name": "Rádio UFG 88,5 FM",
+  "awb_8da92fc18a255cd449b9": {
+    "id": "awb_8da92fc18a255cd449b9",
+    "name": "Verdes Mares FM 87,9",
     "country": "BR",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "Brazil",
+    "languages": [
+      "pt"
+    ],
     "categories": [],
-    "tags": [],
-    "homepage": "https://www.radio.ufg.br/",
-    "favicon": "https://files.cercomp.ufg.br/weby/up/120/o/V_B.png",
+    "tags": [
+      "br",
+      "brazil",
+      "south-america"
+    ],
+    "homepage": "https://streaminghd.net.br/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstreaminghd.net.br&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-04-19T05:34:23Z",
+    "updatedAt": "2026-12-02T13:41:59Z",
     "streams": [
       {
-        "id": "aws_14493e173b870b59c1ef",
-        "stationId": "awb_8d9cb68a02cdab33056f",
-        "name": "Rádio UFG 88,5 FM",
+        "id": "aws_24a26ff25e9c96a36e27",
+        "stationId": "awb_8da92fc18a255cd449b9",
+        "name": "Verdes Mares FM 87,9",
         "country": "BR",
-        "url": "https://streaming.ufg.br:8443/radiouniversitaria",
-        "codec": "aac",
-        "bitrate": 160,
+        "url": "https://player.streaminghd.net.br/ssl.php?p=7122&s=stm2",
+        "codec": "mp3",
+        "bitrate": 128,
         "protocol": "https",
         "hls": false,
         "sources": [
           "radio-browser"
         ],
         "sourceIds": [
-          "f6f9eec3-70e3-46ca-ad9b-c92751933683"
+          "1b058b86-8697-42ba-b63c-2885e99b40af"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T20:11:02Z"
+        "lastCheckedAt": "2026-12-02T13:41:59Z"
       }
     ]
   },
@@ -1265,50 +1308,170 @@
           "ab623c89-651e-49e6-8f78-714a2c260a90"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-31T23:09:47Z"
+        "lastCheckedAt": "2026-12-02T14:08:21Z"
       }
     ]
   },
-  "awb_8d11f3c0b6bef1b44cc9": {
-    "id": "awb_8d11f3c0b6bef1b44cc9",
-    "name": "CKIS \"KISS 92.5\" Toronto, ON",
+  "awb_8d06448bf3a6efba1320": {
+    "id": "awb_8d06448bf3a6efba1320",
+    "name": "Asher Radio",
     "country": "CA",
-    "subdivision": "Ontario",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "canada",
+      "canadian"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Asher+Radio&background=c8102e&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T00:55:46Z",
+    "streams": [
+      {
+        "id": "aws_698c04b5d96579cf0eb8",
+        "stationId": "awb_8d06448bf3a6efba1320",
+        "name": "Asher Radio",
+        "country": "CA",
+        "url": "https://stream.zeno.fm/nqopyg9rwulvv",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "ca055f2f-a4ec-483b-98db-6de1c5572b58"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T00:55:46Z"
+      }
+    ]
+  },
+  "awb_8dfbf89cdb7877ac957f": {
+    "id": "awb_8dfbf89cdb7877ac957f",
+    "name": "CFNK FM 89.9",
+    "country": "CA",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "canada",
+      "canadian"
+    ],
+    "homepage": "https://cfnk.streamon.fm/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fcfnk.streamon.fm&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T00:56:20Z",
+    "streams": [
+      {
+        "id": "aws_8701e8445e4e16e85b84",
+        "stationId": "awb_8dfbf89cdb7877ac957f",
+        "name": "CFNK FM 89.9",
+        "country": "CA",
+        "url": "https://cfnk.streamon.fm/CFNK-24k.aac?type=",
+        "codec": "aac+",
+        "bitrate": 32,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "898bba90-b920-4961-813a-6140fd46dc92"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T00:56:20Z"
+      }
+    ]
+  },
+  "awb_8ded7317ff694d79ed43": {
+    "id": "awb_8ded7317ff694d79ed43",
+    "name": "CHVN",
+    "country": "CA",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "canada",
+      "canadian"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=CHVN&background=c8102e&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T00:58:55Z",
+    "streams": [
+      {
+        "id": "aws_150f9068e5c19418e0f5",
+        "stationId": "awb_8ded7317ff694d79ed43",
+        "name": "CHVN",
+        "country": "CA",
+        "url": "https://goldenwest.leanstream.co/CHVNFM",
+        "codec": "aac+",
+        "bitrate": 64,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "5a8b3844-7efb-444a-b193-803d9f44b5ea"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T00:58:55Z"
+      }
+    ]
+  },
+  "awb_8dd183defe65590d6cf7": {
+    "id": "awb_8dd183defe65590d6cf7",
+    "name": "Country 106.1",
+    "country": "CA",
+    "subdivision": null,
     "languages": [
       "en"
     ],
     "categories": [
-      "pop"
+      "country"
     ],
     "tags": [
-      "contemporary hits",
-      "rogers media",
-      "top 40"
+      "canada",
+      "canadian",
+      "country"
     ],
-    "homepage": "https://www.kiss925.com/",
-    "favicon": "https://upload.wikimedia.org/wikipedia/en/thumb/7/7a/KiSS_92.5_Logo.png/150px-KiSS_92.5_Logo.png",
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Country+106.1&background=c8102e&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:31:41Z",
+    "updatedAt": "2026-12-02T00:59:11Z",
     "streams": [
       {
-        "id": "aws_495c39630570443cc634",
-        "stationId": "awb_8d11f3c0b6bef1b44cc9",
-        "name": "CKIS \"KISS 92.5\" Toronto, ON",
+        "id": "aws_73fc6f2f412ea606ca14",
+        "stationId": "awb_8dd183defe65590d6cf7",
+        "name": "Country 106.1",
         "country": "CA",
-        "url": "https://rogers-hls.leanstream.co/rogers/tor925.stream/playlist.m3u8",
+        "url": "https://fsn-ais-relay4.leanstream.co/goldenwest/CKSEFM.stream/playlist.m3u8",
         "codec": "aac+",
-        "bitrate": 48,
+        "bitrate": 63,
         "protocol": "https",
         "hls": true,
         "sources": [
           "radio-browser"
         ],
         "sourceIds": [
-          "6a38a4f5-3c66-413e-b3e2-33d0b1420e0a"
+          "65ae8e20-063a-43e0-847b-89bf18743b46"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T10:05:20Z"
+        "lastCheckedAt": "2026-12-02T00:59:11Z"
       }
     ]
   },
@@ -1343,7 +1506,55 @@
           "a0bfa555-1fcb-42bc-afb4-ac73ada2266e"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T01:26:57Z"
+        "lastCheckedAt": "2026-12-02T09:18:01Z"
+      }
+    ]
+  },
+  "awb_8da8a985bbfbf62a9190": {
+    "id": "awb_8da8a985bbfbf62a9190",
+    "name": "KracRadio Ambient",
+    "country": "CA",
+    "subdivision": "Quebec",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "categories": [
+      "ambient",
+      "electronic"
+    ],
+    "tags": [
+      "ambient",
+      "chillout",
+      "downtempo",
+      "electronic",
+      "instrumental",
+      "modular"
+    ],
+    "homepage": "https://kracradio.com/channel/ambient",
+    "favicon": "https://kracradio.com/directory-logos/ambient.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-11-04T15:29:55Z",
+    "streams": [
+      {
+        "id": "aws_812ecf9f6fb7962ce9ff",
+        "stationId": "awb_8da8a985bbfbf62a9190",
+        "name": "KracRadio Ambient",
+        "country": "CA",
+        "url": "https://stream.kracradio.com/listen/ambient/radio.mp3",
+        "codec": "mp3",
+        "bitrate": 192,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "057fbc4e-6c9d-4159-a9cc-fd4c48883619"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-11-29T16:04:07Z"
       }
     ]
   },
@@ -1378,7 +1589,47 @@
           "a6348a3d-8c75-4dd9-bf7a-d65bd21d7a4b"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T23:43:14Z"
+        "lastCheckedAt": "2026-12-02T06:59:25Z"
+      }
+    ]
+  },
+  "awb_8dc5312c7214a048284d": {
+    "id": "awb_8dc5312c7214a048284d",
+    "name": "Today's Office Mix Radio",
+    "country": "CA",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "canada",
+      "canadian"
+    ],
+    "homepage": "https://ithaca.cdnstream.com/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fithaca.cdnstream.com&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T01:10:07Z",
+    "streams": [
+      {
+        "id": "aws_0ffd7b86467db885c009",
+        "stationId": "awb_8dc5312c7214a048284d",
+        "name": "Today's Office Mix Radio",
+        "country": "CA",
+        "url": "https://ithaca.cdnstream.com/1697_192",
+        "codec": "mp3",
+        "bitrate": 192,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "b0bdc85b-9ef1-428d-acff-fd1b84359c09"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T01:10:07Z"
       }
     ]
   },
@@ -1421,7 +1672,7 @@
           "962a7066-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T08:25:57Z"
+        "lastCheckedAt": "2026-12-01T23:29:21Z"
       }
     ]
   },
@@ -1460,7 +1711,94 @@
           "4b407263-550e-46c9-82dc-c26a69a8c51e"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T00:08:12Z"
+        "lastCheckedAt": "2026-12-02T11:28:16Z"
+      }
+    ]
+  },
+  "awb_8dd88bd44d41cc8f0012": {
+    "id": "awb_8dd88bd44d41cc8f0012",
+    "name": "COUNTRY MUSIC",
+    "country": "CH",
+    "subdivision": "Switzerland",
+    "languages": [
+      "de",
+      "fr",
+      "it"
+    ],
+    "categories": [],
+    "tags": [
+      "ch",
+      "switzerland",
+      "western-europe"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T12:31:35Z",
+    "streams": [
+      {
+        "id": "aws_123e3f87b05b733f1506",
+        "stationId": "awb_8dd88bd44d41cc8f0012",
+        "name": "COUNTRY MUSIC",
+        "country": "CH",
+        "url": "https://countrymusic.stream.laut.fm/countrymusic",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "7de185e1-75b2-4633-848d-64e0bca3d563"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T12:31:36Z"
+      }
+    ]
+  },
+  "awb_8d28accb2e2283a90d52": {
+    "id": "awb_8d28accb2e2283a90d52",
+    "name": "FLASHBACK FM Nonstop",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "pop"
+    ],
+    "homepage": "https://www.flashbackfm.ch/",
+    "favicon": "https://static.az-cdn.ch/__ip/dpAbpcmmX4ae6pPbhPDpt4DfVkY/b038c1e62c57cd750fdcfb0b277bdfd2b10f3e79/remote.adjust.rotate=0&remote.size.w=2940&remote.size.h=1480&local.crop.h=1188&local.crop.w=1188&local.crop.x=883&local.crop.y=148&r=2,n-mobile2x-1x1",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T07:38:59Z",
+    "streams": [
+      {
+        "id": "aws_1fda9d2bd3728b25216d",
+        "stationId": "awb_8d28accb2e2283a90d52",
+        "name": "FLASHBACK FM Nonstop",
+        "country": "CH",
+        "url": "https://stream.streambase.ch/ffmnnstp/mp3-192/",
+        "codec": "mp3",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "dfcdc7ae-4cb7-4434-a09f-9fdd62cc3fc7"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T07:39:00Z"
       }
     ]
   },
@@ -1470,16 +1808,12 @@
     "country": "CH",
     "subdivision": null,
     "languages": [],
-    "categories": [
-      "news"
-    ],
-    "tags": [
-      "local news"
-    ],
+    "categories": [],
+    "tags": [],
     "homepage": "https://radiofr.ch/",
-    "favicon": "https://radiofr.ch/favicons/apple-touch-icon.png",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24",
     "streams": [
       {
@@ -1493,15 +1827,13 @@
         "protocol": "https",
         "hls": false,
         "sources": [
-          "radio-browser",
           "verified-radio-streams"
         ],
         "sourceIds": [
-          "CH:radio-fribourg",
-          "e2af125a-58df-4264-9d82-589d96a7ab39"
+          "CH:radio-fribourg"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-31T23:56:06Z"
+        "lastCheckedAt": "2026-08-24"
       }
     ]
   },
@@ -1542,7 +1874,7 @@
           "962769ff-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T23:18:26Z"
+        "lastCheckedAt": "2026-12-02T01:19:44Z"
       }
     ]
   },
@@ -1577,7 +1909,7 @@
           "03e76c7f-17ca-466f-9d56-832e788dd834"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T04:46:48Z"
+        "lastCheckedAt": "2026-12-02T10:00:40Z"
       }
     ]
   },
@@ -1616,7 +1948,48 @@
           "f34c324e-b817-4ae6-a023-5ae26ea04727"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T15:38:46Z"
+        "lastCheckedAt": "2026-12-02T09:18:07Z"
+      }
+    ]
+  },
+  "awb_8d2398c7ad0c15711f07": {
+    "id": "awb_8d2398c7ad0c15711f07",
+    "name": "Radio Rehobot",
+    "country": "CL",
+    "subdivision": "Chile",
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "chile",
+      "cl",
+      "south-america"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Radio+Rehobot&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T12:34:05Z",
+    "streams": [
+      {
+        "id": "aws_d48f82ce480354a9bf7c",
+        "stationId": "awb_8d2398c7ad0c15711f07",
+        "name": "Radio Rehobot",
+        "country": "CL",
+        "url": "https://audio0.tustreaming.cl/7420/stream",
+        "codec": "aac",
+        "bitrate": 64,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "6cde64af-cf2d-4fe0-9351-b42409cefba7"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T12:34:06Z"
       }
     ]
   },
@@ -1655,7 +2028,7 @@
           "ecbe92bf-a35b-439f-8bcf-55da0ece14ee"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T05:00:38Z"
+        "lastCheckedAt": "2026-12-02T03:31:32Z"
       }
     ]
   },
@@ -1697,7 +2070,7 @@
           "58dabba6-2908-4b8d-89d0-3a2df76a21e4"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T09:35:04Z"
+        "lastCheckedAt": "2026-12-02T07:21:38Z"
       }
     ]
   },
@@ -1738,7 +2111,7 @@
           "6bee0c53-6eee-4a3c-ac02-a627ec3f1fb7"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-31T23:16:11Z"
+        "lastCheckedAt": "2026-12-02T02:05:10Z"
       }
     ]
   },
@@ -1778,7 +2151,7 @@
           "14ca09aa-9291-4ebc-b0f9-0ff427a93f1b"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T14:20:55Z"
+        "lastCheckedAt": "2026-12-02T16:29:17Z"
       }
     ]
   },
@@ -1820,7 +2193,7 @@
           "2f380320-0fdf-4225-8498-810c65879867"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T04:09:45Z"
+        "lastCheckedAt": "2026-12-02T15:45:47Z"
       }
     ]
   },
@@ -1860,7 +2233,7 @@
           "b4108384-8272-4c4d-b302-4a11a7106d01"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T18:43:50Z"
+        "lastCheckedAt": "2026-12-02T09:49:30Z"
       }
     ]
   },
@@ -1899,7 +2272,7 @@
           "a8639110-48d9-444e-8b8a-743b5663affc"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T12:57:05Z"
+        "lastCheckedAt": "2026-12-02T06:55:04Z"
       }
     ]
   },
@@ -1938,7 +2311,7 @@
           "1697206a-f8d9-466b-8d65-7223966bff4a"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T20:09:02Z"
+        "lastCheckedAt": "2026-12-02T00:19:53Z"
       }
     ]
   },
@@ -1977,7 +2350,7 @@
           "4f09fca0-557c-4065-aa89-78aefc64a82d"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T00:05:17Z"
+        "lastCheckedAt": "2026-12-02T06:55:07Z"
       },
       {
         "id": "aws_f125f48de64ad20dccac",
@@ -1996,7 +2369,171 @@
           "7b19084a-18f8-4c9f-8b2b-190a23274570"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T17:44:01Z"
+        "lastCheckedAt": "2026-12-01T22:25:51Z"
+      }
+    ]
+  },
+  "awb_8dbf33931950b6e25ba6": {
+    "id": "awb_8dbf33931950b6e25ba6",
+    "name": "Hernan pc music",
+    "country": "CO",
+    "subdivision": "Colombia",
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "co",
+      "colombia",
+      "south-america"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Hernan+pc+music&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T11:10:45Z",
+    "streams": [
+      {
+        "id": "aws_45e30d627d35f5773cac",
+        "stationId": "awb_8dbf33931950b6e25ba6",
+        "name": "Hernan pc music",
+        "country": "CO",
+        "url": "https://stream-178.surfernetwork.com/cvevmukp1uhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjdmV2bXVrcDF1aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlBmaVZKVURCU3FTbGRNSWVCaFBIUWciLCJpYXQiOjE3OTYyMDk4MTIsImV4cCI6MTc5NjIwOTg3Mn0.GAGNcStAKBmYV_QXNXrSqn9ZRGO3DGAXhdlzvVM7LSE",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "30ef6c43-f1e0-447f-9004-725aef81111a"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T11:10:45Z"
+      }
+    ]
+  },
+  "awb_8d5a9443fcf30e4d2d8d": {
+    "id": "awb_8d5a9443fcf30e4d2d8d",
+    "name": "La Mía",
+    "country": "CO",
+    "subdivision": "Colombia",
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "co",
+      "colombia",
+      "south-america"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=La+M%C3%ADa&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T11:19:23Z",
+    "streams": [
+      {
+        "id": "aws_c2d99866b63e53a196e0",
+        "stationId": "awb_8d5a9443fcf30e4d2d8d",
+        "name": "La Mía",
+        "country": "CO",
+        "url": "https://stream.zeno.fm/xku3eezv1a0uv",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "a92ca0f5-b74e-4253-aa2a-e5837d961fea"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T11:19:23Z"
+      }
+    ]
+  },
+  "awb_8d537437a947d5b27429": {
+    "id": "awb_8d537437a947d5b27429",
+    "name": "La Roca Estación del Cielo",
+    "country": "CO",
+    "subdivision": "Colombia",
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "co",
+      "colombia",
+      "south-america"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=La+Roca+Estaci%C3%B3n+del+Cielo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T11:22:26Z",
+    "streams": [
+      {
+        "id": "aws_3de2568e27ed520ae8fd",
+        "stationId": "awb_8d537437a947d5b27429",
+        "name": "La Roca Estación del Cielo",
+        "country": "CO",
+        "url": "https://stream.zeno.fm/1mahk948xzzuv",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "66e36c7f-bbfb-4c0c-a98b-813c4b3f84a9"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T11:22:27Z"
+      }
+    ]
+  },
+  "awb_8d10aa65858f1405a7ec": {
+    "id": "awb_8d10aa65858f1405a7ec",
+    "name": "La Zona Gris",
+    "country": "CO",
+    "subdivision": "Colombia",
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "co",
+      "colombia",
+      "south-america"
+    ],
+    "homepage": "https://lazonagrisrock.com/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Flazonagrisrock.com&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T11:24:59Z",
+    "streams": [
+      {
+        "id": "aws_606506b02115acb62322",
+        "stationId": "awb_8d10aa65858f1405a7ec",
+        "name": "La Zona Gris",
+        "country": "CO",
+        "url": "https://lazonagrisrock.com/envivo/",
+        "codec": "mp3",
+        "bitrate": 160,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "cd791977-2050-413d-8b22-e78d0653656e"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T11:24:59Z"
       }
     ]
   },
@@ -2037,7 +2574,48 @@
           "7ad92779-0d2d-4777-932b-02a6adf5d7f6"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T22:07:24Z"
+        "lastCheckedAt": "2026-12-02T09:51:18Z"
+      }
+    ]
+  },
+  "awb_8de973259f05ed6033ad": {
+    "id": "awb_8de973259f05ed6033ad",
+    "name": "Radio Chigorodo Online",
+    "country": "CO",
+    "subdivision": "Colombia",
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "co",
+      "colombia",
+      "south-america"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Radio+Chigorodo+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T12:01:15Z",
+    "streams": [
+      {
+        "id": "aws_70835580894f3d16a844",
+        "stationId": "awb_8de973259f05ed6033ad",
+        "name": "Radio Chigorodo Online",
+        "country": "CO",
+        "url": "https://stream-177.surfernetwork.com/6ft4xwe9kfhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2ZnQ0eHdlOWtmaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkRFVlBmUVFDUXhPNkp1bzFxTFIxYmciLCJpYXQiOjE3OTYyMTI4NTQsImV4cCI6MTc5NjIxMjkxNH0.x3N2spf0JHWmZx1eI8nfb82QQxRgCj7XNp8w__3E_m0",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "4a341ba5-c614-4c4c-b446-352aba780099"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T12:01:15Z"
       }
     ]
   },
@@ -2078,7 +2656,7 @@
           "50392a4c-2913-43be-b3f2-10bc20c6e052"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T19:31:31Z"
+        "lastCheckedAt": "2026-12-01T22:03:00Z"
       }
     ]
   },
@@ -2121,7 +2699,7 @@
           "9660917f-ce43-11e8-a54a-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T10:11:59Z"
+        "lastCheckedAt": "2026-12-02T04:41:53Z"
       }
     ]
   },
@@ -2165,7 +2743,7 @@
           "1439b51e-70dc-4335-92c5-d100609ce81c"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-29T03:40:31Z"
+        "lastCheckedAt": "2026-11-28T20:14:16Z"
       }
     ]
   },
@@ -2205,51 +2783,7 @@
           "b13ea46f-9a4e-4a42-a16f-0c5e3da82657"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T03:41:47Z"
-      }
-    ]
-  },
-  "awb_8d74847f87d0c6ef31e7": {
-    "id": "awb_8d74847f87d0c6ef31e7",
-    "name": "Fajn Fresh Radio",
-    "country": "CZ",
-    "subdivision": null,
-    "languages": [
-      "cs"
-    ],
-    "categories": [
-      "electronic",
-      "pop"
-    ],
-    "tags": [
-      "dance",
-      "house",
-      "pop"
-    ],
-    "homepage": "https://radia.cz/radio-fajn-radio-fresh-playlist",
-    "favicon": "https://radia.cz/favicon.ico",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:47:11Z",
-    "streams": [
-      {
-        "id": "aws_4e2761f02640074ae3fa",
-        "stationId": "awb_8d74847f87d0c6ef31e7",
-        "name": "Fajn Fresh Radio",
-        "country": "CZ",
-        "url": "http://mp3stream4.abradio.cz/fajnfresh64.mp3",
-        "codec": "mp3",
-        "bitrate": 64,
-        "protocol": "http",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "5d37c750-97ad-4305-9c0b-9a6a6cb02100"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T04:44:24Z"
+        "lastCheckedAt": "2026-12-02T02:05:50Z"
       }
     ]
   },
@@ -2305,7 +2839,7 @@
           "DE:deutschrap-charts-by-rautemusik-rm-fm"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T05:59:52Z"
+        "lastCheckedAt": "2026-12-02T08:02:01Z"
       }
     ]
   },
@@ -2359,7 +2893,7 @@
           "7213ce93-3ded-4b0e-ab89-ef789d066e23"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T06:49:55Z"
+        "lastCheckedAt": "2026-12-02T04:42:47Z"
       }
     ]
   },
@@ -2407,7 +2941,48 @@
           "716d0d91-4c12-4bd6-bf7e-e5173ef40d39"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T18:22:53Z"
+        "lastCheckedAt": "2026-12-02T07:30:46Z"
+      }
+    ]
+  },
+  "awb_8df7121699ff97aa4aff": {
+    "id": "awb_8df7121699ff97aa4aff",
+    "name": "Bavarias Best Ballads",
+    "country": "DE",
+    "subdivision": "Germany",
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "de",
+      "germany",
+      "western-europe"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T12:41:38Z",
+    "streams": [
+      {
+        "id": "aws_b386a3dfcd0cfc04d65f",
+        "stationId": "awb_8df7121699ff97aa4aff",
+        "name": "Bavarias Best Ballads",
+        "country": "DE",
+        "url": "https://stream.laut.fm/bavarias-best-ballads",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "97ddb44b-9b0f-40ce-8e40-1a488101e655"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T12:41:38Z"
       }
     ]
   },
@@ -2450,7 +3025,7 @@
           "0f33f957-fc41-410e-b894-e0ebc3123f0b"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T01:13:38Z"
+        "lastCheckedAt": "2026-12-01T22:29:26Z"
       }
     ]
   },
@@ -2492,7 +3067,7 @@
           "9648b368-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T05:40:12Z"
+        "lastCheckedAt": "2026-12-02T09:28:40Z"
       },
       {
         "id": "aws_60c9386f856e90865063",
@@ -2511,7 +3086,48 @@
           "9648b449-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T20:25:06Z"
+        "lastCheckedAt": "2026-12-02T06:48:22Z"
+      }
+    ]
+  },
+  "awb_8dbbbe3831b3a6bcc6a6": {
+    "id": "awb_8dbbbe3831b3a6bcc6a6",
+    "name": "DRF1 – Das Radio",
+    "country": "DE",
+    "subdivision": "Germany",
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "de",
+      "germany",
+      "western-europe"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T12:53:14Z",
+    "streams": [
+      {
+        "id": "aws_b62b3812361b11cdb8bd",
+        "stationId": "awb_8dbbbe3831b3a6bcc6a6",
+        "name": "DRF1 – Das Radio",
+        "country": "DE",
+        "url": "https://addrad.io/44559pn",
+        "codec": "mp3",
+        "bitrate": 192,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "ea9b114f-27e8-42c4-9080-e74f3f07fe3b"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T12:53:14Z"
       }
     ]
   },
@@ -2552,46 +3168,48 @@
           "968db277-f8be-4d8d-b10f-9332917c2922"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-31T22:31:53Z"
+        "lastCheckedAt": "2026-12-02T07:06:09Z"
       }
     ]
   },
-  "awb_8dc7db13c020e6f91059": {
-    "id": "awb_8dc7db13c020e6f91059",
-    "name": "MDR Schlagerwelt",
+  "awb_8d5ea3956fae3f5791c1": {
+    "id": "awb_8d5ea3956fae3f5791c1",
+    "name": "Lick It",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "folk"
+    "subdivision": "Germany",
+    "languages": [
+      "de"
     ],
+    "categories": [],
     "tags": [
-      "folk"
+      "de",
+      "germany",
+      "western-europe"
     ],
     "homepage": null,
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z",
+    "updatedAt": "2026-12-01T13:05:32Z",
     "streams": [
       {
-        "id": "aws_45033ef7b6538953921d",
-        "stationId": "awb_8dc7db13c020e6f91059",
-        "name": "MDR Schlagerwelt",
+        "id": "aws_890166eba29d444cd396",
+        "stationId": "awb_8d5ea3956fae3f5791c1",
+        "name": "Lick It",
         "country": "DE",
-        "url": "http://mdr-990801-0.cast.mdr.de/mdr/990801/0/mp3/high/stream.mp3",
+        "url": "https://lickit.stream.laut.fm/lickit",
         "codec": "mp3",
         "bitrate": 128,
-        "protocol": "http",
+        "protocol": "https",
         "hls": false,
         "sources": [
           "radio-browser"
         ],
         "sourceIds": [
-          "7baa7108-dc5d-4aff-b7d0-c5fd9a8039dc"
+          "62e3ee7a-6f64-436c-a305-a47f2965e9a0"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T05:30:19Z"
+        "lastCheckedAt": "2026-12-01T13:05:32Z"
       }
     ]
   },
@@ -2626,7 +3244,44 @@
           "d5d1cf3c-9d23-4b18-bfac-6748ed75a10b"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T22:37:53Z"
+        "lastCheckedAt": "2026-12-02T06:41:34Z"
+      }
+    ]
+  },
+  "awb_8d859166d2519f22c9b2": {
+    "id": "awb_8d859166d2519f22c9b2",
+    "name": "Radio Homburg",
+    "country": "DE",
+    "subdivision": "Saarland",
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://cityradio.saarland/homburg/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-11-28T22:33:36Z",
+    "streams": [
+      {
+        "id": "aws_e988bdea3eeea72857d5",
+        "stationId": "awb_8d859166d2519f22c9b2",
+        "name": "Radio Homburg",
+        "country": "DE",
+        "url": "https://stream.radiogroup.de/cityradio-homburg/mp3-192/",
+        "codec": "mp3",
+        "bitrate": 192,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "fea90e13-34bc-4a6f-8f8e-d929f750825a"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-11-28T22:33:36Z"
       }
     ]
   },
@@ -2672,47 +3327,7 @@
           "c165ac65-040b-4b89-b376-183181f5395f"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T01:08:16Z"
-      }
-    ]
-  },
-  "awb_8d491a5f37db82a2cb74": {
-    "id": "awb_8d491a5f37db82a2cb74",
-    "name": "Radio Tonkuhle 105.3 Hildesheim",
-    "country": "DE",
-    "subdivision": "Lower Saxony",
-    "languages": [
-      "de"
-    ],
-    "categories": [],
-    "tags": [
-      "bürgerfunk",
-      "independent"
-    ],
-    "homepage": "http://www.tonkuhle.de/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:18:28Z",
-    "streams": [
-      {
-        "id": "aws_0376cc8f4cdfa1c071fc",
-        "stationId": "awb_8d491a5f37db82a2cb74",
-        "name": "Radio Tonkuhle 105.3 Hildesheim",
-        "country": "DE",
-        "url": "http://stream.tonkuhle.de:8000/tonkuhle.mp3",
-        "codec": "mp3",
-        "bitrate": 256,
-        "protocol": "http",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "9605b2c1-0601-11e8-ae97-52543be04c81"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T00:39:22Z"
+        "lastCheckedAt": "2026-12-02T07:44:35Z"
       }
     ]
   },
@@ -2747,7 +3362,7 @@
           "fdb913ec-7173-4c53-a42c-22c37b8fa0e2"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T03:53:31Z"
+        "lastCheckedAt": "2026-12-02T09:32:58Z"
       }
     ]
   },
@@ -2784,7 +3399,7 @@
           "6fa39c44-88a5-409e-a16f-daf994072148"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T19:17:13Z"
+        "lastCheckedAt": "2026-12-02T01:56:58Z"
       }
     ]
   },
@@ -2824,7 +3439,48 @@
           "2cfe87a4-a574-45a5-9b41-bf2e798786c4"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-31T23:23:35Z"
+        "lastCheckedAt": "2026-12-02T02:40:47Z"
+      }
+    ]
+  },
+  "awb_8d3e98c9377ccb6c0079": {
+    "id": "awb_8d3e98c9377ccb6c0079",
+    "name": "Super Relax FM - Radio.menu",
+    "country": "DE",
+    "subdivision": "Germany",
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "de",
+      "germany",
+      "western-europe"
+    ],
+    "homepage": "https://radio.menu/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.menu&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T13:36:41Z",
+    "streams": [
+      {
+        "id": "aws_91a387c3a2083d6b07f2",
+        "stationId": "awb_8d3e98c9377ccb6c0079",
+        "name": "Super Relax FM - Radio.menu",
+        "country": "DE",
+        "url": "https://streams.radio.menu/listen/super-relax-fm/radio.mp3",
+        "codec": "mp3",
+        "bitrate": 192,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "9fc43cdd-4693-4b94-b17b-2d4f2fb67244"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T13:36:41Z"
       }
     ]
   },
@@ -2861,7 +3517,7 @@
           "c84df853-9f58-425e-a6e4-6bfe77fc8613"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T10:29:53Z"
+        "lastCheckedAt": "2026-12-02T00:21:55Z"
       }
     ]
   },
@@ -2926,7 +3582,48 @@
           "bfd55baa-e4dc-4726-ba51-956756821b20"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T17:23:40Z"
+        "lastCheckedAt": "2026-12-02T02:12:50Z"
+      }
+    ]
+  },
+  "awb_8d83eeb4252185c9d1b4": {
+    "id": "awb_8d83eeb4252185c9d1b4",
+    "name": "Retroscratch Radio",
+    "country": "EC",
+    "subdivision": "Ecuador",
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "ec",
+      "ecuador",
+      "south-america"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Retroscratch+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T12:55:16Z",
+    "streams": [
+      {
+        "id": "aws_e20776c53a1770dfa31e",
+        "stationId": "awb_8d83eeb4252185c9d1b4",
+        "name": "Retroscratch Radio",
+        "country": "EC",
+        "url": "https://stream.zeno.fm/hq3z5nbqqg8uv",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "67dda6db-2b2c-4e8a-b4e0-345613aac84c"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T12:55:16Z"
       }
     ]
   },
@@ -2942,10 +3639,10 @@
     "tags": [
       "talk & speech"
     ],
-    "homepage": "http://www.cadenamix.es/",
-    "favicon": "https://static.wixstatic.com/media/4d3432_785e144b998948fd96f2abd8b63a2894~mv2.png/v1/fill/w_180,h_104,al_c,q_85,usm_0.66_1.00_0.01/LogoMIX_sin%20fondo.webp",
+    "homepage": "https://cadenamix.es/",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:03Z",
     "streams": [
       {
@@ -2962,11 +3659,10 @@
           "radio-browser"
         ],
         "sourceIds": [
-          "89feab45-c8db-47c2-93e2-394e09526673",
-          "970100f3-2b1a-4521-9d1d-4456e190f255"
+          "89feab45-c8db-47c2-93e2-394e09526673"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T02:43:54Z"
+        "lastCheckedAt": "2026-12-02T03:31:47Z"
       }
     ]
   },
@@ -3008,44 +3704,48 @@
           "8cbdfda4-f7bd-4c67-9231-51159c46326c"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T07:33:08Z"
+        "lastCheckedAt": "2026-12-02T07:45:48Z"
       }
     ]
   },
-  "awb_8de1affe2dfdd57909e4": {
-    "id": "awb_8de1affe2dfdd57909e4",
-    "name": "Radio Ebro",
+  "awb_8dc8da0cf117a04978ee": {
+    "id": "awb_8dc8da0cf117a04978ee",
+    "name": "COPE Burgos",
     "country": "ES",
-    "subdivision": null,
+    "subdivision": "Castilla y León",
     "languages": [
       "es"
     ],
     "categories": [],
-    "tags": [],
-    "homepage": "https://diarioaragones.com/",
-    "favicon": "https://cdn.onlineradiobox.com/img/l/1/5271.v12.png",
+    "tags": [
+      "castilla y león",
+      "local",
+      "spain"
+    ],
+    "homepage": "https://www.cope.es/directos/burgos",
+    "favicon": "https://graph.facebook.com/COPEBurgos/picture?width=200&height=200",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:14:59Z",
+    "updatedAt": "2026-12-01T09:19:07Z",
     "streams": [
       {
-        "id": "aws_c6a36babdd338ab6a645",
-        "stationId": "awb_8de1affe2dfdd57909e4",
-        "name": "Radio Ebro",
+        "id": "aws_fc406f92e69a4e169634",
+        "stationId": "awb_8dc8da0cf117a04978ee",
+        "name": "COPE Burgos",
         "country": "ES",
-        "url": "http://s2.prositel.net:7010/ebrofm",
+        "url": "https://wecast-bl01.flumotion.com/copesedes/burgos.mp3",
         "codec": "mp3",
-        "bitrate": 128,
-        "protocol": "http",
+        "bitrate": 96,
+        "protocol": "https",
         "hls": false,
         "sources": [
           "radio-browser"
         ],
         "sourceIds": [
-          "b6eb036e-dc46-4a90-81cb-87157ccd5406"
+          "fcf3fab8-6cea-4160-b282-c97eb31b6bad"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-31T23:56:06Z"
+        "lastCheckedAt": "2026-12-01T09:19:07Z"
       }
     ]
   },
@@ -3093,7 +3793,7 @@
           "b11e885d-e303-44ae-9db6-5ed3d6ec2947"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T10:54:57Z"
+        "lastCheckedAt": "2026-12-02T07:49:57Z"
       }
     ]
   },
@@ -3132,7 +3832,7 @@
           "963db6f6-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T10:26:17Z"
+        "lastCheckedAt": "2026-12-02T08:01:55Z"
       }
     ]
   },
@@ -3171,7 +3871,7 @@
           "b6285b7d-f024-402d-8432-1a16596835d0"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T00:18:50Z"
+        "lastCheckedAt": "2026-12-02T03:30:28Z"
       },
       {
         "id": "aws_d999e1a630c67dac9fe8",
@@ -3192,34 +3892,38 @@
           "FI:rondo-classic-klasu"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T19:54:39Z"
+        "lastCheckedAt": "2026-12-02T03:09:25Z"
       }
     ]
   },
-  "awb_8d678a4020cd8b89d492": {
-    "id": "awb_8d678a4020cd8b89d492",
-    "name": "📻 Guadeloupe 1ère",
+  "awb_8dbda6f49c473016b343": {
+    "id": "awb_8dbda6f49c473016b343",
+    "name": "4U Power Metal",
     "country": "FR",
-    "subdivision": "Aucun",
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "guadeloupe",
-      "information",
-      "zouk"
+    "subdivision": "Île-de-France",
+    "languages": [
+      "en"
     ],
-    "homepage": "https://multimedias.karibshebdo.info/radios-web/guadeloupe-1%C3%A8re",
-    "favicon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqjHQ4pI-PUmGn9DHdGORU-duQo9tA-MOWJyWl1CLOpE1vYbhthO4Za1ICfPQYtVmQ2oL-wADIGrP0jt4GzJ5kbZt3iQ3dE_8Xa_CN8EFo20N0ei4xeSC7RU0WyY7wUWxo3-2e7AuvVN5f2ehaZP1EfalWFEJ3_5XvumJOLEsgPLmO6Cet58Uer4G4SA/s320/Capture%20d%E2%80%99%C3%A9cran_2024-12-19_16-23-46.png",
+    "categories": [
+      "metal"
+    ],
+    "tags": [
+      "heavy metal",
+      "power metal",
+      "symphonic metal"
+    ],
+    "homepage": "https://www.4uradios.com/power-metal/",
+    "favicon": "https://www.4uradios.com/images/4u-power-metal-master.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z",
+    "updatedAt": "2026-11-30T12:36:03Z",
     "streams": [
       {
-        "id": "aws_6131281ca3b400765b86",
-        "stationId": "awb_8d678a4020cd8b89d492",
-        "name": "📻 Guadeloupe 1ère",
+        "id": "aws_348e4166703c2cef719f",
+        "stationId": "awb_8dbda6f49c473016b343",
+        "name": "4U Power Metal",
         "country": "FR",
-        "url": "https://guadeloupe.ice.infomaniak.ch/guadeloupe-128.mp3",
+        "url": "https://live.4uradios.com/4upowermetal.mp3?provider=radiobrowser",
         "codec": "mp3",
         "bitrate": 128,
         "protocol": "https",
@@ -3228,10 +3932,10 @@
           "radio-browser"
         ],
         "sourceIds": [
-          "bc2026eb-30de-494d-803e-b1da4eee82a5"
+          "49b29761-b4c7-4033-864b-0e84ed5fc074"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T00:54:27Z"
+        "lastCheckedAt": "2026-11-30T12:36:03Z"
       }
     ]
   },
@@ -3276,7 +3980,7 @@
           "43a188fd-2459-11e8-91bf-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T05:25:57Z"
+        "lastCheckedAt": "2026-12-02T15:45:46Z"
       }
     ]
   },
@@ -3291,8 +3995,8 @@
     "homepage": null,
     "favicon": null,
     "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-03-22T08:56:55Z",
+    "sourceCount": 1,
+    "updatedAt": "2026-03-22T08:56:54Z",
     "streams": [
       {
         "id": "aws_0cd36712c5846434afbf",
@@ -3308,11 +4012,10 @@
           "radio-browser"
         ],
         "sourceIds": [
-          "ce8649f2-7888-413c-99e2-36afd8c0d5bc",
-          "d170cc0e-1aa4-4254-bbcd-d7a951f82fbd"
+          "e272be3d-3f23-4846-9475-888ae5489a43"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T09:24:45Z"
+        "lastCheckedAt": "2026-12-02T00:19:01Z"
       }
     ]
   },
@@ -3356,7 +4059,7 @@
           "4f4a3176-343c-4571-ac03-0dad7c5f0a09"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T09:27:01Z"
+        "lastCheckedAt": "2026-12-02T00:48:01Z"
       }
     ]
   },
@@ -3393,7 +4096,48 @@
           "2e475a7d-5bc0-4288-aad0-13deb1c008dc"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T13:49:41Z"
+        "lastCheckedAt": "2026-12-02T06:02:26Z"
+      }
+    ]
+  },
+  "awb_8dec8a5144a11144e070": {
+    "id": "awb_8dec8a5144a11144e070",
+    "name": "Elèctro DanceFloor",
+    "country": "FR",
+    "subdivision": "France",
+    "languages": [
+      "fr"
+    ],
+    "categories": [],
+    "tags": [
+      "fr",
+      "france",
+      "western-europe"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=El%C3%A8ctro+DanceFloor&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T13:45:22Z",
+    "streams": [
+      {
+        "id": "aws_83446a3596d9d680ea54",
+        "stationId": "awb_8dec8a5144a11144e070",
+        "name": "Elèctro DanceFloor",
+        "country": "FR",
+        "url": "https://listen.openstream.co/2679/audio",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "e661f6b9-d104-48b0-b1c7-ce63aaf68fcb"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T13:45:23Z"
       }
     ]
   },
@@ -3430,7 +4174,7 @@
           "961300da-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T01:50:03Z"
+        "lastCheckedAt": "2026-12-02T05:03:42Z"
       },
       {
         "id": "aws_c4d4e2d7087cdde2825e",
@@ -3449,42 +4193,7 @@
           "fdda8d22-9789-40da-a94a-d3edd47621ad"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T14:24:59Z"
-      }
-    ]
-  },
-  "awb_8d489e67ace306934fc5": {
-    "id": "awb_8d489e67ace306934fc5",
-    "name": "Jazz Manouche",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.jazzradio.fr/radio/webradio/10/jazz-manouche",
-    "favicon": "https://www.jazzradio.fr/media/radio/thumb/180x180_jazz-manouche.webp",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z",
-    "streams": [
-      {
-        "id": "aws_c17c2c0739be726c1328",
-        "stationId": "awb_8d489e67ace306934fc5",
-        "name": "Jazz Manouche",
-        "country": "FR",
-        "url": "https://jazz-wr02.ice.infomaniak.ch/jazz-wr02-128.mp3",
-        "codec": "mp3",
-        "bitrate": 128,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "f55f47d1-355b-4265-a92b-1f573c34fb17"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T04:04:38Z"
+        "lastCheckedAt": "2026-12-02T10:12:25Z"
       }
     ]
   },
@@ -3519,7 +4228,7 @@
           "9f30d02d-ad16-4b8a-8d10-745d147f83cc"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T09:24:45Z"
+        "lastCheckedAt": "2026-12-02T05:57:09Z"
       }
     ]
   },
@@ -3527,7 +4236,7 @@
     "id": "awb_8dbaa36fc42b1cadda53",
     "name": "La Grosse Radio Reggae",
     "country": "FR",
-    "subdivision": "Paris",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -3541,7 +4250,7 @@
     "homepage": "https://www.lagrosseradio.com/",
     "favicon": "https://www.lagrosseradio.com/favicon.ico",
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-01-15T00:53:11Z",
     "streams": [
       {
@@ -3561,26 +4270,7 @@
           "960ebcf5-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T00:23:06Z"
-      },
-      {
-        "id": "aws_1e5e0d9f4fc6c502391a",
-        "stationId": "awb_8dbaa36fc42b1cadda53",
-        "name": "La Grosse Radio Reggae",
-        "country": "FR",
-        "url": "https://hd.lagrosseradio.info/lagrosseradio-reggae-192.mp3",
-        "codec": "mp3",
-        "bitrate": 192,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "bed0e87f-2d83-41ff-bb9b-0ed0594dc9d7"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T07:06:23Z"
+        "lastCheckedAt": "2026-12-02T01:35:13Z"
       }
     ]
   },
@@ -3603,8 +4293,8 @@
     "homepage": "https://www.nrj.fr/",
     "favicon": null,
     "type": "internet",
-    "sourceCount": 2,
-    "updatedAt": "2026-09-18T18:55:50Z",
+    "sourceCount": 1,
+    "updatedAt": "2026-09-18T18:52:49Z",
     "streams": [
       {
         "id": "aws_2ee8460b7c9641983687",
@@ -3620,11 +4310,10 @@
           "radio-browser"
         ],
         "sourceIds": [
-          "371dd9a9-8553-434d-9d9c-b54392a74a5b",
           "4735948e-26e1-4dc4-8673-0bf8253d9a7d"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T10:04:30Z"
+        "lastCheckedAt": "2026-12-01T23:54:37Z"
       }
     ]
   },
@@ -3661,7 +4350,7 @@
           "9612f214-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T09:49:26Z"
+        "lastCheckedAt": "2026-12-02T05:10:49Z"
       }
     ]
   },
@@ -3705,42 +4394,7 @@
           "0359dd39-c2b6-11e9-8502-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T19:09:10Z"
-      }
-    ]
-  },
-  "awb_8d1d6a74bd22af44d755": {
-    "id": "awb_8d1d6a74bd22af44d755",
-    "name": "Radio Campus Orléans 88.3 FM",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://orleans.radiocampus.org/",
-    "favicon": "https://radiocampus.org/images/podcast/logo-rcfr-maj-6155c493edbbd081127940.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z",
-    "streams": [
-      {
-        "id": "aws_a2c7e71698bcf2a03497",
-        "stationId": "awb_8d1d6a74bd22af44d755",
-        "name": "Radio Campus Orléans 88.3 FM",
-        "country": "FR",
-        "url": "https://streams.labomedia.org:8443/stream_rco",
-        "codec": "mp3",
-        "bitrate": 320,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "0fd2c082-f799-4287-9580-c057fdffba1b"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T17:07:45Z"
+        "lastCheckedAt": "2026-12-02T04:13:17Z"
       }
     ]
   },
@@ -3781,7 +4435,7 @@
           "961398db-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T22:24:09Z"
+        "lastCheckedAt": "2026-12-02T06:38:30Z"
       }
     ]
   },
@@ -3820,7 +4474,7 @@
           "3711e557-d001-4f4e-af88-85a11faa9a80"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T01:37:56Z"
+        "lastCheckedAt": "2026-12-02T02:12:01Z"
       }
     ]
   },
@@ -3861,7 +4515,7 @@
           "88fcc243-d05e-44bd-9665-c5c6622e744c"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T08:15:27Z"
+        "lastCheckedAt": "2026-12-02T14:40:35Z"
       }
     ]
   },
@@ -3896,7 +4550,7 @@
           "f9358d0f-770f-49e7-b8bd-06437ef808fb"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T00:13:35Z"
+        "lastCheckedAt": "2026-12-02T02:05:54Z"
       }
     ]
   },
@@ -3923,26 +4577,26 @@
     "favicon": "https://static.files.bbci.co.uk/sounds/web/sounds-web/img/sounds-apple-touch-icon.ead169771d.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:06:00Z",
+    "updatedAt": "2026-12-03T20:42:56Z",
     "streams": [
       {
-        "id": "aws_37abee9f33b979167774",
+        "id": "aws_dd090c6830a585c6fd21",
         "stationId": "awb_8de95e71b142921b9573",
         "name": "BBC Radio Scotland (128k)",
         "country": "GB",
-        "url": "http://as-hls-ww-live.akamaized.net/pool_43322914/live/ww/bbc_radio_scotland_fm/bbc_radio_scotland_fm.isml/bbc_radio_scotland_fm-audio%3d128000.norewind.m3u8",
+        "url": "https://as-hls-ww-live.akamaized.net/pool_43322914/live/ww/bbc_radio_scotland_fm/bbc_radio_scotland_fm.isml/bbc_radio_scotland_fm-audio%3d128000.norewind.m3u8",
         "codec": "unknown",
         "bitrate": 0,
-        "protocol": "http",
+        "protocol": "https",
         "hls": true,
         "sources": [
           "radio-browser"
         ],
         "sourceIds": [
-          "854a35f1-442b-4982-a7da-febeb8e16e49"
+          "8b71c0c6-2b41-426e-ac37-20980114f05d"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T02:12:24Z"
+        "lastCheckedAt": "2026-12-03T20:42:56Z"
       }
     ]
   },
@@ -3982,7 +4636,7 @@
           "afe3f5a1-88b3-4a2d-b317-710c13d35689"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T16:39:21Z"
+        "lastCheckedAt": "2026-12-02T01:51:10Z"
       }
     ]
   },
@@ -4021,7 +4675,7 @@
           "961bffaf-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T19:33:57Z"
+        "lastCheckedAt": "2026-12-02T15:25:39Z"
       }
     ]
   },
@@ -4056,7 +4710,7 @@
           "4d325ffc-7ba3-4b62-88bb-9ebdd9fe9de7"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T07:00:25Z"
+        "lastCheckedAt": "2026-12-02T09:01:48Z"
       }
     ]
   },
@@ -4098,7 +4752,7 @@
           "d05e5dec-57e1-11ea-be63-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T16:37:11Z"
+        "lastCheckedAt": "2026-12-01T21:38:20Z"
       }
     ]
   },
@@ -4133,7 +4787,7 @@
           "2278ce5d-e587-409a-8fd9-a64b8b67d78b"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-31T23:40:49Z"
+        "lastCheckedAt": "2026-12-02T01:37:54Z"
       }
     ]
   },
@@ -4168,7 +4822,7 @@
           "a92b5960-0802-45b4-a286-ae1a9151938e"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T09:24:45Z"
+        "lastCheckedAt": "2026-12-01T22:20:58Z"
       }
     ]
   },
@@ -4213,7 +4867,7 @@
           "45afe60a-8bda-4b4b-a2b7-e9fab765b028"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T15:46:53Z"
+        "lastCheckedAt": "2026-12-02T13:41:13Z"
       }
     ]
   },
@@ -4248,7 +4902,7 @@
           "05a082a6-6b31-4515-939d-8896f69160ad"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T15:10:44Z"
+        "lastCheckedAt": "2026-12-01T23:47:30Z"
       },
       {
         "id": "aws_c1d91970e493d20530a5",
@@ -4267,42 +4921,7 @@
           "7aacdf65-2945-4179-b0e8-15b0a9bfca55"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T02:16:44Z"
-      }
-    ]
-  },
-  "awb_8d7b2549e21e1a2854e6": {
-    "id": "awb_8d7b2549e21e1a2854e6",
-    "name": "Urban Vybez Radio",
-    "country": "GB",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.urbanvybez.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:08Z",
-    "streams": [
-      {
-        "id": "aws_870ecdcb9f58c5d24972",
-        "stationId": "awb_8d7b2549e21e1a2854e6",
-        "name": "Urban Vybez Radio",
-        "country": "GB",
-        "url": "http://radio.cybervybez.headroomstreaming.com:8063/stream",
-        "codec": "mp3",
-        "bitrate": 0,
-        "protocol": "http",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "367e61f8-b78c-40fe-9440-e906a5886694"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T01:06:37Z"
+        "lastCheckedAt": "2026-12-02T11:32:45Z"
       }
     ]
   },
@@ -4337,7 +4956,7 @@
           "291a1cde-2690-471c-aee7-0cb666a24cbf"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T14:58:33Z"
+        "lastCheckedAt": "2026-12-02T01:35:18Z"
       }
     ]
   },
@@ -4346,9 +4965,7 @@
     "name": "Virgin Radio Anthems",
     "country": "GB",
     "subdivision": null,
-    "languages": [
-      "en"
-    ],
+    "languages": [],
     "categories": [],
     "tags": [
       "anthems",
@@ -4357,8 +4974,8 @@
     "homepage": "https://virginradio.co.uk/",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-15T05:24:15Z",
+    "sourceCount": 1,
+    "updatedAt": "2026-11-11T23:42:09Z",
     "streams": [
       {
         "id": "aws_a833ab1395e3a672ff67",
@@ -4374,46 +4991,10 @@
           "radio-browser"
         ],
         "sourceIds": [
-          "1a1ef3a9-0f99-11ea-a87e-52543be04c81",
           "69dd0abe-c515-4418-be34-617e7321c7ef"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T04:12:53Z"
-      }
-    ]
-  },
-  "awb_8d295711b9b689908f83": {
-    "id": "awb_8d295711b9b689908f83",
-    "name": "www.playbackuk.com",
-    "country": "GB",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.playbackuk.com/",
-    "favicon": "https://www.playbackuk.com/wp-content/uploads/2021/01/PR-LOGO-NEG-MOBILE-50px.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z",
-    "streams": [
-      {
-        "id": "aws_711b12a8390920398883",
-        "stationId": "awb_8d295711b9b689908f83",
-        "name": "www.playbackuk.com",
-        "country": "GB",
-        "url": "https://chilledstreaming.com:8650/mobile.mp3",
-        "codec": "mp3",
-        "bitrate": 0,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "7717149a-1932-4338-bf94-06f1d107cb72"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T11:43:21Z"
+        "lastCheckedAt": "2026-12-02T00:41:46Z"
       }
     ]
   },
@@ -4433,14 +5014,13 @@
       "akan",
       "christian",
       "gospel",
-      "mrcrosby",
-      "music"
+      "mrcrosby"
     ],
     "homepage": "https://www.facebook.com/pentradio/",
     "favicon": "https://cdn-profiles.tunein.com/s301937/images/bannero.jpg?t=639101384010000000",
     "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-06-01T15:22:26Z",
+    "sourceCount": 1,
+    "updatedAt": "2026-06-01T15:21:23Z",
     "streams": [
       {
         "id": "aws_2eb8acb5484f2a611b68",
@@ -4456,11 +5036,10 @@
           "radio-browser"
         ],
         "sourceIds": [
-          "0ebfca57-ae01-44b8-9e82-5cdaef64654f",
-          "82e78f63-80c9-46a4-b284-b7f024d2ada8"
+          "c556b4e4-f0dc-4db5-9593-66c2044a1152"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T05:25:57Z"
+        "lastCheckedAt": "2026-12-02T01:46:45Z"
       }
     ]
   },
@@ -4503,7 +5082,58 @@
           "fffa0320-34a0-406e-b3d1-3e93dd2c630d"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-29T02:46:05Z"
+        "lastCheckedAt": "2026-12-03T03:10:46Z"
+      }
+    ]
+  },
+  "awb_8db83a5ea1335f1f5929": {
+    "id": "awb_8db83a5ea1335f1f5929",
+    "name": "Fun Radio 104.3 FM",
+    "country": "GR",
+    "subdivision": "Peloponnese",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "80s hits",
+      "80s pop",
+      "80s rock",
+      "90s pop",
+      "90s rock",
+      "greece",
+      "loutraki",
+      "radio",
+      "top hits"
+    ],
+    "homepage": "https://www.funfm.gr/",
+    "favicon": "https://i.postimg.cc/HkLbgCJ6/FUN1043-upload-ready.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-11-14T22:52:51Z",
+    "streams": [
+      {
+        "id": "aws_0828693c037327bd34bc",
+        "stationId": "awb_8db83a5ea1335f1f5929",
+        "name": "Fun Radio 104.3 FM",
+        "country": "GR",
+        "url": "https://solid9.streamupsolutions.com/proxy/wpgqrttp?mp=/stream",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "7e454032-61b0-4f33-907c-3385b7eac077"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-11-29T22:54:31Z"
       }
     ]
   },
@@ -4547,7 +5177,7 @@
           "c9b35026-c00e-44d5-a528-d4f25b752a11"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-31T23:23:35Z"
+        "lastCheckedAt": "2026-12-02T04:59:07Z"
       }
     ]
   },
@@ -4590,7 +5220,7 @@
           "874ebb9b-e658-4bab-b303-8a914fc99e3d"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T19:31:31Z"
+        "lastCheckedAt": "2026-12-01T23:23:30Z"
       }
     ]
   },
@@ -4634,7 +5264,7 @@
           "GR:radio-art-jazz-ballads"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T03:11:47Z"
+        "lastCheckedAt": "2026-12-01T23:32:53Z"
       }
     ]
   },
@@ -4679,7 +5309,7 @@
           "GR:radio-art-vocal-legends"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T20:57:48Z"
+        "lastCheckedAt": "2026-12-02T07:24:48Z"
       }
     ]
   },
@@ -4718,7 +5348,7 @@
           "5ec3674c-8988-427c-9fa5-9fc740f50e8b"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T02:24:53Z"
+        "lastCheckedAt": "2026-12-02T12:13:53Z"
       }
     ]
   },
@@ -4769,7 +5399,7 @@
           "d148c67d-49cb-4780-a440-d1c1ec24e917"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T19:19:29Z"
+        "lastCheckedAt": "2026-12-02T02:42:37Z"
       }
     ]
   },
@@ -4808,7 +5438,7 @@
           "c6b2e3ef-6009-49b2-92a1-3b4a419b55e3"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T12:03:00Z"
+        "lastCheckedAt": "2026-12-02T16:20:03Z"
       }
     ]
   },
@@ -4849,7 +5479,7 @@
           "9d92503e-4931-4f37-afed-7037806deea6"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T05:54:45Z"
+        "lastCheckedAt": "2026-12-02T08:46:22Z"
       }
     ]
   },
@@ -4888,7 +5518,48 @@
           "HK:zsbtv"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T18:11:54Z"
+        "lastCheckedAt": "2026-12-01T23:08:54Z"
+      }
+    ]
+  },
+  "awb_8d5a9148e5174a35d38c": {
+    "id": "awb_8d5a9148e5174a35d38c",
+    "name": "Pomorski",
+    "country": "HR",
+    "subdivision": "Croatia",
+    "languages": [
+      "hr"
+    ],
+    "categories": [],
+    "tags": [
+      "central-europe",
+      "croatia",
+      "hr"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T12:10:36Z",
+    "streams": [
+      {
+        "id": "aws_408ca6d2fde193f3a5b7",
+        "stationId": "awb_8d5a9148e5174a35d38c",
+        "name": "Pomorski",
+        "country": "HR",
+        "url": "http://85.17.172.242:8010/live.mp3",
+        "codec": "mp3",
+        "bitrate": 256,
+        "protocol": "http",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "4ad3294d-b8a6-43d0-9904-2f59332e968e"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T12:10:36Z"
       }
     ]
   },
@@ -4909,7 +5580,7 @@
     "homepage": "https://www.radio-otok-krk.hr/wptmp/",
     "favicon": null,
     "type": null,
-    "sourceCount": 3,
+    "sourceCount": 2,
     "updatedAt": "2026-08-24",
     "streams": [
       {
@@ -4931,7 +5602,7 @@
           "c9cd8b34-8d5f-4c42-b891-c5355bae400e"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T09:24:45Z"
+        "lastCheckedAt": "2026-12-02T07:20:01Z"
       }
     ]
   },
@@ -4972,7 +5643,7 @@
           "83eb8d1e-beed-4802-8f5b-63575203f206"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T00:54:27Z"
+        "lastCheckedAt": "2026-12-02T02:41:41Z"
       }
     ]
   },
@@ -4984,19 +5655,12 @@
     "languages": [
       "hu"
     ],
-    "categories": [
-      "religious"
-    ],
-    "tags": [
-      "adventist",
-      "christian",
-      "cultural",
-      "religious"
-    ],
+    "categories": [],
+    "tags": [],
     "homepage": "https://remenyseghangja.ro/",
-    "favicon": "https://players.rcast.net/uploads/images/202409/img_x300_66d4651db6be74-74421204-37700107.jpg",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24",
     "streams": [
       {
@@ -5010,15 +5674,13 @@
         "protocol": "https",
         "hls": false,
         "sources": [
-          "radio-browser",
           "verified-radio-streams"
         ],
         "sourceIds": [
-          "74288ff4-a65a-489f-a742-3b25513b3c34",
           "HU:remenyseg-hangja-radio"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T01:39:06Z"
+        "lastCheckedAt": "2026-08-24"
       }
     ]
   },
@@ -5064,7 +5726,48 @@
           "HU:streamx-radio-2"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T23:02:33Z"
+        "lastCheckedAt": "2026-12-02T09:19:41Z"
+      }
+    ]
+  },
+  "awb_8dea5ab747a4f877ea8b": {
+    "id": "awb_8dea5ab747a4f877ea8b",
+    "name": "Bahtera Yudha 96.4 FM",
+    "country": "ID",
+    "subdivision": "Indonesia",
+    "languages": [
+      "id"
+    ],
+    "categories": [],
+    "tags": [
+      "id",
+      "indonesia",
+      "rest-asia"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Bahtera+Yudha+96.4+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T06:09:12Z",
+    "streams": [
+      {
+        "id": "aws_8a38edfbac5c1c1927a3",
+        "stationId": "awb_8dea5ab747a4f877ea8b",
+        "name": "Bahtera Yudha 96.4 FM",
+        "country": "ID",
+        "url": "https://azuracast.suzananet.com/listen/bahtera_yudha_fm/radio",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "b867853f-b1d6-4808-ae29-e02dd90d5119"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T06:09:12Z"
       }
     ]
   },
@@ -5099,7 +5802,7 @@
           "a6992630-f3c2-42a1-b280-7370ddfa1aba"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T06:12:02Z"
+        "lastCheckedAt": "2026-12-02T06:19:45Z"
       }
     ]
   },
@@ -5136,7 +5839,7 @@
           "c223d279-e73c-43a0-aff2-4c61c780eb9e"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-31T23:23:35Z"
+        "lastCheckedAt": "2026-12-02T05:13:39Z"
       }
     ]
   },
@@ -5177,7 +5880,7 @@
           "e09df9ff-1f8a-4c33-a4bc-911786aeb126"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T02:03:40Z"
+        "lastCheckedAt": "2026-12-02T08:01:58Z"
       }
     ]
   },
@@ -5212,7 +5915,7 @@
           "39e90ff6-e0d7-432c-a5ff-a6e629724a31"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T19:56:59Z"
+        "lastCheckedAt": "2026-12-02T10:11:39Z"
       }
     ]
   },
@@ -5253,46 +5956,92 @@
           "825460f4-425e-47e3-bf77-36eae3eef841"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T04:33:36Z"
+        "lastCheckedAt": "2026-12-02T03:58:25Z"
       }
     ]
   },
-  "awb_8d34ea4cc511a9d3fded": {
-    "id": "awb_8d34ea4cc511a9d3fded",
-    "name": "Fm Rainbow Delhi",
-    "country": "IN",
-    "subdivision": "Delhi",
-    "languages": [],
-    "categories": [
-      "talk"
+  "awb_8d215b942dd5e3618c6f": {
+    "id": "awb_8d215b942dd5e3618c6f",
+    "name": "Radio Kol Yizrael",
+    "country": "IL",
+    "subdivision": "Israel",
+    "languages": [
+      "ar",
+      "en",
+      "he"
     ],
+    "categories": [],
     "tags": [
-      "local talk"
+      "il",
+      "israel",
+      "middle-east"
     ],
-    "homepage": "https://liveradios.in/fm-rainbow-delhi.html",
-    "favicon": "https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png",
+    "homepage": "https://radio.streamgates.net/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z",
+    "updatedAt": "2026-12-02T05:14:06Z",
     "streams": [
       {
-        "id": "aws_4a15c77a8c4ef3503977",
-        "stationId": "awb_8d34ea4cc511a9d3fded",
-        "name": "Fm Rainbow Delhi",
-        "country": "IN",
-        "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio004/hlspbaudio00464kbps.m3u8",
-        "codec": "unknown",
-        "bitrate": 0,
+        "id": "aws_9267b842adfc8ade9fdb",
+        "stationId": "awb_8d215b942dd5e3618c6f",
+        "name": "Radio Kol Yizrael",
+        "country": "IL",
+        "url": "https://radio.streamgates.net/stream/yezreel",
+        "codec": "mp3",
+        "bitrate": 128,
         "protocol": "https",
-        "hls": true,
+        "hls": false,
         "sources": [
           "radio-browser"
         ],
         "sourceIds": [
-          "f2d3e6ea-9319-4e73-bac6-1c326fc7ae14"
+          "e2d06044-0256-432f-ae7b-d8cdc20bbfe3"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T23:39:30Z"
+        "lastCheckedAt": "2026-12-02T05:14:06Z"
+      }
+    ]
+  },
+  "awb_8d7b14cea24ba1bef53b": {
+    "id": "awb_8d7b14cea24ba1bef53b",
+    "name": "Kashmir Online Radio",
+    "country": "IN",
+    "subdivision": "India",
+    "languages": [
+      "en",
+      "hi"
+    ],
+    "categories": [],
+    "tags": [
+      "in",
+      "india",
+      "rest-asia"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Kashmir+Online+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T06:23:33Z",
+    "streams": [
+      {
+        "id": "aws_34f31aee5d23bfde7ca0",
+        "stationId": "awb_8d7b14cea24ba1bef53b",
+        "name": "Kashmir Online Radio",
+        "country": "IN",
+        "url": "https://stream.zeno.fm/hdsynxpdam8uv",
+        "codec": "mp3",
+        "bitrate": 64,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "f115c254-764d-4b43-ac76-850aa1404dae"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T06:23:33Z"
       }
     ]
   },
@@ -5300,17 +6049,15 @@
     "id": "awb_8d9a12b8ee433e879365",
     "name": "Mohanlal hits",
     "country": "IN",
-    "subdivision": "kerala",
-    "languages": [
-      "ml"
-    ],
+    "subdivision": null,
+    "languages": [],
     "categories": [],
     "tags": [],
     "homepage": "https://radiosindia.com/mohanlalhits.html",
     "favicon": "https://radiosindia.com/images/favicon.ico",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-15T08:14:13Z",
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:04Z",
     "streams": [
       {
         "id": "aws_315972c846cf7e7574d0",
@@ -5326,11 +6073,10 @@
           "radio-browser"
         ],
         "sourceIds": [
-          "9ed5f91e-7934-4bc7-83a4-1773961bcc80",
           "d39f366b-ae49-4998-9b3e-7fc38092dba7"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T02:55:53Z"
+        "lastCheckedAt": "2026-12-01T23:48:28Z"
       }
     ]
   },
@@ -5372,7 +6118,7 @@
           "db96d521-d1cf-4ce0-8044-e67566361400"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T09:29:07Z"
+        "lastCheckedAt": "2026-12-02T05:49:21Z"
       }
     ]
   },
@@ -5405,7 +6151,7 @@
         "name": "Radio Mille Baci",
         "country": "IT",
         "url": "https://stream-154.zeno.fm/6qzpb1exszzuv",
-        "codec": "aac",
+        "codec": "mp3",
         "bitrate": 80,
         "protocol": "https",
         "hls": false,
@@ -5416,7 +6162,7 @@
           "fea9656d-86a8-464a-b31f-429ae62dd7bc"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T21:44:18Z"
+        "lastCheckedAt": "2026-12-02T10:08:10Z"
       }
     ]
   },
@@ -5457,7 +6203,7 @@
           "59d9b26e-6a30-11ea-b1cf-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T12:38:19Z"
+        "lastCheckedAt": "2026-12-02T00:22:00Z"
       }
     ]
   },
@@ -5503,42 +6249,7 @@
           "IT:rtr-99-canale-pooh"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T10:42:08Z"
-      }
-    ]
-  },
-  "awb_8df401da08c06638e99c": {
-    "id": "awb_8df401da08c06638e99c",
-    "name": "VCR | Venice Classic Radio Auditorium",
-    "country": "IT",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.veniceclassicradio.eu/player/new/vcr.php?ch=0#",
-    "favicon": "https://www.veniceclassicradio.eu/player/new/image/a.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:06Z",
-    "streams": [
-      {
-        "id": "aws_fcc7c6a9f9529836059a",
-        "stationId": "awb_8df401da08c06638e99c",
-        "name": "VCR | Venice Classic Radio Auditorium",
-        "country": "IT",
-        "url": "https://uk2.streamingpulse.com/ssl/vcr1",
-        "codec": "mp3",
-        "bitrate": 128,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "94629921-717b-4752-a945-f3795321cd0a"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T03:28:51Z"
+        "lastCheckedAt": "2026-12-02T08:27:42Z"
       }
     ]
   },
@@ -5555,30 +6266,11 @@
       "various"
     ],
     "homepage": "https://newstalk93fm.net/",
-    "favicon": "https://newstalk93fm.net/wp-content/uploads/2020/06/apple-icon-144x144-1.png",
+    "favicon": "https://newstalk93fm.net/images/logo.jpg",
     "type": null,
-    "sourceCount": 3,
+    "sourceCount": 2,
     "updatedAt": "2026-08-23",
     "streams": [
-      {
-        "id": "aws_7e15f7ddaa3d43cea130",
-        "stationId": "awb_8d580e51a90181571178",
-        "name": "Newstalk 93 FM",
-        "country": "JM",
-        "url": "http://procyon.shoutca.st:8083/quality196",
-        "codec": "mp3",
-        "bitrate": 128,
-        "protocol": "http",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "72baf53b-21f8-4536-804d-380b53b07a9a"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T01:53:26Z"
-      },
       {
         "id": "aws_48c557232e7225a5c14b",
         "stationId": "awb_8d580e51a90181571178",
@@ -5598,7 +6290,7 @@
           "JM:newstalk-93-fm"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T00:05:17Z"
+        "lastCheckedAt": "2026-12-02T01:26:07Z"
       }
     ]
   },
@@ -5641,7 +6333,7 @@
           "2e1294a4-18a3-439f-ad8e-21649ac958d2"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-31T10:59:05Z"
+        "lastCheckedAt": "2026-11-30T18:08:55Z"
       }
     ]
   },
@@ -5683,7 +6375,7 @@
           "606ef575-397a-4561-82a6-69026d10790c"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-31T08:38:14Z"
+        "lastCheckedAt": "2026-11-30T11:20:37Z"
       }
     ]
   },
@@ -5722,7 +6414,7 @@
           "9615943c-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T22:12:38Z"
+        "lastCheckedAt": "2026-12-02T01:17:10Z"
       }
     ]
   },
@@ -5759,7 +6451,7 @@
           "a5acbf43-ebe5-41b9-aba0-a21388484e39"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T21:13:33Z"
+        "lastCheckedAt": "2026-12-02T03:50:08Z"
       }
     ]
   },
@@ -5796,70 +6488,41 @@
           "f437a938-2f30-4109-8f52-cbb599e11b03"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T12:03:00Z"
+        "lastCheckedAt": "2026-12-02T07:20:56Z"
       }
     ]
   },
-  "awb_8d6a01266831b8f2b7f8": {
-    "id": "awb_8d6a01266831b8f2b7f8",
-    "name": "101.1 Arroba FM (Hermosillo) - 101.1 FM - XHVSS-FM - Radiorama Sonora - Hermosillo, Sonora",
-    "country": "MX",
-    "subdivision": "Hermosillo, Sonora",
+  "awb_8d19ee5c0aa9fb468ecb": {
+    "id": "awb_8d19ee5c0aa9fb468ecb",
+    "name": "Radio Monaco Night Mood",
+    "country": "MC",
+    "subdivision": null,
     "languages": [
-      "es"
+      "fr"
     ],
     "categories": [
-      "news",
-      "pop",
-      "rock"
+      "ambient",
+      "electronic",
+      "pop"
     ],
     "tags": [
-      "101.1 fm",
-      "@fm",
-      "@fm te conecta",
-      "américa",
-      "arroba fm",
-      "arroba fm te conecta",
-      "contemporary hits",
-      "contemporary hits radio",
-      "entretenimiento",
-      "español",
-      "estación",
-      "fm",
-      "hermosillo",
-      "juvenil",
-      "latinoamérica",
-      "moi merino",
-      "music",
-      "méxico",
-      "música",
-      "música en español e inglés",
-      "música pop",
-      "música y noticias",
-      "norteamérica",
+      "chill out",
+      "house",
       "pop",
-      "pop en español e inglés",
-      "pop music",
-      "pop rock",
-      "radio",
-      "radiorama",
-      "radiorama sonora",
-      "sonora",
-      "te conecta",
-      "youth"
+      "urban pop"
     ],
-    "homepage": "https://www.arroba.fm/",
-    "favicon": "https://i.postimg.cc/90JWWtBT/arrobafmhermosillo.webp",
+    "homepage": "https://radio-monaco.com/",
+    "favicon": "https://radio-monaco.com/wp-content/uploads/2023/07/Logo-NIGHT-MOOD.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-05-18T18:55:26Z",
+    "updatedAt": "2026-11-20T19:36:24Z",
     "streams": [
       {
-        "id": "aws_4630b709d9d4ee759f1b",
-        "stationId": "awb_8d6a01266831b8f2b7f8",
-        "name": "101.1 Arroba FM (Hermosillo) - 101.1 FM - XHVSS-FM - Radiorama Sonora - Hermosillo, Sonora",
-        "country": "MX",
-        "url": "https://stream.freepi.io/8402/live",
+        "id": "aws_e1a434458c55ddc3af5a",
+        "stationId": "awb_8d19ee5c0aa9fb468ecb",
+        "name": "Radio Monaco Night Mood",
+        "country": "MC",
+        "url": "https://nightmood.ice.infomaniak.ch/nightmood-128.aac",
         "codec": "mp3",
         "bitrate": 128,
         "protocol": "https",
@@ -5868,229 +6531,52 @@
           "radio-browser"
         ],
         "sourceIds": [
-          "f3ab64e1-fa53-49e4-9630-d44b85f4fc01"
+          "4fcbd7d3-81f6-4468-967a-cde8fcd1c1bf"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T00:07:28Z"
+        "lastCheckedAt": "2026-11-30T19:37:09Z"
       }
     ]
   },
-  "awb_8d668b5f89213a7e923b": {
-    "id": "awb_8d668b5f89213a7e923b",
-    "name": "103.3 Radio San Miguel (San Miguel de Allende) - 103.3 FM - XHSQ-FM - San Miguel de Allende, Guanajuato",
-    "country": "MX",
-    "subdivision": "San Miguel de Allende, Guanajuato",
+  "awb_8d99723fbe9fa7da9486": {
+    "id": "awb_8d99723fbe9fa7da9486",
+    "name": "Emmanuel Radio",
+    "country": "MG",
+    "subdivision": "Madagascar",
     "languages": [
-      "es"
+      "fr",
+      "mg"
     ],
     "categories": [],
     "tags": [
-      "103.3 fm",
-      "américa",
-      "entretenimiento",
-      "español",
-      "estación",
-      "fm",
-      "guanajuato",
-      "latinoamérica",
-      "local",
-      "local information",
-      "local programming",
-      "local radio",
-      "mexican music",
-      "moi merino",
-      "music",
-      "méxico",
-      "música",
-      "música en español",
-      "música mexicana",
-      "música popular mexicana",
-      "música regional",
-      "música regional mexicana",
-      "norteamérica",
-      "programas en vivo",
-      "radio",
-      "radio local",
-      "radio san miguel",
-      "regional",
-      "regional mexican",
-      "regional mexicana",
-      "regional music",
-      "regional radio",
-      "san miguel de allende"
+      "africa",
+      "madagascar",
+      "mg"
     ],
-    "homepage": "https://sqradiosanmiguel.com/",
-    "favicon": "https://i.postimg.cc/wTGz1SX9/radiosanmiguel1033.png",
+    "homepage": "https://emmanuel.jireh.ovh/",
+    "favicon": "https://ui-avatars.com/api/?name=Emmanuel+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-09T02:26:10Z",
+    "updatedAt": "2026-12-02T08:26:46Z",
     "streams": [
       {
-        "id": "aws_46015b087ce1c3a3afdf",
-        "stationId": "awb_8d668b5f89213a7e923b",
-        "name": "103.3 Radio San Miguel (San Miguel de Allende) - 103.3 FM - XHSQ-FM - San Miguel de Allende, Guanajuato",
-        "country": "MX",
-        "url": "https://stream.zeno.fm/2eu08p2k12quv",
+        "id": "aws_9d5462d2c9912a3eba68",
+        "stationId": "awb_8d99723fbe9fa7da9486",
+        "name": "Emmanuel Radio",
+        "country": "MG",
+        "url": "https://emmanuel.jireh.ovh/",
         "codec": "mp3",
-        "bitrate": 128,
+        "bitrate": 96,
         "protocol": "https",
         "hls": false,
         "sources": [
           "radio-browser"
         ],
         "sourceIds": [
-          "de38f432-f107-4e0c-9297-9996d1f4ca16"
+          "8db3efda-6c7e-4e7d-95a9-7dd81b1ed9aa"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T11:02:32Z"
-      }
-    ]
-  },
-  "awb_8d020c4c1d59d9b1c648": {
-    "id": "awb_8d020c4c1d59d9b1c648",
-    "name": "104.1 XEVT (Villahermosa) - 104.1 FM - XHVT-FM - Telereportaje/XEVT - Villahermosa, Tabasco",
-    "country": "MX",
-    "subdivision": "Villahermosa, Tabasco",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "news",
-      "sports",
-      "talk"
-    ],
-    "tags": [
-      "104.1 fm",
-      "américa",
-      "entretenimiento",
-      "español",
-      "estación",
-      "fm",
-      "latinoamérica",
-      "local",
-      "local information",
-      "local radio",
-      "local talk",
-      "moi merino",
-      "music",
-      "méxico",
-      "música",
-      "música en español",
-      "música y noticias",
-      "norteamérica",
-      "noticias",
-      "noticias cortas",
-      "noticias en español",
-      "noticias locales",
-      "noticias nacionales e internacionales",
-      "noticias y comentarios",
-      "noticias y deportes",
-      "noticias y música",
-      "radio",
-      "sureste",
-      "tabasco",
-      "telereportaje",
-      "vhsa",
-      "villahermosa",
-      "xevt"
-    ],
-    "homepage": "https://www.xevt.com/",
-    "favicon": "https://cdn-profiles.tunein.com/s55159/images/logod.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-04-03T01:33:22Z",
-    "streams": [
-      {
-        "id": "aws_0bdd6801826e820e0f85",
-        "stationId": "awb_8d020c4c1d59d9b1c648",
-        "name": "104.1 XEVT (Villahermosa) - 104.1 FM - XHVT-FM - Telereportaje/XEVT - Villahermosa, Tabasco",
-        "country": "MX",
-        "url": "https://radio.golsystems.com.mx/8054/stream",
-        "codec": "mp3",
-        "bitrate": 24,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "7da93ea0-0f7d-463d-b2a7-fbbc25505430"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T17:57:04Z"
-      }
-    ]
-  },
-  "awb_8d4266a073a6f2163524": {
-    "id": "awb_8d4266a073a6f2163524",
-    "name": "88.1 LOS40 (Zamora) - 88.1 FM - XHZN-FM - Grupo Radio Zamora / Cadena RASA - Zamora, Michoacán",
-    "country": "MX",
-    "subdivision": "Zamora, Michoacán",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "pop",
-      "rock"
-    ],
-    "tags": [
-      "88.1 fm",
-      "américa",
-      "cadena azul",
-      "contemporary hits",
-      "contemporary hits radio",
-      "entretenimiento",
-      "español",
-      "estación",
-      "fm",
-      "grupo radio zamora",
-      "juvenil",
-      "latinoamérica",
-      "los40",
-      "michoacán",
-      "moi merino",
-      "music",
-      "méxico",
-      "música",
-      "música actual",
-      "música en español e inglés",
-      "música pop",
-      "norteamérica",
-      "pop",
-      "pop en español e inglés",
-      "pop music",
-      "pop rock",
-      "radio",
-      "radiópolis",
-      "spanish contemporary hits",
-      "top 40",
-      "top hits",
-      "zamora"
-    ],
-    "homepage": "https://los40.com.mx/",
-    "favicon": "https://cdn-profiles.tunein.com/s90347/images/logod.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-04-11T11:19:12Z",
-    "streams": [
-      {
-        "id": "aws_7e5d13272418957dea03",
-        "stationId": "awb_8d4266a073a6f2163524",
-        "name": "88.1 LOS40 (Zamora) - 88.1 FM - XHZN-FM - Grupo Radio Zamora / Cadena RASA - Zamora, Michoacán",
-        "country": "MX",
-        "url": "https://stream.zeno.fm/071em957am8uv",
-        "codec": "mp3",
-        "bitrate": 128,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "adf9068b-44b3-4fcf-b904-403a635afd13"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T10:39:43Z"
+        "lastCheckedAt": "2026-12-02T08:26:46Z"
       }
     ]
   },
@@ -6170,7 +6656,7 @@
           "305c17bf-5c61-4f5f-85c8-88ff20d52a88"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T10:19:30Z"
+        "lastCheckedAt": "2026-12-02T00:30:51Z"
       }
     ]
   },
@@ -6292,7 +6778,7 @@
           "dab84045-be0d-446e-8a45-9c7ef9f455a2"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T02:14:33Z"
+        "lastCheckedAt": "2026-12-01T22:06:14Z"
       }
     ]
   },
@@ -6362,7 +6848,48 @@
           "d76a41de-d59b-4734-b9ac-e802062035ec"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T00:24:52Z"
+        "lastCheckedAt": "2026-12-01T23:47:21Z"
+      }
+    ]
+  },
+  "awb_8d8def423a2a72474f75": {
+    "id": "awb_8d8def423a2a72474f75",
+    "name": "La Jarocha FM",
+    "country": "MX",
+    "subdivision": "Mexico",
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "central-america",
+      "mexico",
+      "mx"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=La+Jarocha+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T09:19:59Z",
+    "streams": [
+      {
+        "id": "aws_cd7d5e759284c541b02d",
+        "stationId": "awb_8d8def423a2a72474f75",
+        "name": "La Jarocha FM",
+        "country": "MX",
+        "url": "https://streaming.servicioswebmx.com/8124/stream",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "b000cf3c-3db9-48a4-899f-5531b939849d"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T09:20:00Z"
       }
     ]
   },
@@ -6397,7 +6924,7 @@
           "de75edd2-611a-46b3-b1bb-78389da99fb4"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T11:35:53Z"
+        "lastCheckedAt": "2026-12-02T04:58:04Z"
       }
     ]
   },
@@ -6464,7 +6991,7 @@
           "15696ffb-41b3-446f-b784-83f69fdd3040"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T10:54:57Z"
+        "lastCheckedAt": "2026-12-01T21:48:00Z"
       }
     ]
   },
@@ -6546,141 +7073,48 @@
           "a72034fb-0bf5-4411-87c6-1573d968b05a"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T09:38:14Z"
+        "lastCheckedAt": "2026-12-02T14:20:09Z"
       }
     ]
   },
-  "awb_8d9dca0ecdd2b1ffae39": {
-    "id": "awb_8d9dca0ecdd2b1ffae39",
-    "name": "Radio BI (Aguascalientes) - 88.7 FM - XHBI-FM - Radiogrupo - Aguascalientes, AG",
+  "awb_8d6ae4c65b7a952038b0": {
+    "id": "awb_8d6ae4c65b7a952038b0",
+    "name": "Tube Of The Pops Fm",
     "country": "MX",
-    "subdivision": "Aguascalientes",
+    "subdivision": "Mexico",
     "languages": [
       "es"
     ],
-    "categories": [
-      "news",
-      "talk"
-    ],
+    "categories": [],
     "tags": [
-      "88.7",
-      "88.7 fm",
-      "aguascalientes",
-      "entretenimiento",
-      "estación",
-      "fm",
-      "informacion",
-      "información",
-      "information",
-      "informativa",
-      "local information",
-      "local news",
-      "mex",
+      "central-america",
       "mexico",
-      "mx",
-      "méxico",
-      "news",
-      "news talk",
-      "noticias",
-      "noticias cortas",
-      "noticias locales",
-      "noticias opinion",
-      "noticias y comentarios",
-      "radio",
-      "radiogrupo",
-      "world news"
+      "mx"
     ],
-    "homepage": "https://binoticias.com/",
-    "favicon": null,
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Tube+Of+The+Pops+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:05:08Z",
+    "updatedAt": "2026-12-02T10:18:36Z",
     "streams": [
       {
-        "id": "aws_3b945199c9fb67c57f0f",
-        "stationId": "awb_8d9dca0ecdd2b1ffae39",
-        "name": "Radio BI (Aguascalientes) - 88.7 FM - XHBI-FM - Radiogrupo - Aguascalientes, AG",
+        "id": "aws_21d18a42f3006ff07ab7",
+        "stationId": "awb_8d6ae4c65b7a952038b0",
+        "name": "Tube Of The Pops Fm",
         "country": "MX",
-        "url": "http://201.159.48.107:2860/",
-        "codec": "mp3",
-        "bitrate": 0,
-        "protocol": "http",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "9a5879b5-5cfa-47bf-8b8f-a6059319f6d0"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T02:24:01Z"
-      }
-    ]
-  },
-  "awb_8d8ea0304d7d7e007c9b": {
-    "id": "awb_8d8ea0304d7d7e007c9b",
-    "name": "Radio Cañón (Mexicali) - 101.3 FM / 820 AM - XHABCA-FM / XEABCA-AM - Radio Cañón / NTR Medios de Comunicación - Mexicali, BC",
-    "country": "MX",
-    "subdivision": "Baja California",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "101.3",
-      "101.3 fm",
-      "820",
-      "820 am",
-      "abc radio",
-      "am",
-      "baja california",
-      "baladas en ingles",
-      "clasicos en ingles",
-      "combo",
-      "combos",
-      "estación",
-      "fm",
-      "grupo radio cañón",
-      "informativo ntr",
-      "ingles",
-      "mex",
-      "mexicali",
-      "mexico",
-      "mx",
-      "méxico",
-      "ntr medios de comunicación",
-      "pop en ingles",
-      "pop en inglés",
-      "radio",
-      "radio cañón",
-      "star radio"
-    ],
-    "homepage": "http://radiocanion.com/xhabca",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:00:57Z",
-    "streams": [
-      {
-        "id": "aws_4ee0bb57b1018e079608",
-        "stationId": "awb_8d8ea0304d7d7e007c9b",
-        "name": "Radio Cañón (Mexicali) - 101.3 FM / 820 AM - XHABCA-FM / XEABCA-AM - Radio Cañón / NTR Medios de Comunicación - Mexicali, BC",
-        "country": "MX",
-        "url": "http://streaming.servicioswebmx.com/8286/stream",
+        "url": "https://stream.zeno.fm/z9hr9s0m9druv",
         "codec": "mp3",
         "bitrate": 128,
-        "protocol": "http",
+        "protocol": "https",
         "hls": false,
         "sources": [
           "radio-browser"
         ],
         "sourceIds": [
-          "df6ea905-56fb-4fd5-b53f-6b6f1e245be3"
+          "573faade-b54e-46f6-bca5-66bb9248ab96"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T00:41:09Z"
+        "lastCheckedAt": "2026-12-02T10:18:36Z"
       }
     ]
   },
@@ -6734,7 +7168,7 @@
           "23d347fd-0ce1-47f3-a13d-7b910fdc1956"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T09:42:04Z"
+        "lastCheckedAt": "2026-12-02T01:18:09Z"
       }
     ]
   },
@@ -6769,48 +7203,7 @@
           "c3fe7745-17b7-412c-bf3f-b07558dd2cce"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T05:17:32Z"
-      }
-    ]
-  },
-  "awb_8db47fa9db3c63aaeabc": {
-    "id": "awb_8db47fa9db3c63aaeabc",
-    "name": "HITZZZ!!",
-    "country": "NL",
-    "subdivision": "Groningen, Ter Apel, Oude Weg 29",
-    "languages": [
-      "nl"
-    ],
-    "categories": [],
-    "tags": [
-      "deutsch",
-      "dutch music",
-      "schlager"
-    ],
-    "homepage": "https://www.hitzzz.nl/",
-    "favicon": "https://www.hitzzz.nl/wp-content/uploads/2024/01/hitzzz-logo_desktop.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:47:34Z",
-    "streams": [
-      {
-        "id": "aws_95d2a50c30aa5d676cf3",
-        "stationId": "awb_8db47fa9db3c63aaeabc",
-        "name": "HITZZZ!!",
-        "country": "NL",
-        "url": "https://stream.hitzzz.nl/hitzzz",
-        "codec": "mp3",
-        "bitrate": 192,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "6d69d3eb-1714-43a4-885a-dd3fd18b7081"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T22:21:46Z"
+        "lastCheckedAt": "2026-12-02T04:55:47Z"
       }
     ]
   },
@@ -6849,7 +7242,7 @@
           "961ed2ac-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T10:42:09Z"
+        "lastCheckedAt": "2026-12-02T06:01:20Z"
       }
     ]
   },
@@ -6884,52 +7277,7 @@
           "83eb0b99-7114-4b1f-bb49-4ac38277be56"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T02:28:30Z"
-      }
-    ]
-  },
-  "awb_8d84f6dacff19397f93a": {
-    "id": "awb_8d84f6dacff19397f93a",
-    "name": "RADIO AMSTERDAM NOORD",
-    "country": "NL",
-    "subdivision": "NH",
-    "languages": [
-      "nl"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "duits",
-      "english",
-      "hollands",
-      "top hits"
-    ],
-    "homepage": "https://ran-home.nl/",
-    "favicon": "https://ran-home.nl/img/sticker400.jpg",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-05-16T10:29:37Z",
-    "streams": [
-      {
-        "id": "aws_3010c015b95f6f847848",
-        "stationId": "awb_8d84f6dacff19397f93a",
-        "name": "RADIO AMSTERDAM NOORD",
-        "country": "NL",
-        "url": "https://cast5.asurahosting.com/proxy/radioams/stream",
-        "codec": "mp3",
-        "bitrate": 128,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "6f192431-71b0-48b1-a22f-ea26d3745cb9",
-          "c3d06883-5bcf-4bce-93d2-5868cec3baed"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T02:01:52Z"
+        "lastCheckedAt": "2026-12-02T08:27:43Z"
       }
     ]
   },
@@ -6950,8 +7298,8 @@
     "homepage": "https://studio040.nl/",
     "favicon": "https://studio040.nl/favicons/studio_040_favicon.png",
     "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-10-27T14:02:12Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-02T08:42:30Z",
     "streams": [
       {
         "id": "aws_632d210dd2ff112f11ed",
@@ -6968,11 +7316,11 @@
           "verified-radio-streams"
         ],
         "sourceIds": [
-          "045ef289-a91e-4e77-a51d-38c34eec5c3a",
-          "NL:studio040"
+          "NL:studio040",
+          "d3c011d3-8239-491f-bbf8-90f5032a1540"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T14:02:15Z"
+        "lastCheckedAt": "2026-12-02T08:42:30Z"
       }
     ]
   },
@@ -7016,7 +7364,7 @@
           "NO:p7-kristen-pop"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T04:28:16Z"
+        "lastCheckedAt": "2026-12-02T14:10:04Z"
       }
     ]
   },
@@ -7061,7 +7409,7 @@
           "b7ba83ed-44d3-4eaa-86b1-a326bec9b338"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T15:29:40Z"
+        "lastCheckedAt": "2026-12-02T03:44:50Z"
       }
     ]
   },
@@ -7135,7 +7483,7 @@
           "PH:bee-927-bohol"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T03:07:35Z"
+        "lastCheckedAt": "2026-12-02T03:06:45Z"
       }
     ]
   },
@@ -7144,23 +7492,21 @@
     "name": "Love Radio Santiago",
     "country": "PH",
     "subdivision": null,
-    "languages": [
-      "tl"
-    ],
+    "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.loveradio.com.ph/santiago",
+    "homepage": "https://www.loveradio.com.ph/radio?station=94.5-love-radio-santiago",
     "favicon": "https://api.loveradio.com.ph/v1/media/display?bucket=static.loveradio.com.ph&key=stations/2023/8/i_GUwvmqugYXNTfyACK4m.webp",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-15T07:45:36Z",
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:07Z",
     "streams": [
       {
         "id": "aws_23d31ea06f3c2b0115ed",
         "stationId": "awb_8d8ec81bbe1a655c0c39",
         "name": "Love Radio Santiago",
         "country": "PH",
-        "url": "http://148.251.43.149:8832/stream",
+        "url": "http://46.4.40.213:8832/stream",
         "codec": "mp3",
         "bitrate": 64,
         "protocol": "http",
@@ -7172,26 +7518,7 @@
           "b7c9b573-b74b-49de-a726-fab5827bb10d"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T05:59:52Z"
-      },
-      {
-        "id": "aws_64f254df28b815cd9af3",
-        "stationId": "awb_8d8ec81bbe1a655c0c39",
-        "name": "Love Radio Santiago",
-        "country": "PH",
-        "url": "http://lovesantiago.radioca.st:8832/stream",
-        "codec": "mp3",
-        "bitrate": 64,
-        "protocol": "http",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "218dc017-0fab-4548-adeb-83f6935c1a15"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T03:47:47Z"
+        "lastCheckedAt": "2026-12-02T03:31:50Z"
       }
     ]
   },
@@ -7233,44 +7560,7 @@
           "61f3e420-c65f-462f-8b4d-922261eff663"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T04:28:16Z"
-      }
-    ]
-  },
-  "awb_8d928ae3d5e41780ca46": {
-    "id": "awb_8d928ae3d5e41780ca46",
-    "name": "MOR Entertainment",
-    "country": "PH",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "internet radio"
-    ],
-    "homepage": "https://www.onemusic.ph/listen-now/radio",
-    "favicon": "https://azuretv2devewu00sca63.blob.core.windows.net/abscbnimages/icon.png",
-    "type": "internet",
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z",
-    "streams": [
-      {
-        "id": "aws_c6aff2ce7036b6a5614f",
-        "stationId": "awb_8d928ae3d5e41780ca46",
-        "name": "MOR Entertainment",
-        "country": "PH",
-        "url": "https://stream-37.zeno.fm/26ea0anpms8uv",
-        "codec": "aac",
-        "bitrate": 64,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "96d56356-354d-4a2e-97a7-25483f992be2"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T06:14:12Z"
+        "lastCheckedAt": "2026-12-02T13:34:10Z"
       }
     ]
   },
@@ -7305,7 +7595,7 @@
           "36752abc-ed91-426d-a2e9-6104bff4699a"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T14:28:31Z"
+        "lastCheckedAt": "2026-12-02T02:06:40Z"
       }
     ]
   },
@@ -7340,7 +7630,87 @@
           "7254f1cc-277b-4bba-b5f1-d22435c69ff6"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T15:43:41Z"
+        "lastCheckedAt": "2026-12-02T16:27:15Z"
+      }
+    ]
+  },
+  "awb_8d084b84d91c79886ced": {
+    "id": "awb_8d084b84d91c79886ced",
+    "name": "ESKA Tarnów 98.1 FM",
+    "country": "PL",
+    "subdivision": "Tarnów Małopolska",
+    "languages": [
+      "pl"
+    ],
+    "categories": [],
+    "tags": [
+      "info muzyka"
+    ],
+    "homepage": "https://tarnow.eska.pl/",
+    "favicon": "https://cdn-profiles.tunein.com/s87779/images/logod.png?%20t=637867737470000000",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-11-18T12:30:54Z",
+    "streams": [
+      {
+        "id": "aws_c121a53465743fdafc91",
+        "stationId": "awb_8d084b84d91c79886ced",
+        "name": "ESKA Tarnów 98.1 FM",
+        "country": "PL",
+        "url": "http://ic2.smcdn.pl/2160-1.aac",
+        "codec": "aac+",
+        "bitrate": 64,
+        "protocol": "http",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "43b1b57d-304d-4b8e-bdd7-ed73b66a7602"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-03T12:32:13Z"
+      }
+    ]
+  },
+  "awb_8da2c92b553f70758122": {
+    "id": "awb_8da2c92b553f70758122",
+    "name": "ESKA2 Stalowa Wola",
+    "country": "PL",
+    "subdivision": "Poland",
+    "languages": [
+      "pl"
+    ],
+    "categories": [],
+    "tags": [
+      "central-europe",
+      "pl",
+      "poland"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T12:16:16Z",
+    "streams": [
+      {
+        "id": "aws_b3dd2c658a63da1fe143",
+        "stationId": "awb_8da2c92b553f70758122",
+        "name": "ESKA2 Stalowa Wola",
+        "country": "PL",
+        "url": "https://ic2.smcdn.pl/1370-1.mp3",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "41b83fc4-8417-4a2b-b8d7-3830d8f606c9"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T12:16:16Z"
       }
     ]
   },
@@ -7379,7 +7749,7 @@
           "55b0217d-e799-4e6b-a313-9db5f522c228"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T02:35:44Z"
+        "lastCheckedAt": "2026-12-01T23:59:32Z"
       }
     ]
   },
@@ -7392,23 +7762,14 @@
       "en",
       "pl"
     ],
-    "categories": [
-      "ambient",
-      "pop"
-    ],
+    "categories": [],
     "tags": [
-      "chill",
-      "disco",
-      "dj",
-      "dj mixes",
-      "dj remix",
-      "party hits",
-      "smooth"
+      "disco"
     ],
     "homepage": "https://radio.pejpal.cloud/",
-    "favicon": "https://radio.pejpal.cloud/static/uploads/browser_icon/192.1747064544.png",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24",
     "streams": [
       {
@@ -7422,54 +7783,13 @@
         "protocol": "https",
         "hls": false,
         "sources": [
-          "radio-browser",
           "verified-radio-streams"
         ],
         "sourceIds": [
-          "PL:radio-pejpal",
-          "a510c055-3b15-4227-987f-34014a7b778f"
+          "PL:radio-pejpal"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T20:42:44Z"
-      }
-    ]
-  },
-  "awb_8dbf2c49a8455171eede": {
-    "id": "awb_8dbf2c49a8455171eede",
-    "name": "RadioRadio.FM",
-    "country": "PL",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "talk"
-    ],
-    "tags": [
-      "talk & speech"
-    ],
-    "homepage": "https://radioradio.fm/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z",
-    "streams": [
-      {
-        "id": "aws_6a6c554c14bf84ed320f",
-        "stationId": "awb_8dbf2c49a8455171eede",
-        "name": "RadioRadio.FM",
-        "country": "PL",
-        "url": "https://c16.radioboss.fm/stream/14",
-        "codec": "mp3",
-        "bitrate": 128,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "bca181fd-39f2-4f62-8c57-f63a381f23ab"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T12:40:15Z"
+        "lastCheckedAt": "2026-08-24"
       }
     ]
   },
@@ -7497,7 +7817,7 @@
         "stationId": "awb_8d99c87cbc7f4344e5f8",
         "name": "RMF 4 Dance & RNB",
         "country": "PL",
-        "url": "https://rs201-krk.rmfstream.pl/rmf_4",
+        "url": "https://rs102-krk-cyfronet.rmfstream.pl/rmf_4",
         "codec": "mp3",
         "bitrate": 128,
         "protocol": "https",
@@ -7509,7 +7829,7 @@
           "ff498fdf-5fac-45ea-a4e9-d97d4d1c0a69"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T01:33:35Z"
+        "lastCheckedAt": "2026-12-02T07:44:36Z"
       },
       {
         "id": "aws_21f97f6008c10ef33b17",
@@ -7530,7 +7850,7 @@
           "PL:rmf-4-dance-rnb"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T10:32:40Z"
+        "lastCheckedAt": "2026-12-02T01:12:42Z"
       }
     ]
   },
@@ -7567,7 +7887,7 @@
           "9611e22b-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T03:11:47Z"
+        "lastCheckedAt": "2026-12-02T05:23:04Z"
       }
     ]
   },
@@ -7602,7 +7922,7 @@
           "c354aea8-c722-4288-8012-4baf003cb24b"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T08:39:52Z"
+        "lastCheckedAt": "2026-12-02T05:43:54Z"
       }
     ]
   },
@@ -7639,7 +7959,7 @@
           "efdd75ce-edc1-48e9-a503-98a78ce677d4"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T08:14:26Z"
+        "lastCheckedAt": "2026-12-02T02:30:00Z"
       }
     ]
   },
@@ -7678,7 +7998,48 @@
           "d522956d-d0fb-4a07-abdb-650b2ff0d9f0"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T09:51:22Z"
+        "lastCheckedAt": "2026-12-02T07:06:05Z"
+      }
+    ]
+  },
+  "awb_8d6ebc2dbc8f0e2c43ed": {
+    "id": "awb_8d6ebc2dbc8f0e2c43ed",
+    "name": "CFM Constanta",
+    "country": "RO",
+    "subdivision": "Romania",
+    "languages": [
+      "ro"
+    ],
+    "categories": [],
+    "tags": [
+      "eastern-europe",
+      "ro",
+      "romania"
+    ],
+    "homepage": "https://stream2.radiocfm.ro/",
+    "favicon": "https://ui-avatars.com/api/?name=CFM+Constanta&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T14:42:34Z",
+    "streams": [
+      {
+        "id": "aws_fdb1d783bbb42acb53e4",
+        "stationId": "awb_8d6ebc2dbc8f0e2c43ed",
+        "name": "CFM Constanta",
+        "country": "RO",
+        "url": "https://stream2.radiocfm.ro:8443/CFM",
+        "codec": "aac+",
+        "bitrate": 96,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "92f233db-65ee-4b2a-8b73-b5a24def259e"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T14:42:34Z"
       }
     ]
   },
@@ -7687,7 +8048,9 @@
     "name": "Radio Romantic- Modern Talking",
     "country": "RO",
     "subdivision": null,
-    "languages": [],
+    "languages": [
+      "en"
+    ],
     "categories": [],
     "tags": [
       "italo disco"
@@ -7696,7 +8059,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-01T12:02:25Z",
+    "updatedAt": "2026-11-12T01:53:21Z",
     "streams": [
       {
         "id": "aws_6dac6b39b012b7045baf",
@@ -7715,7 +8078,7 @@
           "8fbc6368-8527-4a95-aeb6-aadab7d9a349"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T09:47:54Z"
+        "lastCheckedAt": "2026-12-02T02:39:09Z"
       }
     ]
   },
@@ -7732,7 +8095,7 @@
     "homepage": "https://superfm.ro/",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-23",
     "streams": [
       {
@@ -7746,15 +8109,13 @@
         "protocol": "https",
         "hls": false,
         "sources": [
-          "radio-browser",
           "verified-radio-streams"
         ],
         "sourceIds": [
-          "2ab0f5db-f677-11e9-bbf2-52543be04c81",
           "RO:super-fm"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T04:12:53Z"
+        "lastCheckedAt": "2026-08-23"
       }
     ]
   },
@@ -7769,13 +8130,12 @@
     "categories": [],
     "tags": [
       "disco & funk",
-      "disco funk",
       "radio 021"
     ],
     "homepage": "https://radio021.rs/station/disco-funk/",
-    "favicon": "https://radio021.rs/wp-content/uploads/2021/07/logo.png",
+    "favicon": null,
     "type": null,
-    "sourceCount": 3,
+    "sourceCount": 2,
     "updatedAt": "2026-08-24",
     "streams": [
       {
@@ -7793,11 +8153,11 @@
           "verified-radio-streams"
         ],
         "sourceIds": [
-          "2330f476-d406-4b7e-b584-695f13054831",
+          "5251892e-ccf4-4bfa-ab42-8308feb35e63",
           "RS:radio-021-disco-funk"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T07:02:27Z"
+        "lastCheckedAt": "2026-12-02T11:28:12Z"
       }
     ]
   },
@@ -7834,7 +8194,42 @@
           "RU:bigtunesradio-trance"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T16:07:14Z"
+        "lastCheckedAt": "2026-12-02T01:26:56Z"
+      }
+    ]
+  },
+  "awb_8de1b17711c67112405f": {
+    "id": "awb_8de1b17711c67112405f",
+    "name": "BRILL RADIO",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://radio.brill.city/",
+    "favicon": "https://radio.brill.city/public-api/stations/2381e4ba-0117-4693-b103-8347a62d7cc0/logo?v=2026-10-03T08%3A49%3A44.492Z",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-03T15:27:24Z",
+    "streams": [
+      {
+        "id": "aws_baa31b8e2fd6690d75d1",
+        "stationId": "awb_8de1b17711c67112405f",
+        "name": "BRILL RADIO",
+        "country": "RU",
+        "url": "https://radio.brill.city/stream.mp3",
+        "codec": "mp3",
+        "bitrate": 320,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "58bbe986-0f5e-4d1f-b8de-a420a8ef1adf"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-03T15:27:27Z"
       }
     ]
   },
@@ -7874,7 +8269,7 @@
           "6f413d19-1a23-4d02-8f57-ebbd420c7dc9"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T23:22:53Z"
+        "lastCheckedAt": "2026-12-02T09:48:18Z"
       }
     ]
   },
@@ -7911,7 +8306,7 @@
           "70380309-120f-42f5-bfea-c5df2f9ddaa9"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T00:11:33Z"
+        "lastCheckedAt": "2026-12-02T00:33:24Z"
       }
     ]
   },
@@ -7952,7 +8347,7 @@
           "14c1c2a2-c1aa-4528-9015-3be8906dbe62"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T09:35:04Z"
+        "lastCheckedAt": "2026-12-02T07:18:57Z"
       }
     ]
   },
@@ -7995,7 +8390,7 @@
           "cdf04cf7-efe0-4242-baa3-c8bb0e78e3ba"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T12:29:48Z"
+        "lastCheckedAt": "2026-12-02T01:40:44Z"
       }
     ]
   },
@@ -8037,7 +8432,7 @@
           "84884322-c3b3-4fda-97e5-040fd84c1a38"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T00:00:27Z"
+        "lastCheckedAt": "2026-12-02T05:03:43Z"
       }
     ]
   },
@@ -8081,7 +8476,7 @@
           "f4d89561-2e17-41c5-8ddf-5ba3a9d4c7f1"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T17:52:57Z"
+        "lastCheckedAt": "2026-12-02T13:07:23Z"
       }
     ]
   },
@@ -8122,7 +8517,7 @@
           "RU:radio-maximum-rammstein"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T10:29:53Z"
+        "lastCheckedAt": "2026-12-02T03:41:59Z"
       }
     ]
   },
@@ -8167,7 +8562,48 @@
           "10a56826-3fa5-4742-8c93-2e8ab11b4535"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T06:07:23Z"
+        "lastCheckedAt": "2026-12-02T08:30:01Z"
+      }
+    ]
+  },
+  "awb_8d07b84ce4da6e429b39": {
+    "id": "awb_8d07b84ce4da6e429b39",
+    "name": "Radio Patriota",
+    "country": "SV",
+    "subdivision": "El Salvador",
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "central-america",
+      "el-salvador",
+      "sv"
+    ],
+    "homepage": "https://centova.hostingelectrica.net/",
+    "favicon": "https://ui-avatars.com/api/?name=Radio+Patriota&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T09:57:55Z",
+    "streams": [
+      {
+        "id": "aws_4de1e16a7674a4538ac9",
+        "stationId": "awb_8d07b84ce4da6e429b39",
+        "name": "Radio Patriota",
+        "country": "SV",
+        "url": "http://centova.hostingelectrica.net:8090/index",
+        "codec": "aac+",
+        "bitrate": 64,
+        "protocol": "http",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "35544c1b-2177-419b-b960-67cd141c1804"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T09:57:55Z"
       }
     ]
   },
@@ -8204,7 +8640,7 @@
           "TN:mosaique-fm-dj"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T20:22:15Z"
+        "lastCheckedAt": "2026-12-02T04:34:09Z"
       }
     ]
   },
@@ -8241,7 +8677,48 @@
           "TN:mosaique-fm-gold"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T21:23:08Z"
+        "lastCheckedAt": "2026-12-02T06:48:30Z"
+      }
+    ]
+  },
+  "awb_8db9aef37c523a4c3c83": {
+    "id": "awb_8db9aef37c523a4c3c83",
+    "name": "Arabeskland",
+    "country": "TR",
+    "subdivision": "Turkey",
+    "languages": [
+      "tr"
+    ],
+    "categories": [],
+    "tags": [
+      "rest-europe",
+      "tr",
+      "turkey"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Arabeskland&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T15:15:41Z",
+    "streams": [
+      {
+        "id": "aws_37678d67f241f279d4b1",
+        "stationId": "awb_8db9aef37c523a4c3c83",
+        "name": "Arabeskland",
+        "country": "TR",
+        "url": "https://moondigitaledge.radyotvonline.net/arabeskland/playlist.m3u8",
+        "codec": "aac+",
+        "bitrate": 127,
+        "protocol": "https",
+        "hls": true,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "060ae686-59ac-4eef-9854-22281e7f3c74"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T15:15:41Z"
       }
     ]
   },
@@ -8280,7 +8757,7 @@
           "e97c64f6-04c9-4268-a18f-e77fd6ce1416"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T22:07:24Z"
+        "lastCheckedAt": "2026-12-02T04:42:01Z"
       }
     ]
   },
@@ -8288,7 +8765,7 @@
     "id": "awb_8dc344dd987ed3d504a1",
     "name": "dinamo.fm deep",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "istanbul bagcılar",
     "languages": [
       "en",
       "tr"
@@ -8304,8 +8781,8 @@
     "homepage": "http://www.dinamo.fm/",
     "favicon": "https://www.dinamo.fm/favicons/dinamo-deep-favicon.jpg",
     "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-11-01T07:04:29Z",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T04:39:19Z",
     "streams": [
       {
         "id": "aws_dff0634933c03302a013",
@@ -8321,11 +8798,10 @@
           "radio-browser"
         ],
         "sourceIds": [
-          "288fe97a-9b9f-4af1-814f-24eed6e264ae",
           "b4d2f7c7-8681-47ff-8bcf-71c06e60e750"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T07:04:31Z"
+        "lastCheckedAt": "2026-12-02T04:39:19Z"
       }
     ]
   },
@@ -8334,9 +8810,7 @@
     "name": "RADYO 42 FM MEDYA KONYA PR MUSIC TURKIYE",
     "country": "TR",
     "subdivision": "Konya",
-    "languages": [
-      "tr"
-    ],
+    "languages": [],
     "categories": [
       "hip-hop",
       "pop",
@@ -8344,12 +8818,7 @@
       "rock"
     ],
     "tags": [
-      "anthems",
-      "epic",
       "local radio",
-      "orchestral",
-      "pop music",
-      "pop rock",
       "public radio",
       "radio",
       "turkey",
@@ -8362,8 +8831,8 @@
     "homepage": "https://www.radio.net/s/radio-42-fm-medya-konya-pr-music",
     "favicon": "https://www.radio.net/300/radio-42-fm-medya-konya-pr-music.png",
     "type": "public",
-    "sourceCount": 3,
-    "updatedAt": "2026-01-15T04:16:44Z",
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:11Z",
     "streams": [
       {
         "id": "aws_ca112c755cd824fb076d",
@@ -8379,11 +8848,10 @@
           "radio-browser"
         ],
         "sourceIds": [
-          "23fb9ea6-caa7-4fc0-9cf5-85531d1e0391",
-          "7e7f197f-6a5a-4d08-9b5b-52eee51bdae2"
+          "b6027daf-b96f-44a6-a337-cf5b265a8376"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T09:58:01Z"
+        "lastCheckedAt": "2026-12-01T21:46:05Z"
       }
     ]
   },
@@ -8418,7 +8886,42 @@
           "0bafe970-0d05-4f37-a8a9-f87e95319f0f"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-31T22:31:53Z"
+        "lastCheckedAt": "2026-12-02T10:52:56Z"
+      }
+    ]
+  },
+  "awb_8d3a9c35d317a15da864": {
+    "id": "awb_8d3a9c35d317a15da864",
+    "name": "Radyo iyi",
+    "country": "TR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://radyoiyi.com/",
+    "favicon": "https://i.ibb.co/tpssKw17/133d7ad01ff9e3af9e0acf36cc0553ca.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T19:24:09Z",
+    "streams": [
+      {
+        "id": "aws_dfc8fac1d68b879e2bde",
+        "stationId": "awb_8d3a9c35d317a15da864",
+        "name": "Radyo iyi",
+        "country": "TR",
+        "url": "https://radyoiyi.ozelip.com/8372/stream",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "42599b26-20d0-46ad-a1c4-311e4f70a6cf"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-02T19:24:25Z"
       }
     ]
   },
@@ -8453,7 +8956,48 @@
           "4702e20b-cd47-4148-a452-8309081b6d81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T20:32:20Z"
+        "lastCheckedAt": "2026-12-01T21:33:32Z"
+      }
+    ]
+  },
+  "awb_8d79aaf88714ec5fe106": {
+    "id": "awb_8d79aaf88714ec5fe106",
+    "name": "Virgin",
+    "country": "TR",
+    "subdivision": "Turkey",
+    "languages": [
+      "tr"
+    ],
+    "categories": [],
+    "tags": [
+      "rest-europe",
+      "tr",
+      "turkey"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Virgin&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T15:21:12Z",
+    "streams": [
+      {
+        "id": "aws_e8df5dc59f25a34f632f",
+        "stationId": "awb_8d79aaf88714ec5fe106",
+        "name": "Virgin",
+        "country": "TR",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIOAAC.aac",
+        "codec": "aac+",
+        "bitrate": 64,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "6d3876e2-51e5-476e-a329-3b532d08e443"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T15:21:13Z"
       }
     ]
   },
@@ -8494,7 +9038,7 @@
           "TT:tambrin"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T17:44:57Z"
+        "lastCheckedAt": "2026-12-02T02:56:45Z"
       }
     ]
   },
@@ -8515,8 +9059,8 @@
     "homepage": "https://www.1766.today/",
     "favicon": "https://www.1766.today/wp-content/uploads/2016/11/cropped-radio_icon_660px-180x180.png",
     "type": null,
-    "sourceCount": 4,
-    "updatedAt": "2026-01-15T04:54:13Z",
+    "sourceCount": 1,
+    "updatedAt": "2026-01-15T03:31:40Z",
     "streams": [
       {
         "id": "aws_98de563b5f5a6cc5234b",
@@ -8532,11 +9076,10 @@
           "radio-browser"
         ],
         "sourceIds": [
-          "08fd517b-8943-43b3-9371-f13fc77e9304",
-          "cf8f4744-c913-11e8-a54a-52543be04c81"
+          "25970dbd-3591-46b6-bfaa-668e8be26152"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T06:16:31Z"
+        "lastCheckedAt": "2026-12-02T02:12:53Z"
       }
     ]
   },
@@ -8573,7 +9116,7 @@
           "ca8940f0-925a-4b39-8847-a5db1d9a2195"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T23:30:52Z"
+        "lastCheckedAt": "2026-12-02T07:52:02Z"
       }
     ]
   },
@@ -8610,46 +9153,7 @@
           "TW:cityfm"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T00:41:27Z"
-      }
-    ]
-  },
-  "awb_8dd8fec192ac802a1c31": {
-    "id": "awb_8dd8fec192ac802a1c31",
-    "name": "Radio NV (Радіо НВ)",
-    "country": "UA",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "news"
-    ],
-    "tags": [
-      "news"
-    ],
-    "homepage": "https://radio.nv.ua/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:10Z",
-    "streams": [
-      {
-        "id": "aws_43504c66aadf36f3fea7",
-        "stationId": "awb_8dd8fec192ac802a1c31",
-        "name": "Radio NV (Радіо НВ)",
-        "country": "UA",
-        "url": "https://online-radio.nv.ua/radionv.mp3",
-        "codec": "mp3",
-        "bitrate": 128,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "0e93d9bf-9858-4eaf-8c2c-c7a98adb8e36"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T00:24:52Z"
+        "lastCheckedAt": "2026-12-02T06:55:03Z"
       }
     ]
   },
@@ -8688,7 +9192,7 @@
           "833bef16-bb28-42df-827a-58d3c37e87c3"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T00:18:40Z"
+        "lastCheckedAt": "2026-12-01T21:48:41Z"
       }
     ]
   },
@@ -8732,7 +9236,7 @@
           "0dbb21ae-0fb5-4ffc-8492-f9127cd6771e"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T02:35:44Z"
+        "lastCheckedAt": "2026-12-02T02:08:12Z"
       },
       {
         "id": "aws_508e2495d96925a659c9",
@@ -8751,7 +9255,7 @@
           "bf248adb-21bd-4936-91e7-131bbafb34bc"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T13:01:38Z"
+        "lastCheckedAt": "2026-12-02T04:54:39Z"
       },
       {
         "id": "aws_1ab09261837442201cd9",
@@ -8770,7 +9274,177 @@
           "96257742-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T10:27:37Z"
+        "lastCheckedAt": "2026-12-02T00:39:49Z"
+      }
+    ]
+  },
+  "awb_8dfd7fa8d7da69c8867d": {
+    "id": "awb_8dfd7fa8d7da69c8867d",
+    "name": "80's Hits - Hits Radio",
+    "country": "US",
+    "subdivision": "Florida",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "florida",
+      "usa"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T11:03:17Z",
+    "streams": [
+      {
+        "id": "aws_b072ab259c2b3e817f87",
+        "stationId": "awb_8dfd7fa8d7da69c8867d",
+        "name": "80's Hits - Hits Radio",
+        "country": "US",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/977_80_SC",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "1d36dc9a-e2f4-4512-9c4f-adf2446262b9"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T11:03:17Z"
+      }
+    ]
+  },
+  "awb_8d6c3c46b22399a1c69b": {
+    "id": "awb_8d6c3c46b22399a1c69b",
+    "name": "96.3 The Possum",
+    "country": "US",
+    "subdivision": "Tennessee",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "tennessee",
+      "tn",
+      "united states",
+      "usa"
+    ],
+    "homepage": "https://ais-sa1.streamon.fm/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fais-sa1.streamon.fm&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T22:39:55Z",
+    "streams": [
+      {
+        "id": "aws_4dcd73dda13c152c6004",
+        "stationId": "awb_8d6c3c46b22399a1c69b",
+        "name": "96.3 The Possum",
+        "country": "US",
+        "url": "https://ais-sa1.streamon.fm/7120_24k.aac",
+        "codec": "aac+",
+        "bitrate": 32,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "aedce3c0-c0eb-4a7d-b97f-ad56aed063e3"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T22:39:55Z"
+      }
+    ]
+  },
+  "awb_8d1912f4cad4d11f63b5": {
+    "id": "awb_8d1912f4cad4d11f63b5",
+    "name": "97.9 WKKW - #1 For Country (Fairmont / Morgantown, WV)",
+    "country": "US",
+    "subdivision": "West Virginia",
+    "languages": [],
+    "categories": [
+      "country"
+    ],
+    "tags": [
+      "97.9",
+      "clarksburg",
+      "country",
+      "fairmont",
+      "fm",
+      "morgantown",
+      "west virginia",
+      "wkkw"
+    ],
+    "homepage": "https://www.wkkwfm.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-11-23T22:11:52Z",
+    "streams": [
+      {
+        "id": "aws_07a369ca3e7f6b39cfea",
+        "stationId": "awb_8d1912f4cad4d11f63b5",
+        "name": "97.9 WKKW - #1 For Country (Fairmont / Morgantown, WV)",
+        "country": "US",
+        "url": "https://live.amperwave.net/direct/wvradio-wkkwfmaac-imc2",
+        "codec": "aac+",
+        "bitrate": 64,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "6f62a065-4d38-4735-8a0b-6ad629858f40"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-11-28T22:12:35Z"
+      }
+    ]
+  },
+  "awb_8d465af94947b7c522da": {
+    "id": "awb_8d465af94947b7c522da",
+    "name": "98.5 Music Alaska",
+    "country": "US",
+    "subdivision": "Alaska",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "ak",
+      "alaska",
+      "united states",
+      "usa"
+    ],
+    "homepage": "https://streaming.live365.com/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstreaming.live365.com&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T15:27:17Z",
+    "streams": [
+      {
+        "id": "aws_f8b71a53148714fe33cd",
+        "stationId": "awb_8d465af94947b7c522da",
+        "name": "98.5 Music Alaska",
+        "country": "US",
+        "url": "https://streaming.live365.com/a24809",
+        "codec": "aac+",
+        "bitrate": 192,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "e1c3fb4b-194d-4f88-b38f-d32c309d4dfe"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T15:27:18Z"
       }
     ]
   },
@@ -8783,23 +9457,15 @@
       "en"
     ],
     "categories": [
-      "country",
-      "pop"
+      "country"
     ],
     "tags": [
-      "2000's country",
-      "90's country",
-      "america's country",
-      "classic country",
-      "country",
-      "country music",
-      "hot country hits",
-      "three decades of country"
+      "country"
     ],
     "homepage": "https://americascountry.us/",
-    "favicon": "https://marinifamily.files.wordpress.com/2015/08/favicon.png",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24",
     "streams": [
       {
@@ -8813,15 +9479,13 @@
         "protocol": "https",
         "hls": false,
         "sources": [
-          "radio-browser",
           "verified-radio-streams"
         ],
         "sourceIds": [
-          "3b92f8c7-deac-4a81-8a9c-3b0f995d73e4",
           "US:america-s-country"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T01:04:34Z"
+        "lastCheckedAt": "2026-08-24"
       }
     ]
   },
@@ -8867,7 +9531,49 @@
           "09129f4b-6151-437d-9ca7-534b5fd13ef0"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-30T21:05:57Z"
+        "lastCheckedAt": "2026-11-29T21:32:05Z"
+      }
+    ]
+  },
+  "awb_8d960e5e645b75664d5d": {
+    "id": "awb_8d960e5e645b75664d5d",
+    "name": "Bolhemia de oro",
+    "country": "US",
+    "subdivision": "New York",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "new york",
+      "ny",
+      "united states",
+      "usa"
+    ],
+    "homepage": "https://sc10.conectarhosting.com/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsc10.conectarhosting.com&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T20:17:28Z",
+    "streams": [
+      {
+        "id": "aws_10c42cb30b51f225a60d",
+        "stationId": "awb_8d960e5e645b75664d5d",
+        "name": "Bolhemia de oro",
+        "country": "US",
+        "url": "https://sc10.conectarhosting.com/proxy/bolhemiadeoro/stream",
+        "codec": "aac+",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "6e20be5a-ef41-488f-a109-d9094e7f6208"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T20:17:28Z"
       }
     ]
   },
@@ -8911,7 +9617,7 @@
           "11ebd6e7-4b9f-4c93-afcd-bca082bb82a6"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-31T22:45:45Z"
+        "lastCheckedAt": "2026-12-02T00:45:27Z"
       }
     ]
   },
@@ -8954,7 +9660,7 @@
           "95a4c6e5-0948-482f-8e7a-df46f583e18b"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T12:46:14Z"
+        "lastCheckedAt": "2026-12-02T14:20:14Z"
       }
     ]
   },
@@ -8989,7 +9695,7 @@
           "9c2115ee-1bfe-4ca6-981e-2104d7636aee"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T16:35:10Z"
+        "lastCheckedAt": "2026-12-02T01:51:08Z"
       }
     ]
   },
@@ -9028,7 +9734,7 @@
         "country": "US",
         "url": "https://wgbh-live.streamguys1.com/wgbh-256aac",
         "codec": "aac",
-        "bitrate": 256,
+        "bitrate": 255,
         "protocol": "https",
         "hls": false,
         "sources": [
@@ -9038,7 +9744,7 @@
           "48d02e17-5602-4b96-836d-71efae71a6be"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T03:39:36Z"
+        "lastCheckedAt": "2026-12-02T08:52:11Z"
       }
     ]
   },
@@ -9081,7 +9787,7 @@
           "efdeb11c-3005-453a-bc35-76eb929b202e"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T09:08:23Z"
+        "lastCheckedAt": "2026-12-02T00:32:17Z"
       }
     ]
   },
@@ -9121,7 +9827,54 @@
           "5e2fc6b6-7f6d-4490-88ea-e02c0bfbf56f"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T10:39:43Z"
+        "lastCheckedAt": "2026-12-02T12:37:08Z"
+      }
+    ]
+  },
+  "awb_8d0ccfb90d68ce875981": {
+    "id": "awb_8d0ccfb90d68ce875981",
+    "name": "KENN Newstalk",
+    "country": "US",
+    "subdivision": "New Mexico",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "new mexico",
+      "news",
+      "nm",
+      "talk",
+      "united states",
+      "usa"
+    ],
+    "homepage": "https://radiomast.io/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiomast.io&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T19:58:06Z",
+    "streams": [
+      {
+        "id": "aws_a29a134b9bb0bffa7b40",
+        "stationId": "awb_8d0ccfb90d68ce875981",
+        "name": "KENN Newstalk",
+        "country": "US",
+        "url": "https://streams.radiomast.io/2ea57a87-1155-4d57-b903-8420a8078476?referer=onlinetingfm",
+        "codec": "aac",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "26b31cc0-f2f3-4175-b761-ee042d204508"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T19:58:06Z"
       }
     ]
   },
@@ -9160,7 +9913,7 @@
           "58e1457f-600b-4236-bf6e-b1e35b9903a5"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T10:52:16Z"
+        "lastCheckedAt": "2026-12-01T23:59:28Z"
       }
     ]
   },
@@ -9197,7 +9950,7 @@
           "b688ab7e-12a2-4e09-b7cb-d25908e72149"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T17:50:53Z"
+        "lastCheckedAt": "2026-12-02T13:38:06Z"
       }
     ]
   },
@@ -9241,7 +9994,7 @@
           "96152437-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T00:18:40Z"
+        "lastCheckedAt": "2026-12-01T22:39:24Z"
       }
     ]
   },
@@ -9282,7 +10035,7 @@
           "1fe4e45c-5e58-4f2e-8f25-c78a5a550bf8"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-28T01:07:34Z"
+        "lastCheckedAt": "2026-12-02T16:10:04Z"
       }
     ]
   },
@@ -9319,7 +10072,95 @@
           "70c0617d-3c1c-4d76-9d22-88bcc4bd1c35"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T16:56:20Z"
+        "lastCheckedAt": "2026-12-02T02:28:06Z"
+      }
+    ]
+  },
+  "awb_8dc7ae9945272823b75d": {
+    "id": "awb_8dc7ae9945272823b75d",
+    "name": "Metabolic Studio’s Satellite Radio",
+    "country": "US",
+    "subdivision": "California",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "ambient",
+      "environment",
+      "nature sounds"
+    ],
+    "homepage": "https://www.metabolicstudio.org/Sonic-Division",
+    "favicon": "https://metabolicstudio-website-media.s3-us-west-1.amazonaws.com/cache/6f/46/6f46d0ee7779507081d43e1d5d49f7a8.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-11-05T02:44:08Z",
+    "streams": [
+      {
+        "id": "aws_9fbf6437aef13ea22b08",
+        "stationId": "awb_8dc7ae9945272823b75d",
+        "name": "Metabolic Studio’s Satellite Radio",
+        "country": "US",
+        "url": "https://metabolicstudio.streamguys1.com/live",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "b8b604ce-b9dd-4d61-9ddf-3c54431b01e3"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-11-30T04:49:26Z"
+      }
+    ]
+  },
+  "awb_8d5454f647dc4560814b": {
+    "id": "awb_8d5454f647dc4560814b",
+    "name": "Must Have Metal",
+    "country": "US",
+    "subdivision": "Indiana",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "metal"
+    ],
+    "tags": [
+      "in",
+      "indiana",
+      "metal",
+      "united states",
+      "usa"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Must+Have+Metal&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T17:44:04Z",
+    "streams": [
+      {
+        "id": "aws_6c4bd9b025df2edaa8e1",
+        "stationId": "awb_8d5454f647dc4560814b",
+        "name": "Must Have Metal",
+        "country": "US",
+        "url": "https://stream.zeno.fm/ehmr2unacskvv",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "dcb1a210-326c-4a7e-afc5-0013db481bdd"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T17:44:04Z"
       }
     ]
   },
@@ -9344,14 +10185,14 @@
     "favicon": "https://somafm.com/img3/brfm-400.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-27T20:47:06Z",
+    "updatedAt": "2026-12-02T04:28:52Z",
     "streams": [
       {
         "id": "aws_22ff3025caea38f68aae",
         "stationId": "awb_8db33d510e444051c31d",
         "name": "SomaFM Black Rock FM (128k AAC Non-SSL)",
         "country": "US",
-        "url": "http://ice2.somafm.com/beatblender-128-aac",
+        "url": "http://ice5.somafm.com/beatblender-128-aac",
         "codec": "aac",
         "bitrate": 128,
         "protocol": "http",
@@ -9363,7 +10204,7 @@
           "962332b9-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T20:47:09Z"
+        "lastCheckedAt": "2026-12-02T04:28:52Z"
       }
     ]
   },
@@ -9389,7 +10230,7 @@
     "favicon": "https://somafm.com/img3/seventies400.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-10-27T09:04:33Z",
+    "updatedAt": "2026-12-02T07:17:12Z",
     "streams": [
       {
         "id": "aws_f71590f8fe44b973c287",
@@ -9410,7 +10251,134 @@
           "US:somafm-left-coast-70s-128k-mp3"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T09:35:04Z"
+        "lastCheckedAt": "2026-12-02T07:17:12Z"
+      }
+    ]
+  },
+  "awb_8d85f92fadc41fbc3b1d": {
+    "id": "awb_8d85f92fadc41fbc3b1d",
+    "name": "Soulful Vibez Radio Station",
+    "country": "US",
+    "subdivision": "Pennsylvania",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "pa",
+      "pennsylvania",
+      "soul",
+      "united states",
+      "usa"
+    ],
+    "homepage": "https://cast5.my-control-panel.com/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fcast5.my-control-panel.com&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T22:14:53Z",
+    "streams": [
+      {
+        "id": "aws_268caa2f78e271e5a152",
+        "stationId": "awb_8d85f92fadc41fbc3b1d",
+        "name": "Soulful Vibez Radio Station",
+        "country": "US",
+        "url": "https://cast5.my-control-panel.com/proxy/trendin2/stream",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "26ff88b2-3e30-436d-bdd2-ab924b39d5b8"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T22:14:53Z"
+      }
+    ]
+  },
+  "awb_8dde8b241138f9cc7385": {
+    "id": "awb_8dde8b241138f9cc7385",
+    "name": "Star 94",
+    "country": "US",
+    "subdivision": "California",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "ca",
+      "california",
+      "united states",
+      "usa"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Star+94&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T16:11:17Z",
+    "streams": [
+      {
+        "id": "aws_859274bbffa86ebc6a97",
+        "stationId": "awb_8dde8b241138f9cc7385",
+        "name": "Star 94",
+        "country": "US",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect//KNCOFMAAC_SC",
+        "codec": "aac+",
+        "bitrate": 32,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "d82f47de-29aa-4d96-a250-80e63706a5de"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T16:11:17Z"
+      }
+    ]
+  },
+  "awb_8df6bd6162866f38800c": {
+    "id": "awb_8df6bd6162866f38800c",
+    "name": "Star Radio Kansas",
+    "country": "US",
+    "subdivision": "Kansas",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "kansas",
+      "ks",
+      "united states",
+      "usa"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Star+Radio+Kansas&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T17:48:52Z",
+    "streams": [
+      {
+        "id": "aws_e689c65a7f136af9bcb5",
+        "stationId": "awb_8df6bd6162866f38800c",
+        "name": "Star Radio Kansas",
+        "country": "US",
+        "url": "https://stream.zeno.fm/2z3txzcjk5avv",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "be1e0613-fec6-4fe6-ac5f-b5632cdb0eb3"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T17:48:52Z"
       }
     ]
   },
@@ -9445,7 +10413,7 @@
           "abdea7ba-43df-4ee8-bff8-9170c5755840"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T17:12:55Z"
+        "lastCheckedAt": "2026-12-02T06:02:21Z"
       }
     ]
   },
@@ -9482,7 +10450,7 @@
           "43ecab86-d9db-4e96-9f75-905e926e3bf1"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T23:18:26Z"
+        "lastCheckedAt": "2026-12-02T10:21:04Z"
       }
     ]
   },
@@ -9519,7 +10487,7 @@
           "1b6c0c0f-251a-431f-aa02-b5f20285c318"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T22:12:38Z"
+        "lastCheckedAt": "2026-12-02T09:49:31Z"
       }
     ]
   },
@@ -9561,7 +10529,49 @@
           "49d72f89-16fc-48d1-9b34-08289511b16d"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T18:16:45Z"
+        "lastCheckedAt": "2026-12-02T03:43:50Z"
+      }
+    ]
+  },
+  "awb_8d0385447b49a475fc7b": {
+    "id": "awb_8d0385447b49a475fc7b",
+    "name": "US 95",
+    "country": "US",
+    "subdivision": "Minnesota",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "minnesota",
+      "mn",
+      "united states",
+      "usa"
+    ],
+    "homepage": "https://us2.maindigitalstream.com/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fus2.maindigitalstream.com&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T19:03:22Z",
+    "streams": [
+      {
+        "id": "aws_6af70bda9c2dcdde30f9",
+        "stationId": "awb_8d0385447b49a475fc7b",
+        "name": "US 95",
+        "country": "US",
+        "url": "https://us2.maindigitalstream.com/ssl/KUSQ",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "885ea93f-e919-48c1-a0c6-232aff0bc1cd"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-01T19:03:22Z"
       }
     ]
   },
@@ -9603,7 +10613,7 @@
           "278fbf63-b7dd-4339-8164-dcb260fa5c86"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T20:28:07Z"
+        "lastCheckedAt": "2026-12-02T05:10:51Z"
       }
     ]
   },
@@ -9645,7 +10655,7 @@
           "7c760d84-83cd-4e06-8eb8-2b2db2d3cfae"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T14:17:20Z"
+        "lastCheckedAt": "2026-12-02T00:15:37Z"
       }
     ]
   },
@@ -9686,7 +10696,7 @@
           "48abe3e5-1534-406c-bd13-f84d8ea56757"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T12:07:19Z"
+        "lastCheckedAt": "2026-12-02T02:12:59Z"
       }
     ]
   },
@@ -9733,47 +10743,7 @@
           "7bac7da1-3be9-4688-b610-f02041c82aa8"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T13:51:46Z"
-      }
-    ]
-  },
-  "awb_8dc90c741180044ecfbe": {
-    "id": "awb_8dc90c741180044ecfbe",
-    "name": "WorkoutTime USA",
-    "country": "US",
-    "subdivision": "English",
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "gym",
-      "workout"
-    ],
-    "homepage": "https://zeno.fm/",
-    "favicon": "https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/wwYkKshlr8K1X3i0JLV-I51b8dt3bzZXTKlYyMf6F-o/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ1E5SWJRdHdzTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRFFvNFM2aWdvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTM3NDkxOTAwMA.webp",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:03:48Z",
-    "streams": [
-      {
-        "id": "aws_efb687dc8eaa7ad45de0",
-        "stationId": "awb_8dc90c741180044ecfbe",
-        "name": "WorkoutTime USA",
-        "country": "US",
-        "url": "https://stream.zeno.fm/60pg6mi67hytv",
-        "codec": "mp3",
-        "bitrate": 128,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "06b0aa9c-8794-4de1-9ead-320775315bab"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T23:37:11Z"
+        "lastCheckedAt": "2026-12-02T00:34:20Z"
       }
     ]
   },
@@ -9820,7 +10790,7 @@
           "369ffd1f-b8fa-437a-91d2-9f7adf9adf51"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-30T23:17:52Z"
+        "lastCheckedAt": "2026-11-29T23:46:45Z"
       }
     ]
   },
@@ -9860,7 +10830,7 @@
           "9610ef3b-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T13:24:23Z"
+        "lastCheckedAt": "2026-12-02T11:28:10Z"
       }
     ]
   },
@@ -9907,7 +10877,7 @@
           "a726dad0-64d5-4530-a677-4988143d74bb"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-31T22:40:16Z"
+        "lastCheckedAt": "2026-12-02T08:19:51Z"
       }
     ]
   },
@@ -9942,7 +10912,7 @@
           "8c0f0d93-c3a1-43ca-a660-01e9e32977e7"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T18:28:46Z"
+        "lastCheckedAt": "2026-12-02T03:59:10Z"
       }
     ]
   },
@@ -9981,7 +10951,7 @@
           "fd1e5131-7d82-400b-98a8-43a24180ea90"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T04:58:30Z"
+        "lastCheckedAt": "2026-12-02T05:46:06Z"
       }
     ]
   },
@@ -10023,7 +10993,7 @@
           "0e2d2aa5-e68d-4c74-8b1e-d7ce32d87922"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T13:07:17Z"
+        "lastCheckedAt": "2026-12-02T08:09:28Z"
       }
     ]
   },
@@ -10058,7 +11028,7 @@
           "0b43cb16-0559-47a5-a31d-4fe63098ec09"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T15:26:03Z"
+        "lastCheckedAt": "2026-12-02T08:46:15Z"
       }
     ]
   },
@@ -10103,7 +11073,7 @@
           "eb76e7a2-25b7-4fb5-8415-8f39b938aee9"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-31T10:59:05Z"
+        "lastCheckedAt": "2026-11-30T14:49:14Z"
       }
     ]
   },
@@ -10140,7 +11110,7 @@
           "23caafdf-b0d1-11ea-993a-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T21:51:06Z"
+        "lastCheckedAt": "2026-12-02T03:06:39Z"
       }
     ]
   },
@@ -10177,7 +11147,7 @@
           "9c8cb172-160d-4ba1-8720-b18ca3286553"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T21:32:38Z"
+        "lastCheckedAt": "2026-12-02T02:46:29Z"
       }
     ]
   },
@@ -10220,7 +11190,7 @@
           "a5ded034-64d0-11ea-be63-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-11-01T03:28:51Z"
+        "lastCheckedAt": "2026-12-02T08:45:10Z"
       }
     ]
   },
@@ -10255,7 +11225,7 @@
           "55f84a2f-ea43-11e9-a96c-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-10-27T16:33:09Z"
+        "lastCheckedAt": "2026-12-02T01:37:55Z"
       }
     ]
   }
