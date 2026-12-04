@@ -6,6 +6,7 @@ on:
     paths:
       - 'scripts/**'
       - 'src/**'
+      - 'tests/**'
       - 'v1/**'
       - 'wrangler.toml'
       - '.github/workflows/**'
@@ -27,6 +28,8 @@ jobs:
           node --check scripts/build.mjs
           node --check scripts/validate.mjs
           node --check src/worker.js
+      - name: Test API country joins offline
+        run: node --test tests/*.test.mjs
       - name: Build against current canonical sources
         run: node scripts/build.mjs
       - name: Validate generated API

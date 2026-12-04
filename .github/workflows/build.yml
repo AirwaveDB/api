@@ -9,6 +9,7 @@ on:
     paths:
       - 'scripts/**'
       - 'src/**'
+      - 'tests/**'
       - 'wrangler.toml'
       - '.github/workflows/build.yml'
 
@@ -32,6 +33,8 @@ jobs:
           node-version: '22'
       - name: Validate Worker source
         run: node --check src/worker.js
+      - name: Test API country joins offline
+        run: node --test tests/*.test.mjs
       - name: Build public JSON API from pinned canonical snapshots
         run: node scripts/build.mjs
       - name: Build language alias compatibility files
