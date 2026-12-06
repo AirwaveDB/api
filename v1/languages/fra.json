@@ -1,7 +1,7 @@
 {
   "code": "fra",
   "canonicalCode": "fr",
-  "stationCount": 3128,
+  "stationCount": 3133,
   "stations": [
     {
       "id": "awb_0b3176de6f6439905a73",
@@ -2960,6 +2960,46 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T12:23:33Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b484c9971e65f3f834cc",
+      "name": "Le meilleur de nostalgie",
+      "country": "BE",
+      "subdivision": "Wallonie",
+      "languages": [
+        "fr"
+      ],
+      "categories": [],
+      "tags": [
+        "popular",
+        "rétro"
+      ],
+      "homepage": "https://www.nostalgie.be/radioplayer/lemeilleur",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T10:42:02Z",
+      "streams": [
+        {
+          "id": "aws_8b0db9c7599c918f0055",
+          "stationId": "awb_b484c9971e65f3f834cc",
+          "name": "Le meilleur de nostalgie",
+          "country": "BE",
+          "url": "http://stream.rcs.revma.com/r9gvhg43ehuvv",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "99b0bd75-0c90-47e6-bd7a-fae9058cdc7c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T10:42:04Z"
         }
       ]
     },
@@ -39987,7 +40027,7 @@
     },
     {
       "id": "awb_200891c5235ae1cf1f57",
-      "name": "Boombox radio",
+      "name": "Boombox Radio",
       "country": "FR",
       "subdivision": "Occitanie",
       "languages": [
@@ -46368,6 +46408,55 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T04:32:56Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_8d31291fa9537eb97db4",
+      "name": "Clubsoundzwebradio",
+      "country": "FR",
+      "subdivision": "Hauts-de-France",
+      "languages": [
+        "fr"
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "afro house",
+        "annees 90 2000",
+        "dance",
+        "deephouse",
+        "ele",
+        "hardtech",
+        "house",
+        "nu disco",
+        "techno"
+      ],
+      "homepage": "https://www.clubsoundzwebradio.fr/",
+      "favicon": "https://.clubsoundzwebradio.fr/",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T22:02:31Z",
+      "streams": [
+        {
+          "id": "aws_813567161fbe4bae87d3",
+          "stationId": "awb_8d31291fa9537eb97db4",
+          "name": "Clubsoundzwebradio",
+          "country": "FR",
+          "url": "https://azuracast.conceptradio.fr/listen/clubsoundzwebradio/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "07a7a954-e646-4096-8bf1-ff70994e9313"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T22:02:34Z"
         }
       ]
     },
@@ -60944,9 +61033,28 @@
       "homepage": "https://www.hits1radio.com/",
       "favicon": "https://www.hits1radio.com/wp-content/uploads/2019/03/cropped-1024-5-180x180.png",
       "type": null,
-      "sourceCount": 3,
-      "updatedAt": "2026-11-08T17:22:03Z",
+      "sourceCount": 4,
+      "updatedAt": "2026-12-05T14:10:51Z",
       "streams": [
+        {
+          "id": "aws_da60b00a715ea96358ec",
+          "stationId": "awb_cde72059dfd2cdb9d5bf",
+          "name": "Hits 1",
+          "country": "FR",
+          "url": "https://live.hits1.fr/stream/ptdk159q",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "43de06e7-1f2e-416f-901a-d7df4b0c8c81"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T14:10:52Z"
+        },
         {
           "id": "aws_ff504b756c036903a8ac",
           "stationId": "awb_cde72059dfd2cdb9d5bf",
@@ -61067,9 +61175,11 @@
       ],
       "tags": [
         "dance",
+        "dance top40",
         "dj",
         "dj sets",
         "edm",
+        "electro",
         "electronic",
         "hits",
         "house",
@@ -61081,8 +61191,8 @@
       "homepage": "https://www.hits1radio.com/",
       "favicon": "https://www.hits1radio.com/wp-content/uploads/2019/03/dummy-e1554135926529.jpg",
       "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T05:24:15Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-05T14:33:20Z",
       "streams": [
         {
           "id": "aws_e4a0515272f2c663a48f",
@@ -61102,6 +61212,25 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T12:27:02Z"
+        },
+        {
+          "id": "aws_c8f8dd91a54c29b55229",
+          "stationId": "awb_5f65e355ee6d515774c0",
+          "name": "Hits 1 Cognac",
+          "country": "FR",
+          "url": "https://live.hits1.fr/stream/y9f828nb",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5e9bc37c-9cde-438d-8990-654f3d12c1b8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T14:33:21Z"
         }
       ]
     },
@@ -114779,6 +114908,55 @@
       ]
     },
     {
+      "id": "awb_e97b8ce77b86475e6bb5",
+      "name": "WHO'S THE BOSS - La Madone Radio",
+      "country": "FR",
+      "subdivision": "Provence-Alpes-Côte d'Azur",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "categories": [
+        "electronic",
+        "hip-hop"
+      ],
+      "tags": [
+        "boom bap",
+        "breakbeat",
+        "funk",
+        "hip-hop",
+        "house",
+        "marseille",
+        "tech house"
+      ],
+      "homepage": "https://www.lamadone-music.com/fr/radio/",
+      "favicon": "https://image.radioking.io/radios/962691/logo/dc1ae6c5-c892-4318-897d-7b384e9995c9.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T05:11:26Z",
+      "streams": [
+        {
+          "id": "aws_1b7144387cee15b4f8b6",
+          "stationId": "awb_e97b8ce77b86475e6bb5",
+          "name": "WHO'S THE BOSS - La Madone Radio",
+          "country": "FR",
+          "url": "https://listen.radioking.com/radio/962691/stream/1035046",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b4a7774e-4024-4a7c-8375-20c69e411539"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T05:11:28Z"
+        }
+      ]
+    },
+    {
       "id": "awb_b301ba62a1fe1a29d776",
       "name": "Wit FM",
       "country": "FR",
@@ -116773,6 +116951,77 @@
       ]
     },
     {
+      "id": "awb_b5e75ae37f7ab84f3372",
+      "name": "High Hood Radio",
+      "country": "GR",
+      "subdivision": "Athens",
+      "languages": [
+        "de",
+        "el",
+        "en",
+        "fr",
+        "it",
+        "la",
+        "sq"
+      ],
+      "categories": [
+        "hip-hop",
+        "oldies"
+      ],
+      "tags": [
+        "00s",
+        "00s hip hop",
+        "80s",
+        "80s hip hop",
+        "90s",
+        "90s hip hop",
+        "classic hip hop",
+        "discography",
+        "east coast rap",
+        "gangsta rap",
+        "hip hop",
+        "hip-hop",
+        "hip-hop & rap",
+        "hip-hop and rap oldies",
+        "hiphop",
+        "midwest rap",
+        "modern hip hop",
+        "radio",
+        "rap",
+        "rap hiphop rnb",
+        "real hip hop",
+        "underground hip hop",
+        "underground music",
+        "west coast rap"
+      ],
+      "homepage": "https://high-hood.com/",
+      "favicon": "https://scontent.fath6-1.fna.fbcdn.net/v/t39.99422-6/927575915_1785268555874556_3852964183502411239_n.png?stp=dst-jpg_tt6&cstp=mx1083x1086&ctp=s1083x1086&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=7KnJbBi6lXYQ7kNvwFUhDkh&_nc_oc=AdqC_xAGaurxZjacP_IPjGZaVkrlYmEhO3djFAEg1a_PbPNHRfX6K4Tdonryz7yuuoD0daF0w77yYD2Y9cbgL7qL&_nc_zt=14&_nc_ht=scontent.fath6-1.fna&_nc_gid=zBSsfkZPc7GijyQtuFzvVw&_nc_ss=7b3a8&oh=00_AQUpxETNfLZMh1SJMiETm3JFAStfmRElHtdfQzSm29a8MA&oe=6B1928B7",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T01:43:46Z",
+      "streams": [
+        {
+          "id": "aws_6a467e5a8e2bb6adbf36",
+          "stationId": "awb_b5e75ae37f7ab84f3372",
+          "name": "High Hood Radio",
+          "country": "GR",
+          "url": "https://servidor23-3.brlogic.com:7162/live",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d4b5eb0e-01f9-4eef-a800-1e22ce4c194a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T01:43:47Z"
+        }
+      ]
+    },
+    {
       "id": "awb_9f452a9f062e78ebefb0",
       "name": "RadioActive",
       "country": "GR",
@@ -118212,6 +118461,62 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T10:21:26Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_00d3fcdbfa25d2f5eefb",
+      "name": "SUGUD RADIO – The Frequency of Life",
+      "country": "IE",
+      "subdivision": "Longford",
+      "languages": [
+        "de",
+        "en",
+        "fr",
+        "it"
+      ],
+      "categories": [
+        "pop",
+        "rock"
+      ],
+      "tags": [
+        "24/7",
+        "alternative",
+        "culture",
+        "human rights",
+        "indie",
+        "international",
+        "multilingual",
+        "original music",
+        "pop",
+        "protest music",
+        "rock",
+        "world music"
+      ],
+      "homepage": "https://sugud.org/sugud-radio/",
+      "favicon": "https://sugud.org/wp-content/uploads/2025/12/11.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T08:25:34Z",
+      "streams": [
+        {
+          "id": "aws_c01d0c5274f4997f7168",
+          "stationId": "awb_00d3fcdbfa25d2f5eefb",
+          "name": "SUGUD RADIO – The Frequency of Life",
+          "country": "IE",
+          "url": "https://a4.asurahosting.com:8650/radio.mp3",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "bed40abd-3231-4408-9702-417be2bf81fe"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T08:25:35Z"
         }
       ]
     },

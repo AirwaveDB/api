@@ -1,7 +1,7 @@
 {
   "code": "LU",
-  "stationCount": 46,
-  "streamCount": 48,
+  "stationCount": 47,
+  "streamCount": 49,
   "stations": [
     {
       "id": "awb_af314f9421a3c0c9dc2c",
@@ -776,6 +776,45 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T03:06:46Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6e7f17935d74ece06507",
+      "name": "JOKE FM",
+      "country": "LU",
+      "subdivision": null,
+      "languages": [
+        "de"
+      ],
+      "categories": [],
+      "tags": [
+        "comedy"
+      ],
+      "homepage": "https://www.jokefm.de/",
+      "favicon": "https://www.jokefm.de/wp-content/uploads/2022/01/JOKE_FM_Logo_600x600.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-06T09:18:57Z",
+      "streams": [
+        {
+          "id": "aws_3235ae93b73973250713",
+          "stationId": "awb_6e7f17935d74ece06507",
+          "name": "JOKE FM",
+          "country": "LU",
+          "url": "https://stream.bigfm.de/jokefm/mp3-128/jokefm",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c43a9e2c-8a16-4892-91b8-10fa2ee329bc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-06T09:18:58Z"
         }
       ]
     },

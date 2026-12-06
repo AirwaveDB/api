@@ -1,7 +1,7 @@
 {
   "code": "deu",
   "canonicalCode": "de",
-  "stationCount": 5104,
+  "stationCount": 5115,
   "stations": [
     {
       "id": "awb_34bf0d3bb71cb4f3c63b",
@@ -53908,6 +53908,43 @@
       ]
     },
     {
+      "id": "awb_c1bb01dad5ecb46e6754",
+      "name": "95.5 Charivari LIVE",
+      "country": "DE",
+      "subdivision": "Bayern",
+      "languages": [
+        "de"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://www.charivari.de/",
+      "favicon": "https://www.charivari.de/wp-content/uploads/images/logo-955-charivari.svg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T10:20:15Z",
+      "streams": [
+        {
+          "id": "aws_42d5f4e0a7e3470c6013",
+          "stationId": "awb_c1bb01dad5ecb46e6754",
+          "name": "95.5 Charivari LIVE",
+          "country": "DE",
+          "url": "https://edge72.stream.charivari.de/955charivari-webradio?aggregator=charivari_de_link",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "116a01fb-2aad-4bc0-bb85-1cfe233cd4d0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T10:20:15Z"
+        }
+      ]
+    },
+    {
       "id": "awb_72c3174d534ab22f5b0e",
       "name": "95.9 RTL",
       "country": "DE",
@@ -57425,7 +57462,7 @@
         "jpop"
       ],
       "homepage": "https://www.animeradio.de/",
-      "favicon": "https://www.animeradio.de/img/animeradio-stream-mp3-192.jpg",
+      "favicon": "https://www.animeradio.de/img/mascot/manami-guitar.webp",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-07-02T14:53:19Z",
@@ -61304,7 +61341,7 @@
         "oldies"
       ],
       "homepage": "https://antenne.nrw/",
-      "favicon": "https://wikimedia.org/",
+      "favicon": "https://www.radio.de/100/antennenrw70erhits.png",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-11-09T10:51:45Z",
@@ -71408,6 +71445,45 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T03:14:11Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_722b1afd9787f2dba251",
+      "name": "BR1 Schwaben",
+      "country": "DE",
+      "subdivision": "Bayern",
+      "languages": [
+        "de"
+      ],
+      "categories": [],
+      "tags": [
+        "schlager"
+      ],
+      "homepage": "https://www.br.de/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T09:36:36Z",
+      "streams": [
+        {
+          "id": "aws_dd36deb6df41a5b98e8e",
+          "stationId": "awb_722b1afd9787f2dba251",
+          "name": "BR1 Schwaben",
+          "country": "DE",
+          "url": "https://dispatcher.rndfnk.com/br/br1/schwaben/mp3/mid",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7cfdb085-f48a-424a-86a9-5e7f5a29bd15"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T09:36:37Z"
         }
       ]
     },
@@ -116439,6 +116515,47 @@
       ]
     },
     {
+      "id": "awb_f48e1f7b204e42257f17",
+      "name": "JazzRadio Berlin",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [
+        "de"
+      ],
+      "categories": [
+        "jazz"
+      ],
+      "tags": [
+        "jazz"
+      ],
+      "homepage": "https://jazzradio.net/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T06:27:23Z",
+      "streams": [
+        {
+          "id": "aws_4ca8a71d07334a30ace4",
+          "stationId": "awb_f48e1f7b204e42257f17",
+          "name": "JazzRadio Berlin",
+          "country": "DE",
+          "url": "https://stream.jazzradio.net/s/0b114127-f311-4cd5-a820-72ab7a2543ae/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "dcc0d456-13a4-4617-a3f4-d35c97d3b403"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T06:27:24Z"
+        }
+      ]
+    },
+    {
       "id": "awb_4af3501658eab4d48713",
       "name": "Jazzradio GrooveFM",
       "country": "DE",
@@ -128422,6 +128539,57 @@
       ]
     },
     {
+      "id": "awb_19106a7fa6f486ccf2f1",
+      "name": "LOFI BEATS",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [
+        "de",
+        "en"
+      ],
+      "categories": [
+        "ambient",
+        "hip-hop"
+      ],
+      "tags": [
+        "beats",
+        "chill",
+        "instrumental",
+        "lo-fi",
+        "lofi",
+        "lofi beats",
+        "lofi hip hop",
+        "lofi study beats",
+        "study"
+      ],
+      "homepage": "https://laut.fm/lofi-beats",
+      "favicon": "https://assets.laut.fm/58f3dcee7e9ab22f4d971733feb74296?t=_640x640",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T08:54:02Z",
+      "streams": [
+        {
+          "id": "aws_a69670372fdaae847247",
+          "stationId": "awb_19106a7fa6f486ccf2f1",
+          "name": "LOFI BEATS",
+          "country": "DE",
+          "url": "https://lofi-beats.stream.laut.fm/lofi-beats",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "93bc647b-4641-48ff-962e-6e43783f2679"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T08:54:03Z"
+        }
+      ]
+    },
+    {
       "id": "awb_ba5c1812dd5080593955",
       "name": "LOHRO - Lokalradio Rostock",
       "country": "DE",
@@ -131565,7 +131733,7 @@
     },
     {
       "id": "awb_deb33c8f9e0dc702a70e",
-      "name": "MDR KULTUR",
+      "name": "mdr kultur",
       "country": "DE",
       "subdivision": "Saxony-Anhalt",
       "languages": [
@@ -131589,7 +131757,7 @@
         "mitteldeutscher rundfunk",
         "popkultur"
       ],
-      "homepage": "https://www.mdr.de/kultur/radio/index.html",
+      "homepage": "https://www.mdr.de/",
       "favicon": "https://www.mdr.de/kultur/logo-118-resimage_v-variantSmall1x1_w-512.png",
       "type": null,
       "sourceCount": 2,
@@ -137572,6 +137740,68 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T13:08:56Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_02d252d11361f7252ba5",
+      "name": "Musicradiostation",
+      "country": "DE",
+      "subdivision": "Hessen",
+      "languages": [
+        "de"
+      ],
+      "categories": [
+        "ambient",
+        "blues",
+        "classical",
+        "jazz",
+        "news",
+        "oldies",
+        "pop",
+        "rock"
+      ],
+      "tags": [
+        "blues",
+        "dance",
+        "jazz",
+        "kinder",
+        "klassik",
+        "lounge",
+        "musical",
+        "news",
+        "oldies",
+        "pop",
+        "radionovela",
+        "rock",
+        "rock'n'roll",
+        "schlager",
+        "world"
+      ],
+      "homepage": "https://www.musicradiostation.de/",
+      "favicon": "https://www.musicradiostation.de/app/icons/favicon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T15:11:35Z",
+      "streams": [
+        {
+          "id": "aws_1709fb3225f28f840a7c",
+          "stationId": "awb_02d252d11361f7252ba5",
+          "name": "Musicradiostation",
+          "country": "DE",
+          "url": "https://streamserver.musicradiostation.de:8002/",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5373c87c-50c6-4b08-91e3-9448116d19c4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T15:11:37Z"
         }
       ]
     },
@@ -181304,7 +181534,7 @@
       "id": "awb_186711f97e59a0cb39b8",
       "name": "Radio Z",
       "country": "DE",
-      "subdivision": "Bayern",
+      "subdivision": "Bavaria",
       "languages": [
         "de"
       ],
@@ -181317,7 +181547,7 @@
         "local radio",
         "non commercial"
       ],
-      "homepage": "https://radio-z.net/",
+      "homepage": "https://www.radio-z.net/",
       "favicon": null,
       "type": "community",
       "sourceCount": 2,
@@ -181425,7 +181655,7 @@
       "categories": [],
       "tags": [],
       "homepage": "https://streamzentrale.de/",
-      "favicon": "https://zett-stream.de/static/uploads/radio_zett/album_art.1781224792.png",
+      "favicon": "https://radio-zett.org/wp-content/uploads/2023/09/radio-zett.png",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-10-12T11:23:48Z",
@@ -194670,6 +194900,95 @@
       ]
     },
     {
+      "id": "awb_2285e59d2ad7fc64f097",
+      "name": "RTL Radio - Die besten Hits aller Zeiten",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [
+        "de"
+      ],
+      "categories": [
+        "oldies",
+        "pop"
+      ],
+      "tags": [
+        "80s",
+        "90s",
+        "hits",
+        "oldies",
+        "pop"
+      ],
+      "homepage": "https://www.rtlradio.de/",
+      "favicon": "https://static.rtlradio.de/img/3633/1702670/949000/o/480/480/rtl_radio_feel_good_1600x1600_live_dbhaz.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T08:25:35Z",
+      "streams": [
+        {
+          "id": "aws_87cff88546e1230a0809",
+          "stationId": "awb_2285e59d2ad7fc64f097",
+          "name": "RTL Radio - Die besten Hits aller Zeiten",
+          "country": "DE",
+          "url": "https://stream.rtlradio.de/rtl-de-beste-hits/mp3-192/",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "52821d61-f759-474b-90bf-eed42e7457e7"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T08:25:35Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_42473331230b333c14e3",
+      "name": "RTL Radio - Feel Good Music",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [
+        "de"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "feel good",
+        "hits",
+        "pop"
+      ],
+      "homepage": "https://www.rtlradio.de/",
+      "favicon": "https://www.rtlradio.de/assets/icons/icon-180x180.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T08:22:31Z",
+      "streams": [
+        {
+          "id": "aws_085aa2aba7d9447b8226",
+          "stationId": "awb_42473331230b333c14e3",
+          "name": "RTL Radio - Feel Good Music",
+          "country": "DE",
+          "url": "https://stream.rtlradio.de/rtl-de-national/mp3-192/",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1a55ca6f-718e-42fc-a7cf-861b8ca64767"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T08:22:32Z"
+        }
+      ]
+    },
+    {
       "id": "awb_51996da5c28a68082b6f",
       "name": "RTLplus Indie Classics",
       "country": "DE",
@@ -198622,6 +198941,52 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T22:51:46Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_fcc008b355d256b1951a",
+      "name": "SecretFields Radio",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [
+        "de"
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "electronic",
+        "goa",
+        "melodic house",
+        "progressive house",
+        "psytrance",
+        "trance"
+      ],
+      "homepage": "https://secretfields.de/",
+      "favicon": "https://secretfields.de/wp-content/uploads/2026/12/logo-512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T00:59:31Z",
+      "streams": [
+        {
+          "id": "aws_250e17927ffb5f8b9750",
+          "stationId": "awb_fcc008b355d256b1951a",
+          "name": "SecretFields Radio",
+          "country": "DE",
+          "url": "https://secretfields.stream.laut.fm/secretfields",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "455c4440-4142-49ee-8e37-beaf82170c96"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T00:59:33Z"
         }
       ]
     },
@@ -220440,6 +220805,77 @@
       ]
     },
     {
+      "id": "awb_b5e75ae37f7ab84f3372",
+      "name": "High Hood Radio",
+      "country": "GR",
+      "subdivision": "Athens",
+      "languages": [
+        "de",
+        "el",
+        "en",
+        "fr",
+        "it",
+        "la",
+        "sq"
+      ],
+      "categories": [
+        "hip-hop",
+        "oldies"
+      ],
+      "tags": [
+        "00s",
+        "00s hip hop",
+        "80s",
+        "80s hip hop",
+        "90s",
+        "90s hip hop",
+        "classic hip hop",
+        "discography",
+        "east coast rap",
+        "gangsta rap",
+        "hip hop",
+        "hip-hop",
+        "hip-hop & rap",
+        "hip-hop and rap oldies",
+        "hiphop",
+        "midwest rap",
+        "modern hip hop",
+        "radio",
+        "rap",
+        "rap hiphop rnb",
+        "real hip hop",
+        "underground hip hop",
+        "underground music",
+        "west coast rap"
+      ],
+      "homepage": "https://high-hood.com/",
+      "favicon": "https://scontent.fath6-1.fna.fbcdn.net/v/t39.99422-6/927575915_1785268555874556_3852964183502411239_n.png?stp=dst-jpg_tt6&cstp=mx1083x1086&ctp=s1083x1086&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=7KnJbBi6lXYQ7kNvwFUhDkh&_nc_oc=AdqC_xAGaurxZjacP_IPjGZaVkrlYmEhO3djFAEg1a_PbPNHRfX6K4Tdonryz7yuuoD0daF0w77yYD2Y9cbgL7qL&_nc_zt=14&_nc_ht=scontent.fath6-1.fna&_nc_gid=zBSsfkZPc7GijyQtuFzvVw&_nc_ss=7b3a8&oh=00_AQUpxETNfLZMh1SJMiETm3JFAStfmRElHtdfQzSm29a8MA&oe=6B1928B7",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T01:43:46Z",
+      "streams": [
+        {
+          "id": "aws_6a467e5a8e2bb6adbf36",
+          "stationId": "awb_b5e75ae37f7ab84f3372",
+          "name": "High Hood Radio",
+          "country": "GR",
+          "url": "https://servidor23-3.brlogic.com:7162/live",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d4b5eb0e-01f9-4eef-a800-1e22ce4c194a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T01:43:47Z"
+        }
+      ]
+    },
+    {
       "id": "awb_e3724054ef0bb75b2634",
       "name": "MR4 - Nemzetiségi Adások",
       "country": "HU",
@@ -220586,6 +221022,62 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T00:57:40Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_00d3fcdbfa25d2f5eefb",
+      "name": "SUGUD RADIO – The Frequency of Life",
+      "country": "IE",
+      "subdivision": "Longford",
+      "languages": [
+        "de",
+        "en",
+        "fr",
+        "it"
+      ],
+      "categories": [
+        "pop",
+        "rock"
+      ],
+      "tags": [
+        "24/7",
+        "alternative",
+        "culture",
+        "human rights",
+        "indie",
+        "international",
+        "multilingual",
+        "original music",
+        "pop",
+        "protest music",
+        "rock",
+        "world music"
+      ],
+      "homepage": "https://sugud.org/sugud-radio/",
+      "favicon": "https://sugud.org/wp-content/uploads/2025/12/11.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T08:25:34Z",
+      "streams": [
+        {
+          "id": "aws_c01d0c5274f4997f7168",
+          "stationId": "awb_00d3fcdbfa25d2f5eefb",
+          "name": "SUGUD RADIO – The Frequency of Life",
+          "country": "IE",
+          "url": "https://a4.asurahosting.com:8650/radio.mp3",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "bed40abd-3231-4408-9702-417be2bf81fe"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T08:25:35Z"
         }
       ]
     },
@@ -221714,6 +222206,45 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T14:13:49Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6e7f17935d74ece06507",
+      "name": "JOKE FM",
+      "country": "LU",
+      "subdivision": null,
+      "languages": [
+        "de"
+      ],
+      "categories": [],
+      "tags": [
+        "comedy"
+      ],
+      "homepage": "https://www.jokefm.de/",
+      "favicon": "https://www.jokefm.de/wp-content/uploads/2022/01/JOKE_FM_Logo_600x600.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-06T09:18:57Z",
+      "streams": [
+        {
+          "id": "aws_3235ae93b73973250713",
+          "stationId": "awb_6e7f17935d74ece06507",
+          "name": "JOKE FM",
+          "country": "LU",
+          "url": "https://stream.bigfm.de/jokefm/mp3-128/jokefm",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c43a9e2c-8a16-4892-91b8-10fa2ee329bc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-06T09:18:58Z"
         }
       ]
     },

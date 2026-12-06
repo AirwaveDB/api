@@ -1,6 +1,6 @@
 {
   "id": "public",
-  "stationCount": 887,
+  "stationCount": 888,
   "stations": [
     {
       "id": "awb_8348200d327dd3b177e6",
@@ -3229,6 +3229,75 @@
       ]
     },
     {
+      "id": "awb_68839ee58cc16ac36ef0",
+      "name": "ABC Radio National (SA)",
+      "country": "AU",
+      "subdivision": "South Australia",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "arts",
+        "culture",
+        "education",
+        "national radio",
+        "news",
+        "news talk",
+        "public radio",
+        "talk"
+      ],
+      "homepage": "https://www.abc.net.au/listen/radionational/",
+      "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
+      "type": "public",
+      "sourceCount": 2,
+      "updatedAt": "2026-10-12T08:36:03Z",
+      "streams": [
+        {
+          "id": "aws_7aa3cd249bfe0421da65",
+          "stationId": "awb_68839ee58cc16ac36ef0",
+          "name": "ABC Radio National (SA)",
+          "country": "AU",
+          "url": "https://streaming.abc-cdn.net.au/audio/hls/rnsa.m3u8?source=web",
+          "codec": "aac",
+          "bitrate": 115,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3270d97b-7d24-4a82-b57e-e6cb8fdd84dc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T15:42:08Z"
+        },
+        {
+          "id": "aws_9c265e9dde107d28c427",
+          "stationId": "awb_68839ee58cc16ac36ef0",
+          "name": "ABC Radio National SA",
+          "country": "AU",
+          "url": "https://abc.streamguys1.com/live/rnsa/icecast.audio",
+          "codec": "aac+",
+          "bitrate": 56,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1a912bf9-e1d6-43eb-9319-7914db830b35"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T09:55:51Z"
+        }
+      ]
+    },
+    {
       "id": "awb_e37d9162bcf397ae1645",
       "name": "ABC Radio National (TAS)",
       "country": "AU",
@@ -3512,75 +3581,6 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T00:36:35Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_68839ee58cc16ac36ef0",
-      "name": "ABC Radio National SA",
-      "country": "AU",
-      "subdivision": "South Australia",
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "news",
-        "public",
-        "talk"
-      ],
-      "tags": [
-        "arts",
-        "culture",
-        "education",
-        "national radio",
-        "news",
-        "news talk",
-        "public radio",
-        "talk"
-      ],
-      "homepage": "https://www.abc.net.au/listen/radionational",
-      "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
-      "type": "public",
-      "sourceCount": 2,
-      "updatedAt": "2026-10-12T08:36:03Z",
-      "streams": [
-        {
-          "id": "aws_7aa3cd249bfe0421da65",
-          "stationId": "awb_68839ee58cc16ac36ef0",
-          "name": "ABC Radio National (SA)",
-          "country": "AU",
-          "url": "https://streaming.abc-cdn.net.au/audio/hls/rnsa.m3u8?source=web",
-          "codec": "aac",
-          "bitrate": 115,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "3270d97b-7d24-4a82-b57e-e6cb8fdd84dc"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T15:42:08Z"
-        },
-        {
-          "id": "aws_9c265e9dde107d28c427",
-          "stationId": "awb_68839ee58cc16ac36ef0",
-          "name": "ABC Radio National SA",
-          "country": "AU",
-          "url": "https://abc.streamguys1.com/live/rnsa/icecast.audio",
-          "codec": "aac+",
-          "bitrate": 56,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "1a912bf9-e1d6-43eb-9319-7914db830b35"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T09:55:51Z"
         }
       ]
     },
@@ -5583,9 +5583,9 @@
     },
     {
       "id": "awb_ceac03347026f81dacb7",
-      "name": "��� � ����� ��������",
+      "name": "��� � ����� �����",
       "country": "BG",
-      "subdivision": "Kardzhali",
+      "subdivision": "Sofia City",
       "languages": [
         "bg"
       ],
@@ -5599,7 +5599,7 @@
         "public radio",
         "talk"
       ],
-      "homepage": "https://bnrnews.bg/kardzhali",
+      "homepage": "https://bnrnews.bg/sofia",
       "favicon": null,
       "type": "public",
       "sourceCount": 6,
@@ -39195,6 +39195,50 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T08:53:59Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_0ac27cade41b4b3b107e",
+      "name": "WMUK 102.1",
+      "country": "US",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "news",
+        "public"
+      ],
+      "tags": [
+        "news",
+        "npr",
+        "public radio"
+      ],
+      "homepage": "https://www.wmuk.org/",
+      "favicon": null,
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T13:46:22Z",
+      "streams": [
+        {
+          "id": "aws_8debfca3034689a299e3",
+          "stationId": "awb_0ac27cade41b4b3b107e",
+          "name": "WMUK 102.1",
+          "country": "US",
+          "url": "https://wmuk.streamguys1.com/live1",
+          "codec": "aac+",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a9aade1d-ce9c-470d-8905-3a6bc6b2a7ef"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T13:46:23Z"
         }
       ]
     },

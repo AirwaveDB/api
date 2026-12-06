@@ -1,6 +1,6 @@
 {
   "code": "bg",
-  "stationCount": 178,
+  "stationCount": 182,
   "stations": [
     {
       "id": "awb_358c035cee4ad4488780",
@@ -870,8 +870,8 @@
       "homepage": "https://www.city.bg/",
       "favicon": "https://www.radioplay.bg/assets/logos/radiocity.png",
       "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T04:53:32Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-04T13:14:13Z",
       "streams": [
         {
           "id": "aws_4e1ab8aa20447ef54586",
@@ -891,6 +891,25 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T23:38:09Z"
+        },
+        {
+          "id": "aws_5b90ece65c822ad5963d",
+          "stationId": "awb_5bfedef4441262879e27",
+          "name": "City Radio",
+          "country": "BG",
+          "url": "https://27913.live.streamtheworld.com/RADIO_CITYAAC_L.aac?dist=WEBSITEBG&dist=DESKTOP",
+          "codec": "aac+",
+          "bitrate": 48,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "73d30424-6c12-4ca8-9fc4-b840715ddb2c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T13:14:13Z"
         }
       ]
     },
@@ -2976,8 +2995,8 @@
       "homepage": "http://www.radio1rock.bg/",
       "favicon": "http://www.radio1rock.bg/theme_assets/radio1rock/images/favicon.png",
       "type": null,
-      "sourceCount": 3,
-      "updatedAt": "2026-08-02T10:46:38Z",
+      "sourceCount": 4,
+      "updatedAt": "2026-12-04T13:14:12Z",
       "streams": [
         {
           "id": "aws_6f33f6d2c573aaa8bca6",
@@ -3035,6 +3054,25 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T04:16:37Z"
+        },
+        {
+          "id": "aws_bfbefdae5fd580cde2f1",
+          "stationId": "awb_051529ba069c71fcc663",
+          "name": "Radio 1 Rock",
+          "country": "BG",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac?dist=WEBSITEBG",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ebec6d14-cb6e-4a97-ae74-44c91af5abcc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T13:14:12Z"
         }
       ]
     },
@@ -3519,6 +3557,49 @@
       ]
     },
     {
+      "id": "awb_d37a0f909b15a8a750f0",
+      "name": "Radio Energy NRJ Bulgaria",
+      "country": "BG",
+      "subdivision": null,
+      "languages": [
+        "bg"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "dance",
+        "hits",
+        "pop"
+      ],
+      "homepage": "https://www.radioenergy.bg/",
+      "favicon": "https://www.radioenergy.bg/theme_assets/radioenergy/images/sharing/radio_default_banner.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T13:14:10Z",
+      "streams": [
+        {
+          "id": "aws_e2cb7b7001256bbe09dd",
+          "stationId": "awb_d37a0f909b15a8a750f0",
+          "name": "Radio Energy NRJ Bulgaria",
+          "country": "BG",
+          "url": "https://29003.live.streamtheworld.com/RADIO_ENERGYAAC_L.aac?dist=WEBSITEBG&dist=DESKTOP",
+          "codec": "aac+",
+          "bitrate": 48,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "aef24e0c-78ed-4048-bc2b-8e32e351d9fa"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T13:14:11Z"
+        }
+      ]
+    },
+    {
       "id": "awb_80ef0c72647beedceaff",
       "name": "Radio Euronews Bulgaria",
       "country": "BG",
@@ -3806,8 +3887,8 @@
       "homepage": "http://radiofresh.bg/",
       "favicon": "http://radiofresh.bg/i/logo.png",
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-01-15T01:42:04Z",
+      "sourceCount": 3,
+      "updatedAt": "2026-12-04T13:17:35Z",
       "streams": [
         {
           "id": "aws_8cc70e9e134c1b7ee58d",
@@ -3846,6 +3927,25 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T02:41:33Z"
+        },
+        {
+          "id": "aws_6be64d9864577791e610",
+          "stationId": "awb_600874e55f8545eae18e",
+          "name": "Radio Fresh!",
+          "country": "BG",
+          "url": "https://streamer.atlantis.bg:8443/fresh",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "43950331-4540-4548-9a5e-f48230b508e6"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T13:17:37Z"
         }
       ]
     },
@@ -4307,6 +4407,48 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T10:10:56Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_33e76b47ab9f3221d2b5",
+      "name": "Radio Nova 101.7",
+      "country": "BG",
+      "subdivision": null,
+      "languages": [
+        "bg"
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "dance",
+        "electronic"
+      ],
+      "homepage": "https://radionova.bg/",
+      "favicon": "https://radionova.bg/theme_assets/radionova/images/sharing/radio_default_banner.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T13:17:37Z",
+      "streams": [
+        {
+          "id": "aws_046ae676948536879611",
+          "stationId": "awb_33e76b47ab9f3221d2b5",
+          "name": "Radio Nova 101.7",
+          "country": "BG",
+          "url": "https://29053.live.streamtheworld.com/RADIO_NOVAAAC_L_SC?dist=DESKTOP",
+          "codec": "aac+",
+          "bitrate": 48,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b68d3add-31ae-44fa-8eb8-53a7ffcc7f5e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T13:17:37Z"
         }
       ]
     },
@@ -5709,6 +5851,48 @@
       ]
     },
     {
+      "id": "awb_bc9cce04b751dc44b152",
+      "name": "Авторадио (Avto Radio)",
+      "country": "BG",
+      "subdivision": null,
+      "languages": [
+        "bg"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "hits",
+        "pop"
+      ],
+      "homepage": "https://avtoradio.bg/",
+      "favicon": "https://avtoradio.bg/icon.83aa3da3.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T13:14:11Z",
+      "streams": [
+        {
+          "id": "aws_ac19da9ba217865964e6",
+          "stationId": "awb_bc9cce04b751dc44b152",
+          "name": "Авторадио (Avto Radio)",
+          "country": "BG",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b371246b-e187-4ec7-85e9-dfd5165a5127"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T13:14:12Z"
+        }
+      ]
+    },
+    {
       "id": "awb_7446bf790f59c62c6864",
       "name": "Астра Плюс",
       "country": "BG",
@@ -5828,6 +6012,48 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T14:36:51Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_cfab379111d64a4ce43f",
+      "name": "БГ Радио (BG Radio)",
+      "country": "BG",
+      "subdivision": null,
+      "languages": [
+        "bg"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "bulgarian",
+        "pop"
+      ],
+      "homepage": "https://bgradio.bg/",
+      "favicon": "https://bgradio.bg/theme_assets/bgradio/images/sharing/radio_default_banner.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T13:17:37Z",
+      "streams": [
+        {
+          "id": "aws_4905e1cedaced6d13be9",
+          "stationId": "awb_cfab379111d64a4ce43f",
+          "name": "БГ Радио (BG Radio)",
+          "country": "BG",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "355ee1ce-f959-43f5-8447-9df539792911"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T13:17:37Z"
         }
       ]
     },
@@ -7424,9 +7650,9 @@
     },
     {
       "id": "awb_ceac03347026f81dacb7",
-      "name": "��� � ����� ��������",
+      "name": "��� � ����� �����",
       "country": "BG",
-      "subdivision": "Kardzhali",
+      "subdivision": "Sofia City",
       "languages": [
         "bg"
       ],
@@ -7440,7 +7666,7 @@
         "public radio",
         "talk"
       ],
-      "homepage": "https://bnrnews.bg/kardzhali",
+      "homepage": "https://bnrnews.bg/sofia",
       "favicon": null,
       "type": "public",
       "sourceCount": 6,

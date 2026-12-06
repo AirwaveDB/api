@@ -1,7 +1,7 @@
 {
   "code": "NL",
-  "stationCount": 1234,
-  "streamCount": 1338,
+  "stationCount": 1236,
+  "streamCount": 1342,
   "stations": [
     {
       "id": "awb_1198327841ffd9062f6c",
@@ -7377,6 +7377,45 @@
       ]
     },
     {
+      "id": "awb_85d0ecd04a9c4aee90aa",
+      "name": "Cool Radio Station no ads",
+      "country": "NL",
+      "subdivision": "Gelderland",
+      "languages": [],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "pop music"
+      ],
+      "homepage": "https://www.omroeplingewaard.nl/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T23:54:26Z",
+      "streams": [
+        {
+          "id": "aws_1523a1ab9012458bf281",
+          "stationId": "awb_85d0ecd04a9c4aee90aa",
+          "name": "Cool Radio Station no ads",
+          "country": "NL",
+          "url": "https://live.omroeplingewaard.nl/flac",
+          "codec": "ogg",
+          "bitrate": 1500,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0933b992-21ba-4806-bca8-813a20ad8107"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T00:01:44Z"
+        }
+      ]
+    },
+    {
       "id": "awb_3c123bd3fd2960e5c815",
       "name": "Country Station",
       "country": "NL",
@@ -13008,18 +13047,43 @@
       "name": "Groot Nieuws Radio Non-Stop",
       "country": "NL",
       "subdivision": null,
-      "languages": [],
-      "categories": [],
+      "languages": [
+        "nl"
+      ],
+      "categories": [
+        "religious"
+      ],
       "tags": [
+        "christian",
+        "gospel",
         "non-stop",
         "worship"
       ],
       "homepage": "https://www.grootnieuwsradio.nl/",
       "favicon": "https://images.cvandaag.nl/artikel-foto/0fdee9961e3678d8bd55c560ea6f0384/groot-nieuws-radio.png",
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-08-24",
+      "sourceCount": 3,
+      "updatedAt": "2026-12-05T13:43:47Z",
       "streams": [
+        {
+          "id": "aws_8e5e654b88dccc724725",
+          "stationId": "awb_9751a2994c015d49ac6f",
+          "name": "Groot Nieuws Radio Non Stop",
+          "country": "NL",
+          "url": "https://29073.live.streamtheworld.com/GNRNONSTOP.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "cd26bc05-ae1a-4202-96f6-77c58d8f31bb"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T13:43:48Z"
+        },
         {
           "id": "aws_9c6f4a272df9280328bb",
           "stationId": "awb_9751a2994c015d49ac6f",
@@ -14903,15 +14967,24 @@
       "id": "awb_131e8ac2c4088f928ace",
       "name": "Hollands Palet",
       "country": "NL",
-      "subdivision": null,
-      "languages": [],
-      "categories": [],
-      "tags": [],
+      "subdivision": "Zuid Holland",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "oldies",
+        "pop"
+      ],
+      "tags": [
+        "golden oldies",
+        "nederlandstalig",
+        "top 40"
+      ],
       "homepage": "https://www.hollandspalet.nl/",
       "favicon": "https://jplayer-generator.live-streams.nl/upload/52038072.jpg",
       "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-06-28T15:07:04Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-05T20:44:34Z",
       "streams": [
         {
           "id": "aws_8f9305c8226ca88233a9",
@@ -14931,6 +15004,25 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T02:12:53Z"
+        },
+        {
+          "id": "aws_f6042792f016e5b50cd7",
+          "stationId": "awb_131e8ac2c4088f928ace",
+          "name": "Hollands Palet",
+          "country": "NL",
+          "url": "https://hollandspalet.live-streams.nl:18010/live",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "bb4f43ec-f65c-4826-a1d5-bd8dd6fb78b3"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T20:44:36Z"
         }
       ]
     },
@@ -43422,6 +43514,52 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T14:22:39Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_e5f5494f86dccd0c8614",
+      "name": "SFM",
+      "country": "NL",
+      "subdivision": null,
+      "languages": [],
+      "categories": [
+        "oldies",
+        "pop"
+      ],
+      "tags": [
+        "1980s",
+        "1990s",
+        "80s",
+        "90s",
+        "non-stop",
+        "oldies",
+        "pop"
+      ],
+      "homepage": "https://edfm.nl/",
+      "favicon": "https://edfm.nl/SFM00.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T08:50:33Z",
+      "streams": [
+        {
+          "id": "aws_374765160261234b9278",
+          "stationId": "awb_e5f5494f86dccd0c8614",
+          "name": "SFM",
+          "country": "NL",
+          "url": "https://az11.yesstreaming.net:8770/live",
+          "codec": "aac",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6a044899-01e9-453f-afb6-17b6c4c3138d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T08:50:34Z"
         }
       ]
     },

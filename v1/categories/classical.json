@@ -1,6 +1,6 @@
 {
   "id": "classical",
-  "stationCount": 1415,
+  "stationCount": 1420,
   "stations": [
     {
       "id": "awb_b3f1b3a695c80821cbff",
@@ -23527,7 +23527,7 @@
     },
     {
       "id": "awb_deb33c8f9e0dc702a70e",
-      "name": "MDR KULTUR",
+      "name": "mdr kultur",
       "country": "DE",
       "subdivision": "Saxony-Anhalt",
       "languages": [
@@ -23551,7 +23551,7 @@
         "mitteldeutscher rundfunk",
         "popkultur"
       ],
-      "homepage": "https://www.mdr.de/kultur/radio/index.html",
+      "homepage": "https://www.mdr.de/",
       "favicon": "https://www.mdr.de/kultur/logo-118-resimage_v-variantSmall1x1_w-512.png",
       "type": null,
       "sourceCount": 2,
@@ -23847,6 +23847,68 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T23:08:54Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_02d252d11361f7252ba5",
+      "name": "Musicradiostation",
+      "country": "DE",
+      "subdivision": "Hessen",
+      "languages": [
+        "de"
+      ],
+      "categories": [
+        "ambient",
+        "blues",
+        "classical",
+        "jazz",
+        "news",
+        "oldies",
+        "pop",
+        "rock"
+      ],
+      "tags": [
+        "blues",
+        "dance",
+        "jazz",
+        "kinder",
+        "klassik",
+        "lounge",
+        "musical",
+        "news",
+        "oldies",
+        "pop",
+        "radionovela",
+        "rock",
+        "rock'n'roll",
+        "schlager",
+        "world"
+      ],
+      "homepage": "https://www.musicradiostation.de/",
+      "favicon": "https://www.musicradiostation.de/app/icons/favicon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T15:11:35Z",
+      "streams": [
+        {
+          "id": "aws_1709fb3225f28f840a7c",
+          "stationId": "awb_02d252d11361f7252ba5",
+          "name": "Musicradiostation",
+          "country": "DE",
+          "url": "https://streamserver.musicradiostation.de:8002/",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5373c87c-50c6-4b08-91e3-9448116d19c4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T15:11:37Z"
         }
       ]
     },
@@ -25744,6 +25806,51 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T00:48:06Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_1d1743cb18fe48a08f5b",
+      "name": "Macanudo",
+      "country": "DO",
+      "subdivision": "Distrito Nacional",
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "classical",
+        "talk"
+      ],
+      "tags": [
+        "books",
+        "classical",
+        "literature",
+        "talk"
+      ],
+      "homepage": "https://qolradio.com/",
+      "favicon": "https://qolradio.com/marcas/macanudo/icono-512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T17:56:58Z",
+      "streams": [
+        {
+          "id": "aws_a74586e5fb90141fbd39",
+          "stationId": "awb_1d1743cb18fe48a08f5b",
+          "name": "Macanudo",
+          "country": "DO",
+          "url": "https://qolradio.com/macanudo",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b5e191b9-bb59-40e9-9abc-4f96ce0bc4b8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T17:56:58Z"
         }
       ]
     },
@@ -30675,6 +30782,53 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T07:17:16Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_75dd57daf2a0baab10f7",
+      "name": "Dobson's Dial",
+      "country": "GB",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "classical",
+        "oldies",
+        "talk"
+      ],
+      "tags": [
+        "classical",
+        "easy listening",
+        "oldies",
+        "spoken word",
+        "vintage"
+      ],
+      "homepage": "https://a7.asurahosting.com/public/dobsons_dial",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T15:46:05Z",
+      "streams": [
+        {
+          "id": "aws_c82df536365a9330ae80",
+          "stationId": "awb_75dd57daf2a0baab10f7",
+          "name": "Dobson's Dial",
+          "country": "GB",
+          "url": "https://a7.asurahosting.com/listen/dobsons_dial/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b1672808-c86f-4685-87fc-f56bbbb33f9e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T15:46:06Z"
         }
       ]
     },
@@ -53113,6 +53267,48 @@
       ]
     },
     {
+      "id": "awb_cc5db45bb1b81af0e0cf",
+      "name": "Classical WMUK 89.9",
+      "country": "US",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "classical"
+      ],
+      "tags": [
+        "classical",
+        "npr"
+      ],
+      "homepage": "https://www.wmuk.org/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T13:49:18Z",
+      "streams": [
+        {
+          "id": "aws_a1ee38f04d7cf6185663",
+          "stationId": "awb_cc5db45bb1b81af0e0cf",
+          "name": "Classical WMUK 89.9",
+          "country": "US",
+          "url": "https://wmuk.streamguys1.com/live2",
+          "codec": "aac+",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7b5bd3dd-e762-4329-916e-9d3ac19e11a3"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T13:49:18Z"
+        }
+      ]
+    },
+    {
       "id": "awb_588cd0375e48e42b15da",
       "name": "Classical WUOL 90.5 FM",
       "country": "US",
@@ -54233,6 +54429,47 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T01:20:48Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4e7f4fb8bac4f7e205b5",
+      "name": "iHeart Classical Favorites",
+      "country": "US",
+      "subdivision": "Texas",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "classical"
+      ],
+      "tags": [
+        "classical"
+      ],
+      "homepage": "https://www.iheart.com/live/iheartclassical-favorites-10035/",
+      "favicon": "https://i.iheart.com/v3/catalog/live/10035",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T17:30:56Z",
+      "streams": [
+        {
+          "id": "aws_7d4299be831277576839",
+          "stationId": "awb_4e7f4fb8bac4f7e205b5",
+          "name": "iHeart Classical Favorites",
+          "country": "US",
+          "url": "http://stream.revma.ihrhls.com/zc10035",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ce4d31da-b0ab-44b4-9d42-9f910066b6d4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T17:30:56Z"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "id": "talk",
-  "stationCount": 2331,
+  "stationCount": 2341,
   "stations": [
     {
       "id": "awb_7769373834d70d1d3e3d",
@@ -8676,6 +8676,75 @@
       ]
     },
     {
+      "id": "awb_68839ee58cc16ac36ef0",
+      "name": "ABC Radio National (SA)",
+      "country": "AU",
+      "subdivision": "South Australia",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "arts",
+        "culture",
+        "education",
+        "national radio",
+        "news",
+        "news talk",
+        "public radio",
+        "talk"
+      ],
+      "homepage": "https://www.abc.net.au/listen/radionational/",
+      "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
+      "type": "public",
+      "sourceCount": 2,
+      "updatedAt": "2026-10-12T08:36:03Z",
+      "streams": [
+        {
+          "id": "aws_7aa3cd249bfe0421da65",
+          "stationId": "awb_68839ee58cc16ac36ef0",
+          "name": "ABC Radio National (SA)",
+          "country": "AU",
+          "url": "https://streaming.abc-cdn.net.au/audio/hls/rnsa.m3u8?source=web",
+          "codec": "aac",
+          "bitrate": 115,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3270d97b-7d24-4a82-b57e-e6cb8fdd84dc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T15:42:08Z"
+        },
+        {
+          "id": "aws_9c265e9dde107d28c427",
+          "stationId": "awb_68839ee58cc16ac36ef0",
+          "name": "ABC Radio National SA",
+          "country": "AU",
+          "url": "https://abc.streamguys1.com/live/rnsa/icecast.audio",
+          "codec": "aac+",
+          "bitrate": 56,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1a912bf9-e1d6-43eb-9319-7914db830b35"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T09:55:51Z"
+        }
+      ]
+    },
+    {
       "id": "awb_e37d9162bcf397ae1645",
       "name": "ABC Radio National (TAS)",
       "country": "AU",
@@ -8913,75 +8982,6 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T00:36:35Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_68839ee58cc16ac36ef0",
-      "name": "ABC Radio National SA",
-      "country": "AU",
-      "subdivision": "South Australia",
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "news",
-        "public",
-        "talk"
-      ],
-      "tags": [
-        "arts",
-        "culture",
-        "education",
-        "national radio",
-        "news",
-        "news talk",
-        "public radio",
-        "talk"
-      ],
-      "homepage": "https://www.abc.net.au/listen/radionational",
-      "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
-      "type": "public",
-      "sourceCount": 2,
-      "updatedAt": "2026-10-12T08:36:03Z",
-      "streams": [
-        {
-          "id": "aws_7aa3cd249bfe0421da65",
-          "stationId": "awb_68839ee58cc16ac36ef0",
-          "name": "ABC Radio National (SA)",
-          "country": "AU",
-          "url": "https://streaming.abc-cdn.net.au/audio/hls/rnsa.m3u8?source=web",
-          "codec": "aac",
-          "bitrate": 115,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "3270d97b-7d24-4a82-b57e-e6cb8fdd84dc"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T15:42:08Z"
-        },
-        {
-          "id": "aws_9c265e9dde107d28c427",
-          "stationId": "awb_68839ee58cc16ac36ef0",
-          "name": "ABC Radio National SA",
-          "country": "AU",
-          "url": "https://abc.streamguys1.com/live/rnsa/icecast.audio",
-          "codec": "aac+",
-          "bitrate": 56,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "1a912bf9-e1d6-43eb-9319-7914db830b35"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T09:55:51Z"
         }
       ]
     },
@@ -12949,9 +12949,9 @@
     },
     {
       "id": "awb_ceac03347026f81dacb7",
-      "name": "��� � ����� ��������",
+      "name": "��� � ����� �����",
       "country": "BG",
-      "subdivision": "Kardzhali",
+      "subdivision": "Sofia City",
       "languages": [
         "bg"
       ],
@@ -12965,7 +12965,7 @@
         "public radio",
         "talk"
       ],
-      "homepage": "https://bnrnews.bg/kardzhali",
+      "homepage": "https://bnrnews.bg/sofia",
       "favicon": null,
       "type": "public",
       "sourceCount": 6,
@@ -27512,6 +27512,51 @@
       ]
     },
     {
+      "id": "awb_1d1743cb18fe48a08f5b",
+      "name": "Macanudo",
+      "country": "DO",
+      "subdivision": "Distrito Nacional",
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "classical",
+        "talk"
+      ],
+      "tags": [
+        "books",
+        "classical",
+        "literature",
+        "talk"
+      ],
+      "homepage": "https://qolradio.com/",
+      "favicon": "https://qolradio.com/marcas/macanudo/icono-512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T17:56:58Z",
+      "streams": [
+        {
+          "id": "aws_a74586e5fb90141fbd39",
+          "stationId": "awb_1d1743cb18fe48a08f5b",
+          "name": "Macanudo",
+          "country": "DO",
+          "url": "https://qolradio.com/macanudo",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b5e191b9-bb59-40e9-9abc-4f96ce0bc4b8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T17:56:58Z"
+        }
+      ]
+    },
+    {
       "id": "awb_2d1586b4b1da9d67c6a2",
       "name": "Zol 106.5 FM",
       "country": "DO",
@@ -29007,6 +29052,47 @@
       ]
     },
     {
+      "id": "awb_b1d35235b721cfa395d3",
+      "name": "Cope Puertollano",
+      "country": "ES",
+      "subdivision": "Ciudad Real",
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "talk"
+      ],
+      "tags": [
+        "talk"
+      ],
+      "homepage": "https://www.lavozdepuertollano.es/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T07:26:21Z",
+      "streams": [
+        {
+          "id": "aws_a3cc2a42ecc94f3f14d4",
+          "stationId": "awb_b1d35235b721cfa395d3",
+          "name": "Cope Puertollano",
+          "country": "ES",
+          "url": "http://copepuertollano.ddns.me:8000/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4411ae8b-9e7e-45ca-b609-28f617c2edeb"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T07:26:21Z"
+        }
+      ]
+    },
+    {
       "id": "awb_55581f3ccfafa189c48c",
       "name": "COPE Valencia",
       "country": "ES",
@@ -30483,6 +30569,52 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T08:17:46Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ebfe5636eadcb9d969eb",
+      "name": "Radio El Roi",
+      "country": "ES",
+      "subdivision": "Comunidad Valenciana",
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "religious",
+        "talk"
+      ],
+      "tags": [
+        "christian",
+        "gospel",
+        "religious",
+        "romanian",
+        "talk"
+      ],
+      "homepage": "https://web.radioelroi.com/",
+      "favicon": "https://web.radioelroi.com/logo.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T01:27:39Z",
+      "streams": [
+        {
+          "id": "aws_c7e8b6910e546b3a078c",
+          "stationId": "awb_ebfe5636eadcb9d969eb",
+          "name": "Radio El Roi",
+          "country": "ES",
+          "url": "https://radio.radioelroi.com/listen/radio_elroi/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6004e659-e29f-46aa-8aad-ab1972264603"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T01:27:40Z"
         }
       ]
     },
@@ -33855,7 +33987,7 @@
         "soul",
         "talk"
       ],
-      "homepage": "https://www.laserinternational.co.uk/archive-radio",
+      "homepage": "https://www.laserinternational.co.uk/",
       "favicon": "https://primary.jwwb.nl/public/t/a/i/temp-dozjcpvcaeqpdalqxwlr/1000090564-ig-profile-photo-320-320-high.png?enable-io=true&width=532",
       "type": null,
       "sourceCount": 2,
@@ -35196,6 +35328,53 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T09:03:54Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_75dd57daf2a0baab10f7",
+      "name": "Dobson's Dial",
+      "country": "GB",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "classical",
+        "oldies",
+        "talk"
+      ],
+      "tags": [
+        "classical",
+        "easy listening",
+        "oldies",
+        "spoken word",
+        "vintage"
+      ],
+      "homepage": "https://a7.asurahosting.com/public/dobsons_dial",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T15:46:05Z",
+      "streams": [
+        {
+          "id": "aws_c82df536365a9330ae80",
+          "stationId": "awb_75dd57daf2a0baab10f7",
+          "name": "Dobson's Dial",
+          "country": "GB",
+          "url": "https://a7.asurahosting.com/listen/dobsons_dial/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b1672808-c86f-4685-87fc-f56bbbb33f9e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T15:46:06Z"
         }
       ]
     },
@@ -47763,6 +47942,50 @@
       ]
     },
     {
+      "id": "awb_5849cf24677eed46578b",
+      "name": "News Radio Hindi (न्यूज़ रेडियो हिंदी)",
+      "country": "IN",
+      "subdivision": "Karnātaka",
+      "languages": [
+        "hi"
+      ],
+      "categories": [
+        "news",
+        "talk"
+      ],
+      "tags": [
+        "hindi news",
+        "news",
+        "talk"
+      ],
+      "homepage": "https://newsradio.live/hi/",
+      "favicon": "https://newsradio.live/assets/app-icon-512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-06T08:47:00Z",
+      "streams": [
+        {
+          "id": "aws_f1d89325190f68eb004b",
+          "stationId": "awb_5849cf24677eed46578b",
+          "name": "News Radio Hindi (न्यूज़ रेडियो हिंदी)",
+          "country": "IN",
+          "url": "https://a1.asurahosting.com/listen/news_radio_hindi/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7d890611-7ce1-42a8-b94f-c00105e2a2d4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-06T08:47:01Z"
+        }
+      ]
+    },
+    {
       "id": "awb_261ed8eb53a9a7a3c4ea",
       "name": "Parwaz radio",
       "country": "IN",
@@ -53414,6 +53637,54 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T03:19:37Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_15d0783bc00692d402ab",
+      "name": "98.4 베르디 뉴스 - VERTHI News Seoul",
+      "country": "KR",
+      "subdivision": "Seoul",
+      "languages": [
+        "ko"
+      ],
+      "categories": [
+        "news",
+        "talk"
+      ],
+      "tags": [
+        "briefing",
+        "economy",
+        "korea",
+        "news",
+        "science",
+        "seoul",
+        "talk"
+      ],
+      "homepage": "https://radio.verthi.me/?channel=kr-news",
+      "favicon": "https://radio.verthi.me/assets/brand/podcast-kr-news.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T07:26:18Z",
+      "streams": [
+        {
+          "id": "aws_4810aa877b9faa1eb85b",
+          "stationId": "awb_15d0783bc00692d402ab",
+          "name": "98.4 베르디 뉴스 - VERTHI News Seoul",
+          "country": "KR",
+          "url": "https://radio.verthi.me/stream/kr-news.aac",
+          "codec": "aac",
+          "bitrate": 160,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "35d23dae-1d28-411e-8416-8710a7b671d0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T07:26:20Z"
         }
       ]
     },
@@ -71934,7 +72205,7 @@
     },
     {
       "id": "awb_3f75373f9ae70747afc1",
-      "name": "Star Fm Sebeș 90,1 FM",
+      "name": "Star FM (📌 Sebeș 📡 90,1 FM)",
       "country": "RO",
       "subdivision": null,
       "languages": [],
@@ -84289,6 +84560,52 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T12:16:33Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f2cf733a2fda6ddcaa3b",
+      "name": "Deez Pirate Radio",
+      "country": "US",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "talk"
+      ],
+      "tags": [
+        "desert",
+        "eclectic",
+        "lo-fi",
+        "pirate",
+        "talk",
+        "underground"
+      ],
+      "homepage": "https://deezworld.live/live",
+      "favicon": "https://media.base44.com/images/public/6ad8eb1fd5fb8f7b7d605274/d6be7aa6f_logo.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T16:05:24Z",
+      "streams": [
+        {
+          "id": "aws_f0123b50fc8b4ee4c96f",
+          "stationId": "awb_f2cf733a2fda6ddcaa3b",
+          "name": "Deez Pirate Radio",
+          "country": "US",
+          "url": "https://deezworld.live/functions/programStream",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8f970d72-0dd7-410c-92c2-0765c57d1d9c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T16:05:25Z"
         }
       ]
     },
@@ -98154,6 +98471,50 @@
       ]
     },
     {
+      "id": "awb_049e43d939810b9dd935",
+      "name": "W14DK-D \"TV Delmarva\" Trappe, Maryland",
+      "country": "US",
+      "subdivision": "Maryland",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "sports",
+        "talk"
+      ],
+      "tags": [
+        "local information",
+        "local sports",
+        "local talk"
+      ],
+      "homepage": "https://tvdelmarva.com/",
+      "favicon": "https://tvdelmarva.com/images/brand/tvdelmarva-dark-600.webp",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T13:14:12Z",
+      "streams": [
+        {
+          "id": "aws_59a78d7ca84a342d65e5",
+          "stationId": "awb_049e43d939810b9dd935",
+          "name": "W14DK-D \"TV Delmarva\" Trappe, Maryland",
+          "country": "US",
+          "url": "https://c.streamhoster.com/link/hls/WNs3cf/ePZwu2TsqAM/iiidnusYP3F_5/playlist.m3u8",
+          "codec": "unknown",
+          "bitrate": 2000,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d5320177-a015-48f7-8d3f-dee827c2a44c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T13:14:12Z"
+        }
+      ]
+    },
+    {
       "id": "awb_80b0706ab86ed1f778bd",
       "name": "WABC",
       "country": "US",
@@ -102894,6 +103255,96 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T05:29:40Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_bd5fb07f41e4a0f1e47a",
+      "name": "WPCB TV 40 \"Cornerstone Television\" Greensburg / Pittsburgh, Pennsylvania",
+      "country": "US",
+      "subdivision": "Pennsylvania",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "religious",
+        "talk"
+      ],
+      "tags": [
+        "christian preaching",
+        "christian teaching",
+        "christian worship",
+        "local talk"
+      ],
+      "homepage": "https://ctvn.org/watch-live/",
+      "favicon": "https://ctvn.org/content/uploads/2022/06/cornerstone-network-3d-logo-white-1-e1656090230659.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T03:59:58Z",
+      "streams": [
+        {
+          "id": "aws_2d6cfe2e839071aca8e5",
+          "stationId": "awb_bd5fb07f41e4a0f1e47a",
+          "name": "WPCB TV 40 \"Cornerstone Television\" Greensburg / Pittsburgh, Pennsylvania",
+          "country": "US",
+          "url": "https://2-fss-1.themediacdn.com/pl_122/206280-3059514-1/playlist.m3u8",
+          "codec": "aac",
+          "bitrate": 3566,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "59c6cf6d-56d4-4ed3-8ead-48fad80f61db"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T03:59:59Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f37e8a18a76c073679d9",
+      "name": "WPCB TV 40.8 \"Pittsburgh Faith and Family Channel\" Greensburg / Pittsburgh, Pennsylvania",
+      "country": "US",
+      "subdivision": "Pennsylvania",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "religious",
+        "talk"
+      ],
+      "tags": [
+        "christian preaching",
+        "christian teaching",
+        "christian worship",
+        "local talk"
+      ],
+      "homepage": "https://ctvn.org/pittsburgh-faith-family-channel/watch-live/",
+      "favicon": "https://ctvn.org/content/uploads/2022/11/PFFC.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T04:05:56Z",
+      "streams": [
+        {
+          "id": "aws_f61495ef3e86bf0824f7",
+          "stationId": "awb_f37e8a18a76c073679d9",
+          "name": "WPCB TV 40.8 \"Pittsburgh Faith and Family Channel\" Greensburg / Pittsburgh, Pennsylvania",
+          "country": "US",
+          "url": "https://2-fss-1.themediacdn.com/pl_122/206280-3060352-1/playlist.m3u8",
+          "codec": "aac",
+          "bitrate": 1771,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "250ef185-5c40-4e27-acc2-1d0a165da33f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T04:05:57Z"
         }
       ]
     },

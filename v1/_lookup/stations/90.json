@@ -7061,30 +7061,59 @@
   },
   "awb_903633a13b62819d725f": {
     "id": "awb_903633a13b62819d725f",
-    "name": "MAXIMUM!",
+    "name": "Maximum",
     "country": "RU",
     "subdivision": "Moscow",
     "languages": [
       "ru"
     ],
     "categories": [
+      "metal",
+      "oldies",
       "pop",
       "rock"
     ],
     "tags": [
+      "90s",
       "alternative",
+      "britpop",
+      "covers",
+      "emo",
+      "grunge",
+      "hard-rock",
+      "heavy 80s",
       "international music",
+      "metal",
       "modern rock",
       "pop rock",
       "rock",
       "rock - pop-rock"
     ],
     "homepage": "https://maximum.ru/",
-    "favicon": null,
+    "favicon": "https://maximum.ru/b/d/XS_d975tAlAWbtpcOSXkSpxhI6geXRYBMty_OYLDGpHvLwfpPTY20VRIEmkesV0WkWoVsa75VaSPQM-quSmGX0IfBm5Q1cVK=o4o5ZSIIo4V7XSxZ2L6XKA.webp",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-06-18T20:50:27Z",
+    "sourceCount": 3,
+    "updatedAt": "2026-12-05T19:14:53Z",
     "streams": [
+      {
+        "id": "aws_b74f9093844fb04185eb",
+        "stationId": "awb_903633a13b62819d725f",
+        "name": "Maximum",
+        "country": "RU",
+        "url": "https://hls-01-maximum.hostingradio.ru/maximum/playlist.m3u8?radiostatistica=other",
+        "codec": "aac",
+        "bitrate": 100,
+        "protocol": "https",
+        "hls": true,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "bac43f07-3f63-4fea-af3d-c137b0fac942"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-05T19:14:54Z"
+      },
       {
         "id": "aws_d46f2803be65e56da613",
         "stationId": "awb_903633a13b62819d725f",
@@ -8202,6 +8231,50 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-01T18:09:50Z"
+      }
+    ]
+  },
+  "awb_90bc0230891e254cca86": {
+    "id": "awb_90bc0230891e254cca86",
+    "name": "AceRadio - The 80s Soft Channel",
+    "country": "US",
+    "subdivision": "Washington",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "rock"
+    ],
+    "tags": [
+      "80s",
+      "adult contemporary",
+      "soft rock"
+    ],
+    "homepage": "https://aceradio.net/",
+    "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-06T07:47:20Z",
+    "streams": [
+      {
+        "id": "aws_0182bc0fab9007c3dfda",
+        "stationId": "awb_90bc0230891e254cca86",
+        "name": "AceRadio - The 80s Soft Channel",
+        "country": "US",
+        "url": "https://bigrradio.cdnstream1.com/5115_128",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "618864d1-dd74-4c15-9c42-d34a13e60f52"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-06T07:47:21Z"
       }
     ]
   },

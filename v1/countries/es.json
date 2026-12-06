@@ -1,7 +1,7 @@
 {
   "code": "ES",
-  "stationCount": 1717,
-  "streamCount": 1782,
+  "stationCount": 1719,
+  "streamCount": 1785,
   "stations": [
     {
       "id": "awb_ca1cd74495e85993d715",
@@ -14793,6 +14793,47 @@
       ]
     },
     {
+      "id": "awb_b1d35235b721cfa395d3",
+      "name": "Cope Puertollano",
+      "country": "ES",
+      "subdivision": "Ciudad Real",
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "talk"
+      ],
+      "tags": [
+        "talk"
+      ],
+      "homepage": "https://www.lavozdepuertollano.es/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T07:26:21Z",
+      "streams": [
+        {
+          "id": "aws_a3cc2a42ecc94f3f14d4",
+          "stationId": "awb_b1d35235b721cfa395d3",
+          "name": "Cope Puertollano",
+          "country": "ES",
+          "url": "http://copepuertollano.ddns.me:8000/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4411ae8b-9e7e-45ca-b609-28f617c2edeb"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T07:26:21Z"
+        }
+      ]
+    },
+    {
       "id": "awb_6209eb3260caaa520765",
       "name": "COPE Radio Sureste",
       "country": "ES",
@@ -23974,7 +24015,7 @@
         "spain"
       ],
       "homepage": "http://www.hitradiofm.es/",
-      "favicon": "https://graph.facebook.com/hit.huesca/picture?width=200&height=200",
+      "favicon": "https://graph.facebook.com/hitpirineos/picture?width=200&height=200",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-12-01T09:27:17Z",
@@ -27507,14 +27548,39 @@
       "country": "ES",
       "subdivision": null,
       "languages": [],
-      "categories": [],
-      "tags": [],
-      "homepage": "https://www.k-rock.eu/cms/",
+      "categories": [
+        "rock"
+      ],
+      "tags": [
+        "alternative rock",
+        "indie",
+        "rock"
+      ],
+      "homepage": "https://www.k-rock.eu/",
       "favicon": "https://www.k-rock.eu/cms/wp-content/uploads/2000x1200-1-copy-1-1536x922.png",
       "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-07-27T11:38:53Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-04T19:33:42Z",
       "streams": [
+        {
+          "id": "aws_c0c024f31312e4b444a5",
+          "stationId": "awb_d864279f25bb5cdc22d3",
+          "name": "K-Rock Europe",
+          "country": "ES",
+          "url": "http://s12.myradiostream.com:7958/stream",
+          "codec": "aac+",
+          "bitrate": 192,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "34757a5d-fd3c-411d-ba6a-b970a3be30aa"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T19:33:44Z"
+        },
         {
           "id": "aws_3f1d4f64a177075ff227",
           "stationId": "awb_d864279f25bb5cdc22d3",
@@ -47626,6 +47692,52 @@
       ]
     },
     {
+      "id": "awb_ebfe5636eadcb9d969eb",
+      "name": "Radio El Roi",
+      "country": "ES",
+      "subdivision": "Comunidad Valenciana",
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "religious",
+        "talk"
+      ],
+      "tags": [
+        "christian",
+        "gospel",
+        "religious",
+        "romanian",
+        "talk"
+      ],
+      "homepage": "https://web.radioelroi.com/",
+      "favicon": "https://web.radioelroi.com/logo.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T01:27:39Z",
+      "streams": [
+        {
+          "id": "aws_c7e8b6910e546b3a078c",
+          "stationId": "awb_ebfe5636eadcb9d969eb",
+          "name": "Radio El Roi",
+          "country": "ES",
+          "url": "https://radio.radioelroi.com/listen/radio_elroi/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6004e659-e29f-46aa-8aad-ab1972264603"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T01:27:40Z"
+        }
+      ]
+    },
+    {
       "id": "awb_9a8a42abc3a26b138180",
       "name": "Ràdio el Vendrell",
       "country": "ES",
@@ -52047,7 +52159,7 @@
       "id": "awb_07b14453a759a00034ba",
       "name": "Radio MARCA, escucha la radio que hace afición",
       "country": "ES",
-      "subdivision": "Comunidad Valenciana",
+      "subdivision": "Galicia",
       "languages": [
         "es",
         "eu",
@@ -52063,7 +52175,7 @@
         "spain"
       ],
       "homepage": "https://www.marca.com/radio.html",
-      "favicon": "https://pbs.twimg.com/profile_images/1762418471361482752/einJVrWq_200x200.jpg",
+      "favicon": "https://pbs.twimg.com/profile_images/2016095581370765312/RnTun6kd_200x200.jpg",
       "type": null,
       "sourceCount": 4,
       "updatedAt": "2026-12-01T09:51:56Z",
@@ -68705,7 +68817,7 @@
         "organic house",
         "trance"
       ],
-      "homepage": "https://sufisoulradio.com/",
+      "homepage": "https://www.sufisoulradio.com/",
       "favicon": "https://sufisoulradio.com/assets/img/icon-512.png",
       "type": null,
       "sourceCount": 2,

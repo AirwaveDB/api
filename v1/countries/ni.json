@@ -1,7 +1,7 @@
 {
   "code": "NI",
-  "stationCount": 69,
-  "streamCount": 70,
+  "stationCount": 70,
+  "streamCount": 71,
   "stations": [
     {
       "id": "awb_489baad93ddccf7f1388",
@@ -160,6 +160,54 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T09:04:51Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b0fc5d59e399aab4977a",
+      "name": "Brecilia Radio",
+      "country": "NI",
+      "subdivision": "Managua",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "categories": [
+        "latin",
+        "pop"
+      ],
+      "tags": [
+        "bachata",
+        "independent",
+        "latin",
+        "nicaragua",
+        "pop",
+        "reggaeton"
+      ],
+      "homepage": "https://radio.brecilia.com/",
+      "favicon": "https://radio.brecilia.com/radio-logo-2200.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T18:06:52Z",
+      "streams": [
+        {
+          "id": "aws_cf3c6510e55adf6f2946",
+          "stationId": "awb_b0fc5d59e399aab4977a",
+          "name": "Brecilia Radio",
+          "country": "NI",
+          "url": "https://radio.brecilia.com/live.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "cfbf5d28-34a7-468f-b6f4-2c73f83867f9"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T18:06:54Z"
         }
       ]
     },

@@ -833,8 +833,8 @@
     "homepage": "http://www.radio1rock.bg/",
     "favicon": "http://www.radio1rock.bg/theme_assets/radio1rock/images/favicon.png",
     "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-08-02T10:46:38Z",
+    "sourceCount": 4,
+    "updatedAt": "2026-12-04T13:14:12Z",
     "streams": [
       {
         "id": "aws_6f33f6d2c573aaa8bca6",
@@ -892,6 +892,25 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-02T04:16:37Z"
+      },
+      {
+        "id": "aws_bfbefdae5fd580cde2f1",
+        "stationId": "awb_051529ba069c71fcc663",
+        "name": "Radio 1 Rock",
+        "country": "BG",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac?dist=WEBSITEBG",
+        "codec": "aac+",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "ebec6d14-cb6e-4a97-ae74-44c91af5abcc"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-04T13:14:12Z"
       }
     ]
   },
@@ -10114,13 +10133,16 @@
     "tags": [
       "indie pop",
       "latin pop",
-      "pop"
+      "montevideo",
+      "música independente",
+      "pop",
+      "uruguay"
     ],
     "homepage": "https://indiepopradio.com.uy/",
-    "favicon": "https://indiepopradio.com.uy/images/favicon.png",
+    "favicon": "https://indiepopradio.com.uy/favicon.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:56:25Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-06T04:49:34Z",
     "streams": [
       {
         "id": "aws_e39bb68d54515bdd287d",
@@ -10140,6 +10162,25 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-01T15:56:26Z"
+      },
+      {
+        "id": "aws_fa125b8eef38f4b1c1c9",
+        "stationId": "awb_056b7a9acf5bf4c174c8",
+        "name": "Indie Pop",
+        "country": "UY",
+        "url": "https://indiepopradio.com.uy/stream",
+        "codec": "aac",
+        "bitrate": 192,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "74edcfcc-af0f-45d8-a0e0-02346053f092"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-06T04:49:36Z"
       }
     ]
   },

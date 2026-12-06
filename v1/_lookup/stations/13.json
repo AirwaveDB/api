@@ -1391,13 +1391,13 @@
   },
   "awb_13526dba636939f0e478": {
     "id": "awb_13526dba636939f0e478",
-    "name": "Rádio Videira - FM 102.9",
+    "name": "Rádio Videira FM 102.9",
     "country": "BR",
     "subdivision": "Santa Catarina, SC",
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.radiov102.com.br/",
+    "homepage": "http://www.radiov102.com.br/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -6307,15 +6307,24 @@
     "id": "awb_131e8ac2c4088f928ace",
     "name": "Hollands Palet",
     "country": "NL",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Zuid Holland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "golden oldies",
+      "nederlandstalig",
+      "top 40"
+    ],
     "homepage": "https://www.hollandspalet.nl/",
     "favicon": "https://jplayer-generator.live-streams.nl/upload/52038072.jpg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-06-28T15:07:04Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-05T20:44:34Z",
     "streams": [
       {
         "id": "aws_8f9305c8226ca88233a9",
@@ -6335,6 +6344,25 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-02T02:12:53Z"
+      },
+      {
+        "id": "aws_f6042792f016e5b50cd7",
+        "stationId": "awb_131e8ac2c4088f928ace",
+        "name": "Hollands Palet",
+        "country": "NL",
+        "url": "https://hollandspalet.live-streams.nl:18010/live",
+        "codec": "mp3",
+        "bitrate": 192,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "bb4f43ec-f65c-4826-a1d5-bd8dd6fb78b3"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-05T20:44:36Z"
       }
     ]
   },

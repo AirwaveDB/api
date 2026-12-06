@@ -4228,14 +4228,39 @@
     "country": "ES",
     "subdivision": null,
     "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.k-rock.eu/cms/",
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "alternative rock",
+      "indie",
+      "rock"
+    ],
+    "homepage": "https://www.k-rock.eu/",
     "favicon": "https://www.k-rock.eu/cms/wp-content/uploads/2000x1200-1-copy-1-1536x922.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-07-27T11:38:53Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-04T19:33:42Z",
     "streams": [
+      {
+        "id": "aws_c0c024f31312e4b444a5",
+        "stationId": "awb_d864279f25bb5cdc22d3",
+        "name": "K-Rock Europe",
+        "country": "ES",
+        "url": "http://s12.myradiostream.com:7958/stream",
+        "codec": "aac+",
+        "bitrate": 192,
+        "protocol": "http",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "34757a5d-fd3c-411d-ba6a-b970a3be30aa"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-04T19:33:44Z"
+      },
       {
         "id": "aws_3f1d4f64a177075ff227",
         "stationId": "awb_d864279f25bb5cdc22d3",
@@ -7430,7 +7455,7 @@
     "id": "awb_d842b21aa99334db51c3",
     "name": "Radio Dawne Przeboje",
     "country": "PL",
-    "subdivision": null,
+    "subdivision": "Świętokrzyskie",
     "languages": [
       "pl"
     ],
@@ -7439,15 +7464,19 @@
       "pop"
     ],
     "tags": [
+      "80s",
+      "italo disco",
       "italodisco",
+      "oldies",
       "oldies & retro hits 70s 80s 90s 00s",
+      "oldies and retro hits 70´s 80´s 90´s 00´s",
       "polish"
     ],
     "homepage": "https://radiodawneprzeboje.refy.pl/",
-    "favicon": "https://scontent-waw2-1.xx.fbcdn.net/v/t39.30808-6/886125361_122103060987533421_9017292238605557766_n.jpg?stp=dst-jpg_tt6&cstp=mx2400x1200&ctp=s2400x1200&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=FDpAVcB7OE8Q7kNvwFYGEr9&_nc_oc=AdobFBxxx9ECvWAAKZC3JUMTIl7jTsidiL4hsdi-GM1fdXPErkzWloKu22koawL35Mw&_nc_zt=23&_nc_ht=scontent-waw2-1.xx&_nc_gid=bFyILa_TEK_2Gw-Y3bbaiA&_nc_ss=7b2a8&oh=00_AQSqS3Pc-hcliY2j5WcyFEqIj6MrKzd3yykLWgnWBg1zkQ&oe=6AFE426B",
+    "favicon": "https://i.imgur.com/HiAUnf7.jpeg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-14T16:18:34Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-04T18:16:20Z",
     "streams": [
       {
         "id": "aws_eee66d20f7c1a093d7bf",
@@ -7467,6 +7496,25 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-11-29T16:22:48Z"
+      },
+      {
+        "id": "aws_e8f390dc445f9d09e9a5",
+        "stationId": "awb_d842b21aa99334db51c3",
+        "name": "Radio Dawne Przeboje",
+        "country": "PL",
+        "url": "https://s3.slotex.pl:7052/stream/;",
+        "codec": "mp3",
+        "bitrate": 64,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "d1f80225-5bfa-41b2-9b36-7c7508bb9b0a"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-04T18:16:21Z"
       }
     ]
   },

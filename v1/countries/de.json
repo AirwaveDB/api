@@ -1,7 +1,7 @@
 {
   "code": "DE",
-  "stationCount": 6023,
-  "streamCount": 6617,
+  "stationCount": 6037,
+  "streamCount": 6633,
   "stations": [
     {
       "id": "awb_3188958cfeae1099d95c",
@@ -28681,6 +28681,43 @@
       ]
     },
     {
+      "id": "awb_c1bb01dad5ecb46e6754",
+      "name": "95.5 Charivari LIVE",
+      "country": "DE",
+      "subdivision": "Bayern",
+      "languages": [
+        "de"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://www.charivari.de/",
+      "favicon": "https://www.charivari.de/wp-content/uploads/images/logo-955-charivari.svg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T10:20:15Z",
+      "streams": [
+        {
+          "id": "aws_42d5f4e0a7e3470c6013",
+          "stationId": "awb_c1bb01dad5ecb46e6754",
+          "name": "95.5 Charivari LIVE",
+          "country": "DE",
+          "url": "https://edge72.stream.charivari.de/955charivari-webradio?aggregator=charivari_de_link",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "116a01fb-2aad-4bc0-bb85-1cfe233cd4d0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T10:20:15Z"
+        }
+      ]
+    },
+    {
       "id": "awb_fc881d2ca00ea68c4989",
       "name": "95.5 Charivari Lounge",
       "country": "DE",
@@ -34283,7 +34320,7 @@
         "jpop"
       ],
       "homepage": "https://www.animeradio.de/",
-      "favicon": "https://www.animeradio.de/img/animeradio-stream-mp3-192.jpg",
+      "favicon": "https://www.animeradio.de/img/mascot/manami-guitar.webp",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-07-02T14:53:19Z",
@@ -39779,7 +39816,7 @@
         "oldies"
       ],
       "homepage": "https://antenne.nrw/",
-      "favicon": "https://wikimedia.org/",
+      "favicon": "https://www.radio.de/100/antennenrw70erhits.png",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-11-09T10:51:45Z",
@@ -42642,6 +42679,111 @@
       ]
     },
     {
+      "id": "awb_267a101e70478c2c7496",
+      "name": "ARTEX-5888-artex58889535-TARGET",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T05:13:35Z",
+      "streams": [
+        {
+          "id": "aws_723407d89df4852aa6f4",
+          "stationId": "awb_267a101e70478c2c7496",
+          "name": "ARTEX-5888-artex58889535-TARGET",
+          "country": "DE",
+          "url": "https://httpbin.org/response-headers?Content-Type=audio/mpeg&X-ARTEX-5888=artex58889535",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b75c22eb-622d-49f2-b547-dffced47ee24"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T05:20:01Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_cd17ba48020401cab520",
+      "name": "ARTEX-5955-CONTROL",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T05:26:27Z",
+      "streams": [
+        {
+          "id": "aws_3519b6366bad270ebae4",
+          "stationId": "awb_cd17ba48020401cab520",
+          "name": "ARTEX-5955-CONTROL",
+          "country": "DE",
+          "url": "https://httpbin.org/anything/ARTEX5955CONTENTMARKER",
+          "codec": null,
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e1266076-5827-4948-ac46-4e0865322233"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": null
+        }
+      ]
+    },
+    {
+      "id": "awb_40c217d9cf6ef2514621",
+      "name": "ARTEX-EXT-5292-TARGET",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T03:12:59Z",
+      "streams": [
+        {
+          "id": "aws_c1099471fb80e236acc1",
+          "stationId": "awb_40c217d9cf6ef2514621",
+          "name": "ARTEX-EXT-5292-TARGET",
+          "country": "DE",
+          "url": "https://httpbin.org/response-headers?Content-Type=audio/mpeg",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "20244183-2342-400d-999b-fb7980f98022"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T03:18:19Z"
+        }
+      ]
+    },
+    {
       "id": "awb_54df3aaf13f793a714d9",
       "name": "ARTEX-EXT-REDIR",
       "country": "DE",
@@ -42675,21 +42817,6 @@
           "lastCheckedAt": "2026-12-04T03:15:41Z"
         }
       ]
-    },
-    {
-      "id": "awb_6666ee17d6fc8d0e8986",
-      "name": "ARTEX5293-GCP",
-      "country": "DE",
-      "subdivision": null,
-      "languages": [],
-      "categories": [],
-      "tags": [],
-      "homepage": null,
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-12-04T03:11:34Z",
-      "streams": []
     },
     {
       "id": "awb_544286f41468396608ab",
@@ -42727,8 +42854,8 @@
       ]
     },
     {
-      "id": "awb_33b9af6e508e495eb969",
-      "name": "ARTEX5293-RFC192",
+      "id": "awb_af4d037df8218bdf1d5f",
+      "name": "ARTEX6040-ECHOCTL",
       "country": "DE",
       "subdivision": null,
       "languages": [],
@@ -42738,8 +42865,63 @@
       "favicon": null,
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-04T03:11:33Z",
-      "streams": []
+      "updatedAt": "2026-12-04T05:35:23Z",
+      "streams": [
+        {
+          "id": "aws_a43abdb97eef97f1b956",
+          "stationId": "awb_af4d037df8218bdf1d5f",
+          "name": "ARTEX6040-ECHOCTL",
+          "country": "DE",
+          "url": "https://httpbin.org/anything/ARTEX6040LEAKKEY-9f3c1",
+          "codec": null,
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "68b9cf15-320f-45c2-8871-d59530695289"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": null
+        }
+      ]
+    },
+    {
+      "id": "awb_d2171046cbcac1e11f9a",
+      "name": "ARTEX6925-ECHO-7c41e9",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T09:04:42Z",
+      "streams": [
+        {
+          "id": "aws_52bc8db717bc3812bec0",
+          "stationId": "awb_d2171046cbcac1e11f9a",
+          "name": "ARTEX6925-ECHO-7c41e9",
+          "country": "DE",
+          "url": "https://httpbin.org/anything/ARTEX6925-ECHO-7c41e9",
+          "codec": null,
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "9921c13a-ee5c-49b3-9f65-e49be5097559"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": null
+        }
+      ]
     },
     {
       "id": "awb_b517dbbf9695c2dd6506",
@@ -42878,6 +43060,41 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": null
+        }
+      ]
+    },
+    {
+      "id": "awb_c08e136b4d68c4a74a64",
+      "name": "Artisballs FM",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://artisballs.blogspot.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T14:45:22Z",
+      "streams": [
+        {
+          "id": "aws_b627428b2c3d3e35e257",
+          "stationId": "awb_c08e136b4d68c4a74a64",
+          "name": "Artisballs FM",
+          "country": "DE",
+          "url": "https://azura12.instainternet.com/listen/radio_rave/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "46a727cb-6a88-4f42-b201-81ffd18930e4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T14:49:42Z"
         }
       ]
     },
@@ -54429,6 +54646,45 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T03:14:11Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_722b1afd9787f2dba251",
+      "name": "BR1 Schwaben",
+      "country": "DE",
+      "subdivision": "Bayern",
+      "languages": [
+        "de"
+      ],
+      "categories": [],
+      "tags": [
+        "schlager"
+      ],
+      "homepage": "https://www.br.de/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-04T09:36:36Z",
+      "streams": [
+        {
+          "id": "aws_dd36deb6df41a5b98e8e",
+          "stationId": "awb_722b1afd9787f2dba251",
+          "name": "BR1 Schwaben",
+          "country": "DE",
+          "url": "https://dispatcher.rndfnk.com/br/br1/schwaben/mp3/mid",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7cfdb085-f48a-424a-86a9-5e7f5a29bd15"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-04T09:36:37Z"
         }
       ]
     },
@@ -81935,6 +82191,41 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T07:58:49Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_be14557fe774c3012379",
+      "name": "Energy Christmas Hits",
+      "country": "DE",
+      "subdivision": "Bayern",
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://www.energy.de/streams/christmas-hits",
+      "favicon": "https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-06T09:33:42Z",
+      "streams": [
+        {
+          "id": "aws_ba85234052e3fb013d68",
+          "stationId": "awb_be14557fe774c3012379",
+          "name": "Energy Christmas Hits",
+          "country": "DE",
+          "url": "https://frontend.streamonkey.net/energy-christmashits?aggregator=surfmusik",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "05b70af2-8de9-4d16-aacb-c5952aad0ea5"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-06T09:53:51Z"
         }
       ]
     },
@@ -117378,6 +117669,47 @@
       ]
     },
     {
+      "id": "awb_f48e1f7b204e42257f17",
+      "name": "JazzRadio Berlin",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [
+        "de"
+      ],
+      "categories": [
+        "jazz"
+      ],
+      "tags": [
+        "jazz"
+      ],
+      "homepage": "https://jazzradio.net/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T06:27:23Z",
+      "streams": [
+        {
+          "id": "aws_4ca8a71d07334a30ace4",
+          "stationId": "awb_f48e1f7b204e42257f17",
+          "name": "JazzRadio Berlin",
+          "country": "DE",
+          "url": "https://stream.jazzradio.net/s/0b114127-f311-4cd5-a820-72ab7a2543ae/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "dcc0d456-13a4-4617-a3f4-d35c97d3b403"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T06:27:24Z"
+        }
+      ]
+    },
+    {
       "id": "awb_4af3501658eab4d48713",
       "name": "Jazzradio GrooveFM",
       "country": "DE",
@@ -133477,6 +133809,57 @@
       ]
     },
     {
+      "id": "awb_19106a7fa6f486ccf2f1",
+      "name": "LOFI BEATS",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [
+        "de",
+        "en"
+      ],
+      "categories": [
+        "ambient",
+        "hip-hop"
+      ],
+      "tags": [
+        "beats",
+        "chill",
+        "instrumental",
+        "lo-fi",
+        "lofi",
+        "lofi beats",
+        "lofi hip hop",
+        "lofi study beats",
+        "study"
+      ],
+      "homepage": "https://laut.fm/lofi-beats",
+      "favicon": "https://assets.laut.fm/58f3dcee7e9ab22f4d971733feb74296?t=_640x640",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T08:54:02Z",
+      "streams": [
+        {
+          "id": "aws_a69670372fdaae847247",
+          "stationId": "awb_19106a7fa6f486ccf2f1",
+          "name": "LOFI BEATS",
+          "country": "DE",
+          "url": "https://lofi-beats.stream.laut.fm/lofi-beats",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "93bc647b-4641-48ff-962e-6e43783f2679"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T08:54:03Z"
+        }
+      ]
+    },
+    {
       "id": "awb_ba5c1812dd5080593955",
       "name": "LOHRO - Lokalradio Rostock",
       "country": "DE",
@@ -137934,7 +138317,7 @@
     },
     {
       "id": "awb_deb33c8f9e0dc702a70e",
-      "name": "MDR KULTUR",
+      "name": "mdr kultur",
       "country": "DE",
       "subdivision": "Saxony-Anhalt",
       "languages": [
@@ -137958,7 +138341,7 @@
         "mitteldeutscher rundfunk",
         "popkultur"
       ],
-      "homepage": "https://www.mdr.de/kultur/radio/index.html",
+      "homepage": "https://www.mdr.de/",
       "favicon": "https://www.mdr.de/kultur/logo-118-resimage_v-variantSmall1x1_w-512.png",
       "type": null,
       "sourceCount": 2,
@@ -145868,6 +146251,68 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T13:08:56Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_02d252d11361f7252ba5",
+      "name": "Musicradiostation",
+      "country": "DE",
+      "subdivision": "Hessen",
+      "languages": [
+        "de"
+      ],
+      "categories": [
+        "ambient",
+        "blues",
+        "classical",
+        "jazz",
+        "news",
+        "oldies",
+        "pop",
+        "rock"
+      ],
+      "tags": [
+        "blues",
+        "dance",
+        "jazz",
+        "kinder",
+        "klassik",
+        "lounge",
+        "musical",
+        "news",
+        "oldies",
+        "pop",
+        "radionovela",
+        "rock",
+        "rock'n'roll",
+        "schlager",
+        "world"
+      ],
+      "homepage": "https://www.musicradiostation.de/",
+      "favicon": "https://www.musicradiostation.de/app/icons/favicon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T15:11:35Z",
+      "streams": [
+        {
+          "id": "aws_1709fb3225f28f840a7c",
+          "stationId": "awb_02d252d11361f7252ba5",
+          "name": "Musicradiostation",
+          "country": "DE",
+          "url": "https://streamserver.musicradiostation.de:8002/",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5373c87c-50c6-4b08-91e3-9448116d19c4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T15:11:37Z"
         }
       ]
     },
@@ -185948,7 +186393,7 @@
       "categories": [],
       "tags": [],
       "homepage": "https://radioinpulz.de/",
-      "favicon": "https://radioinpulz.de/wp-content/uploads/2024/01/cropped-Logo_Radio_2024_redesign_2610x20610-2048x2048.png",
+      "favicon": "https://radioinpulz.de/wp-content/uploads/2024/01/cropped-Logo_Radio_2024_redesign_2610x20610-768x768.png",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-04-04T09:38:52Z",
@@ -190461,6 +190906,41 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T13:07:25Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_685a09f179ee4fb1de6e",
+      "name": "Radio Nordstern",
+      "country": "DE",
+      "subdivision": "Niedersachsen",
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://laut.fm/radionordstern",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T18:22:27Z",
+      "streams": [
+        {
+          "id": "aws_d8f44d5ea61073764f62",
+          "stationId": "awb_685a09f179ee4fb1de6e",
+          "name": "Radio Nordstern",
+          "country": "DE",
+          "url": "http://radionordstern.stream.laut.fm/radionordstern?uuid=f393d345-31c6-39af-99fd-40747a4f14d9&t302=2026-12-05_19-34-01",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "60ba8001-d016-4fb6-b377-f529ee857a8c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T18:36:41Z"
         }
       ]
     },
@@ -204858,7 +205338,7 @@
       "id": "awb_186711f97e59a0cb39b8",
       "name": "Radio Z",
       "country": "DE",
-      "subdivision": "Bayern",
+      "subdivision": "Bavaria",
       "languages": [
         "de"
       ],
@@ -204871,7 +205351,7 @@
         "local radio",
         "non commercial"
       ],
-      "homepage": "https://radio-z.net/",
+      "homepage": "https://www.radio-z.net/",
       "favicon": null,
       "type": "community",
       "sourceCount": 2,
@@ -205014,7 +205494,7 @@
       "categories": [],
       "tags": [],
       "homepage": "https://streamzentrale.de/",
-      "favicon": "https://zett-stream.de/static/uploads/radio_zett/album_art.1781224792.png",
+      "favicon": "https://radio-zett.org/wp-content/uploads/2023/09/radio-zett.png",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-10-12T11:23:48Z",
@@ -225024,6 +225504,95 @@
       ]
     },
     {
+      "id": "awb_2285e59d2ad7fc64f097",
+      "name": "RTL Radio - Die besten Hits aller Zeiten",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [
+        "de"
+      ],
+      "categories": [
+        "oldies",
+        "pop"
+      ],
+      "tags": [
+        "80s",
+        "90s",
+        "hits",
+        "oldies",
+        "pop"
+      ],
+      "homepage": "https://www.rtlradio.de/",
+      "favicon": "https://static.rtlradio.de/img/3633/1702670/949000/o/480/480/rtl_radio_feel_good_1600x1600_live_dbhaz.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T08:25:35Z",
+      "streams": [
+        {
+          "id": "aws_87cff88546e1230a0809",
+          "stationId": "awb_2285e59d2ad7fc64f097",
+          "name": "RTL Radio - Die besten Hits aller Zeiten",
+          "country": "DE",
+          "url": "https://stream.rtlradio.de/rtl-de-beste-hits/mp3-192/",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "52821d61-f759-474b-90bf-eed42e7457e7"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T08:25:35Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_42473331230b333c14e3",
+      "name": "RTL Radio - Feel Good Music",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [
+        "de"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "feel good",
+        "hits",
+        "pop"
+      ],
+      "homepage": "https://www.rtlradio.de/",
+      "favicon": "https://www.rtlradio.de/assets/icons/icon-180x180.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T08:22:31Z",
+      "streams": [
+        {
+          "id": "aws_085aa2aba7d9447b8226",
+          "stationId": "awb_42473331230b333c14e3",
+          "name": "RTL Radio - Feel Good Music",
+          "country": "DE",
+          "url": "https://stream.rtlradio.de/rtl-de-national/mp3-192/",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1a55ca6f-718e-42fc-a7cf-861b8ca64767"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T08:22:32Z"
+        }
+      ]
+    },
+    {
       "id": "awb_51996da5c28a68082b6f",
       "name": "RTLplus Indie Classics",
       "country": "DE",
@@ -230066,6 +230635,52 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T22:51:46Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_fcc008b355d256b1951a",
+      "name": "SecretFields Radio",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [
+        "de"
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "electronic",
+        "goa",
+        "melodic house",
+        "progressive house",
+        "psytrance",
+        "trance"
+      ],
+      "homepage": "https://secretfields.de/",
+      "favicon": "https://secretfields.de/wp-content/uploads/2026/12/logo-512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-05T00:59:31Z",
+      "streams": [
+        {
+          "id": "aws_250e17927ffb5f8b9750",
+          "stationId": "awb_fcc008b355d256b1951a",
+          "name": "SecretFields Radio",
+          "country": "DE",
+          "url": "https://secretfields.stream.laut.fm/secretfields",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "455c4440-4142-49ee-8e37-beaf82170c96"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-05T00:59:33Z"
         }
       ]
     },
