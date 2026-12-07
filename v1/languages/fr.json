@@ -1,6 +1,6 @@
 {
   "code": "fr",
-  "stationCount": 3133,
+  "stationCount": 3135,
   "stations": [
     {
       "id": "awb_0b3176de6f6439905a73",
@@ -40026,7 +40026,7 @@
     },
     {
       "id": "awb_200891c5235ae1cf1f57",
-      "name": "Boombox Radio",
+      "name": "Boombox radio",
       "country": "FR",
       "subdivision": "Occitanie",
       "languages": [
@@ -40762,7 +40762,7 @@
     },
     {
       "id": "awb_d4bfb7345ded7206638c",
-      "name": "Cacao-Radio",
+      "name": "Cacao Radio",
       "country": "FR",
       "subdivision": null,
       "languages": [
@@ -96659,6 +96659,53 @@
       ]
     },
     {
+      "id": "awb_fcac3e7ca8327eb90aac",
+      "name": "Radio Kardeche",
+      "country": "FR",
+      "subdivision": "Île-de-France",
+      "languages": [
+        "fr",
+        "tr"
+      ],
+      "categories": [
+        "community",
+        "talk"
+      ],
+      "tags": [
+        "community",
+        "talk",
+        "turkish",
+        "turkish music",
+        "world music"
+      ],
+      "homepage": "https://www.radio-kardeche.com/",
+      "favicon": "https://www.radio-kardeche.com/wp-content/uploads/2026/11/rk-icon-512.png",
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T01:14:50Z",
+      "streams": [
+        {
+          "id": "aws_fec265a73d02d385b693",
+          "stationId": "awb_fcac3e7ca8327eb90aac",
+          "name": "Radio Kardeche",
+          "country": "FR",
+          "url": "https://listen.radioking.com/radio/68650/stream/106405",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8d182357-0fbf-463c-a56c-5c62d721e3a4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T01:14:51Z"
+        }
+      ]
+    },
+    {
       "id": "awb_4264f1e0acff83049164",
       "name": "Radio Klips",
       "country": "FR",
@@ -100377,6 +100424,53 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T13:54:43Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_24a538a1f3535b8fa68a",
+      "name": "Radio RPA",
+      "country": "FR",
+      "subdivision": "Provence-Alpes-Côte d'Azur",
+      "languages": [
+        "fr"
+      ],
+      "categories": [
+        "news",
+        "pop",
+        "talk"
+      ],
+      "tags": [
+        "arles",
+        "hits",
+        "local news",
+        "pop",
+        "talk"
+      ],
+      "homepage": "https://www.radiorpa.fr/",
+      "favicon": "https://www.radiorpa.fr/app/download/12185162095/LOGO-RPA-11-2020-Txt+Noir.png?t=1726927153",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T11:30:17Z",
+      "streams": [
+        {
+          "id": "aws_3593f7a134953d791190",
+          "stationId": "awb_24a538a1f3535b8fa68a",
+          "name": "Radio RPA",
+          "country": "FR",
+          "url": "https://rparadiodupaysdarles.ice.infomaniak.ch/rparadiodupaysdarles-128.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "13aff1b4-53a5-4753-8616-e6b92896167b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T11:30:18Z"
         }
       ]
     },

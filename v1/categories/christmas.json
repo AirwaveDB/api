@@ -1,6 +1,6 @@
 {
   "id": "christmas",
-  "stationCount": 295,
+  "stationCount": 297,
   "stations": [
     {
       "id": "awb_1a5f119da8fb7ad873f5",
@@ -2454,6 +2454,47 @@
       ]
     },
     {
+      "id": "awb_5d360d4ac576c6afdfa9",
+      "name": "AMV Weihnachten (Cool Christmas)",
+      "country": "DE",
+      "subdivision": "Mecklenburg-Vorpommern",
+      "languages": [
+        "de"
+      ],
+      "categories": [
+        "christmas"
+      ],
+      "tags": [
+        "xmas"
+      ],
+      "homepage": "http://www.antennemv.de/",
+      "favicon": "https://agginfo.quantumcast.cloud/m/rc/branding/e18483a6-b6b3-4616-a108-a4073006a470/AMV_cool-christmas_480x640.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-06T15:02:14Z",
+      "streams": [
+        {
+          "id": "aws_a0a9ffc89445cb076c1a",
+          "stationId": "awb_5d360d4ac576c6afdfa9",
+          "name": "AMV Weihnachten (Cool Christmas)",
+          "country": "DE",
+          "url": "https://streams.antennemv.de/amv-christmas/mp3-192/streams.antennemv.de/",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "715921be-762b-448d-aa57-5e1b9eb4dce6"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-06T15:02:14Z"
+        }
+      ]
+    },
+    {
       "id": "awb_151f8a754e646143c70b",
       "name": "Antenne Bayern - Bayerische Weihnacht",
       "country": "DE",
@@ -3560,6 +3601,48 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T09:59:35Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c5acaf58dfab21030601",
+      "name": "Kinderweihnacht",
+      "country": "DE",
+      "subdivision": "Nordrhein-Westfalen",
+      "languages": [
+        "de"
+      ],
+      "categories": [
+        "christmas"
+      ],
+      "tags": [
+        "kinder",
+        "weihnachten"
+      ],
+      "homepage": "https://laut.fm/kinderweihnacht",
+      "favicon": "https://assets.laut.fm/556edfa6b0f982dec8a2ba457dc1b440?t=_640x640",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T08:31:50Z",
+      "streams": [
+        {
+          "id": "aws_6a06cbe19c5e4a384197",
+          "stationId": "awb_c5acaf58dfab21030601",
+          "name": "Kinderweihnacht",
+          "country": "DE",
+          "url": "https://kinderweihnacht.stream.laut.fm/kinderweihnacht?t302=2026-12-07_09-29-21&uuid=6a5e99ce-ec14-cee8-9378-a80a1db467e2",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a7428d0d-02c2-487e-9c35-186f099ff908"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T08:31:52Z"
         }
       ]
     },

@@ -636,7 +636,9 @@
     "name": "BadRock Radio",
     "country": "BG",
     "subdivision": "Sofia",
-    "languages": [],
+    "languages": [
+      "bg"
+    ],
     "categories": [
       "metal",
       "rock"
@@ -655,8 +657,8 @@
     "homepage": "https://www.badrockradio.net/",
     "favicon": "https://www.badrockradio.net/wp-content/uploads/2024/06/960x0-100x100.webp",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-10-18T17:15:33Z",
+    "sourceCount": 3,
+    "updatedAt": "2026-12-07T09:57:46Z",
     "streams": [
       {
         "id": "aws_12d5d724f7ae1d20c658",
@@ -695,6 +697,25 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-11-28T17:10:10Z"
+      },
+      {
+        "id": "aws_628f86ee9707cf3b8ec2",
+        "stationId": "awb_35fbc0cdf40cfda5afb5",
+        "name": "BadRock Radio",
+        "country": "BG",
+        "url": "https://streams.badrockradio.net/national?station=badrock",
+        "codec": "mp3",
+        "bitrate": 320,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "1fe65af4-1b07-4c26-95e1-39866103a4f9"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-07T09:57:47Z"
       }
     ]
   },

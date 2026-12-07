@@ -1,6 +1,6 @@
 {
   "id": "latin",
-  "stationCount": 1123,
+  "stationCount": 1125,
   "stations": [
     {
       "id": "awb_146dd6bb9daa0a9c315b",
@@ -24332,6 +24332,48 @@
       ]
     },
     {
+      "id": "awb_eb498b2350159f48c149",
+      "name": "VibesFM",
+      "country": "ES",
+      "subdivision": "Barcelona [Barcelona]",
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "latin"
+      ],
+      "tags": [
+        "jersey club",
+        "reggaeton"
+      ],
+      "homepage": "https://vibesfm.blueglint.uk/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-06T20:06:35Z",
+      "streams": [
+        {
+          "id": "aws_e2aa77741ea5fd7829c9",
+          "stationId": "awb_eb498b2350159f48c149",
+          "name": "VibesFM",
+          "country": "ES",
+          "url": "https://vibesfm.blueglint.uk/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "afea566c-e5ae-4bd3-a936-afa0921857ad"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-06T20:06:36Z"
+        }
+      ]
+    },
+    {
       "id": "awb_95ade2b3953c6bd25f19",
       "name": "Voltaje",
       "country": "ES",
@@ -47354,7 +47396,7 @@
         "salsa"
       ],
       "homepage": "https://radiomar.pe/",
-      "favicon": "https://18b804eaa6bc9759e2278f8d5367f42f.r2.cloudflarestorage.com/drimestorage/uploads/b28c1616-974d-49da-b666-1ff4a236cfe8/b28c1616-974d-49da-b666-1ff4a236cfe8?response-content-type=application%2Foctet-stream&response-content-disposition=attachment%3B%20filename%3Dapple-touch-icon.png&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=6a6ba1504e777c9aad0cd55f765be59c%2F20260623%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260623T153040Z&X-Amz-SignedHeaders=host&X-Amz-Expires=1800&X-Amz-Signature=0962ff36b9aef1c688e09c4b21545db7c98e9e4a02ce118b746e4be51899170e",
+      "favicon": "http://radiomar.pe/assets/images/imagen-Radiomar-enVivo.jpg",
       "type": null,
       "sourceCount": 3,
       "updatedAt": "2026-09-29T06:39:17Z",
@@ -48588,6 +48630,47 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T22:32:49Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f9c07ff71e57a25c3745",
+      "name": "FM Rio 105.1",
+      "country": "PY",
+      "subdivision": "Itapua",
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "latin"
+      ],
+      "tags": [
+        "cumbia"
+      ],
+      "homepage": "https://magiadigitalpy.com/radio/fmrio1051-encarnacion/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-06T15:08:55Z",
+      "streams": [
+        {
+          "id": "aws_52ba6c5fbc026750e74e",
+          "stationId": "awb_f9c07ff71e57a25c3745",
+          "name": "FM Rio 105.1",
+          "country": "PY",
+          "url": "https://streaming01.radiosenlinea.com.ar:10390/stream",
+          "codec": "aac+",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "88eb3d35-169b-419d-847d-95464f19da91"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-06T15:08:56Z"
         }
       ]
     },

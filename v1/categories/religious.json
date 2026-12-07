@@ -1,6 +1,6 @@
 {
   "id": "religious",
-  "stationCount": 2165,
+  "stationCount": 2171,
   "stations": [
     {
       "id": "awb_c36c34a8b93868fcade8",
@@ -1632,7 +1632,7 @@
     },
     {
       "id": "awb_d049a8b8118ea943f532",
-      "name": "Radio Cristiana FM 88.3",
+      "name": "Radio Cristiana fm 88.3",
       "country": "AR",
       "subdivision": "Buenos Aires",
       "languages": [
@@ -1649,7 +1649,7 @@
         "radio hablada",
         "religious"
       ],
-      "homepage": "https://www.radiocristiana883.com.ar/",
+      "homepage": "https://radiocristiana883.com.ar/",
       "favicon": "https://www.radiocristiana883.com.ar/splash.jpg",
       "type": null,
       "sourceCount": 2,
@@ -50008,7 +50008,7 @@
       "id": "awb_0870e60e07cdc790b667",
       "name": "Exosfera Radio",
       "country": "MX",
-      "subdivision": "Ciudad de México",
+      "subdivision": "Mexico City",
       "languages": [
         "es"
       ],
@@ -50025,7 +50025,7 @@
         "rock"
       ],
       "homepage": "https://exosferaradio.com/",
-      "favicon": "https://exosferaradio.com/image/logo-1200.png",
+      "favicon": "https://exosferaradio.com/logo.png",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-11-10T02:36:18Z",
@@ -70443,6 +70443,48 @@
       ]
     },
     {
+      "id": "awb_ee496732267f99b5df22",
+      "name": "GBN TV Gospel Broadcasting Network",
+      "country": "US",
+      "subdivision": "Mississippi",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "christian preaching",
+        "christian teaching"
+      ],
+      "homepage": "https://gbntv.org/",
+      "favicon": "https://gbntv.org/wp-content/uploads/2020/11/GBN-Grey-Circle_00563-300x169.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-06T19:40:58Z",
+      "streams": [
+        {
+          "id": "aws_4f57139373bfdfd0d327",
+          "stationId": "awb_ee496732267f99b5df22",
+          "name": "GBN TV Gospel Broadcasting Network",
+          "country": "US",
+          "url": "https://cdn3.wowza.com/5/Ny9jK1A1Q3h4N1VZ/live/myStream/playlist.m3u8",
+          "codec": "aac,h.264",
+          "bitrate": 6173,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7b88a8ca-4d58-4121-9ba1-604875c8d65a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-06T19:40:58Z"
+        }
+      ]
+    },
+    {
       "id": "awb_a3db53b8f6b360acaf44",
       "name": "GC RDAIO",
       "country": "US",
@@ -76645,6 +76687,139 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T08:46:20Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f14647ada8ced778874c",
+      "name": "KSCE \"End Times TV\" 38.3 El Paso, Texas",
+      "country": "US",
+      "subdivision": "Texas",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "news",
+        "religious",
+        "talk"
+      ],
+      "tags": [
+        "christian talk",
+        "messianic",
+        "news talk"
+      ],
+      "homepage": "https://lifechristian.tv/WatchEndTimes.dc.html",
+      "favicon": "https://lifechristian.tv/assets/4fbb50ef397884bdce8c5fd957455f6f.webp",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-06T19:23:46Z",
+      "streams": [
+        {
+          "id": "aws_04550c67ee198fda3cda",
+          "stationId": "awb_f14647ada8ced778874c",
+          "name": "KSCE \"End Times TV\" 38.3 El Paso, Texas",
+          "country": "US",
+          "url": "https://c.themediacdn.com/link/hls/WBs3lU/i8xmAvSsHAY/qqTtMwsw7dT_5/playlist.m3u8",
+          "codec": "unknown",
+          "bitrate": 5000,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "83054849-c92c-4383-9a17-e1a972bb9169"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-06T19:23:47Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_9880e1410dc96a26ed5c",
+      "name": "KSCE \"Life TV\" 38.1 - El Paso, Texas",
+      "country": "US",
+      "subdivision": "Texas",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "christian preaching",
+        "christian teaching",
+        "christian worship",
+        "gospel music"
+      ],
+      "homepage": "https://lifechristian.tv/",
+      "favicon": "https://lifechristian.tv/assets/499a927294f7e026d332cd469972bc8a.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-06T19:14:19Z",
+      "streams": [
+        {
+          "id": "aws_7bfc8b07e6bc776429d5",
+          "stationId": "awb_9880e1410dc96a26ed5c",
+          "name": "KSCE \"Life TV\" 38.1 - El Paso, Texas",
+          "country": "US",
+          "url": "https://c.themediacdn.com/link/hls/WBs3lU/i8xmAvSsHAY/qqZ4HLswUQH_5/playlist.m3u8",
+          "codec": "unknown",
+          "bitrate": 8000,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "98e96b83-ec88-4f28-b3cd-e062b6a4a434"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-06T19:14:20Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6f754b409d8ea546a425",
+      "name": "KSCE TV 30.2 \"Vida TV\" El Paso, Texas",
+      "country": "US",
+      "subdivision": "Texas",
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "christian preaching",
+        "christian teaching",
+        "christian worship",
+        "gospel music"
+      ],
+      "homepage": "https://lifechristian.tv/WatchVida.dc.html",
+      "favicon": "https://lifechristian.tv/assets/7d8a538b6f16ba2330de309700fba3a8.webp",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-06T19:17:26Z",
+      "streams": [
+        {
+          "id": "aws_abe908bc3d589bfc703b",
+          "stationId": "awb_6f754b409d8ea546a425",
+          "name": "KSCE TV 30.2 \"Vida TV\" El Paso, Texas",
+          "country": "US",
+          "url": "https://c.themediacdn.com/link/hls/WBs3lU/i8xmAvSsHAY/qqTlzCsw7b8_5/playlist.m3u8",
+          "codec": "unknown",
+          "bitrate": 8000,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e987fa91-2c15-478d-a773-cf50bb6efca9"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-06T19:17:27Z"
         }
       ]
     },
@@ -82939,7 +83114,7 @@
       "id": "awb_f47473688a4913072417",
       "name": "The Bridge Christian Radio",
       "country": "US",
-      "subdivision": "New York",
+      "subdivision": "New Jersey",
       "languages": [
         "en"
       ],
@@ -83947,6 +84122,50 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T09:08:24Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_70a877744bc93c325e61",
+      "name": "Total Christian Television",
+      "country": "US",
+      "subdivision": "Illinois",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "christian preaching",
+        "christian teaching",
+        "christian worship",
+        "gospel music"
+      ],
+      "homepage": "http://www.tct.tv/",
+      "favicon": "https://www.tct.tv/logo-tct.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-06T18:43:22Z",
+      "streams": [
+        {
+          "id": "aws_5fd69f787bacea5937d8",
+          "stationId": "awb_70a877744bc93c325e61",
+          "name": "Total Christian Television",
+          "country": "US",
+          "url": "https://cdn.jwplayer.com/live/broadcast/akqKcUce.m3u8",
+          "codec": "aac",
+          "bitrate": 1098,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "17016392-8225-4b72-bca2-1611fbd8f5ce"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-06T18:43:24Z"
         }
       ]
     },
@@ -91039,6 +91258,52 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-11-28T21:36:58Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4bdf5b2fd8aef06090ec",
+      "name": "WVCY TV 30 - Milwaukee, Wisconsin",
+      "country": "US",
+      "subdivision": "Wisconsin",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "kids",
+        "religious"
+      ],
+      "tags": [
+        "children tv",
+        "christian preaching",
+        "christian teaching",
+        "christian worship",
+        "gospel music"
+      ],
+      "homepage": "https://www.vcy.org/tv30/",
+      "favicon": "https://i0.wp.com/www.vcy.org/wp-content/uploads/2024/07/vcytv.jpg?resize=768%2C432&ssl=1",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-06T19:08:16Z",
+      "streams": [
+        {
+          "id": "aws_bbfb41051d95c757a6d8",
+          "stationId": "awb_4bdf5b2fd8aef06090ec",
+          "name": "WVCY TV 30 - Milwaukee, Wisconsin",
+          "country": "US",
+          "url": "https://2-fss-2.streamhoster.com/pl_138/207876-7517306-1/playlist.m3u8",
+          "codec": "aac",
+          "bitrate": 5344,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5b886dcb-2bd8-498a-9190-ce83b13dfe8d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-06T19:08:17Z"
         }
       ]
     },

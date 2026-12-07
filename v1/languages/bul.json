@@ -1,7 +1,7 @@
 {
   "code": "bul",
   "canonicalCode": "bg",
-  "stationCount": 182,
+  "stationCount": 184,
   "stations": [
     {
       "id": "awb_358c035cee4ad4488780",
@@ -103,10 +103,10 @@
         "rock"
       ],
       "homepage": "https://badrockradio.net/",
-      "favicon": null,
+      "favicon": "https://badrockradio.net/wp-content/themes/proradio-child/img/badrock_app_icon.jpg",
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-10-18T17:17:28Z",
+      "sourceCount": 3,
+      "updatedAt": "2026-12-07T10:04:51Z",
       "streams": [
         {
           "id": "aws_fb040c318b0522c25fb1",
@@ -128,6 +128,25 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-03T04:27:34Z"
+        },
+        {
+          "id": "aws_bf21252b4d3ef7f6da08",
+          "stationId": "awb_e854bc6fd7e6b4b73ff6",
+          "name": "BadRock Classic Rock",
+          "country": "BG",
+          "url": "https://streams.badrockradio.net/classic-rock?station=badrock-classic-rock",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "65c2ddad-ea5f-4dcc-8c6c-598702d5b4bb"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T10:04:52Z"
         }
       ]
     },
@@ -239,6 +258,157 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T12:15:02Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_35fbc0cdf40cfda5afb5",
+      "name": "BadRock Radio",
+      "country": "BG",
+      "subdivision": "Sofia",
+      "languages": [
+        "bg"
+      ],
+      "categories": [
+        "metal",
+        "rock"
+      ],
+      "tags": [
+        "classic rock",
+        "hard rock",
+        "hardcore",
+        "heavy metal",
+        "heavy power metal",
+        "heavy rock",
+        "metal",
+        "power metal",
+        "rock"
+      ],
+      "homepage": "https://www.badrockradio.net/",
+      "favicon": "https://www.badrockradio.net/wp-content/uploads/2024/06/960x0-100x100.webp",
+      "type": null,
+      "sourceCount": 3,
+      "updatedAt": "2026-12-07T09:57:46Z",
+      "streams": [
+        {
+          "id": "aws_12d5d724f7ae1d20c658",
+          "stationId": "awb_35fbc0cdf40cfda5afb5",
+          "name": "BadRock Radio",
+          "country": "BG",
+          "url": "https://radio.jump.bg:7028/live",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "25608063-9335-43a9-a911-4697ea76a0ad"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T09:40:30Z"
+        },
+        {
+          "id": "aws_47d53ad8961c76d1ee90",
+          "stationId": "awb_35fbc0cdf40cfda5afb5",
+          "name": "BadRock Radio",
+          "country": "BG",
+          "url": "https://streams.badrockradio.net/national",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "558c4adf-b1ab-4c2e-99ab-ae2755f2a538"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-11-28T17:10:10Z"
+        },
+        {
+          "id": "aws_628f86ee9707cf3b8ec2",
+          "stationId": "awb_35fbc0cdf40cfda5afb5",
+          "name": "BadRock Radio",
+          "country": "BG",
+          "url": "https://streams.badrockradio.net/national?station=badrock",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1fe65af4-1b07-4c26-95e1-39866103a4f9"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T09:57:47Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6214ca15dc8c8c2a0c7e",
+      "name": "BadRock Radio National",
+      "country": "BG",
+      "subdivision": null,
+      "languages": [
+        "bg"
+      ],
+      "categories": [
+        "metal",
+        "rock"
+      ],
+      "tags": [
+        "hard rock",
+        "metal",
+        "rock"
+      ],
+      "homepage": "https://www.badrockradio.net/",
+      "favicon": "https://badrockradio.net/wp-content/uploads/2025/01/max1-2.png",
+      "type": null,
+      "sourceCount": 2,
+      "updatedAt": "2026-12-07T09:57:47Z",
+      "streams": [
+        {
+          "id": "aws_11b68026cdb5eec2faec",
+          "stationId": "awb_6214ca15dc8c8c2a0c7e",
+          "name": "BadRock Radio National",
+          "country": "BG",
+          "url": "https://radiocp.jump.bg/proxy/stan1?mp=/live",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "68db2b22-56ab-4f8e-96a6-e50012884f65"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-01T22:03:00Z"
+        },
+        {
+          "id": "aws_3b0b1696fe02565e3ec4",
+          "stationId": "awb_6214ca15dc8c8c2a0c7e",
+          "name": "BadRock Radio National",
+          "country": "BG",
+          "url": "https://streams.badrockradio.net/national?station=badrock-national",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "002cca19-beca-4149-af0e-7aae8a70f9fd"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T09:57:47Z"
         }
       ]
     },
