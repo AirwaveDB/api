@@ -1,7 +1,7 @@
 {
   "code": "NG",
-  "stationCount": 112,
-  "streamCount": 113,
+  "stationCount": 113,
+  "streamCount": 114,
   "stations": [
     {
       "id": "awb_2024e8d21626770c27c9",
@@ -729,6 +729,51 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T12:15:02Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_0ecea63d43da4ead5a18",
+      "name": "Bantz Radio",
+      "country": "NG",
+      "subdivision": "Lagos",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "hip-hop"
+      ],
+      "tags": [
+        "afrobeats",
+        "hip-hop",
+        "lagos",
+        "naija",
+        "nigeria"
+      ],
+      "homepage": "https://bantz.tv/radio",
+      "favicon": "https://bantz.tv/icon-512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T18:50:13Z",
+      "streams": [
+        {
+          "id": "aws_05e250d963a9d4b44a2d",
+          "stationId": "awb_0ecea63d43da4ead5a18",
+          "name": "Bantz Radio",
+          "country": "NG",
+          "url": "https://radio.bantz.tv/live.mp3",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "339d029a-7d9f-480a-ab95-74aea05647d2"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T18:50:15Z"
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
   "code": "tur",
   "canonicalCode": "tr",
-  "stationCount": 383,
+  "stationCount": 385,
   "stations": [
     {
       "id": "awb_3991cff5ecd54ec53ecb",
@@ -1233,6 +1233,53 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T22:13:41Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_8848924c1c52668e1ea8",
+      "name": "AYMEVA Oriental",
+      "country": "DE",
+      "subdivision": "Mecklenburg-Vorpommern",
+      "languages": [
+        "de",
+        "en",
+        "tr"
+      ],
+      "categories": [
+        "ambient",
+        "electronic"
+      ],
+      "tags": [
+        "deep house",
+        "lounge",
+        "oriental",
+        "turkish"
+      ],
+      "homepage": "https://aymeva.com/",
+      "favicon": "https://api.aymeva.com/uploads/branding/aymeva-oriental-logo-1024.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T17:46:58Z",
+      "streams": [
+        {
+          "id": "aws_2b48fe7df467b17b8f8f",
+          "stationId": "awb_8848924c1c52668e1ea8",
+          "name": "AYMEVA Oriental",
+          "country": "DE",
+          "url": "https://live.aymeva.com/listen/oriental/oriental.aac",
+          "codec": "aac",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "bd6515bf-5a85-47a5-8812-b0bdfa500383"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T17:46:58Z"
         }
       ]
     },
@@ -11155,6 +11202,49 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T10:14:43Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_810792dde6e17d6c3252",
+      "name": "Radyo Güneş 94.8 FM",
+      "country": "TR",
+      "subdivision": "Bursa",
+      "languages": [
+        "tr"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "arabesk",
+        "pop",
+        "türkçe"
+      ],
+      "homepage": "https://www.radyogunes.com/",
+      "favicon": "http://www.radyogunes.com/favicon.ico",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T15:15:30Z",
+      "streams": [
+        {
+          "id": "aws_d979bbe5f41200747190",
+          "stationId": "awb_810792dde6e17d6c3252",
+          "name": "Radyo Güneş 94.8 FM",
+          "country": "TR",
+          "url": "https://stream.turkiyeradyolari.com:9390/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ffd62be1-3cbb-4214-9348-c34b722efb78"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T15:15:30Z"
         }
       ]
     },

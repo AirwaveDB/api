@@ -1,7 +1,7 @@
 {
   "code": "TR",
-  "stationCount": 769,
-  "streamCount": 800,
+  "stationCount": 770,
+  "streamCount": 801,
   "stations": [
     {
       "id": "awb_db08742bb26ed25e2965",
@@ -20968,6 +20968,49 @@
       ]
     },
     {
+      "id": "awb_810792dde6e17d6c3252",
+      "name": "Radyo Güneş 94.8 FM",
+      "country": "TR",
+      "subdivision": "Bursa",
+      "languages": [
+        "tr"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "arabesk",
+        "pop",
+        "türkçe"
+      ],
+      "homepage": "https://www.radyogunes.com/",
+      "favicon": "http://www.radyogunes.com/favicon.ico",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T15:15:30Z",
+      "streams": [
+        {
+          "id": "aws_d979bbe5f41200747190",
+          "stationId": "awb_810792dde6e17d6c3252",
+          "name": "Radyo Güneş 94.8 FM",
+          "country": "TR",
+          "url": "https://stream.turkiyeradyolari.com:9390/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ffd62be1-3cbb-4214-9348-c34b722efb78"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T15:15:30Z"
+        }
+      ]
+    },
+    {
       "id": "awb_33943f324fcfbec9b660",
       "name": "RADYO GÜVEN",
       "country": "TR",
@@ -24715,7 +24758,7 @@
       "tags": [
         "pop"
       ],
-      "homepage": "https://www.radyoviva.com.tr/",
+      "homepage": "https://radyoviva.com.tr/",
       "favicon": "https://demo.radyoviva.com.tr/wp-content/uploads/2020/06/radyo-viva.png",
       "type": null,
       "sourceCount": 3,

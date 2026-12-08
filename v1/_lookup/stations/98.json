@@ -8260,18 +8260,23 @@
       "pt"
     ],
     "categories": [
+      "news",
       "talk"
     ],
     "tags": [
+      "adf games",
+      "local futsal games",
       "local music",
+      "local news",
+      "music",
       "talk",
       "variety"
     ],
     "homepage": "http://www.rcb-radiocovadabeira.pt/",
-    "favicon": null,
+    "favicon": "https://rcb-radiocovadabeira.pt/wp-content/uploads/2026/04/logo-rcb-radio-cova-da-beira_pequeno-0c0c46.svg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:00:09Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-08T01:55:25Z",
     "streams": [
       {
         "id": "aws_e37f482027b9e013d5af",
@@ -8291,6 +8296,25 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-02T08:02:53Z"
+      },
+      {
+        "id": "aws_e5395f1dc8e5ba8ccb6a",
+        "stationId": "awb_98c568e0ba784f2e9637",
+        "name": "Rádio Cova da Beira",
+        "country": "PT",
+        "url": "https://centova.radios.pt/proxy/467?mp=/stream/;",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "cfdfd3a0-1ed5-4b18-9c40-7a36814273e7"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-08T01:55:25Z"
       }
     ]
   },
@@ -9724,6 +9748,55 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-01T18:34:26Z"
+      }
+    ]
+  },
+  "awb_98d1bb0c5eeb1d8f1449": {
+    "id": "awb_98d1bb0c5eeb1d8f1449",
+    "name": "GayPHX",
+    "country": "US",
+    "subdivision": "Arizona",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "community",
+      "dance",
+      "lgbtq",
+      "phoenix",
+      "pop",
+      "talk",
+      "variety"
+    ],
+    "homepage": "https://gayphx.com/",
+    "favicon": "https://radio.gayphx.com/static/uploads/browser_icon/192.1760168509.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-08T05:59:23Z",
+    "streams": [
+      {
+        "id": "aws_c3a50eac6fb4f23d576b",
+        "stationId": "awb_98d1bb0c5eeb1d8f1449",
+        "name": "GayPHX",
+        "country": "US",
+        "url": "https://radio.gayphx.com/listen/gayphx/radio.mp3",
+        "codec": "mp3",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "54081a10-911e-4e87-ac0c-f8b17229b3fd"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-08T05:59:23Z"
       }
     ]
   },

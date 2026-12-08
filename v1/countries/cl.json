@@ -1,7 +1,7 @@
 {
   "code": "CL",
-  "stationCount": 754,
-  "streamCount": 765,
+  "stationCount": 755,
+  "streamCount": 766,
   "stations": [
     {
       "id": "awb_f69e4ba57c28e5464617",
@@ -4817,6 +4817,51 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T10:57:48Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_0b5dbfda7993fe9881cb",
+      "name": "ENLINEARADIO 102.7 FM",
+      "country": "CL",
+      "subdivision": "Ohiggins",
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "latin",
+        "pop"
+      ],
+      "tags": [
+        "fm",
+        "latin",
+        "pop",
+        "top 40"
+      ],
+      "homepage": "https://www.enlinearadio.com/",
+      "favicon": "https://www.enlinearadio.com/favicon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-08T02:56:32Z",
+      "streams": [
+        {
+          "id": "aws_ef3b2ffcd4affb55af10",
+          "stationId": "awb_0b5dbfda7993fe9881cb",
+          "name": "ENLINEARADIO 102.7 FM",
+          "country": "CL",
+          "url": "https://sonicpanel.chileservidores.cl/8050/stream",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2ea8bb00-4e77-4a06-8b7a-f32be9f40370"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-08T02:56:33Z"
         }
       ]
     },

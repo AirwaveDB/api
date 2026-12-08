@@ -1,6 +1,6 @@
 {
   "id": "news",
-  "stationCount": 3946,
+  "stationCount": 3952,
   "stations": [
     {
       "id": "awb_5b44069f3cc1460c4b4b",
@@ -10928,75 +10928,6 @@
       ]
     },
     {
-      "id": "awb_68839ee58cc16ac36ef0",
-      "name": "ABC Radio National (SA)",
-      "country": "AU",
-      "subdivision": "South Australia",
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "news",
-        "public",
-        "talk"
-      ],
-      "tags": [
-        "arts",
-        "culture",
-        "education",
-        "national radio",
-        "news",
-        "news talk",
-        "public radio",
-        "talk"
-      ],
-      "homepage": "https://www.abc.net.au/listen/radionational/",
-      "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
-      "type": "public",
-      "sourceCount": 2,
-      "updatedAt": "2026-10-12T08:36:03Z",
-      "streams": [
-        {
-          "id": "aws_7aa3cd249bfe0421da65",
-          "stationId": "awb_68839ee58cc16ac36ef0",
-          "name": "ABC Radio National (SA)",
-          "country": "AU",
-          "url": "https://streaming.abc-cdn.net.au/audio/hls/rnsa.m3u8?source=web",
-          "codec": "aac",
-          "bitrate": 115,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "3270d97b-7d24-4a82-b57e-e6cb8fdd84dc"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T15:42:08Z"
-        },
-        {
-          "id": "aws_9c265e9dde107d28c427",
-          "stationId": "awb_68839ee58cc16ac36ef0",
-          "name": "ABC Radio National SA",
-          "country": "AU",
-          "url": "https://abc.streamguys1.com/live/rnsa/icecast.audio",
-          "codec": "aac+",
-          "bitrate": 56,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "1a912bf9-e1d6-43eb-9319-7914db830b35"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T09:55:51Z"
-        }
-      ]
-    },
-    {
       "id": "awb_e37d9162bcf397ae1645",
       "name": "ABC Radio National (TAS)",
       "country": "AU",
@@ -11280,6 +11211,75 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T00:36:35Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_68839ee58cc16ac36ef0",
+      "name": "ABC Radio National SA",
+      "country": "AU",
+      "subdivision": "South Australia",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "arts",
+        "culture",
+        "education",
+        "national radio",
+        "news",
+        "news talk",
+        "public radio",
+        "talk"
+      ],
+      "homepage": "https://www.abc.net.au/listen/radionational",
+      "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
+      "type": "public",
+      "sourceCount": 2,
+      "updatedAt": "2026-10-12T08:36:03Z",
+      "streams": [
+        {
+          "id": "aws_7aa3cd249bfe0421da65",
+          "stationId": "awb_68839ee58cc16ac36ef0",
+          "name": "ABC Radio National (SA)",
+          "country": "AU",
+          "url": "https://streaming.abc-cdn.net.au/audio/hls/rnsa.m3u8?source=web",
+          "codec": "aac",
+          "bitrate": 115,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3270d97b-7d24-4a82-b57e-e6cb8fdd84dc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T15:42:08Z"
+        },
+        {
+          "id": "aws_9c265e9dde107d28c427",
+          "stationId": "awb_68839ee58cc16ac36ef0",
+          "name": "ABC Radio National SA",
+          "country": "AU",
+          "url": "https://abc.streamguys1.com/live/rnsa/icecast.audio",
+          "codec": "aac+",
+          "bitrate": 56,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1a912bf9-e1d6-43eb-9319-7914db830b35"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T09:55:51Z"
         }
       ]
     },
@@ -18263,6 +18263,47 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T07:18:15Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_12c6d8bf609ebd21d16a",
+      "name": "fm98fm",
+      "country": "BR",
+      "subdivision": "São Paulo (SP)",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "music",
+        "musica",
+        "noticias"
+      ],
+      "homepage": "https://fm98fm.com.br/home/",
+      "favicon": "https://fm98fm.com.br/wp-content/themes/fm98/images/98fm-logo.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T17:59:33Z",
+      "streams": [
+        {
+          "id": "aws_06b803b22caa4aa30237",
+          "stationId": "awb_12c6d8bf609ebd21d16a",
+          "name": "fm98fm",
+          "country": "BR",
+          "url": "https://stream03.dghost.com.br:8390/stream",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b7cc3d8a-a438-4754-9194-d1459e897db8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T18:03:50Z"
         }
       ]
     },
@@ -45201,7 +45242,7 @@
         "news"
       ],
       "homepage": "https://www.lyg1.com/index.html",
-      "favicon": "https://img23.11467.com/2023/02-07/571360612.jpg",
+      "favicon": "https://upload-qn.ajmide.com/p/image/202011/07/200-F8R6QPe8jN1604681117564_638x638.jpg@350w_1l",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-10-12T03:55:46Z",
@@ -51656,6 +51697,53 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T00:42:53Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_0f6ed4e3f62203a67c3b",
+      "name": "Villanueva mía 102.8",
+      "country": "CO",
+      "subdivision": "villanueva",
+      "languages": [],
+      "categories": [
+        "latin",
+        "news"
+      ],
+      "tags": [
+        "comunitaria",
+        "crossover",
+        "latina",
+        "merengue",
+        "noticias",
+        "salsa",
+        "tropical",
+        "vallenato"
+      ],
+      "homepage": "https://lamiaradio.co/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T23:53:38Z",
+      "streams": [
+        {
+          "id": "aws_b97ddc91e2a6ccf66df1",
+          "stationId": "awb_0f6ed4e3f62203a67c3b",
+          "name": "Villanueva mía 102.8",
+          "country": "CO",
+          "url": "https://virtual1.emisorasvirtuales.com:8170/live?t=1796686053058",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "eb9adb47-1925-4c1f-94ff-5dcdfc1dde07"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T23:53:38Z"
         }
       ]
     },
@@ -144051,6 +144139,73 @@
       ]
     },
     {
+      "id": "awb_98c568e0ba784f2e9637",
+      "name": "Rádio Cova da Beira",
+      "country": "PT",
+      "subdivision": "Castelo Branco",
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "news",
+        "talk"
+      ],
+      "tags": [
+        "adf games",
+        "local futsal games",
+        "local music",
+        "local news",
+        "music",
+        "talk",
+        "variety"
+      ],
+      "homepage": "http://www.rcb-radiocovadabeira.pt/",
+      "favicon": "https://rcb-radiocovadabeira.pt/wp-content/uploads/2026/04/logo-rcb-radio-cova-da-beira_pequeno-0c0c46.svg",
+      "type": null,
+      "sourceCount": 2,
+      "updatedAt": "2026-12-08T01:55:25Z",
+      "streams": [
+        {
+          "id": "aws_e37f482027b9e013d5af",
+          "stationId": "awb_98c568e0ba784f2e9637",
+          "name": "Rádio Cova da Beira",
+          "country": "PT",
+          "url": "http://centova.radio.com.pt:8467/;",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "9619563d-0601-11e8-ae97-52543be04c81"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T08:02:53Z"
+        },
+        {
+          "id": "aws_e5395f1dc8e5ba8ccb6a",
+          "stationId": "awb_98c568e0ba784f2e9637",
+          "name": "Rádio Cova da Beira",
+          "country": "PT",
+          "url": "https://centova.radios.pt/proxy/467?mp=/stream/;",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "cfdfd3a0-1ed5-4b18-9c40-7a36814273e7"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-08T01:55:25Z"
+        }
+      ]
+    },
+    {
       "id": "awb_6756b06c54699d6c06d7",
       "name": "Rádio Foz do Mondego",
       "country": "PT",
@@ -148637,7 +148792,7 @@
     },
     {
       "id": "awb_3f75373f9ae70747afc1",
-      "name": "Star Fm -Sebeș 90.1 FM",
+      "name": "Star Fm Sebeș 90,1 FM",
       "country": "RO",
       "subdivision": null,
       "languages": [],
@@ -148660,7 +148815,7 @@
         "talk"
       ],
       "homepage": "https://radiostarsebes.ro/",
-      "favicon": "https://radiostarsebes.ro/wp-content/uploads/2015/08/340-logo-300x280.png",
+      "favicon": "https://radiostarsebes.ro/wp-content/uploads/2015/08/logo-big.png",
       "type": null,
       "sourceCount": 3,
       "updatedAt": "2026-10-12T12:10:46Z",
@@ -150072,6 +150227,53 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T13:38:33Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c562cd5a1d02eff181be",
+      "name": "Radio Jugović",
+      "country": "RS",
+      "subdivision": null,
+      "languages": [
+        "sr"
+      ],
+      "categories": [
+        "folk",
+        "news",
+        "pop",
+        "rock"
+      ],
+      "tags": [
+        "folk",
+        "news",
+        "pop",
+        "rock"
+      ],
+      "homepage": "https://radiojugovic.rs/",
+      "favicon": "https://www.rem.rs/uploads/attachment/pruzalac/767/thumb_jugovi_.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T15:32:12Z",
+      "streams": [
+        {
+          "id": "aws_c3d490d26e1a9006da3a",
+          "stationId": "awb_c562cd5a1d02eff181be",
+          "name": "Radio Jugović",
+          "country": "RS",
+          "url": "https://radio.dukahosting.com:7042/;",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "97d7a506-df32-4a88-94d5-5f4e3c687443"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T15:32:13Z"
         }
       ]
     },
@@ -155438,6 +155640,52 @@
       ]
     },
     {
+      "id": "awb_5c533710d9eb2f690477",
+      "name": "Darwiish Radio",
+      "country": "SO",
+      "subdivision": "Sool",
+      "languages": [
+        "en",
+        "so"
+      ],
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "culture",
+        "history",
+        "music",
+        "news",
+        "somali"
+      ],
+      "homepage": "https://darwiishradio.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T16:45:37Z",
+      "streams": [
+        {
+          "id": "aws_537763e2c8f1037aa595",
+          "stationId": "awb_5c533710d9eb2f690477",
+          "name": "Darwiish Radio",
+          "country": "SO",
+          "url": "https://servidor36-5.brlogic.com:7128/live",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b2714870-36ff-4ee7-8067-7fac7c80105b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T16:45:38Z"
+        }
+      ]
+    },
+    {
       "id": "awb_222c03353c45e5c0ab99",
       "name": "Idaacadda Subaxnimo VOA",
       "country": "SO",
@@ -158184,6 +158432,54 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T19:03:38Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ca81609422281eb4c721",
+      "name": "VORIA FM",
+      "country": "TZ",
+      "subdivision": "Dar es Salaam",
+      "languages": [
+        "en",
+        "sw"
+      ],
+      "categories": [
+        "community",
+        "news",
+        "religious"
+      ],
+      "tags": [
+        "community radio",
+        "gospel",
+        "music",
+        "news",
+        "storytelling"
+      ],
+      "homepage": "https://voriamedia.com/",
+      "favicon": null,
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-08T11:10:41Z",
+      "streams": [
+        {
+          "id": "aws_a0dc6d7999f428703a4f",
+          "stationId": "awb_ca81609422281eb4c721",
+          "name": "VORIA FM",
+          "country": "TZ",
+          "url": "https://radio.bravecode.net/listen/voriafm/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "36dd154d-57bb-474f-82e4-4a6ce069e687"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-08T11:10:41Z"
         }
       ]
     },

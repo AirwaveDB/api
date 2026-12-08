@@ -1,6 +1,6 @@
 {
   "code": "da",
-  "stationCount": 150,
+  "stationCount": 152,
   "stations": [
     {
       "id": "awb_7448e6c1dec24e614151",
@@ -77,6 +77,49 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T14:56:24Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_568288901366fad484a1",
+      "name": "00's Hits (original stream)",
+      "country": "DK",
+      "subdivision": null,
+      "languages": [
+        "da"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "2000s",
+        "denmark",
+        "pop"
+      ],
+      "homepage": "https://rayo.dk/00s-hits",
+      "favicon": "https://static.mytuner-radio.net/media/tvos_radios/522/00s-hits.5ed3fd2e.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T17:04:55Z",
+      "streams": [
+        {
+          "id": "aws_9e1a9488e7b5d4f02ed2",
+          "stationId": "awb_568288901366fad484a1",
+          "name": "00's Hits (original stream)",
+          "country": "DK",
+          "url": "https://live-bauerdk.sharp-stream.com/DK_HQ_RP07.aac?direct=true&aisGetOriginalStream=true",
+          "codec": "aac+",
+          "bitrate": 95,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1cf2ed5b-d454-4cc3-b91f-5d7c0eddb41a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T17:04:56Z"
         }
       ]
     },
@@ -274,6 +317,43 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T09:32:54Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c263891fb2d4278b3867",
+      "name": "Charlie Hit Radio",
+      "country": "DK",
+      "subdivision": "Varde",
+      "languages": [
+        "da"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://charlie.nu/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T12:33:47Z",
+      "streams": [
+        {
+          "id": "aws_3126f6d3aaa5da55516c",
+          "stationId": "awb_c263891fb2d4278b3867",
+          "name": "Charlie Hit Radio",
+          "country": "DK",
+          "url": "https://stream.ocea.dk/radio/b1b81725-203f-4847-88c3-29ad711e8151/95661600-b4b9-438f-a3d3-09e246f5be67/320.mp3",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "9c4faca4-07bf-4049-b594-bf079f660890"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T12:33:47Z"
         }
       ]
     },

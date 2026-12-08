@@ -1,6 +1,6 @@
 {
   "id": "community",
-  "stationCount": 990,
+  "stationCount": 993,
   "stations": [
     {
       "id": "awb_1daebd0cc913ae192129",
@@ -19599,7 +19599,7 @@
       "id": "awb_186711f97e59a0cb39b8",
       "name": "Radio Z",
       "country": "DE",
-      "subdivision": "Bavaria",
+      "subdivision": "Bayern",
       "languages": [
         "de"
       ],
@@ -19612,7 +19612,7 @@
         "local radio",
         "non commercial"
       ],
-      "homepage": "https://www.radio-z.net/",
+      "homepage": "https://radio-z.net/",
       "favicon": null,
       "type": "community",
       "sourceCount": 2,
@@ -30769,6 +30769,54 @@
       ]
     },
     {
+      "id": "awb_ca81609422281eb4c721",
+      "name": "VORIA FM",
+      "country": "TZ",
+      "subdivision": "Dar es Salaam",
+      "languages": [
+        "en",
+        "sw"
+      ],
+      "categories": [
+        "community",
+        "news",
+        "religious"
+      ],
+      "tags": [
+        "community radio",
+        "gospel",
+        "music",
+        "news",
+        "storytelling"
+      ],
+      "homepage": "https://voriamedia.com/",
+      "favicon": null,
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-08T11:10:41Z",
+      "streams": [
+        {
+          "id": "aws_a0dc6d7999f428703a4f",
+          "stationId": "awb_ca81609422281eb4c721",
+          "name": "VORIA FM",
+          "country": "TZ",
+          "url": "https://radio.bravecode.net/listen/voriafm/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "36dd154d-57bb-474f-82e4-4a6ce069e687"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-08T11:10:41Z"
+        }
+      ]
+    },
+    {
       "id": "awb_2c4cabae32ebe224df2c",
       "name": "Kyoga Veritas Radio - Soroti - 91.5 FM (MP3)",
       "country": "UG",
@@ -31465,6 +31513,55 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T03:06:41Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_98d1bb0c5eeb1d8f1449",
+      "name": "GayPHX",
+      "country": "US",
+      "subdivision": "Arizona",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "community",
+        "pop",
+        "talk"
+      ],
+      "tags": [
+        "community",
+        "dance",
+        "lgbtq",
+        "phoenix",
+        "pop",
+        "talk",
+        "variety"
+      ],
+      "homepage": "https://gayphx.com/",
+      "favicon": "https://radio.gayphx.com/static/uploads/browser_icon/192.1760168509.png",
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-08T05:59:23Z",
+      "streams": [
+        {
+          "id": "aws_c3a50eac6fb4f23d576b",
+          "stationId": "awb_98d1bb0c5eeb1d8f1449",
+          "name": "GayPHX",
+          "country": "US",
+          "url": "https://radio.gayphx.com/listen/gayphx/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "54081a10-911e-4e87-ac0c-f8b17229b3fd"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-08T05:59:23Z"
         }
       ]
     },
@@ -40521,7 +40618,7 @@
       "id": "awb_22024cbbd9c119a9375e",
       "name": "WHYR 96.9 FM – Baton Rouge Community Radio",
       "country": "US",
-      "subdivision": "Loui",
+      "subdivision": "LA - Louisiana",
       "languages": [
         "en"
       ],
@@ -42793,6 +42890,50 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-11-29T23:46:45Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_bde25724436734d6a120",
+      "name": "WTBQ",
+      "country": "US",
+      "subdivision": "New York",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "community",
+        "talk"
+      ],
+      "tags": [
+        "community",
+        "music",
+        "talk"
+      ],
+      "homepage": "https://wtbq.com/",
+      "favicon": null,
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T15:44:40Z",
+      "streams": [
+        {
+          "id": "aws_32676855cd2d77227596",
+          "stationId": "awb_bde25724436734d6a120",
+          "name": "WTBQ",
+          "country": "US",
+          "url": "https://a7.asurahosting.com/listen/wtbq/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ed80c84f-8bf5-4165-991f-e4380b98b022"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T15:44:41Z"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "id": "public",
-  "stationCount": 888,
+  "stationCount": 890,
   "stations": [
     {
       "id": "awb_8348200d327dd3b177e6",
@@ -3229,75 +3229,6 @@
       ]
     },
     {
-      "id": "awb_68839ee58cc16ac36ef0",
-      "name": "ABC Radio National (SA)",
-      "country": "AU",
-      "subdivision": "South Australia",
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "news",
-        "public",
-        "talk"
-      ],
-      "tags": [
-        "arts",
-        "culture",
-        "education",
-        "national radio",
-        "news",
-        "news talk",
-        "public radio",
-        "talk"
-      ],
-      "homepage": "https://www.abc.net.au/listen/radionational/",
-      "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
-      "type": "public",
-      "sourceCount": 2,
-      "updatedAt": "2026-10-12T08:36:03Z",
-      "streams": [
-        {
-          "id": "aws_7aa3cd249bfe0421da65",
-          "stationId": "awb_68839ee58cc16ac36ef0",
-          "name": "ABC Radio National (SA)",
-          "country": "AU",
-          "url": "https://streaming.abc-cdn.net.au/audio/hls/rnsa.m3u8?source=web",
-          "codec": "aac",
-          "bitrate": 115,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "3270d97b-7d24-4a82-b57e-e6cb8fdd84dc"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T15:42:08Z"
-        },
-        {
-          "id": "aws_9c265e9dde107d28c427",
-          "stationId": "awb_68839ee58cc16ac36ef0",
-          "name": "ABC Radio National SA",
-          "country": "AU",
-          "url": "https://abc.streamguys1.com/live/rnsa/icecast.audio",
-          "codec": "aac+",
-          "bitrate": 56,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "1a912bf9-e1d6-43eb-9319-7914db830b35"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T09:55:51Z"
-        }
-      ]
-    },
-    {
       "id": "awb_e37d9162bcf397ae1645",
       "name": "ABC Radio National (TAS)",
       "country": "AU",
@@ -3581,6 +3512,75 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T00:36:35Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_68839ee58cc16ac36ef0",
+      "name": "ABC Radio National SA",
+      "country": "AU",
+      "subdivision": "South Australia",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "arts",
+        "culture",
+        "education",
+        "national radio",
+        "news",
+        "news talk",
+        "public radio",
+        "talk"
+      ],
+      "homepage": "https://www.abc.net.au/listen/radionational",
+      "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
+      "type": "public",
+      "sourceCount": 2,
+      "updatedAt": "2026-10-12T08:36:03Z",
+      "streams": [
+        {
+          "id": "aws_7aa3cd249bfe0421da65",
+          "stationId": "awb_68839ee58cc16ac36ef0",
+          "name": "ABC Radio National (SA)",
+          "country": "AU",
+          "url": "https://streaming.abc-cdn.net.au/audio/hls/rnsa.m3u8?source=web",
+          "codec": "aac",
+          "bitrate": 115,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3270d97b-7d24-4a82-b57e-e6cb8fdd84dc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T15:42:08Z"
+        },
+        {
+          "id": "aws_9c265e9dde107d28c427",
+          "stationId": "awb_68839ee58cc16ac36ef0",
+          "name": "ABC Radio National SA",
+          "country": "AU",
+          "url": "https://abc.streamguys1.com/live/rnsa/icecast.audio",
+          "codec": "aac+",
+          "bitrate": 56,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1a912bf9-e1d6-43eb-9319-7914db830b35"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T09:55:51Z"
         }
       ]
     },
@@ -17272,6 +17272,52 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T23:31:41Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c7dc4d5699c6d32b4de9",
+      "name": "France Musique Ocora Monde",
+      "country": "FR",
+      "subdivision": null,
+      "languages": [
+        "fr"
+      ],
+      "categories": [
+        "public"
+      ],
+      "tags": [
+        "hls",
+        "music",
+        "musique",
+        "public radio",
+        "radio france",
+        "world"
+      ],
+      "homepage": "https://www.francemusique.fr/",
+      "favicon": null,
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T21:21:45Z",
+      "streams": [
+        {
+          "id": "aws_f4a14323717f87055c4a",
+          "stationId": "awb_c7dc4d5699c6d32b4de9",
+          "name": "France Musique Ocora Monde",
+          "country": "FR",
+          "url": "https://stream.radiofrance.fr/francemusiqueocoramonde/francemusiqueocoramonde_hifi.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8df6f718-0c30-4961-8d05-b45b32829613"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T21:21:46Z"
         }
       ]
     },
@@ -31360,6 +31406,49 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T09:03:52Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6a42dc251e242221cfae",
+      "name": "KPFA PGM",
+      "country": "US",
+      "subdivision": null,
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "categories": [
+        "public"
+      ],
+      "tags": [
+        "music",
+        "public radio"
+      ],
+      "homepage": "https://kpfa.org/",
+      "favicon": null,
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-08T01:58:42Z",
+      "streams": [
+        {
+          "id": "aws_197c1ddcc6f334c1ffdb",
+          "stationId": "awb_6a42dc251e242221cfae",
+          "name": "KPFA PGM",
+          "country": "US",
+          "url": "http://streams.kpfa.org:8000/kpfa_pgm",
+          "codec": "mp3",
+          "bitrate": 185,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c2b47867-008e-4abe-96f1-6b175fdea331"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-08T01:58:43Z"
         }
       ]
     },

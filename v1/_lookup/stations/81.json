@@ -2533,7 +2533,7 @@
   },
   "awb_8190c9ddc390bf0a7507": {
     "id": "awb_8190c9ddc390bf0a7507",
-    "name": "Blues Club - Laut.fm",
+    "name": "Blues Club - Laut.FM",
     "country": "DE",
     "subdivision": null,
     "languages": [
@@ -8383,6 +8383,49 @@
       }
     ]
   },
+  "awb_810792dde6e17d6c3252": {
+    "id": "awb_810792dde6e17d6c3252",
+    "name": "Radyo Güneş 94.8 FM",
+    "country": "TR",
+    "subdivision": "Bursa",
+    "languages": [
+      "tr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "arabesk",
+      "pop",
+      "türkçe"
+    ],
+    "homepage": "https://www.radyogunes.com/",
+    "favicon": "http://www.radyogunes.com/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-07T15:15:30Z",
+    "streams": [
+      {
+        "id": "aws_d979bbe5f41200747190",
+        "stationId": "awb_810792dde6e17d6c3252",
+        "name": "Radyo Güneş 94.8 FM",
+        "country": "TR",
+        "url": "https://stream.turkiyeradyolari.com:9390/stream",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "ffd62be1-3cbb-4214-9348-c34b722efb78"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-07T15:15:30Z"
+      }
+    ]
+  },
   "awb_810365f3f1dc948d77e9": {
     "id": "awb_810365f3f1dc948d77e9",
     "name": "Перець FM",
@@ -9619,6 +9662,41 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-01T21:26:40Z"
+      }
+    ]
+  },
+  "awb_81d4b450666fc781fef7": {
+    "id": "awb_81d4b450666fc781fef7",
+    "name": "Other Desert Radio",
+    "country": "US",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://otherdesertradio.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-07T17:55:04Z",
+    "streams": [
+      {
+        "id": "aws_c2d5ca486d1c1fa2adc0",
+        "stationId": "awb_81d4b450666fc781fef7",
+        "name": "Other Desert Radio",
+        "country": "US",
+        "url": "https://samcloud.spacial.com/api/listen?sid=122594&rid=257911",
+        "codec": "mp3",
+        "bitrate": 64,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "09622cf2-a609-44b9-86bd-b6d7bfd749d5"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-07T18:00:46Z"
       }
     ]
   },

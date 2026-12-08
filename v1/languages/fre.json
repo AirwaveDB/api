@@ -1,7 +1,7 @@
 {
   "code": "fre",
   "canonicalCode": "fr",
-  "stationCount": 3135,
+  "stationCount": 3137,
   "stations": [
     {
       "id": "awb_0b3176de6f6439905a73",
@@ -33526,8 +33526,8 @@
         "rock",
         "toxic"
       ],
-      "homepage": "https://alexwolfradio.com/?from=radio_browser",
-      "favicon": "https://alexwolfradio.com/assets/radio-logo.jpg",
+      "homepage": "https://alexwolfradio.com/",
+      "favicon": "https://dabplus.live/logo/3487909e60c040fd8cc4534dd3f7f44a.png",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-11-14T23:05:03Z",
@@ -40027,7 +40027,7 @@
     },
     {
       "id": "awb_200891c5235ae1cf1f57",
-      "name": "Boombox radio",
+      "name": "Boombox Radio",
       "country": "FR",
       "subdivision": "Occitanie",
       "languages": [
@@ -40763,7 +40763,7 @@
     },
     {
       "id": "awb_d4bfb7345ded7206638c",
-      "name": "Cacao Radio",
+      "name": "Cacao-Radio",
       "country": "FR",
       "subdivision": null,
       "languages": [
@@ -55471,6 +55471,52 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T23:31:41Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c7dc4d5699c6d32b4de9",
+      "name": "France Musique Ocora Monde",
+      "country": "FR",
+      "subdivision": null,
+      "languages": [
+        "fr"
+      ],
+      "categories": [
+        "public"
+      ],
+      "tags": [
+        "hls",
+        "music",
+        "musique",
+        "public radio",
+        "radio france",
+        "world"
+      ],
+      "homepage": "https://www.francemusique.fr/",
+      "favicon": null,
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T21:21:45Z",
+      "streams": [
+        {
+          "id": "aws_f4a14323717f87055c4a",
+          "stationId": "awb_c7dc4d5699c6d32b4de9",
+          "name": "France Musique Ocora Monde",
+          "country": "FR",
+          "url": "https://stream.radiofrance.fr/francemusiqueocoramonde/francemusiqueocoramonde_hifi.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8df6f718-0c30-4961-8d05-b45b32829613"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T21:21:46Z"
         }
       ]
     },
@@ -134485,6 +134531,49 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T14:37:23Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6a42dc251e242221cfae",
+      "name": "KPFA PGM",
+      "country": "US",
+      "subdivision": null,
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "categories": [
+        "public"
+      ],
+      "tags": [
+        "music",
+        "public radio"
+      ],
+      "homepage": "https://kpfa.org/",
+      "favicon": null,
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-08T01:58:42Z",
+      "streams": [
+        {
+          "id": "aws_197c1ddcc6f334c1ffdb",
+          "stationId": "awb_6a42dc251e242221cfae",
+          "name": "KPFA PGM",
+          "country": "US",
+          "url": "http://streams.kpfa.org:8000/kpfa_pgm",
+          "codec": "mp3",
+          "bitrate": 185,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c2b47867-008e-4abe-96f1-6b175fdea331"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-08T01:58:43Z"
         }
       ]
     },

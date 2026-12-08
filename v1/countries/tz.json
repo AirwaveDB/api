@@ -1,7 +1,7 @@
 {
   "code": "TZ",
-  "stationCount": 75,
-  "streamCount": 75,
+  "stationCount": 77,
+  "streamCount": 77,
   "stations": [
     {
       "id": "awb_42adc4061440b440a0ec",
@@ -1832,6 +1832,41 @@
       ]
     },
     {
+      "id": "awb_0a4fd893ff5ca467668c",
+      "name": "Mgonda fm",
+      "country": "TZ",
+      "subdivision": "Tabora",
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://live.radioworld.fm/mgonda",
+      "favicon": "https://live.radioworld.fm/mgonda",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T17:45:54Z",
+      "streams": [
+        {
+          "id": "aws_563876b908ff0af5cdfb",
+          "stationId": "awb_0a4fd893ff5ca467668c",
+          "name": "Mgonda fm",
+          "country": "TZ",
+          "url": "https://live.radioworld.fm/stream/mgonda",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c5b913ac-6a5c-4acc-833d-4fb7e0267e8e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T17:50:35Z"
+        }
+      ]
+    },
+    {
       "id": "awb_6957013411956957cf18",
       "name": "Morning Star Radio",
       "country": "TZ",
@@ -2969,6 +3004,54 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T08:53:00Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ca81609422281eb4c721",
+      "name": "VORIA FM",
+      "country": "TZ",
+      "subdivision": "Dar es Salaam",
+      "languages": [
+        "en",
+        "sw"
+      ],
+      "categories": [
+        "community",
+        "news",
+        "religious"
+      ],
+      "tags": [
+        "community radio",
+        "gospel",
+        "music",
+        "news",
+        "storytelling"
+      ],
+      "homepage": "https://voriamedia.com/",
+      "favicon": null,
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-08T11:10:41Z",
+      "streams": [
+        {
+          "id": "aws_a0dc6d7999f428703a4f",
+          "stationId": "awb_ca81609422281eb4c721",
+          "name": "VORIA FM",
+          "country": "TZ",
+          "url": "https://radio.bravecode.net/listen/voriafm/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "36dd154d-57bb-474f-82e4-4a6ce069e687"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-08T11:10:41Z"
         }
       ]
     },

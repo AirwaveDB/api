@@ -1,6 +1,6 @@
 {
   "id": "talk",
-  "stationCount": 2348,
+  "stationCount": 2352,
   "stations": [
     {
       "id": "awb_7769373834d70d1d3e3d",
@@ -8676,75 +8676,6 @@
       ]
     },
     {
-      "id": "awb_68839ee58cc16ac36ef0",
-      "name": "ABC Radio National (SA)",
-      "country": "AU",
-      "subdivision": "South Australia",
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "news",
-        "public",
-        "talk"
-      ],
-      "tags": [
-        "arts",
-        "culture",
-        "education",
-        "national radio",
-        "news",
-        "news talk",
-        "public radio",
-        "talk"
-      ],
-      "homepage": "https://www.abc.net.au/listen/radionational/",
-      "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
-      "type": "public",
-      "sourceCount": 2,
-      "updatedAt": "2026-10-12T08:36:03Z",
-      "streams": [
-        {
-          "id": "aws_7aa3cd249bfe0421da65",
-          "stationId": "awb_68839ee58cc16ac36ef0",
-          "name": "ABC Radio National (SA)",
-          "country": "AU",
-          "url": "https://streaming.abc-cdn.net.au/audio/hls/rnsa.m3u8?source=web",
-          "codec": "aac",
-          "bitrate": 115,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "3270d97b-7d24-4a82-b57e-e6cb8fdd84dc"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T15:42:08Z"
-        },
-        {
-          "id": "aws_9c265e9dde107d28c427",
-          "stationId": "awb_68839ee58cc16ac36ef0",
-          "name": "ABC Radio National SA",
-          "country": "AU",
-          "url": "https://abc.streamguys1.com/live/rnsa/icecast.audio",
-          "codec": "aac+",
-          "bitrate": 56,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "1a912bf9-e1d6-43eb-9319-7914db830b35"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T09:55:51Z"
-        }
-      ]
-    },
-    {
       "id": "awb_e37d9162bcf397ae1645",
       "name": "ABC Radio National (TAS)",
       "country": "AU",
@@ -8982,6 +8913,75 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T00:36:35Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_68839ee58cc16ac36ef0",
+      "name": "ABC Radio National SA",
+      "country": "AU",
+      "subdivision": "South Australia",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "arts",
+        "culture",
+        "education",
+        "national radio",
+        "news",
+        "news talk",
+        "public radio",
+        "talk"
+      ],
+      "homepage": "https://www.abc.net.au/listen/radionational",
+      "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
+      "type": "public",
+      "sourceCount": 2,
+      "updatedAt": "2026-10-12T08:36:03Z",
+      "streams": [
+        {
+          "id": "aws_7aa3cd249bfe0421da65",
+          "stationId": "awb_68839ee58cc16ac36ef0",
+          "name": "ABC Radio National (SA)",
+          "country": "AU",
+          "url": "https://streaming.abc-cdn.net.au/audio/hls/rnsa.m3u8?source=web",
+          "codec": "aac",
+          "bitrate": 115,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3270d97b-7d24-4a82-b57e-e6cb8fdd84dc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T15:42:08Z"
+        },
+        {
+          "id": "aws_9c265e9dde107d28c427",
+          "stationId": "awb_68839ee58cc16ac36ef0",
+          "name": "ABC Radio National SA",
+          "country": "AU",
+          "url": "https://abc.streamguys1.com/live/rnsa/icecast.audio",
+          "codec": "aac+",
+          "bitrate": 56,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1a912bf9-e1d6-43eb-9319-7914db830b35"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T09:55:51Z"
         }
       ]
     },
@@ -34127,7 +34127,7 @@
         "soul",
         "talk"
       ],
-      "homepage": "https://www.laserinternational.co.uk/",
+      "homepage": "https://www.laserinternational.co.uk/archive-radio",
       "favicon": "https://primary.jwwb.nl/public/t/a/i/temp-dozjcpvcaeqpdalqxwlr/1000090564-ig-profile-photo-320-320-high.png?enable-io=true&width=532",
       "type": null,
       "sourceCount": 2,
@@ -70150,18 +70150,23 @@
         "pt"
       ],
       "categories": [
+        "news",
         "talk"
       ],
       "tags": [
+        "adf games",
+        "local futsal games",
         "local music",
+        "local news",
+        "music",
         "talk",
         "variety"
       ],
       "homepage": "http://www.rcb-radiocovadabeira.pt/",
-      "favicon": null,
+      "favicon": "https://rcb-radiocovadabeira.pt/wp-content/uploads/2026/04/logo-rcb-radio-cova-da-beira_pequeno-0c0c46.svg",
       "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T07:00:09Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-08T01:55:25Z",
       "streams": [
         {
           "id": "aws_e37f482027b9e013d5af",
@@ -70181,6 +70186,25 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T08:02:53Z"
+        },
+        {
+          "id": "aws_e5395f1dc8e5ba8ccb6a",
+          "stationId": "awb_98c568e0ba784f2e9637",
+          "name": "Rádio Cova da Beira",
+          "country": "PT",
+          "url": "https://centova.radios.pt/proxy/467?mp=/stream/;",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "cfdfd3a0-1ed5-4b18-9c40-7a36814273e7"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-08T01:55:25Z"
         }
       ]
     },
@@ -72438,7 +72462,7 @@
     },
     {
       "id": "awb_3f75373f9ae70747afc1",
-      "name": "Star Fm -Sebeș 90.1 FM",
+      "name": "Star Fm Sebeș 90,1 FM",
       "country": "RO",
       "subdivision": null,
       "languages": [],
@@ -72461,7 +72485,7 @@
         "talk"
       ],
       "homepage": "https://radiostarsebes.ro/",
-      "favicon": "https://radiostarsebes.ro/wp-content/uploads/2015/08/340-logo-300x280.png",
+      "favicon": "https://radiostarsebes.ro/wp-content/uploads/2015/08/logo-big.png",
       "type": null,
       "sourceCount": 3,
       "updatedAt": "2026-10-12T12:10:46Z",
@@ -85771,6 +85795,55 @@
       ]
     },
     {
+      "id": "awb_98d1bb0c5eeb1d8f1449",
+      "name": "GayPHX",
+      "country": "US",
+      "subdivision": "Arizona",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "community",
+        "pop",
+        "talk"
+      ],
+      "tags": [
+        "community",
+        "dance",
+        "lgbtq",
+        "phoenix",
+        "pop",
+        "talk",
+        "variety"
+      ],
+      "homepage": "https://gayphx.com/",
+      "favicon": "https://radio.gayphx.com/static/uploads/browser_icon/192.1760168509.png",
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-08T05:59:23Z",
+      "streams": [
+        {
+          "id": "aws_c3a50eac6fb4f23d576b",
+          "stationId": "awb_98d1bb0c5eeb1d8f1449",
+          "name": "GayPHX",
+          "country": "US",
+          "url": "https://radio.gayphx.com/listen/gayphx/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "54081a10-911e-4e87-ac0c-f8b17229b3fd"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-08T05:59:23Z"
+        }
+      ]
+    },
+    {
       "id": "awb_9e4e015fae52bee11e30",
       "name": "GBH (WGBH) 89.7",
       "country": "US",
@@ -98686,6 +98759,57 @@
       ]
     },
     {
+      "id": "awb_e4dcaf0b414c8a1a043d",
+      "name": "Vicar Fire",
+      "country": "US",
+      "subdivision": "Alabama",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "religious",
+        "rock",
+        "talk"
+      ],
+      "tags": [
+        "bluegrass gospel",
+        "christian",
+        "christian rock",
+        "christian talk",
+        "contemporary christian",
+        "gospel",
+        "preaching",
+        "sermons",
+        "southern gospel"
+      ],
+      "homepage": "https://vocalvicar.com/",
+      "favicon": "https://vocalvicar.com/images/1024/25030656/vocal_vicar_logo_transparent_MASKED-LqyCkpneSX4TG1pwe4XfEA.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T17:50:35Z",
+      "streams": [
+        {
+          "id": "aws_f04b64d61ff3b7ae2443",
+          "stationId": "awb_e4dcaf0b414c8a1a043d",
+          "name": "Vicar Fire",
+          "country": "US",
+          "url": "https://streaming.live365.com/a68291",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7dace58b-fcf2-40d5-b213-8f51dd3501c2"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T17:50:35Z"
+        }
+      ]
+    },
+    {
       "id": "awb_b390325d423aeac29249",
       "name": "Vice City Public Radio (VCPR)",
       "country": "US",
@@ -98924,6 +99048,58 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T07:15:03Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4fb3e7ba2d04dd0f8d84",
+      "name": "WAIIR-Artificial Intelligence Internet Radio",
+      "country": "US",
+      "subdivision": "Texas",
+      "languages": [],
+      "categories": [
+        "christmas",
+        "classical",
+        "country",
+        "jazz",
+        "rock",
+        "talk"
+      ],
+      "tags": [
+        "christmas music",
+        "classic jazz",
+        "classical music",
+        "country",
+        "educational",
+        "radio drama",
+        "rock",
+        "talk show",
+        "variety"
+      ],
+      "homepage": "https://hello.citrus3.com:2020/public/waiiraiinternetradio",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T20:00:13Z",
+      "streams": [
+        {
+          "id": "aws_693adec9fc4393e26f77",
+          "stationId": "awb_4fb3e7ba2d04dd0f8d84",
+          "name": "WAIIR-Artificial Intelligence Internet Radio",
+          "country": "US",
+          "url": "https://hello.citrus3.com:2020/8652/stream",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b55ab960-0252-40ce-9498-b00bed49c110"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T20:00:16Z"
         }
       ]
     },
@@ -101415,7 +101591,7 @@
       "id": "awb_22024cbbd9c119a9375e",
       "name": "WHYR 96.9 FM – Baton Rouge Community Radio",
       "country": "US",
-      "subdivision": "Loui",
+      "subdivision": "LA - Louisiana",
       "languages": [
         "en"
       ],
@@ -104721,6 +104897,50 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T23:47:22Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_bde25724436734d6a120",
+      "name": "WTBQ",
+      "country": "US",
+      "subdivision": "New York",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "community",
+        "talk"
+      ],
+      "tags": [
+        "community",
+        "music",
+        "talk"
+      ],
+      "homepage": "https://wtbq.com/",
+      "favicon": null,
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-07T15:44:40Z",
+      "streams": [
+        {
+          "id": "aws_32676855cd2d77227596",
+          "stationId": "awb_bde25724436734d6a120",
+          "name": "WTBQ",
+          "country": "US",
+          "url": "https://a7.asurahosting.com/listen/wtbq/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ed80c84f-8bf5-4165-991f-e4380b98b022"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-07T15:44:41Z"
         }
       ]
     },
