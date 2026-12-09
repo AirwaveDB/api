@@ -1,6 +1,6 @@
 {
   "id": "latin",
-  "stationCount": 1130,
+  "stationCount": 1133,
   "stations": [
     {
       "id": "awb_146dd6bb9daa0a9c315b",
@@ -17572,6 +17572,55 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T23:20:23Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_2c2f50c84faa953f22bd",
+      "name": "SOMNI",
+      "country": "DE",
+      "subdivision": "Baden-Württemberg",
+      "languages": [
+        "de"
+      ],
+      "categories": [
+        "electronic",
+        "latin",
+        "pop"
+      ],
+      "tags": [
+        "catalan",
+        "edm",
+        "indie",
+        "latin",
+        "melodic house",
+        "pop",
+        "urban"
+      ],
+      "homepage": "https://laut.fm/somni",
+      "favicon": "https://assets.laut.fm/b9cf620fdce6f63c2a8f956e7b361041?t=_120x120",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-08T20:31:28Z",
+      "streams": [
+        {
+          "id": "aws_cb5357bd6af96ebe6bf7",
+          "stationId": "awb_2c2f50c84faa953f22bd",
+          "name": "SOMNI",
+          "country": "DE",
+          "url": "https://stream.laut.fm/somni",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4d49e3a8-178a-49d8-9a50-4469c706023d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-08T20:31:29Z"
         }
       ]
     },
@@ -49602,7 +49651,7 @@
       "id": "awb_63ba44efc7511b1e773a",
       "name": "Tropicalia 93.9FM",
       "country": "PY",
-      "subdivision": null,
+      "subdivision": "Asunción",
       "languages": [
         "es"
       ],
@@ -49612,6 +49661,7 @@
       ],
       "tags": [
         "cumbia",
+        "latin",
         "latino",
         "pop urbano",
         "reggaeton",
@@ -49621,9 +49671,28 @@
       "homepage": "https://www.tropicalia.com.py/",
       "favicon": "https://www.tropicalia.com.py/dist/images/apple-touch-icon.png",
       "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T00:18:06Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-08T18:11:47Z",
       "streams": [
+        {
+          "id": "aws_5295d959a42d4720f4d4",
+          "stationId": "awb_63ba44efc7511b1e773a",
+          "name": "Tropicalia 93.9FM",
+          "country": "PY",
+          "url": "https://rds3.desdeparaguay.net:8002/tropicalia",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "dee58493-b5d7-42bc-907d-ea714b437134"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-08T18:15:51Z"
+        },
         {
           "id": "aws_f0e932b5175f7b0465b9",
           "stationId": "awb_63ba44efc7511b1e773a",
@@ -53670,6 +53739,54 @@
       ]
     },
     {
+      "id": "awb_b1b8190ccb01da1a5c8a",
+      "name": "NuevaEra.Radio",
+      "country": "US",
+      "subdivision": "New York",
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "latin"
+      ],
+      "tags": [
+        "bachata",
+        "latin",
+        "merengue",
+        "reggaeton",
+        "rochester",
+        "salsa",
+        "tropical",
+        "urban"
+      ],
+      "homepage": "https://www.nuevaera.radio/",
+      "favicon": "https://static-media.streema.com/media/cache/f3/56/f356cc1898175fc79438aa58d7ae4a44.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-08T22:34:01Z",
+      "streams": [
+        {
+          "id": "aws_6b0216ac78d60f28c29e",
+          "stationId": "awb_b1b8190ccb01da1a5c8a",
+          "name": "NuevaEra.Radio",
+          "country": "US",
+          "url": "https://s5.radio.co/sc65c41e6f/listen",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "637ac44f-839a-4be3-9dab-ac29a38a39ec"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-08T22:34:02Z"
+        }
+      ]
+    },
+    {
       "id": "awb_5db2d76f4604b03556f2",
       "name": "One Love Radio Orlando",
       "country": "US",
@@ -55110,6 +55227,58 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T12:26:26Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_e2d8bf37295fbe7f8997",
+      "name": "Viva Rock Radio",
+      "country": "US",
+      "subdivision": "Texas",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "categories": [
+        "latin",
+        "reggae",
+        "rock"
+      ],
+      "tags": [
+        "alternative rock",
+        "classic rock",
+        "indie rock",
+        "latin rock",
+        "reggae",
+        "rock",
+        "rock en espanol",
+        "ska",
+        "spanish rock"
+      ],
+      "homepage": "https://vivarockradio.com/",
+      "favicon": "https://vivarockradio.com/assets/img/vivarock-logo-512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T06:47:10Z",
+      "streams": [
+        {
+          "id": "aws_471de959d0d224799806",
+          "stationId": "awb_e2d8bf37295fbe7f8997",
+          "name": "Viva Rock Radio",
+          "country": "US",
+          "url": "https://streaming.live365.com/a21096",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6b97f1a5-a401-4016-8efc-a7a91cbe3657"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T06:47:11Z"
         }
       ]
     },

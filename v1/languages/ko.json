@@ -1,6 +1,6 @@
 {
   "code": "ko",
-  "stationCount": 102,
+  "stationCount": 104,
   "stations": [
     {
       "id": "awb_3085b96fb5b72bf0f3e5",
@@ -935,6 +935,43 @@
       ]
     },
     {
+      "id": "awb_3c50e249661c985f776a",
+      "name": "KCBS",
+      "country": "KP",
+      "subdivision": null,
+      "languages": [
+        "ko"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "http://www.kcna.kp/en",
+      "favicon": "http://www.kcna.co.jp/images/flag-dprk.gif",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T00:38:20Z",
+      "streams": [
+        {
+          "id": "aws_f76f18b2ec1f8fab926a",
+          "stationId": "awb_3c50e249661c985f776a",
+          "name": "KCBS",
+          "country": "KP",
+          "url": "https://live.koryocdn.org/kcbs/index.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "99065172-9218-4d81-b65d-fb7a76fb7516"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T00:38:20Z"
+        }
+      ]
+    },
+    {
       "id": "awb_3ed0d2ad2a58e36ccde5",
       "name": "KCBS 조선중앙방송",
       "country": "KP",
@@ -970,6 +1007,43 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T07:47:45Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c6b676877235d6528c18",
+      "name": "KCBS-3",
+      "country": "KP",
+      "subdivision": null,
+      "languages": [
+        "ko"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "http://www.kcna.kp/en",
+      "favicon": "http://www.kcna.co.jp/images/flag-dprk.gif",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T00:38:19Z",
+      "streams": [
+        {
+          "id": "aws_93bf03682681ac10573d",
+          "stationId": "awb_c6b676877235d6528c18",
+          "name": "KCBS-3",
+          "country": "KP",
+          "url": "https://live.koryocdn.org/kcbs3/index.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c9a39010-c75e-416d-82e8-44e1058d33b3"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T00:38:20Z"
         }
       ]
     },
@@ -2376,7 +2450,7 @@
         "traditional",
         "world music"
       ],
-      "homepage": "https://www.igbf.kr/",
+      "homepage": "https://www.igbf.kr/gugak_web/main/",
       "favicon": null,
       "type": null,
       "sourceCount": 2,

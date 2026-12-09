@@ -1,7 +1,7 @@
 {
   "code": "AU",
-  "stationCount": 1708,
-  "streamCount": 1737,
+  "stationCount": 1709,
+  "streamCount": 1738,
   "stations": [
     {
       "id": "awb_83c1fdd55b79a3e55c1e",
@@ -14234,6 +14234,75 @@
       ]
     },
     {
+      "id": "awb_68839ee58cc16ac36ef0",
+      "name": "ABC Radio National (SA)",
+      "country": "AU",
+      "subdivision": "South Australia",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "arts",
+        "culture",
+        "education",
+        "national radio",
+        "news",
+        "news talk",
+        "public radio",
+        "talk"
+      ],
+      "homepage": "https://www.abc.net.au/listen/radionational/",
+      "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
+      "type": "public",
+      "sourceCount": 2,
+      "updatedAt": "2026-10-12T08:36:03Z",
+      "streams": [
+        {
+          "id": "aws_7aa3cd249bfe0421da65",
+          "stationId": "awb_68839ee58cc16ac36ef0",
+          "name": "ABC Radio National (SA)",
+          "country": "AU",
+          "url": "https://streaming.abc-cdn.net.au/audio/hls/rnsa.m3u8?source=web",
+          "codec": "aac",
+          "bitrate": 115,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3270d97b-7d24-4a82-b57e-e6cb8fdd84dc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T15:42:08Z"
+        },
+        {
+          "id": "aws_9c265e9dde107d28c427",
+          "stationId": "awb_68839ee58cc16ac36ef0",
+          "name": "ABC Radio National SA",
+          "country": "AU",
+          "url": "https://abc.streamguys1.com/live/rnsa/icecast.audio",
+          "codec": "aac+",
+          "bitrate": 56,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1a912bf9-e1d6-43eb-9319-7914db830b35"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-02T09:55:51Z"
+        }
+      ]
+    },
+    {
       "id": "awb_e37d9162bcf397ae1645",
       "name": "ABC Radio National (TAS)",
       "country": "AU",
@@ -14517,75 +14586,6 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T00:36:35Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_68839ee58cc16ac36ef0",
-      "name": "ABC Radio National SA",
-      "country": "AU",
-      "subdivision": "South Australia",
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "news",
-        "public",
-        "talk"
-      ],
-      "tags": [
-        "arts",
-        "culture",
-        "education",
-        "national radio",
-        "news",
-        "news talk",
-        "public radio",
-        "talk"
-      ],
-      "homepage": "https://www.abc.net.au/listen/radionational",
-      "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
-      "type": "public",
-      "sourceCount": 2,
-      "updatedAt": "2026-10-12T08:36:03Z",
-      "streams": [
-        {
-          "id": "aws_7aa3cd249bfe0421da65",
-          "stationId": "awb_68839ee58cc16ac36ef0",
-          "name": "ABC Radio National (SA)",
-          "country": "AU",
-          "url": "https://streaming.abc-cdn.net.au/audio/hls/rnsa.m3u8?source=web",
-          "codec": "aac",
-          "bitrate": 115,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "3270d97b-7d24-4a82-b57e-e6cb8fdd84dc"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T15:42:08Z"
-        },
-        {
-          "id": "aws_9c265e9dde107d28c427",
-          "stationId": "awb_68839ee58cc16ac36ef0",
-          "name": "ABC Radio National SA",
-          "country": "AU",
-          "url": "https://abc.streamguys1.com/live/rnsa/icecast.audio",
-          "codec": "aac+",
-          "bitrate": 56,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "1a912bf9-e1d6-43eb-9319-7914db830b35"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T09:55:51Z"
         }
       ]
     },
@@ -70187,6 +70187,41 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T02:48:43Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_62c0a7d48116d0737cab",
+      "name": "Voice Of The Avon 101.3",
+      "country": "AU",
+      "subdivision": "Western Australia",
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://www.voiceoftheavon.org.au/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T09:04:13Z",
+      "streams": [
+        {
+          "id": "aws_e2b67afa5ad40e6c72da",
+          "stationId": "awb_62c0a7d48116d0737cab",
+          "name": "Voice Of The Avon 101.3",
+          "country": "AU",
+          "url": "https://14533.live.streamtheworld.com/6YCRAAC_SC",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "57932911-8882-4b10-8314-25cfce5e2188"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T09:10:38Z"
         }
       ]
     },

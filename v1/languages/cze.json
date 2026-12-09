@@ -1,7 +1,7 @@
 {
   "code": "cze",
   "canonicalCode": "cs",
-  "stationCount": 236,
+  "stationCount": 237,
   "stations": [
     {
       "id": "awb_6b5cb1f31b6645049366",
@@ -9542,6 +9542,45 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T01:21:51Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6e40c663441ea213157a",
+      "name": "RADIO LEGACY",
+      "country": "GB",
+      "subdivision": "England",
+      "languages": [
+        "cs"
+      ],
+      "categories": [],
+      "tags": [
+        "eclectic"
+      ],
+      "homepage": "https://sir-j.shop/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T03:50:28Z",
+      "streams": [
+        {
+          "id": "aws_8cf7e1a0243624403db1",
+          "stationId": "awb_6e40c663441ea213157a",
+          "name": "RADIO LEGACY",
+          "country": "GB",
+          "url": "https://hello.citrus3.com:2020/9012/stream",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f2cc2750-2e09-4b5a-8174-f13a701e0102"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T03:50:29Z"
         }
       ]
     },

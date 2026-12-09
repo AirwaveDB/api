@@ -7047,7 +7047,7 @@
     "id": "awb_73b08585e9683a25ea90",
     "name": "Радио стиховед",
     "country": "RU",
-    "subdivision": null,
+    "subdivision": "Russia",
     "languages": [
       "ru"
     ],
@@ -7058,13 +7058,19 @@
       "art pop",
       "art radio",
       "beautiful music",
-      "pop music"
+      "pop music",
+      "suno",
+      "авторская песня",
+      "классическая музыка",
+      "поэзия",
+      "разное",
+      "стихи"
     ],
     "homepage": "https://stihoved.ru/radio_stihoved/",
     "favicon": "https://stihoved.ru/upload_radio/radio_logo2.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-06T03:38:42Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-09T09:59:04Z",
     "streams": [
       {
         "id": "aws_26255e5c0ddaa7ef174e",
@@ -7084,6 +7090,25 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-06T03:38:44Z"
+      },
+      {
+        "id": "aws_6a1427faada02b435f32",
+        "stationId": "awb_73b08585e9683a25ea90",
+        "name": "Радио стиховед",
+        "country": "RU",
+        "url": "https://radio.stihoved.ru/stream",
+        "codec": "mp3",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "2c805f05-618e-4388-86e7-cdd5a1dd8778"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-09T09:59:05Z"
       }
     ]
   },
@@ -7799,7 +7824,7 @@
     "id": "awb_73f903bba83f58083bb4",
     "name": "106.9 The Eagle",
     "country": "US",
-    "subdivision": "Maryland",
+    "subdivision": "California",
     "languages": [
       "en"
     ],
