@@ -1731,6 +1731,45 @@
       }
     ]
   },
+  "awb_f04361b1267b3d270b9b": {
+    "id": "awb_f04361b1267b3d270b9b",
+    "name": "朝阳综合广播（HLS）",
+    "country": "CN",
+    "subdivision": "Liaoning",
+    "languages": [
+      "zh"
+    ],
+    "categories": [],
+    "tags": [
+      "full service"
+    ],
+    "homepage": "https://www.cygbdst.com/",
+    "favicon": "https://www.cygbdst.com/assets/img/favicon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-10T15:04:31Z",
+    "streams": [
+      {
+        "id": "aws_260823e95b47884b16bc",
+        "stationId": "awb_f04361b1267b3d270b9b",
+        "name": "朝阳综合广播（HLS）",
+        "country": "CN",
+        "url": "https://ls-hw.qtfm.cn/live/20715/64k.m3u8",
+        "codec": "unknown",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": true,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "d45ba797-a482-490f-927f-46cd50da0b63"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-10T15:13:20Z"
+      }
+    ]
+  },
   "awb_f0d45ec28c99c6539d14": {
     "id": "awb_f0d45ec28c99c6539d14",
     "name": "长沙Big Radio 快乐886",
@@ -4418,6 +4457,45 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-02T00:17:17Z"
+      }
+    ]
+  },
+  "awb_f0649d15c30ed59fe179": {
+    "id": "awb_f0649d15c30ed59fe179",
+    "name": "Hearme.fm Renaissance",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "classical"
+    ],
+    "tags": [
+      "classical"
+    ],
+    "homepage": "https://hearme.fm/radio/renaissance-period/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-09T19:23:52Z",
+    "streams": [
+      {
+        "id": "aws_5a149d19041be3512c5b",
+        "stationId": "awb_f0649d15c30ed59fe179",
+        "name": "Hearme.fm Renaissance",
+        "country": "GB",
+        "url": "https://radio.hearme.fm:8244/stream",
+        "codec": "mp3",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "63796fd0-c8ee-4b23-aca1-56aa1e9ee71e"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-09T19:29:50Z"
       }
     ]
   },

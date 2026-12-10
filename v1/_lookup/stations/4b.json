@@ -959,6 +959,65 @@
       }
     ]
   },
+  "awb_4bfb84794419e582c76c": {
+    "id": "awb_4bfb84794419e582c76c",
+    "name": "Rádio T Fm (Londrina - PR)",
+    "country": "BR",
+    "subdivision": "Paraná",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "sertanejo"
+    ],
+    "homepage": "http://www.radiot.fm/",
+    "favicon": "https://i.postimg.cc/RZS816rb/Logo-T-2.jpg",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-10T16:50:44Z",
+    "streams": [
+      {
+        "id": "aws_c7dd09f66a6156cd0d6f",
+        "stationId": "awb_4bfb84794419e582c76c",
+        "name": "Rádio T Fm (Londrina - PR)",
+        "country": "BR",
+        "url": "https://f100.fabricahost.com.br/radiotlondrina?f=1796854388N01M9EDW5W3V46TKBK8AQF5R7R0&tid=01M9EDW5W3THJH7WD39H73SAEM",
+        "codec": "aac",
+        "bitrate": 64,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "2b42f48c-665f-4592-82e2-9e4ccb6b9542"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-09T22:18:28Z"
+      },
+      {
+        "id": "aws_5ab078bcbdc67f480be3",
+        "stationId": "awb_4bfb84794419e582c76c",
+        "name": "Rádio T Fm (Londrina - PR)",
+        "country": "BR",
+        "url": "https://ice.fabricahost.com.br/radiotlondrina",
+        "codec": "aac",
+        "bitrate": 64,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "8eec5a4a-2d43-442a-9f64-891f6579e83b"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-10T16:50:45Z"
+      }
+    ]
+  },
   "awb_4bacb2bd990f6b00570a": {
     "id": "awb_4bacb2bd990f6b00570a",
     "name": "Star Fm Brasil",
@@ -1540,6 +1599,84 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-02T15:12:35Z"
+      }
+    ]
+  },
+  "awb_4b8724335cd216b93ff1": {
+    "id": "awb_4b8724335cd216b93ff1",
+    "name": "上海长三角之声广播 FM89.9（HLS）",
+    "country": "CN",
+    "subdivision": "Shanghai",
+    "languages": [
+      "zh"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.smg.cn/review/index.html",
+    "favicon": "http://pic.qtfm.cn/sso/198/1606449636209_K8-0Zavn2.png!200",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-10T13:55:48Z",
+    "streams": [
+      {
+        "id": "aws_e3e04d96edd5a8357669",
+        "stationId": "awb_4b8724335cd216b93ff1",
+        "name": "上海长三角之声广播 FM89.9（HLS）",
+        "country": "CN",
+        "url": "https://ls-hw.qtfm.cn/live/275.m3u8",
+        "codec": "unknown",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": true,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "96f2a79b-22d0-4303-be5b-515019465332"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-10T14:00:25Z"
+      }
+    ]
+  },
+  "awb_4bf1f4b682582fcd13e1": {
+    "id": "awb_4bf1f4b682582fcd13e1",
+    "name": "合肥文旅广播（HLS）",
+    "country": "CN",
+    "subdivision": "Anhwei",
+    "languages": [
+      "zh"
+    ],
+    "categories": [],
+    "tags": [
+      "culture",
+      "entertainment",
+      "music"
+    ],
+    "homepage": "https://www.hfbtv.com/home/index",
+    "favicon": "http://q2.itc.cn/images01/20240928/1ac8251f866b413c94bee85f7ac8678b.jpeg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-10T13:58:41Z",
+    "streams": [
+      {
+        "id": "aws_0901e3529679138446c7",
+        "stationId": "awb_4bf1f4b682582fcd13e1",
+        "name": "合肥文旅广播（HLS）",
+        "country": "CN",
+        "url": "https://ls-hw.qtfm.cn/live/1961.m3u8",
+        "codec": "unknown",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": true,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "6a859fd6-8189-4cc5-84c8-0b03e1052dee"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-10T14:03:36Z"
       }
     ]
   },

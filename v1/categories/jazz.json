@@ -1,6 +1,6 @@
 {
   "id": "jazz",
-  "stationCount": 1388,
+  "stationCount": 1390,
   "stations": [
     {
       "id": "awb_8ab5f415f8fd2ea4a774",
@@ -9955,6 +9955,7 @@
       ],
       "tags": [
         "alternative / indie",
+        "alternative rock",
         "experimental electronic music",
         "indie",
         "indie electronic",
@@ -9967,9 +9968,28 @@
       "homepage": "https://super45.fm/",
       "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2G2hrZMZmI0JIFCf0yrQLjyQlpliE6YLU6g&s",
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-08-24",
+      "sourceCount": 3,
+      "updatedAt": "2026-12-10T15:16:20Z",
       "streams": [
+        {
+          "id": "aws_52c0078d91559093ae44",
+          "stationId": "awb_7ea50e9e11b938e62ae3",
+          "name": "Super45.fm",
+          "country": "CL",
+          "url": "https://app.super45.fm/stream/live",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8e8d3459-3585-4ca7-ab9b-a461acc99fcf"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T15:16:20Z"
+        },
         {
           "id": "aws_27d36292df6dbf943d73",
           "stationId": "awb_7ea50e9e11b938e62ae3",
@@ -15554,7 +15574,7 @@
         "rock",
         "soul"
       ],
-      "homepage": "https://www.flaemingradio.de/",
+      "homepage": "https://flaemingradio.de/",
       "favicon": null,
       "type": null,
       "sourceCount": 2,
@@ -17386,7 +17406,7 @@
     },
     {
       "id": "awb_deb33c8f9e0dc702a70e",
-      "name": "MDR KULTUR",
+      "name": "mdr kultur",
       "country": "DE",
       "subdivision": "Saxony-Anhalt",
       "languages": [
@@ -17410,7 +17430,7 @@
         "mitteldeutscher rundfunk",
         "popkultur"
       ],
-      "homepage": "https://www.mdr.de/kultur/radio/index.html",
+      "homepage": "https://www.mdr.de/",
       "favicon": "https://www.mdr.de/kultur/logo-118-resimage_v-variantSmall1x1_w-512.png",
       "type": null,
       "sourceCount": 2,
@@ -41017,6 +41037,52 @@
       ]
     },
     {
+      "id": "awb_19a979dfe03346acddeb",
+      "name": "Holy spirit HQ",
+      "country": "NL",
+      "subdivision": "North Holland (Noord-Holland)",
+      "languages": [
+        "en",
+        "nl"
+      ],
+      "categories": [
+        "electronic",
+        "jazz"
+      ],
+      "tags": [
+        "big beat",
+        "dance",
+        "jazz",
+        "trance"
+      ],
+      "homepage": "https://www.holy-spirit-hq.com/",
+      "favicon": "https://www.holy-spirit-hq.com/favicon.ico",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T12:43:06Z",
+      "streams": [
+        {
+          "id": "aws_dd90a88302f509910bec",
+          "stationId": "awb_19a979dfe03346acddeb",
+          "name": "Holy spirit HQ",
+          "country": "NL",
+          "url": "http://www.holy-spirit-hq.com:8000/stream",
+          "codec": "ogg",
+          "bitrate": 192,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "06c81826-c8aa-476a-b651-50489450c793"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T12:43:07Z"
+        }
+      ]
+    },
+    {
       "id": "awb_d3b858a8c42eaa556d94",
       "name": "JAMM FM",
       "country": "NL",
@@ -58767,6 +58833,55 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T01:21:48Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b2c18d09c8234a0ad934",
+      "name": "Rascal's Readiness Radio",
+      "country": "US",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "country",
+        "jazz",
+        "religious",
+        "talk"
+      ],
+      "tags": [
+        "christian",
+        "country",
+        "jazz",
+        "preparedness",
+        "talk",
+        "variety"
+      ],
+      "homepage": "https://readyisonyou.com/radio",
+      "favicon": "https://readyisonyou.com/assets/logo.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T05:14:51Z",
+      "streams": [
+        {
+          "id": "aws_d0d44a9909b4438caa2f",
+          "stationId": "awb_b2c18d09c8234a0ad934",
+          "name": "Rascal's Readiness Radio",
+          "country": "US",
+          "url": "https://nas.tailcf2428.ts.net/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a6c07c3d-ae4a-4aef-977d-1750e3f735ea"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T05:14:52Z"
         }
       ]
     },

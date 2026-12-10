@@ -1,7 +1,7 @@
 {
   "code": "PK",
-  "stationCount": 78,
-  "streamCount": 79,
+  "stationCount": 79,
+  "streamCount": 80,
   "stations": [
     {
       "id": "awb_f13eee5154a163b9d717",
@@ -76,6 +76,43 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T23:12:18Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_2a5e58ca69837aa99822",
+      "name": "AAN FM Radio 91.60 Khanewal",
+      "country": "PK",
+      "subdivision": "Punjab",
+      "languages": [],
+      "categories": [],
+      "tags": [
+        "1. pakistan 2. khanewal 3. aan fm 4. urdu 5. saraiki 6. punj"
+      ],
+      "homepage": "https://aanfmradiokhanewal.github.io/AAN-FM-KHANEWAL",
+      "favicon": "https://avatars.githubusercontent.com/u/310042517?v=4",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T20:37:30Z",
+      "streams": [
+        {
+          "id": "aws_8945f43cb0ff6c6d463d",
+          "stationId": "awb_2a5e58ca69837aa99822",
+          "name": "AAN FM Radio 91.60 Khanewal",
+          "country": "PK",
+          "url": "http://fusion.shoutca.st:8266/stream",
+          "codec": "mp3",
+          "bitrate": 64,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "de3ab22d-0553-4506-b364-f1e078144c20"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T20:51:22Z"
         }
       ]
     },

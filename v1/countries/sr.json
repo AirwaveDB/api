@@ -1,7 +1,7 @@
 {
   "code": "SR",
-  "stationCount": 29,
-  "streamCount": 30,
+  "stationCount": 30,
+  "streamCount": 31,
   "stations": [
     {
       "id": "awb_32ecd82c7f35370aa2bd",
@@ -644,6 +644,41 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-08-23"
+        }
+      ]
+    },
+    {
+      "id": "awb_8449b755d1cc966963f2",
+      "name": "Radio LPM A SUA Radio",
+      "country": "SR",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://radiolpm.com/",
+      "favicon": "https://radiolpm.com/wp-content/uploads/2018/07/NOVO-LOGO-R%C3%81DIO-LPM-97.5-FM-1.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T00:45:59Z",
+      "streams": [
+        {
+          "id": "aws_0d0b4e0924d97c76dd1a",
+          "stationId": "awb_8449b755d1cc966963f2",
+          "name": "Radio LPM A SUA Radio",
+          "country": "SR",
+          "url": "https://surilive.com:8050/stream",
+          "codec": "aac+",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ed6449b9-8709-410d-ab7a-73229831db90"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T01:02:44Z"
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
   "code": "ell",
   "canonicalCode": "el",
-  "stationCount": 1168,
+  "stationCount": 1170,
   "stations": [
     {
       "id": "awb_814ef55425312ab96f07",
@@ -3363,7 +3363,7 @@
       "id": "awb_4d4d44464f31efb7b977",
       "name": "1st Greek 80s FLAC Radio",
       "country": "GR",
-      "subdivision": "Attica, Athens",
+      "subdivision": "Athens Greece",
       "languages": [
         "el",
         "en"
@@ -49389,6 +49389,46 @@
       ]
     },
     {
+      "id": "awb_7f2776908615d1e9ac13",
+      "name": "ΥΠΑΡΧΩ FM 101.4",
+      "country": "GR",
+      "subdivision": "Alexandroupolis",
+      "languages": [
+        "el"
+      ],
+      "categories": [],
+      "tags": [
+        "alexandroupolis",
+        "greek"
+      ],
+      "homepage": "https://www.yparxwfm.gr/",
+      "favicon": "https://www.yparxwfm.gr/wp-content/uploads/2018/05/logo-yparxw.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T19:07:13Z",
+      "streams": [
+        {
+          "id": "aws_f967607f1e5143b01f6e",
+          "stationId": "awb_7f2776908615d1e9ac13",
+          "name": "ΥΠΑΡΧΩ FM 101.4",
+          "country": "GR",
+          "url": "https://cast4.magicstreams.gr:2200/ssl/sc_gr40c?mp=/stream&title=%CE%A5%CE%A0%CE%91%CE%A1%CE%A7%CE%A9%20FM%20101.4&name=Listen.pls",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "84163022-f2c2-4cbe-a704-45ae1a71db63"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T19:07:14Z"
+        }
+      ]
+    },
+    {
       "id": "awb_dea184a3ba72b1f065e1",
       "name": "Φάρος 91.8",
       "country": "GR",
@@ -50080,6 +50120,51 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T02:41:36Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_39ef7b0b2494a2f9cc2c",
+      "name": "SONAVIA RADIO",
+      "country": "US",
+      "subdivision": "New Jersey",
+      "languages": [
+        "el",
+        "es",
+        "fr",
+        "it",
+        "tr"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "multilingual mediterranean & european pop"
+      ],
+      "homepage": "https://radyomuzik.eu/",
+      "favicon": "https://radyomuzik.eu/assets/img/favicon.svg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T03:44:19Z",
+      "streams": [
+        {
+          "id": "aws_aa53cde8dd0128c15367",
+          "stationId": "awb_39ef7b0b2494a2f9cc2c",
+          "name": "SONAVIA RADIO",
+          "country": "US",
+          "url": "https://radyo.radyomuzik.eu/listen/sonavia/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e4c4ceab-2a05-4a4a-a54b-411528cbcc73"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T03:44:19Z"
         }
       ]
     },

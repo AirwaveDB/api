@@ -1,6 +1,6 @@
 {
   "code": "cmn",
-  "stationCount": 33,
+  "stationCount": 34,
   "stations": [
     {
       "id": "awb_44ddaa63acabcd773309",
@@ -742,6 +742,47 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T04:55:50Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_40a06475298f6a0a1aaa",
+      "name": "YW City Radio - Macau 954 AM（HLS）",
+      "country": "MO",
+      "subdivision": "Macao, SAR of China",
+      "languages": [
+        "cmn"
+      ],
+      "categories": [
+        "talk"
+      ],
+      "tags": [
+        "talk radio"
+      ],
+      "homepage": "https://www.ywcity.cn/#/homepage",
+      "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAloACLs4j25afKVh2uzyJX3NGhCBaZTLSo_Ud6VcuDiP358zYKXSPuw&s=10",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T13:56:41Z",
+      "streams": [
+        {
+          "id": "aws_2c0d89add2a053c72ef1",
+          "stationId": "awb_40a06475298f6a0a1aaa",
+          "name": "YW City Radio - Macau 954 AM（HLS）",
+          "country": "MO",
+          "url": "https://ls-hw.qtfm.cn/live/1259.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "69531e59-ed45-49b2-bd39-e1a9595ead6e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T14:00:24Z"
         }
       ]
     },

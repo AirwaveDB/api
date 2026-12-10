@@ -1,7 +1,7 @@
 {
   "code": "spa",
   "canonicalCode": "es",
-  "stationCount": 7772,
+  "stationCount": 7780,
   "stations": [
     {
       "id": "awb_0b3176de6f6439905a73",
@@ -20363,6 +20363,43 @@
       ]
     },
     {
+      "id": "awb_23aa2e3410b9373ccbe9",
+      "name": "METRO NOTICIAS ORAN",
+      "country": "AR",
+      "subdivision": "ORAN",
+      "languages": [
+        "es"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://metronoticias.com.ar/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T15:32:00Z",
+      "streams": [
+        {
+          "id": "aws_9a704d687e57c9baa327",
+          "stationId": "awb_23aa2e3410b9373ccbe9",
+          "name": "METRO NOTICIAS ORAN",
+          "country": "AR",
+          "url": "https://srv1.streamingradio.ar/8368/stream",
+          "codec": "aac",
+          "bitrate": 32,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8a522d39-9f10-484e-a02c-7fe4a8f1fd5b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T15:32:01Z"
+        }
+      ]
+    },
+    {
       "id": "awb_5798b5f9f30e89622436",
       "name": "Metrópolis",
       "country": "AR",
@@ -26007,7 +26044,7 @@
     },
     {
       "id": "awb_d049a8b8118ea943f532",
-      "name": "Radio Cristiana FM 88.3",
+      "name": "Radio Cristiana fm 88.3",
       "country": "AR",
       "subdivision": "Buenos Aires",
       "languages": [
@@ -26024,7 +26061,7 @@
         "radio hablada",
         "religious"
       ],
-      "homepage": "https://www.radiocristiana883.com.ar/",
+      "homepage": "https://radiocristiana883.com.ar/",
       "favicon": "https://www.radiocristiana883.com.ar/splash.jpg",
       "type": null,
       "sourceCount": 2,
@@ -53115,6 +53152,50 @@
       ]
     },
     {
+      "id": "awb_19109386d8d05401eda9",
+      "name": "OZCILA Radio",
+      "country": "CL",
+      "subdivision": null,
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "chile",
+        "electronic",
+        "house",
+        "techno"
+      ],
+      "homepage": "https://ozcila.com/radio/",
+      "favicon": "https://ozcila.com/icons/apple-touch-icon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T06:16:41Z",
+      "streams": [
+        {
+          "id": "aws_9e4a7170e8a7f257b397",
+          "stationId": "awb_19109386d8d05401eda9",
+          "name": "OZCILA Radio",
+          "country": "CL",
+          "url": "https://radio.ozcila.com/vivo.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "106df73e-7b89-43cf-97cb-1d2b3467baa1"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T06:16:42Z"
+        }
+      ]
+    },
+    {
       "id": "awb_fdacc9457e58e1f9ffa4",
       "name": "Panal Radio",
       "country": "CL",
@@ -67919,6 +68000,7 @@
       ],
       "tags": [
         "alternative / indie",
+        "alternative rock",
         "experimental electronic music",
         "indie",
         "indie electronic",
@@ -67931,9 +68013,28 @@
       "homepage": "https://super45.fm/",
       "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2G2hrZMZmI0JIFCf0yrQLjyQlpliE6YLU6g&s",
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-08-24",
+      "sourceCount": 3,
+      "updatedAt": "2026-12-10T15:16:20Z",
       "streams": [
+        {
+          "id": "aws_52c0078d91559093ae44",
+          "stationId": "awb_7ea50e9e11b938e62ae3",
+          "name": "Super45.fm",
+          "country": "CL",
+          "url": "https://app.super45.fm/stream/live",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8e8d3459-3585-4ca7-ab9b-a461acc99fcf"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T15:16:20Z"
+        },
         {
           "id": "aws_27d36292df6dbf943d73",
           "stationId": "awb_7ea50e9e11b938e62ae3",
@@ -73032,7 +73133,7 @@
         "various"
       ],
       "homepage": "https://www.betuliana.com/",
-      "favicon": "https://zeno.fm/_ipx/_/https://images.zeno.fm/mAu1Ds5YQAA4iPLI69rcZbjz4-PVw4vf5jzhQGl4_ks/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ0k4cG1nN1FrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ0lpcEx4MlFvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTcyNjc2OTczNzAwMA.webp",
+      "favicon": "https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/mAu1Ds5YQAA4iPLI69rcZbjz4-PVw4vf5jzhQGl4_ks/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ0k4cG1nN1FrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ0lpcEx4MlFvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTcyNjc2OTczNzAwMA.webp",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-01-15T06:36:23Z",
@@ -136184,8 +136285,8 @@
         "rock",
         "toxic"
       ],
-      "homepage": "https://alexwolfradio.com/",
-      "favicon": "https://dabplus.live/logo/3487909e60c040fd8cc4534dd3f7f44a.png",
+      "homepage": "https://alexwolfradio.com/?from=radio_browser",
+      "favicon": "https://alexwolfradio.com/assets/radio-logo.jpg",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-11-14T23:05:03Z",
@@ -137883,6 +137984,56 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T13:34:11Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_7ca8ddf8d993aca12bb1",
+      "name": "Bunker Klub Radio",
+      "country": "ES",
+      "subdivision": "Catalonia",
+      "languages": [
+        "ca",
+        "es"
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "dance",
+        "electro",
+        "electronic",
+        "house",
+        "progressive",
+        "techno",
+        "trance",
+        "uplifting trance",
+        "vocal trance"
+      ],
+      "homepage": "https://bunkerklub.com/",
+      "favicon": "https://bunkerklub.com/wp-content/uploads/2026/06/cropped-favicon-192x192.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T16:48:51Z",
+      "streams": [
+        {
+          "id": "aws_8bf8fac9af859046294f",
+          "stationId": "awb_7ca8ddf8d993aca12bb1",
+          "name": "Bunker Klub Radio",
+          "country": "ES",
+          "url": "https://stream.idelta.es/listen/digitalfm_dance/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "62b983b4-4200-4cb8-8c05-a543a5a0ed33"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T16:48:52Z"
         }
       ]
     },
@@ -139810,7 +139961,7 @@
       "id": "awb_34f49e6a827da79c5307",
       "name": "Cadena SER: Noticias y Radio Online",
       "country": "ES",
-      "subdivision": "Región de Murcia",
+      "subdivision": "Aragón",
       "languages": [
         "es"
       ],
@@ -139821,8 +139972,8 @@
         "r de murcia",
         "spain"
       ],
-      "homepage": "https://cadenaser.com/ser-arco-norte/",
-      "favicon": "https://graph.facebook.com/SerArcoNorte/picture?width=200&height=200",
+      "homepage": "https://cadenaser.com/ser-calatayud/",
+      "favicon": "https://graph.facebook.com/SERCALATAYUD/picture?width=200&height=200",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-12-01T09:08:25Z",
@@ -147675,6 +147826,99 @@
       ]
     },
     {
+      "id": "awb_3e6a80c98d0d2e920ac3",
+      "name": "Esencia Dance",
+      "country": "ES",
+      "subdivision": "Madrid, Comunidad de",
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "dance",
+        "disco",
+        "edm",
+        "electro",
+        "house",
+        "no ads",
+        "trance"
+      ],
+      "homepage": "https://www.esenciaradio.com/radiochannel/esenciadance/",
+      "favicon": "https://www.esenciaradio.com/wp-content/uploads/2021/04/esenciadance23-100x100.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T01:02:44Z",
+      "streams": [
+        {
+          "id": "aws_b2e78da010cde05d6f24",
+          "stationId": "awb_3e6a80c98d0d2e920ac3",
+          "name": "Esencia Dance",
+          "country": "ES",
+          "url": "https://stream-286.surfernetwork.com/gc8qxxfvm3quv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "347746cc-87da-457e-8e7a-568a662fde36"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T01:02:45Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ac8a03ef53a40fb3c98c",
+      "name": "Esencia Latino",
+      "country": "ES",
+      "subdivision": "Madrid, Comunidad de",
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "latin",
+        "pop"
+      ],
+      "tags": [
+        "latin",
+        "no ads",
+        "pop",
+        "reggaeton",
+        "urban"
+      ],
+      "homepage": "https://www.esenciaradio.com/radiochannel/esencialatino/",
+      "favicon": "https://www.esenciaradio.com/wp-content/uploads/2021/04/esencialatino23-100x100.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T23:30:17Z",
+      "streams": [
+        {
+          "id": "aws_118c951faafea7748258",
+          "stationId": "awb_ac8a03ef53a40fb3c98c",
+          "name": "Esencia Latino",
+          "country": "ES",
+          "url": "https://stream-288.surfernetwork.com/ct07cf1qn3quv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "fa38213f-21db-4214-bac3-7a76621c9d53"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T23:30:18Z"
+        }
+      ]
+    },
+    {
       "id": "awb_06bbccec947b7e75728e",
       "name": "Esencia Radio",
       "country": "ES",
@@ -151084,7 +151328,7 @@
         "spain"
       ],
       "homepage": "http://www.hitradiofm.es/",
-      "favicon": "https://graph.facebook.com/hitpirineos/picture?width=200&height=200",
+      "favicon": "https://graph.facebook.com/hit.huesca/picture?width=200&height=200",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-12-01T09:27:17Z",
@@ -168490,7 +168734,7 @@
       "id": "awb_07b14453a759a00034ba",
       "name": "Radio MARCA, escucha la radio que hace afición",
       "country": "ES",
-      "subdivision": "Andalucía",
+      "subdivision": "Galicia",
       "languages": [
         "es",
         "eu",
@@ -168506,7 +168750,7 @@
         "spain"
       ],
       "homepage": "https://www.marca.com/radio.html",
-      "favicon": "https://pbs.twimg.com/profile_images/830439040218439682/M7-5RkWu_200x200.jpg",
+      "favicon": "https://pbs.twimg.com/profile_images/2016095581370765312/RnTun6kd_200x200.jpg",
       "type": null,
       "sourceCount": 4,
       "updatedAt": "2026-12-01T09:51:56Z",
@@ -219318,6 +219562,51 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T09:09:00Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4a1615d310d96455d2a4",
+      "name": "Despierta Radio FM",
+      "country": "MX",
+      "subdivision": "Jalisco",
+      "languages": [
+        "es"
+      ],
+      "categories": [],
+      "tags": [
+        "bienestar",
+        "conciencia",
+        "desarrollo personal",
+        "guadalajara",
+        "motivacion",
+        "spanish",
+        "transformacion humana"
+      ],
+      "homepage": "https://despiertaradiofm.com/",
+      "favicon": "https://despiertaradiofm.com/assets/img/icon-512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T12:49:38Z",
+      "streams": [
+        {
+          "id": "aws_a8c24d234bc49ee0a609",
+          "stationId": "awb_4a1615d310d96455d2a4",
+          "name": "Despierta Radio FM",
+          "country": "MX",
+          "url": "https://panel-eu-2.radiocast.net/listen/despierta-radio-fm-335/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0578ab37-84a7-4fc4-a72b-84800c023aaf"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T12:49:38Z"
         }
       ]
     },
@@ -300237,7 +300526,7 @@
     },
     {
       "id": "awb_8450d66a1e6c9e43e4bb",
-      "name": "Mc Radio Peru ®",
+      "name": "Mc Radio Peru",
       "country": "PE",
       "subdivision": "Peru",
       "languages": [
@@ -300250,7 +300539,7 @@
         "south-america"
       ],
       "homepage": null,
-      "favicon": "https://ui-avatars.com/api/?name=Mc+Radio+Peru+%C2%AE&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "favicon": "https://ui-avatars.com/api/?name=Mc+Radio+Peru&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-12-02T11:31:28Z",
@@ -319807,7 +320096,7 @@
         "music",
         "sipout.ai"
       ],
-      "homepage": "https://get-radio.sipout.ai/?wave=lofi",
+      "homepage": "https://get-radio.sipout.ai/?wave=lofi&lang=ru",
       "favicon": "https://get-radio.sipout.ai/cover/wave/lofi.png",
       "type": null,
       "sourceCount": 2,
@@ -332114,6 +332403,56 @@
       ]
     },
     {
+      "id": "awb_6b0610c774f53e038946",
+      "name": "RadioNoticias en Línea",
+      "country": "US",
+      "subdivision": "Florida",
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "latin",
+        "news",
+        "pop",
+        "talk"
+      ],
+      "tags": [
+        "ballads",
+        "gaitas",
+        "latin",
+        "news",
+        "pop",
+        "talk",
+        "venezuelan"
+      ],
+      "homepage": "https://carlosacostanews.com/",
+      "favicon": "https://live365.com/station/RadioNoticias-a89575",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T17:58:50Z",
+      "streams": [
+        {
+          "id": "aws_d21dfd00234098f883e3",
+          "stationId": "awb_6b0610c774f53e038946",
+          "name": "RadioNoticias en Línea",
+          "country": "US",
+          "url": "https://streaming.live365.com/a89575",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e061575a-b104-4fbc-9bc7-c950eba1b09c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T17:58:50Z"
+        }
+      ]
+    },
+    {
       "id": "awb_d2b5294f9d6200994a17",
       "name": "RadioxZ",
       "country": "US",
@@ -332469,6 +332808,51 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T07:18:09Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_39ef7b0b2494a2f9cc2c",
+      "name": "SONAVIA RADIO",
+      "country": "US",
+      "subdivision": "New Jersey",
+      "languages": [
+        "el",
+        "es",
+        "fr",
+        "it",
+        "tr"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "multilingual mediterranean & european pop"
+      ],
+      "homepage": "https://radyomuzik.eu/",
+      "favicon": "https://radyomuzik.eu/assets/img/favicon.svg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T03:44:19Z",
+      "streams": [
+        {
+          "id": "aws_aa53cde8dd0128c15367",
+          "stationId": "awb_39ef7b0b2494a2f9cc2c",
+          "name": "SONAVIA RADIO",
+          "country": "US",
+          "url": "https://radyo.radyomuzik.eu/listen/sonavia/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e4c4ceab-2a05-4a4a-a54b-411528cbcc73"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T03:44:19Z"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "id": "sports",
-  "stationCount": 789,
+  "stationCount": 791,
   "stations": [
     {
       "id": "awb_10ca8b5c03a36ce2fd6c",
@@ -5982,6 +5982,49 @@
       ]
     },
     {
+      "id": "awb_6565eaa0a110bb25adae",
+      "name": "体坛速听（HLS）",
+      "country": "CN",
+      "subdivision": null,
+      "languages": [
+        "zh"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "tags": [
+        "information",
+        "sport",
+        "sports"
+      ],
+      "homepage": "http://www.ajmide.com/",
+      "favicon": "https://pic.qtfm.cn/sso/48/1676441572126_C9qHTJD8J.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T15:13:41Z",
+      "streams": [
+        {
+          "id": "aws_bf95000d18fa07db02ca",
+          "stationId": "awb_6565eaa0a110bb25adae",
+          "name": "体坛速听（HLS）",
+          "country": "CN",
+          "url": "https://ls-hw.qtfm.cn/live/20500171/64k.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a64df682-6927-4356-9005-ace88ece65a0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T15:19:19Z"
+        }
+      ]
+    },
+    {
       "id": "awb_630e015f5b3b62b5a109",
       "name": "南京体育广播",
       "country": "CN",
@@ -6236,6 +6279,50 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T05:13:34Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_bbef867f8ab6d0dc281d",
+      "name": "广东文体广播（HLS）",
+      "country": "CN",
+      "subdivision": "Kwangtung",
+      "languages": [
+        "yue",
+        "zh"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "tags": [
+        "culture",
+        "sport",
+        "sports"
+      ],
+      "homepage": "https://m.gdtv.cn/",
+      "favicon": "https://img.gdtv.cn/image/202201/0.4995974945324668277b68d27b6fdba30OSS1641366683.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T14:57:53Z",
+      "streams": [
+        {
+          "id": "aws_e3433064db965a346d02",
+          "stationId": "awb_bbef867f8ab6d0dc281d",
+          "name": "广东文体广播（HLS）",
+          "country": "CN",
+          "url": "https://ls-hw.qtfm.cn/live/471/64k.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4c7e7171-31ba-4ef4-9142-fb0657151bab"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T15:03:46Z"
         }
       ]
     },

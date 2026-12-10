@@ -1858,6 +1858,7 @@
     ],
     "tags": [
       "alternative / indie",
+      "alternative rock",
       "experimental electronic music",
       "indie",
       "indie electronic",
@@ -1870,9 +1871,28 @@
     "homepage": "https://super45.fm/",
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2G2hrZMZmI0JIFCf0yrQLjyQlpliE6YLU6g&s",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-08-24",
+    "sourceCount": 3,
+    "updatedAt": "2026-12-10T15:16:20Z",
     "streams": [
+      {
+        "id": "aws_52c0078d91559093ae44",
+        "stationId": "awb_7ea50e9e11b938e62ae3",
+        "name": "Super45.fm",
+        "country": "CL",
+        "url": "https://app.super45.fm/stream/live",
+        "codec": "mp3",
+        "bitrate": 320,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "8e8d3459-3585-4ca7-ab9b-a461acc99fcf"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-10T15:16:20Z"
+      },
       {
         "id": "aws_27d36292df6dbf943d73",
         "stationId": "awb_7ea50e9e11b938e62ae3",
@@ -2125,6 +2145,45 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-02T03:44:49Z"
+      }
+    ]
+  },
+  "awb_7ee502242fa4a63bf814": {
+    "id": "awb_7ee502242fa4a63bf814",
+    "name": "赤峰综合广播（HLS）",
+    "country": "CN",
+    "subdivision": "Inner Mongolia",
+    "languages": [
+      "zh"
+    ],
+    "categories": [],
+    "tags": [
+      "full service"
+    ],
+    "homepage": "https://www.hncj.com/sjrj/79227.html",
+    "favicon": "https://pic.qtfm.cn/2024/1120/20241120084356.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-10T13:58:16Z",
+    "streams": [
+      {
+        "id": "aws_00ede9e6975a33682e59",
+        "stationId": "awb_7ee502242fa4a63bf814",
+        "name": "赤峰综合广播（HLS）",
+        "country": "CN",
+        "url": "https://ls-hw.qtfm.cn/live/1896.m3u8",
+        "codec": "unknown",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": true,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "a97bafca-55c5-43b2-a6b7-4d300172df1e"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-10T14:03:35Z"
       }
     ]
   },

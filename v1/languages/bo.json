@@ -1,6 +1,6 @@
 {
   "code": "bo",
-  "stationCount": 12,
+  "stationCount": 13,
   "stations": [
     {
       "id": "awb_4b99582816b42058c04f",
@@ -79,6 +79,47 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T08:09:30Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6dc1ede8d993768ce44f",
+      "name": "四川民族广播（HLS）",
+      "country": "CN",
+      "subdivision": "Szechuan",
+      "languages": [
+        "bo"
+      ],
+      "categories": [
+        "public"
+      ],
+      "tags": [
+        "public radio"
+      ],
+      "homepage": "http://www.sctv.com/",
+      "favicon": "https://pic.qtfm.cn/2019/0124/20190124025029.jpeg",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T14:58:11Z",
+      "streams": [
+        {
+          "id": "aws_302c0edc0b558bae6075",
+          "stationId": "awb_6dc1ede8d993768ce44f",
+          "name": "四川民族广播（HLS）",
+          "country": "CN",
+          "url": "https://ls-hw.qtfm.cn/live/1115/64k.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "cbcb7a77-b084-4520-9586-d24ab5584bf4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T15:03:48Z"
         }
       ]
     },

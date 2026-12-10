@@ -1,7 +1,7 @@
 {
   "code": "rum",
   "canonicalCode": "ro",
-  "stationCount": 420,
+  "stationCount": 422,
   "stations": [
     {
       "id": "awb_c8d75318f4d57a1be98c",
@@ -50,6 +50,52 @@
       ]
     },
     {
+      "id": "awb_35be3b0344de9a7da1a7",
+      "name": "Radio CBROM live",
+      "country": "DE",
+      "subdivision": "Bavaria",
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "christian",
+        "church",
+        "munich",
+        "orthodox",
+        "religious",
+        "romanian"
+      ],
+      "homepage": "https://radio.cbromlive.de/",
+      "favicon": "https://radio.cbromlive.de/icon-512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T14:57:31Z",
+      "streams": [
+        {
+          "id": "aws_493ffa8e3fd413e329f8",
+          "stationId": "awb_35be3b0344de9a7da1a7",
+          "name": "Radio CBROM live",
+          "country": "DE",
+          "url": "https://icecast.cbromlive.de/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8c814c3f-c173-41fa-ac52-eefbb7a7cb64"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T14:57:31Z"
+        }
+      ]
+    },
+    {
       "id": "awb_6d8876f956c78e107ebc",
       "name": "ALEX WOLF RADIO",
       "country": "ES",
@@ -75,8 +121,8 @@
         "rock",
         "toxic"
       ],
-      "homepage": "https://alexwolfradio.com/",
-      "favicon": "https://dabplus.live/logo/3487909e60c040fd8cc4534dd3f7f44a.png",
+      "homepage": "https://alexwolfradio.com/?from=radio_browser",
+      "favicon": "https://alexwolfradio.com/assets/radio-logo.jpg",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-11-14T23:05:03Z",
@@ -16948,6 +16994,49 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-11-30T10:48:02Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_5477f0f9c2eedc3790b3",
+      "name": "RadioPlay Dance",
+      "country": "RO",
+      "subdivision": null,
+      "languages": [
+        "en",
+        "ro"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "dance",
+        "top40"
+      ],
+      "homepage": "https://radioplay.ro/",
+      "favicon": "https://cp.castpanel.eu/w/radioplay-dance/logo.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T01:23:07Z",
+      "streams": [
+        {
+          "id": "aws_692962aceb12c914fd62",
+          "stationId": "awb_5477f0f9c2eedc3790b3",
+          "name": "RadioPlay Dance",
+          "country": "RO",
+          "url": "https://live3.radioplay.ro/mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "96ef1854-1ffd-49f2-a264-a1fdba7ecf0a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T01:23:08Z"
         }
       ]
     },

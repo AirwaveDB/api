@@ -2118,6 +2118,47 @@
       }
     ]
   },
+  "awb_356554236595a4dbd8c1": {
+    "id": "awb_356554236595a4dbd8c1",
+    "name": "阳江综合广播（HLS）",
+    "country": "CN",
+    "subdivision": "Kwangtung",
+    "languages": [
+      "yue"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "news"
+    ],
+    "homepage": "https://www.yjtvw.com/index.html",
+    "favicon": "https://www.yjtvw.com/assets/player/fm916.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-10T15:08:34Z",
+    "streams": [
+      {
+        "id": "aws_27396a6d7ece33fb423a",
+        "stationId": "awb_356554236595a4dbd8c1",
+        "name": "阳江综合广播（HLS）",
+        "country": "CN",
+        "url": "https://ls-hw.qtfm.cn/live/15318429/64k.m3u8",
+        "codec": "unknown",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": true,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "7e98d6bc-df8e-4aa4-85d2-423d472bd155"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-10T15:13:10Z"
+      }
+    ]
+  },
   "awb_353287c48819fe8cdbdb": {
     "id": "awb_353287c48819fe8cdbdb",
     "name": "Bello Estereo",
@@ -2790,6 +2831,52 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-01T23:44:29Z"
+      }
+    ]
+  },
+  "awb_35be3b0344de9a7da1a7": {
+    "id": "awb_35be3b0344de9a7da1a7",
+    "name": "Radio CBROM live",
+    "country": "DE",
+    "subdivision": "Bavaria",
+    "languages": [
+      "ro"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "church",
+      "munich",
+      "orthodox",
+      "religious",
+      "romanian"
+    ],
+    "homepage": "https://radio.cbromlive.de/",
+    "favicon": "https://radio.cbromlive.de/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-10T14:57:31Z",
+    "streams": [
+      {
+        "id": "aws_493ffa8e3fd413e329f8",
+        "stationId": "awb_35be3b0344de9a7da1a7",
+        "name": "Radio CBROM live",
+        "country": "DE",
+        "url": "https://icecast.cbromlive.de/stream.mp3",
+        "codec": "mp3",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "8c814c3f-c173-41fa-ac52-eefbb7a7cb64"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-10T14:57:31Z"
       }
     ]
   },
@@ -6911,7 +6998,7 @@
       "music",
       "sipout.ai"
     ],
-    "homepage": "https://get-radio.sipout.ai/?wave=lofi",
+    "homepage": "https://get-radio.sipout.ai/?wave=lofi&lang=ru",
     "favicon": "https://get-radio.sipout.ai/cover/wave/lofi.png",
     "type": null,
     "sourceCount": 2,

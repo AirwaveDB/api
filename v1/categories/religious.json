@@ -1,6 +1,6 @@
 {
   "id": "religious",
-  "stationCount": 2187,
+  "stationCount": 2198,
   "stations": [
     {
       "id": "awb_c36c34a8b93868fcade8",
@@ -1818,7 +1818,7 @@
     },
     {
       "id": "awb_d049a8b8118ea943f532",
-      "name": "Radio Cristiana FM 88.3",
+      "name": "Radio Cristiana fm 88.3",
       "country": "AR",
       "subdivision": "Buenos Aires",
       "languages": [
@@ -1835,7 +1835,7 @@
         "radio hablada",
         "religious"
       ],
-      "homepage": "https://www.radiocristiana883.com.ar/",
+      "homepage": "https://radiocristiana883.com.ar/",
       "favicon": "https://www.radiocristiana883.com.ar/splash.jpg",
       "type": null,
       "sourceCount": 2,
@@ -12578,6 +12578,56 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-08T15:24:58Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_a97ee9fa40a581f221eb",
+      "name": "Rádio Verbo Divino (sinal leve)",
+      "country": "BR",
+      "subdivision": null,
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "catholic",
+        "católica",
+        "christian",
+        "low bandwidth",
+        "lusofonia",
+        "oração",
+        "prayer",
+        "religious",
+        "rosário",
+        "terço"
+      ],
+      "homepage": "https://radioverbodivino.com.br/",
+      "favicon": "https://radioverbodivino.com.br/img/logo.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T22:57:54Z",
+      "streams": [
+        {
+          "id": "aws_06541dbe1ecca114d8f1",
+          "stationId": "awb_a97ee9fa40a581f221eb",
+          "name": "Rádio Verbo Divino (sinal leve)",
+          "country": "BR",
+          "url": "https://radioverbodivino.com.br/leve.mp3",
+          "codec": "mp3",
+          "bitrate": 48,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2644f8fb-116e-4144-8dc3-379dd56a6ac3"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T22:57:54Z"
         }
       ]
     },
@@ -23811,6 +23861,52 @@
       ]
     },
     {
+      "id": "awb_35be3b0344de9a7da1a7",
+      "name": "Radio CBROM live",
+      "country": "DE",
+      "subdivision": "Bavaria",
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "christian",
+        "church",
+        "munich",
+        "orthodox",
+        "religious",
+        "romanian"
+      ],
+      "homepage": "https://radio.cbromlive.de/",
+      "favicon": "https://radio.cbromlive.de/icon-512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T14:57:31Z",
+      "streams": [
+        {
+          "id": "aws_493ffa8e3fd413e329f8",
+          "stationId": "awb_35be3b0344de9a7da1a7",
+          "name": "Radio CBROM live",
+          "country": "DE",
+          "url": "https://icecast.cbromlive.de/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8c814c3f-c173-41fa-ac52-eefbb7a7cb64"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T14:57:31Z"
+        }
+      ]
+    },
+    {
       "id": "awb_f22b63e3ab8d8785ebf4",
       "name": "Radio Frieden",
       "country": "DE",
@@ -25967,6 +26063,52 @@
       ]
     },
     {
+      "id": "awb_44a3cc4cfc37f50184ee",
+      "name": "OmniRadio - Holy Quran Radio Cairo (إذاعة القرآن الكريم (القاهرة))",
+      "country": "EG",
+      "subdivision": "Cairo",
+      "languages": [],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "arabic",
+        "cairo",
+        "egypt",
+        "egyptian",
+        "islam",
+        "islamic",
+        "quran",
+        "religious"
+      ],
+      "homepage": "https://radio.xecod.com/listen/quran-cairo",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T18:06:14Z",
+      "streams": [
+        {
+          "id": "aws_a3c8ded1abe52e3c3acb",
+          "stationId": "awb_44a3cc4cfc37f50184ee",
+          "name": "OmniRadio - Holy Quran Radio Cairo (إذاعة القرآن الكريم (القاهرة))",
+          "country": "EG",
+          "url": "https://radio.xecod.com/station/quran-cairo",
+          "codec": "mp3",
+          "bitrate": 32,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "223f5d31-79f7-4c91-a6a5-5cf37405eee5"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T18:06:14Z"
+        }
+      ]
+    },
+    {
       "id": "awb_a46fd0c9e39c90fd68b7",
       "name": "OmniRadio - Islamic Audio Library (Uploads) (متنوع)",
       "country": "EG",
@@ -26008,6 +26150,49 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T13:43:11Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_cc17fe9e5eb6ab6a689c",
+      "name": "OmniRadio - Khalid Abu Shadi (خالد أبو شادي)",
+      "country": "EG",
+      "subdivision": "Cairo",
+      "languages": [],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "arabic",
+        "islam",
+        "islamic",
+        "quran",
+        "religious"
+      ],
+      "homepage": "https://radio.xecod.com/listen/khaledabushady",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T18:06:12Z",
+      "streams": [
+        {
+          "id": "aws_a1e5fa39c95c3f92a443",
+          "stationId": "awb_cc17fe9e5eb6ab6a689c",
+          "name": "OmniRadio - Khalid Abu Shadi (خالد أبو شادي)",
+          "country": "EG",
+          "url": "https://radio.xecod.com/station/khaledabushady",
+          "codec": "mp3",
+          "bitrate": 32,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "fcd619a6-fc90-440c-913b-94e3f00ffb86"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T18:06:14Z"
         }
       ]
     },
@@ -26183,6 +26368,267 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T07:12:33Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_80e43f5f4545c61b4ec7",
+      "name": "OmniRadio - Sheikh Ahmad Tamim Al-Maraghi (الشيخ أحمد تميم المراغي)",
+      "country": "EG",
+      "subdivision": "Cairo",
+      "languages": [],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "arabic",
+        "islam",
+        "islamic",
+        "quran",
+        "religious"
+      ],
+      "homepage": "https://radio.xecod.com/listen/ahmad-tamim",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T19:04:34Z",
+      "streams": [
+        {
+          "id": "aws_66a8bcbacd4963b304e4",
+          "stationId": "awb_80e43f5f4545c61b4ec7",
+          "name": "OmniRadio - Sheikh Ahmad Tamim Al-Maraghi (الشيخ أحمد تميم المراغي)",
+          "country": "EG",
+          "url": "https://radio.xecod.com/station/ahmad-tamim",
+          "codec": "mp3",
+          "bitrate": 32,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b3b9a198-a04d-4e7f-ad63-46d13a4b47f2"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T19:04:35Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_abb9d08fd5fcbd1942cb",
+      "name": "OmniRadio - Sheikh Ammar Al-Mulla (الشيخ عمار الملا)",
+      "country": "EG",
+      "subdivision": "Cairo",
+      "languages": [],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "arabic",
+        "islam",
+        "islamic",
+        "quran",
+        "religious"
+      ],
+      "homepage": "https://radio.xecod.com/listen/ammar-almulla",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T18:06:14Z",
+      "streams": [
+        {
+          "id": "aws_b2690a558bb2b2870a19",
+          "stationId": "awb_abb9d08fd5fcbd1942cb",
+          "name": "OmniRadio - Sheikh Ammar Al-Mulla (الشيخ عمار الملا)",
+          "country": "EG",
+          "url": "https://radio.xecod.com/station/ammar-almulla",
+          "codec": "mp3",
+          "bitrate": 32,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "fea29ea1-67c2-4317-8f36-85d6a72e6731"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T18:06:14Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_44a0b01f35ffdf2154fb",
+      "name": "OmniRadio - Sheikh Bandar Balila (الشيخ بندر بليلة)",
+      "country": "EG",
+      "subdivision": "Cairo",
+      "languages": [],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "arabic",
+        "islam",
+        "islamic",
+        "quran",
+        "religious"
+      ],
+      "homepage": "https://radio.xecod.com/listen/bandar-balila",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T18:06:14Z",
+      "streams": [
+        {
+          "id": "aws_afc2eac2e787e58b8228",
+          "stationId": "awb_44a0b01f35ffdf2154fb",
+          "name": "OmniRadio - Sheikh Bandar Balila (الشيخ بندر بليلة)",
+          "country": "EG",
+          "url": "https://radio.xecod.com/station/bandar-balila",
+          "codec": "mp3",
+          "bitrate": 32,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6a44e708-673f-4f92-8500-87df904510a6"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T18:06:14Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_608df0f52a44bda61402",
+      "name": "OmniRadio - Sheikh Mahmoud Ali Al-Banna (الشيخ محمود علي البنا)",
+      "country": "EG",
+      "subdivision": "Cairo",
+      "languages": [],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "arabic",
+        "islam",
+        "islamic",
+        "quran",
+        "religious"
+      ],
+      "homepage": "https://radio.xecod.com/listen/albanna",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T18:06:14Z",
+      "streams": [
+        {
+          "id": "aws_6c4ea51af5e606f4c127",
+          "stationId": "awb_608df0f52a44bda61402",
+          "name": "OmniRadio - Sheikh Mahmoud Ali Al-Banna (الشيخ محمود علي البنا)",
+          "country": "EG",
+          "url": "https://radio.xecod.com/station/albanna",
+          "codec": "mp3",
+          "bitrate": 32,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a8718f5d-aed9-4f36-aef1-bfdbcbe42761"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T18:06:14Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_8f35ca267f455600d174",
+      "name": "OmniRadio - Sheikh Mahmoud Khalil Al-Hussary (الشيخ محمود خليل الحصري)",
+      "country": "EG",
+      "subdivision": "Cairo",
+      "languages": [],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "arabic",
+        "hussari",
+        "hussary",
+        "islam",
+        "islamic",
+        "quran",
+        "reciter",
+        "religious"
+      ],
+      "homepage": "https://radio.xecod.com/listen/alhussary",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T18:06:14Z",
+      "streams": [
+        {
+          "id": "aws_367c32c8aceccad833da",
+          "stationId": "awb_8f35ca267f455600d174",
+          "name": "OmniRadio - Sheikh Mahmoud Khalil Al-Hussary (الشيخ محمود خليل الحصري)",
+          "country": "EG",
+          "url": "https://radio.xecod.com/station/alhussary",
+          "codec": "mp3",
+          "bitrate": 32,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2e0daf4c-53b3-4006-93ce-3639fcd6b69c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T18:06:14Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_3c393fc4bd641f153eea",
+      "name": "OmniRadio - Sheikh Majid Farouk (الشيخ ماجد فاروق)",
+      "country": "EG",
+      "subdivision": "Cairo",
+      "languages": [],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "arabic",
+        "islam",
+        "islamic",
+        "quran",
+        "religious"
+      ],
+      "homepage": "https://radio.xecod.com/listen/majid-farouk",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T18:06:14Z",
+      "streams": [
+        {
+          "id": "aws_61c1cf5c1375395d880b",
+          "stationId": "awb_3c393fc4bd641f153eea",
+          "name": "OmniRadio - Sheikh Majid Farouk (الشيخ ماجد فاروق)",
+          "country": "EG",
+          "url": "https://radio.xecod.com/station/majid-farouk",
+          "codec": "mp3",
+          "bitrate": 32,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "dc2ad115-31fb-4a59-a5ed-6edb41055897"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T18:06:15Z"
         }
       ]
     },
@@ -82237,6 +82683,55 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T14:40:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b2c18d09c8234a0ad934",
+      "name": "Rascal's Readiness Radio",
+      "country": "US",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "country",
+        "jazz",
+        "religious",
+        "talk"
+      ],
+      "tags": [
+        "christian",
+        "country",
+        "jazz",
+        "preparedness",
+        "talk",
+        "variety"
+      ],
+      "homepage": "https://readyisonyou.com/radio",
+      "favicon": "https://readyisonyou.com/assets/logo.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T05:14:51Z",
+      "streams": [
+        {
+          "id": "aws_d0d44a9909b4438caa2f",
+          "stationId": "awb_b2c18d09c8234a0ad934",
+          "name": "Rascal's Readiness Radio",
+          "country": "US",
+          "url": "https://nas.tailcf2428.ts.net/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a6c07c3d-ae4a-4aef-977d-1750e3f735ea"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T05:14:52Z"
         }
       ]
     },

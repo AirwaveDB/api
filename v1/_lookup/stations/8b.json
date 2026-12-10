@@ -2048,6 +2048,49 @@
       }
     ]
   },
+  "awb_8bcdeaafe9c17aa24f6d": {
+    "id": "awb_8bcdeaafe9c17aa24f6d",
+    "name": "怒江综合广播（HLS）",
+    "country": "CN",
+    "subdivision": "Yunnan",
+    "languages": [
+      "zh"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.qingting.fm/radios/15318176",
+    "favicon": null,
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-10T15:08:01Z",
+    "streams": [
+      {
+        "id": "aws_3efaf13e375863790ae3",
+        "stationId": "awb_8bcdeaafe9c17aa24f6d",
+        "name": "怒江综合广播（HLS）",
+        "country": "CN",
+        "url": "https://ls-hw.qtfm.cn/live/15318176/64k.m3u8",
+        "codec": "unknown",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": true,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "35b875e7-7c8a-496a-ac1a-2bf557897abc"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-10T15:13:20Z"
+      }
+    ]
+  },
   "awb_8b49c634a62c43a35a39": {
     "id": "awb_8b49c634a62c43a35a39",
     "name": "新余综合广播",
@@ -10924,6 +10967,45 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-02T02:30:51Z"
+      }
+    ]
+  },
+  "awb_8bb8a5c504bb7784b502": {
+    "id": "awb_8bb8a5c504bb7784b502",
+    "name": "WRKE FM",
+    "country": "US",
+    "subdivision": "Virginia",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "alternative"
+    ],
+    "homepage": "https://wrke.org/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-09T18:19:26Z",
+    "streams": [
+      {
+        "id": "aws_a3dcecd2790bcd81027b",
+        "stationId": "awb_8bb8a5c504bb7784b502",
+        "name": "WRKE FM",
+        "country": "US",
+        "url": "https://radio.shoutcheap.com/proxy/roanokec/stream",
+        "codec": "mp3",
+        "bitrate": 192,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "3557fcf5-0a48-46a5-bbfb-c02224cdb36f"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-09T18:19:27Z"
       }
     ]
   },

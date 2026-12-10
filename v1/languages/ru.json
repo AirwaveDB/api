@@ -1,6 +1,6 @@
 {
   "code": "ru",
-  "stationCount": 1469,
+  "stationCount": 1470,
   "stations": [
     {
       "id": "awb_08a84e7502607c0b2990",
@@ -3274,8 +3274,8 @@
         "rock",
         "toxic"
       ],
-      "homepage": "https://alexwolfradio.com/",
-      "favicon": "https://dabplus.live/logo/3487909e60c040fd8cc4534dd3f7f44a.png",
+      "homepage": "https://alexwolfradio.com/?from=radio_browser",
+      "favicon": "https://alexwolfradio.com/assets/radio-logo.jpg",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-11-14T23:05:03Z",
@@ -13974,6 +13974,48 @@
       ]
     },
     {
+      "id": "awb_19edab1619dc4068e353",
+      "name": "ELF Radio Moscow (mp3)",
+      "country": "RU",
+      "subdivision": "Moscow",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "categories": [],
+      "tags": [
+        "chilloout",
+        "easylistening",
+        "goodmood"
+      ],
+      "homepage": "https://elfradio.ru/",
+      "favicon": "https://ru.elfradio.ru/pwa/elf_radio.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T12:27:41Z",
+      "streams": [
+        {
+          "id": "aws_511f24204f16d86436a6",
+          "stationId": "awb_19edab1619dc4068e353",
+          "name": "ELF Radio Moscow (mp3)",
+          "country": "RU",
+          "url": "https://mp3.elfradio.ru/play.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "210be86d-2b06-4c60-9a96-c48717d9d891"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T12:27:42Z"
+        }
+      ]
+    },
+    {
       "id": "awb_6ffd812445789f8c69be",
       "name": "Emigmatic Robot",
       "country": "RU",
@@ -15516,7 +15558,7 @@
         "music",
         "sipout.ai"
       ],
-      "homepage": "https://get-radio.sipout.ai/?wave=lofi",
+      "homepage": "https://get-radio.sipout.ai/?wave=lofi&lang=ru",
       "favicon": "https://get-radio.sipout.ai/cover/wave/lofi.png",
       "type": null,
       "sourceCount": 2,

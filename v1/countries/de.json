@@ -1,7 +1,7 @@
 {
   "code": "DE",
-  "stationCount": 6051,
-  "streamCount": 6647,
+  "stationCount": 6057,
+  "streamCount": 6653,
   "stations": [
     {
       "id": "awb_3188958cfeae1099d95c",
@@ -53144,7 +53144,7 @@
     },
     {
       "id": "awb_8190c9ddc390bf0a7507",
-      "name": "Blues Club - Laut.fm",
+      "name": "Blues Club - Laut.FM",
       "country": "DE",
       "subdivision": null,
       "languages": [
@@ -59090,7 +59090,7 @@
       "languages": [],
       "categories": [],
       "tags": [],
-      "homepage": "https://www.ffn.de/",
+      "homepage": "http://www.ffn.de/",
       "favicon": null,
       "type": null,
       "sourceCount": 3,
@@ -61380,7 +61380,7 @@
       "id": "awb_4d93db1f5602c64a3ae1",
       "name": "Club85",
       "country": "DE",
-      "subdivision": "Baden-Württemberg",
+      "subdivision": "Hessen, Frankfurt, HLS 192 kbits",
       "languages": [
         "de"
       ],
@@ -90080,7 +90080,7 @@
         "rock",
         "soul"
       ],
-      "homepage": "https://www.flaemingradio.de/",
+      "homepage": "https://flaemingradio.de/",
       "favicon": null,
       "type": null,
       "sourceCount": 2,
@@ -132137,7 +132137,7 @@
         "techno"
       ],
       "homepage": "https://www.leipzig-beatzz.de/",
-      "favicon": "https://assets.website-files.com/5f5ff904eff116e46575e21b/5f6007dbf31b43899f2f51c9_Beatzz%20Logo%20Wei%C3%9F-p-800.png",
+      "favicon": "https://is3-ssl.mzstatic.com/image/thumb/Purple126/v4/9c/75/28/9c75281d-92b1-a6e0-8373-cc9dc35a86d0/source/60x60bb.jpg",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-01-14T22:54:12Z",
@@ -138628,7 +138628,7 @@
     },
     {
       "id": "awb_deb33c8f9e0dc702a70e",
-      "name": "MDR KULTUR",
+      "name": "mdr kultur",
       "country": "DE",
       "subdivision": "Saxony-Anhalt",
       "languages": [
@@ -138652,7 +138652,7 @@
         "mitteldeutscher rundfunk",
         "popkultur"
       ],
-      "homepage": "https://www.mdr.de/kultur/radio/index.html",
+      "homepage": "https://www.mdr.de/",
       "favicon": "https://www.mdr.de/kultur/logo-118-resimage_v-variantSmall1x1_w-512.png",
       "type": null,
       "sourceCount": 2,
@@ -148969,6 +148969,98 @@
       ]
     },
     {
+      "id": "awb_4aad61546a916e16054d",
+      "name": "NDR 2 - Niedersachsen (mp3)",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [],
+      "categories": [
+        "news",
+        "oldies",
+        "pop"
+      ],
+      "tags": [
+        "80s",
+        "90s",
+        "charts",
+        "news",
+        "pop",
+        "regional"
+      ],
+      "homepage": null,
+      "favicon": "https://play-lh.googleusercontent.com/Am-wiB_uUBGKiGY_zxDnomDqdOOmpq6AK2kxeIEQecRxyAO3BxPLDS6dB3Y-KhBTfgRE4xzB_lO6CtMUtCKvy1w",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T23:00:58Z",
+      "streams": [
+        {
+          "id": "aws_6b46f773a454d3ce512a",
+          "stationId": "awb_4aad61546a916e16054d",
+          "name": "NDR 2 - Niedersachsen (mp3)",
+          "country": "DE",
+          "url": "https://icecast.ndr.de/ndr/ndr2/niedersachsen/mp3/128/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f4a8cecb-87d6-4034-afce-722732a5eb0b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T23:00:58Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c27c4ef1976a9ddfacf1",
+      "name": "NDR 2 - Niedersachsen j",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [],
+      "categories": [
+        "news",
+        "oldies",
+        "pop"
+      ],
+      "tags": [
+        "80s",
+        "90s",
+        "charts",
+        "news",
+        "pop",
+        "regional"
+      ],
+      "homepage": null,
+      "favicon": "https://play-lh.googleusercontent.com/Am-wiB_uUBGKiGY_zxDnomDqdOOmpq6AK2kxeIEQecRxyAO3BxPLDS6dB3Y-KhBTfgRE4xzB_lO6CtMUtCKvy1w",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T23:00:56Z",
+      "streams": [
+        {
+          "id": "aws_a5640ef0699d2be6684f",
+          "stationId": "awb_c27c4ef1976a9ddfacf1",
+          "name": "NDR 2 - Niedersachsen j",
+          "country": "DE",
+          "url": "https://ndr-radio.ard-mcdn.de/ndr/radio/ndr2nds/hls/master.m3u8",
+          "codec": "aac",
+          "bitrate": 102,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3d6045cb-441c-433a-9336-516ad25b8065"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T23:00:58Z"
+        }
+      ]
+    },
+    {
       "id": "awb_36f4399da4862665a78c",
       "name": "NDR 2 (Hamburg)",
       "country": "DE",
@@ -155143,6 +155235,47 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T06:12:30Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_41955e414a1701eb949b",
+      "name": "Oldieschlagerradio laut.fm",
+      "country": "DE",
+      "subdivision": "Baden-Württemberg",
+      "languages": [],
+      "categories": [
+        "oldies"
+      ],
+      "tags": [
+        "deutsch",
+        "oldies",
+        "schlager"
+      ],
+      "homepage": "https://laut.fm/oldieschlager",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T15:53:27Z",
+      "streams": [
+        {
+          "id": "aws_2c2b24378ee95c78bd41",
+          "stationId": "awb_41955e414a1701eb949b",
+          "name": "Oldieschlagerradio laut.fm",
+          "country": "DE",
+          "url": "https://stream.laut.fm/oldieschlager",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "9611852d-550d-4a76-9cb1-3c3ed373718c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T15:53:28Z"
         }
       ]
     },
@@ -164585,9 +164718,9 @@
     },
     {
       "id": "awb_b26a576ba1c27aef671a",
-      "name": "R.SA Live",
+      "name": "R.SA LIVE",
       "country": "DE",
-      "subdivision": "Saxony",
+      "subdivision": "Sachsen",
       "languages": [
         "de"
       ],
@@ -164596,7 +164729,7 @@
         "1980's",
         "80's"
       ],
-      "homepage": "http://rsa-sachsen.de/",
+      "homepage": "https://www.rsa-sachsen.de/",
       "favicon": "https://agginfo.quantumcast.cloud/m/rc/branding/5ae12897-a4cd-489e-b2c3-9be657ffbbe3/R.SA_Livestream_600x600_color.png",
       "type": null,
       "sourceCount": 2,
@@ -177020,6 +177153,52 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T10:14:45Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_35be3b0344de9a7da1a7",
+      "name": "Radio CBROM live",
+      "country": "DE",
+      "subdivision": "Bavaria",
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "christian",
+        "church",
+        "munich",
+        "orthodox",
+        "religious",
+        "romanian"
+      ],
+      "homepage": "https://radio.cbromlive.de/",
+      "favicon": "https://radio.cbromlive.de/icon-512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T14:57:31Z",
+      "streams": [
+        {
+          "id": "aws_493ffa8e3fd413e329f8",
+          "stationId": "awb_35be3b0344de9a7da1a7",
+          "name": "Radio CBROM live",
+          "country": "DE",
+          "url": "https://icecast.cbromlive.de/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8c814c3f-c173-41fa-ac52-eefbb7a7cb64"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T14:57:31Z"
         }
       ]
     },
@@ -190591,6 +190770,41 @@
       ]
     },
     {
+      "id": "awb_adc80846bab1641b4eb3",
+      "name": "Radio Monacensis – Munich",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T15:59:38Z",
+      "streams": [
+        {
+          "id": "aws_9acf88882b124bc119de",
+          "stationId": "awb_adc80846bab1641b4eb3",
+          "name": "Radio Monacensis – Munich",
+          "country": "DE",
+          "url": "https://monacensis.stream.laut.fm/monacensis",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3dfc978a-83c9-4857-9a99-bbd2613c74ab"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T16:03:07Z"
+        }
+      ]
+    },
+    {
       "id": "awb_92094fb730ff6b3697a9",
       "name": "Radio Mottekstrehle",
       "country": "DE",
@@ -192723,9 +192937,9 @@
     },
     {
       "id": "awb_111b51398f4845819796",
-      "name": "Radio Paralax",
+      "name": "Radio PARALAX",
       "country": "DE",
-      "subdivision": "North Rhine-Westphalia",
+      "subdivision": "Nordrhein-Westfalen",
       "languages": [
         "de"
       ],
@@ -210109,6 +210323,46 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T13:23:28Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_0247b70e362fb34daaae",
+      "name": "RadioMonsterFM - Tophits",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "charts",
+        "pop"
+      ],
+      "homepage": null,
+      "favicon": "https://www.radio.de/300/radiomonsterfmtophits.png?version=984bf1a6758f8839c381422165404131277c1556",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T23:12:53Z",
+      "streams": [
+        {
+          "id": "aws_681a2a58d6c899f5ba89",
+          "stationId": "awb_0247b70e362fb34daaae",
+          "name": "RadioMonsterFM - Tophits",
+          "country": "DE",
+          "url": "https://tophits.radiomonster.fm/ultra",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "338c4cc8-9947-4080-aa30-4283ea59fd49"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T23:12:54Z"
         }
       ]
     },

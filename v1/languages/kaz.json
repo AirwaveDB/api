@@ -1,7 +1,7 @@
 {
   "code": "kaz",
   "canonicalCode": "kk",
-  "stationCount": 38,
+  "stationCount": 39,
   "stations": [
     {
       "id": "awb_45d7891f6356fff4f000",
@@ -159,6 +159,47 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T15:21:22Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4ef7a318cc180e85527d",
+      "name": "新疆哈语广播（HLS）",
+      "country": "CN",
+      "subdivision": "Sinkiang",
+      "languages": [
+        "kk"
+      ],
+      "categories": [
+        "public"
+      ],
+      "tags": [
+        "public radio"
+      ],
+      "homepage": "http://www.xjbs.com.cn/",
+      "favicon": "http://pic.qingting.fm/2013/channel_logo/1908.jpg",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T15:00:34Z",
+      "streams": [
+        {
+          "id": "aws_ee6f519bfde4a2d0e217",
+          "stationId": "awb_4ef7a318cc180e85527d",
+          "name": "新疆哈语广播（HLS）",
+          "country": "CN",
+          "url": "https://ls-hw.qtfm.cn/live/1908/64k.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ab941cdb-4901-47fc-b935-21dabe3a1995"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T15:07:22Z"
         }
       ]
     },

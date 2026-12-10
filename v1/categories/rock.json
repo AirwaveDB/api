@@ -1,6 +1,6 @@
 {
   "id": "rock",
-  "stationCount": 4610,
+  "stationCount": 4620,
   "stations": [
     {
       "id": "awb_78161707a0c7917e52dd",
@@ -22073,7 +22073,7 @@
         "trance"
       ],
       "homepage": "https://flashhits.com.br/",
-      "favicon": "https://lashhits.com.br/favicon.ico",
+      "favicon": "https://flashhits.com.br/app/icons/icon-512.png",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-11-05T02:05:34Z",
@@ -25901,6 +25901,53 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T23:51:51Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_807211857f3791dd0867",
+      "name": "Rádio Maresia",
+      "country": "BR",
+      "subdivision": "Paraná",
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "pop",
+        "reggae",
+        "rock"
+      ],
+      "tags": [
+        "flashback",
+        "música romântica",
+        "pop rock",
+        "reggae",
+        "surf music"
+      ],
+      "homepage": "https://maresiaradio.com.br/",
+      "favicon": "https://maresiaradio.com.br/public/02502-6b0ccfc1abdb5.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T21:04:03Z",
+      "streams": [
+        {
+          "id": "aws_c76983490f09c638e071",
+          "stationId": "awb_807211857f3791dd0867",
+          "name": "Rádio Maresia",
+          "country": "BR",
+          "url": "https://stream3.svrdedicado.org:8132/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "9db9bf31-e769-4f99-b2d5-83ea2a0bb195"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T21:04:04Z"
         }
       ]
     },
@@ -41173,6 +41220,7 @@
       ],
       "tags": [
         "alternative / indie",
+        "alternative rock",
         "experimental electronic music",
         "indie",
         "indie electronic",
@@ -41185,9 +41233,28 @@
       "homepage": "https://super45.fm/",
       "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2G2hrZMZmI0JIFCf0yrQLjyQlpliE6YLU6g&s",
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-08-24",
+      "sourceCount": 3,
+      "updatedAt": "2026-12-10T15:16:20Z",
       "streams": [
+        {
+          "id": "aws_52c0078d91559093ae44",
+          "stationId": "awb_7ea50e9e11b938e62ae3",
+          "name": "Super45.fm",
+          "country": "CL",
+          "url": "https://app.super45.fm/stream/live",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8e8d3459-3585-4ca7-ab9b-a461acc99fcf"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T15:16:20Z"
+        },
         {
           "id": "aws_27d36292df6dbf943d73",
           "stationId": "awb_7ea50e9e11b938e62ae3",
@@ -41438,6 +41505,50 @@
       ]
     },
     {
+      "id": "awb_e1b4528b27816414afbc",
+      "name": "南通生活广播（HLS）",
+      "country": "CN",
+      "subdivision": "Kiangsu",
+      "languages": [
+        "zh"
+      ],
+      "categories": [
+        "pop",
+        "rock"
+      ],
+      "tags": [
+        "music",
+        "pop",
+        "rock"
+      ],
+      "homepage": "https://www.ntjoy.com/",
+      "favicon": "http://pic.qingting.fm/2015/0325/20150325173305589.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T15:04:54Z",
+      "streams": [
+        {
+          "id": "aws_ba3b2826bd430316c9e3",
+          "stationId": "awb_e1b4528b27816414afbc",
+          "name": "南通生活广播（HLS）",
+          "country": "CN",
+          "url": "https://ls-hw.qtfm.cn/live/21275/64k.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "af1d9c3c-9ff4-4dc5-ae08-c4a0be995b9a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T15:13:22Z"
+        }
+      ]
+    },
+    {
       "id": "awb_ef1dc033a1b049410bda",
       "name": "大庆交通广播",
       "country": "CN",
@@ -41479,6 +41590,51 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T14:01:36Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f292f2f1ae5131c3ff90",
+      "name": "大庆交通广播（HLS）",
+      "country": "CN",
+      "subdivision": "Amur River",
+      "languages": [
+        "zh"
+      ],
+      "categories": [
+        "pop",
+        "rock"
+      ],
+      "tags": [
+        "music",
+        "pop",
+        "rock",
+        "traffic radio broadcast"
+      ],
+      "homepage": "http://www.dqrtv.cn/",
+      "favicon": "http://www.dqrtv.cn/images/xz_24.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T15:12:40Z",
+      "streams": [
+        {
+          "id": "aws_caf57130a7cd8d8d12fe",
+          "stationId": "awb_f292f2f1ae5131c3ff90",
+          "name": "大庆交通广播（HLS）",
+          "country": "CN",
+          "url": "https://ls-hw.qtfm.cn/live/20500061/64k.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e03f5bdb-01c0-4c9b-96dc-27da34774c1a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T15:16:20Z"
         }
       ]
     },
@@ -41730,6 +41886,52 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-01T23:08:56Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_eb15a0af8940707c3209",
+      "name": "济南音乐广播（HLS）",
+      "country": "CN",
+      "subdivision": "Shantung",
+      "languages": [
+        "zh"
+      ],
+      "categories": [
+        "pop",
+        "rock"
+      ],
+      "tags": [
+        "hits",
+        "indie",
+        "music",
+        "pop",
+        "rock"
+      ],
+      "homepage": "http://www.music887.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T14:59:32Z",
+      "streams": [
+        {
+          "id": "aws_223634a986244371f4eb",
+          "stationId": "awb_eb15a0af8940707c3209",
+          "name": "济南音乐广播（HLS）",
+          "country": "CN",
+          "url": "https://ls-hw.qtfm.cn/live/1671/64k.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1f10341f-68f4-40d0-914a-a84456a6ea5f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T15:03:45Z"
         }
       ]
     },
@@ -44169,6 +44371,50 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T04:54:45Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_988513ab13f1c682f142",
+      "name": "Match Costa Rica",
+      "country": "CR",
+      "subdivision": "San José",
+      "languages": [],
+      "categories": [
+        "pop",
+        "rock"
+      ],
+      "tags": [
+        "alternative",
+        "indie",
+        "new wave",
+        "pop",
+        "rock"
+      ],
+      "homepage": "https://matchcr.fm/",
+      "favicon": "https://matchcr.fm/wp-content/uploads/2026/12/match-costa-rica-logo.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T06:21:48Z",
+      "streams": [
+        {
+          "id": "aws_2bbfaa77be71bc5106ce",
+          "stationId": "awb_988513ab13f1c682f142",
+          "name": "Match Costa Rica",
+          "country": "CR",
+          "url": "https://stream01.cyberfuel.com:9000/stream/1/",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4d6f8a6c-bc02-4a4c-8975-623be174242a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T06:21:49Z"
         }
       ]
     },
@@ -53858,7 +54104,7 @@
     },
     {
       "id": "awb_8190c9ddc390bf0a7507",
-      "name": "Blues Club - Laut.fm",
+      "name": "Blues Club - Laut.FM",
       "country": "DE",
       "subdivision": null,
       "languages": [
@@ -58104,7 +58350,7 @@
         "rock",
         "soul"
       ],
-      "homepage": "https://www.flaemingradio.de/",
+      "homepage": "https://flaemingradio.de/",
       "favicon": null,
       "type": null,
       "sourceCount": 2,
@@ -85985,8 +86231,8 @@
         "rock",
         "toxic"
       ],
-      "homepage": "https://alexwolfradio.com/",
-      "favicon": "https://dabplus.live/logo/3487909e60c040fd8cc4534dd3f7f44a.png",
+      "homepage": "https://alexwolfradio.com/?from=radio_browser",
+      "favicon": "https://alexwolfradio.com/assets/radio-logo.jpg",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-11-14T23:05:03Z",
@@ -86930,7 +87176,7 @@
         "indie",
         "rock"
       ],
-      "homepage": "https://www.k-rock.eu/cms/",
+      "homepage": "https://www.k-rock.eu/",
       "favicon": "https://www.k-rock.eu/cms/wp-content/uploads/2000x1200-1-copy-1-1536x922.png",
       "type": null,
       "sourceCount": 2,
@@ -105210,7 +105456,7 @@
         "rock"
       ],
       "homepage": "https://www.xenonradio.co.uk/",
-      "favicon": "https://static.mytuner.mobi/media/tvos_radios/280/xenon-radio.99b28448.png",
+      "favicon": "https://mmo.aiircdn.com/2752/69d75b0fbff89.png",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-07-07T20:43:57Z",
@@ -147579,7 +147825,7 @@
       "id": "awb_06c5ef8eb67057bf7485",
       "name": "Sonora Classic Rock (Hard & Metal)",
       "country": "MX",
-      "subdivision": "Hermosillo, Sonora",
+      "subdivision": "Sonora",
       "languages": [],
       "categories": [
         "metal",
@@ -158378,6 +158624,47 @@
       ]
     },
     {
+      "id": "awb_0a744365606554d9aaf4",
+      "name": "Akademickie Radio Centrum (Lublin)",
+      "country": "PL",
+      "subdivision": "Lubelskie",
+      "languages": [
+        "pl"
+      ],
+      "categories": [
+        "rock"
+      ],
+      "tags": [
+        "rock"
+      ],
+      "homepage": "https://centrum.fm/",
+      "favicon": "https://centrum.fm/wp-content/uploads/2023/10/cropped-RC_logo_black_color1-11.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T19:54:11Z",
+      "streams": [
+        {
+          "id": "aws_beee12ae153ae453bf67",
+          "stationId": "awb_0a744365606554d9aaf4",
+          "name": "Akademickie Radio Centrum (Lublin)",
+          "country": "PL",
+          "url": "https://radio.centrum.fm/live",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6d7ede21-d2c8-47e4-b5f2-37de151c74dc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T19:54:11Z"
+        }
+      ]
+    },
+    {
       "id": "awb_123e44d317099bb9a1fc",
       "name": "Antyradio",
       "country": "PL",
@@ -158939,6 +159226,56 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T14:42:08Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_bc350f446e4d0cba985f",
+      "name": "Distracted Flow Radio AI",
+      "country": "PL",
+      "subdivision": "Podlaskie",
+      "languages": [
+        "en",
+        "pl"
+      ],
+      "categories": [
+        "metal",
+        "pop",
+        "rock"
+      ],
+      "tags": [
+        "ai",
+        "ai music",
+        "alternative",
+        "industrial",
+        "metal",
+        "pop",
+        "rock"
+      ],
+      "homepage": "https://radio.distractedflow.pl/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T06:19:16Z",
+      "streams": [
+        {
+          "id": "aws_dd0f255fed5d58039890",
+          "stationId": "awb_bc350f446e4d0cba985f",
+          "name": "Distracted Flow Radio AI",
+          "country": "PL",
+          "url": "https://radio.distractedflow.pl/live",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0a725cc7-acfd-4ddd-944f-ae037912b762"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T06:19:17Z"
         }
       ]
     },
@@ -194156,6 +194493,54 @@
       ]
     },
     {
+      "id": "awb_694e20c0f13029869d2a",
+      "name": "Chefcarmine's Radio",
+      "country": "US",
+      "subdivision": "North Carolina",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "hip-hop",
+        "pop",
+        "rock"
+      ],
+      "tags": [
+        "comedy",
+        "hip-hop",
+        "independent",
+        "pop",
+        "rap",
+        "rock"
+      ],
+      "homepage": "https://radio.chefcarmine.com/",
+      "favicon": "https://radio.chefcarmine.com/chefcarmine-cover.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T17:51:08Z",
+      "streams": [
+        {
+          "id": "aws_58123518e13140fa3bec",
+          "stationId": "awb_694e20c0f13029869d2a",
+          "name": "Chefcarmine's Radio",
+          "country": "US",
+          "url": "https://radio.chefcarmine.com/listen/chefcarmines_radio/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b377a06c-68f8-4097-b6fd-5a1560ded1ab"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T17:51:08Z"
+        }
+      ]
+    },
+    {
       "id": "awb_60c6153d732e3e705b4d",
       "name": "CHIRP Radio (WCXP-LP)",
       "country": "US",
@@ -197820,6 +198205,50 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T11:30:11Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_469ca2df6f9307d79923",
+      "name": "Grunge FM - Big R Radio",
+      "country": "US",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "oldies",
+        "rock"
+      ],
+      "tags": [
+        "80s 90s grunge",
+        "grunge",
+        "rock"
+      ],
+      "homepage": "https://www.bigrradio.com/",
+      "favicon": "https://www.radio.it/175/bigrgrunge.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T15:44:01Z",
+      "streams": [
+        {
+          "id": "aws_63f6668a60ff2a973403",
+          "stationId": "awb_469ca2df6f9307d79923",
+          "name": "Grunge FM - Big R Radio",
+          "country": "US",
+          "url": "https://ais-edge82-bigr-dal03.cdnstream.com/5200_128",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e60c571a-2f03-4a63-bb2f-12516a84084d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T15:44:02Z"
         }
       ]
     },
@@ -219551,6 +219980,60 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T09:25:50Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c72624d0a9e1e7e2c266",
+      "name": "WOTR.fm - On The Record",
+      "country": "US",
+      "subdivision": "Maine",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "christmas",
+        "classical",
+        "oldies",
+        "pop",
+        "rock"
+      ],
+      "tags": [
+        "80s",
+        "90s",
+        "christmas",
+        "classic hits",
+        "classical",
+        "oldies",
+        "pop",
+        "rock",
+        "soundtracks",
+        "variety"
+      ],
+      "homepage": "https://wotr.fm/",
+      "favicon": "https://wotr.fm/icon-512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-09T22:57:53Z",
+      "streams": [
+        {
+          "id": "aws_96c4c12f360009492e29",
+          "stationId": "awb_c72624d0a9e1e7e2c266",
+          "name": "WOTR.fm - On The Record",
+          "country": "US",
+          "url": "https://radio.wotr.fm/listen/wotr_fm/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "91bf8419-2eb0-436e-9513-252b7547056b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-09T22:57:54Z"
         }
       ]
     },

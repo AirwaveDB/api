@@ -1,7 +1,7 @@
 {
   "code": "CL",
-  "stationCount": 756,
-  "streamCount": 767,
+  "stationCount": 757,
+  "streamCount": 769,
   "stations": [
     {
       "id": "awb_f69e4ba57c28e5464617",
@@ -9754,6 +9754,50 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-02T11:56:29Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_19109386d8d05401eda9",
+      "name": "OZCILA Radio",
+      "country": "CL",
+      "subdivision": null,
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "chile",
+        "electronic",
+        "house",
+        "techno"
+      ],
+      "homepage": "https://ozcila.com/radio/",
+      "favicon": "https://ozcila.com/icons/apple-touch-icon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-10T06:16:41Z",
+      "streams": [
+        {
+          "id": "aws_9e4a7170e8a7f257b397",
+          "stationId": "awb_19109386d8d05401eda9",
+          "name": "OZCILA Radio",
+          "country": "CL",
+          "url": "https://radio.ozcila.com/vivo.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "106df73e-7b89-43cf-97cb-1d2b3467baa1"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T06:16:42Z"
         }
       ]
     },
@@ -29283,6 +29327,7 @@
       ],
       "tags": [
         "alternative / indie",
+        "alternative rock",
         "experimental electronic music",
         "indie",
         "indie electronic",
@@ -29295,9 +29340,28 @@
       "homepage": "https://super45.fm/",
       "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2G2hrZMZmI0JIFCf0yrQLjyQlpliE6YLU6g&s",
       "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-08-24",
+      "sourceCount": 3,
+      "updatedAt": "2026-12-10T15:16:20Z",
       "streams": [
+        {
+          "id": "aws_52c0078d91559093ae44",
+          "stationId": "awb_7ea50e9e11b938e62ae3",
+          "name": "Super45.fm",
+          "country": "CL",
+          "url": "https://app.super45.fm/stream/live",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8e8d3459-3585-4ca7-ab9b-a461acc99fcf"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-10T15:16:20Z"
+        },
         {
           "id": "aws_27d36292df6dbf943d73",
           "stationId": "awb_7ea50e9e11b938e62ae3",

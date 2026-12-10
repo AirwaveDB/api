@@ -4964,6 +4964,45 @@
       }
     ]
   },
+  "awb_77b7056f998250dbfe52": {
+    "id": "awb_77b7056f998250dbfe52",
+    "name": "大連都市之聲廣播（HLS）",
+    "country": "HK",
+    "subdivision": null,
+    "languages": [
+      "zh"
+    ],
+    "categories": [],
+    "tags": [
+      "entertainment"
+    ],
+    "homepage": "http://www.dltv.cn/",
+    "favicon": "https://pic.baike.soso.com/ugc/baikepic2/17726/20160809183723-1630520041.jpg/0",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-10T13:55:55Z",
+    "streams": [
+      {
+        "id": "aws_6af01032c01d455f4eae",
+        "stationId": "awb_77b7056f998250dbfe52",
+        "name": "大連都市之聲廣播（HLS）",
+        "country": "HK",
+        "url": "https://ls-hw.qtfm.cn/live/1086.m3u8",
+        "codec": "unknown",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": true,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "b07a502a-490d-4955-8882-3b3f315aae0a"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-10T14:00:25Z"
+      }
+    ]
+  },
   "awb_7755f2a6e3f9fe9db395": {
     "id": "awb_7755f2a6e3f9fe9db395",
     "name": "Radioactiva 99.7 FM",
@@ -6990,8 +7029,8 @@
     "homepage": "https://929.lu/",
     "favicon": "https://meta.929.lu/logo/929-fm-600.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-29T21:53:56Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-09T19:57:04Z",
     "streams": [
       {
         "id": "aws_96e0b30a863b8b2de1de",
@@ -7011,6 +7050,25 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-11-29T21:53:57Z"
+      },
+      {
+        "id": "aws_76379c33ad1c403473e5",
+        "stationId": "awb_77e9a22571dee9b90d6e",
+        "name": "Radio 92,9",
+        "country": "PL",
+        "url": "https://radio.929.lu/aac",
+        "codec": "aac+",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "da2d98f1-458f-42d1-97d7-ec5b392adc29"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-09T19:57:05Z"
       }
     ]
   },
