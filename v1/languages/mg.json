@@ -1,6 +1,6 @@
 {
   "code": "mg",
-  "stationCount": 15,
+  "stationCount": 16,
   "stations": [
     {
       "id": "awb_b8aa2c314bd3810163db",
@@ -140,7 +140,7 @@
       "id": "awb_bf6922c6de7174d87d63",
       "name": "Cevam Radio",
       "country": "MG",
-      "subdivision": "Madagascar",
+      "subdivision": null,
       "languages": [
         "fr",
         "mg"
@@ -155,7 +155,7 @@
       "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-02T08:26:29Z",
+      "updatedAt": "2026-12-11T21:17:46Z",
       "streams": [
         {
           "id": "aws_1bc03e64a7f15855813a",
@@ -174,7 +174,7 @@
             "fd5ff0a1-cb72-4e36-9c4e-736586d65774"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T08:26:29Z"
+          "lastCheckedAt": "2026-12-11T21:17:47Z"
         }
       ]
     },
@@ -182,7 +182,7 @@
       "id": "awb_8d99723fbe9fa7da9486",
       "name": "Emmanuel Radio",
       "country": "MG",
-      "subdivision": "Madagascar",
+      "subdivision": null,
       "languages": [
         "fr",
         "mg"
@@ -197,7 +197,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Emmanuel+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-02T08:26:46Z",
+      "updatedAt": "2026-12-11T19:30:45Z",
       "streams": [
         {
           "id": "aws_9d5462d2c9912a3eba68",
@@ -347,7 +347,7 @@
             "MG:hopefy-radio-mg"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T03:38:42Z"
+          "lastCheckedAt": "2026-12-11T23:03:46Z"
         }
       ]
     },
@@ -397,7 +397,7 @@
       "id": "awb_0d97d06865d3b31b5660",
       "name": "MRE webradio",
       "country": "MG",
-      "subdivision": "Madagascar",
+      "subdivision": null,
       "languages": [
         "fr",
         "mg"
@@ -412,7 +412,7 @@
       "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-02T08:40:55Z",
+      "updatedAt": "2026-12-11T21:22:24Z",
       "streams": [
         {
           "id": "aws_5a6164a3d38ec02824db",
@@ -431,7 +431,7 @@
             "e7dc6cde-3da9-4b86-a677-7534ddf6d050"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T08:40:55Z"
+          "lastCheckedAt": "2026-12-11T21:22:24Z"
         }
       ]
     },
@@ -439,7 +439,7 @@
       "id": "awb_16ba8e4a16d25a1b795b",
       "name": "Radio Fahazavana",
       "country": "MG",
-      "subdivision": "Madagascar",
+      "subdivision": null,
       "languages": [
         "fr",
         "mg"
@@ -454,7 +454,7 @@
       "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-02T08:43:46Z",
+      "updatedAt": "2026-12-12T00:41:47Z",
       "streams": [
         {
           "id": "aws_8658448eea511da43d83",
@@ -473,7 +473,7 @@
             "9d89a66d-63e6-4714-9f70-55277fc04d8b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T08:43:46Z"
+          "lastCheckedAt": "2026-12-12T00:41:47Z"
         }
       ]
     },
@@ -517,10 +517,52 @@
       ]
     },
     {
+      "id": "awb_6a8e334e0c8664e3a149",
+      "name": "Radio SOAFY 103 FM",
+      "country": "MG",
+      "subdivision": null,
+      "languages": [
+        "en",
+        "mg"
+      ],
+      "categories": [],
+      "tags": [
+        "retro music",
+        "tropical",
+        "tropical music"
+      ],
+      "homepage": "https://www.radiosoafy.mg/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-12T13:47:30Z",
+      "streams": [
+        {
+          "id": "aws_63378a31413ef95ac4be",
+          "stationId": "awb_6a8e334e0c8664e3a149",
+          "name": "Radio SOAFY 103 FM",
+          "country": "MG",
+          "url": "https://play.radioking.io/radio-soafy",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4f560667-b367-4ec5-aeed-c778ac5b3a04"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-12T13:47:37Z"
+        }
+      ]
+    },
+    {
       "id": "awb_ee857cf1eb3442dc0909",
       "name": "Rna Antananarivo",
       "country": "MG",
-      "subdivision": "Madagascar",
+      "subdivision": null,
       "languages": [
         "fr",
         "mg"
@@ -535,7 +577,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Rna+Antananarivo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-02T08:50:01Z",
+      "updatedAt": "2026-12-11T22:47:34Z",
       "streams": [
         {
           "id": "aws_118238a04deaf48ddb26",
@@ -554,7 +596,7 @@
             "5d282c75-9dda-47ad-a5d7-c74201c478e5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T08:50:01Z"
+          "lastCheckedAt": "2026-12-11T22:47:34Z"
         }
       ]
     },
@@ -562,7 +604,7 @@
       "id": "awb_cc629ae2e97cfa376bbc",
       "name": "Tiako be... La radio",
       "country": "MG",
-      "subdivision": "Madagascar",
+      "subdivision": null,
       "languages": [
         "fr",
         "mg"
@@ -577,7 +619,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Tiako+be...+La+radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-02T08:52:42Z",
+      "updatedAt": "2026-12-11T20:50:06Z",
       "streams": [
         {
           "id": "aws_089016696029d2b9ea41",
@@ -596,7 +638,7 @@
             "d3c1e06a-306c-4392-abc5-bb51326dee6b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T08:52:42Z"
+          "lastCheckedAt": "2026-12-11T20:50:06Z"
         }
       ]
     },
@@ -604,7 +646,7 @@
       "id": "awb_e95e4b0fdefc2101682f",
       "name": "Tropicast Radio Station",
       "country": "MG",
-      "subdivision": "Vakinakaratra",
+      "subdivision": "Antananarivo",
       "languages": [
         "mg"
       ],
@@ -616,7 +658,7 @@
       "favicon": "https://www.tropicastradio.com/tropicast-logo-256.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-10-21T11:44:08Z",
+      "updatedAt": "2026-12-12T00:25:35Z",
       "streams": [
         {
           "id": "aws_980f71d8d0a584047a65",
@@ -635,7 +677,7 @@
             "e8069927-39e7-4589-8f92-75cad36f3f5a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T00:09:43Z"
+          "lastCheckedAt": "2026-12-12T00:25:35Z"
         }
       ]
     }

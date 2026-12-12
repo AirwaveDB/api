@@ -1,7 +1,7 @@
 {
   "code": "dan",
   "canonicalCode": "da",
-  "stationCount": 152,
+  "stationCount": 154,
   "stations": [
     {
       "id": "awb_7448e6c1dec24e614151",
@@ -44,7 +44,7 @@
       "id": "awb_2f660888205f71ea9bca",
       "name": "00's Hits",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -58,7 +58,7 @@
       "favicon": "https://ui-avatars.com/api/?name=00%27s+Hits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:24Z",
+      "updatedAt": "2026-12-11T20:34:37Z",
       "streams": [
         {
           "id": "aws_27df805c12b5a651d484",
@@ -77,7 +77,7 @@
             "31997f58-4530-46cd-b7ea-7f7809b2f72c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:24Z"
+          "lastCheckedAt": "2026-12-11T20:34:37Z"
         }
       ]
     },
@@ -110,7 +110,7 @@
           "country": "DK",
           "url": "https://live-bauerdk.sharp-stream.com/DK_HQ_RP07.aac?direct=true&aisGetOriginalStream=true",
           "codec": "aac+",
-          "bitrate": 95,
+          "bitrate": 96,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -120,7 +120,7 @@
             "1cf2ed5b-d454-4cc3-b91f-5d7c0eddb41a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-07T17:04:56Z"
+          "lastCheckedAt": "2026-12-12T03:25:57Z"
         }
       ]
     },
@@ -206,7 +206,7 @@
       "id": "awb_0ea7b71c18949bcedf84",
       "name": "70er Hits",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -220,7 +220,7 @@
       "favicon": "https://ui-avatars.com/api/?name=70er+Hits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:19Z",
+      "updatedAt": "2026-12-12T00:01:31Z",
       "streams": [
         {
           "id": "aws_39076b83b8f1d8ef5d6e",
@@ -239,7 +239,7 @@
             "16a4ec64-80df-4ac2-bbaf-78a6af5ffcbf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:19Z"
+          "lastCheckedAt": "2026-12-12T00:01:32Z"
         }
       ]
     },
@@ -298,7 +298,7 @@
       "favicon": "http://anr.dk/img/favicon.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-15T01:42:05Z",
+      "updatedAt": "2026-12-11T23:52:12Z",
       "streams": [
         {
           "id": "aws_d6d05cef487cf6f8a552",
@@ -317,7 +317,69 @@
             "961b92e3-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T09:32:54Z"
+          "lastCheckedAt": "2026-12-11T23:52:12Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ada5fbcb5ec3573e18d9",
+      "name": "Charlie Classical",
+      "country": "DK",
+      "subdivision": "Syddanmark",
+      "languages": [
+        "da"
+      ],
+      "categories": [
+        "classical"
+      ],
+      "tags": [
+        "classical"
+      ],
+      "homepage": "https://charlie.nu/",
+      "favicon": "https://charlie.nu/",
+      "type": null,
+      "sourceCount": 3,
+      "updatedAt": "2026-12-12T08:20:50Z",
+      "streams": [
+        {
+          "id": "aws_ddc7ec4d39b823e23a7a",
+          "stationId": "awb_ada5fbcb5ec3573e18d9",
+          "name": "Charlie Classical",
+          "country": "DK",
+          "url": "https://ec6.yesstreaming.net:4365/stream",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser",
+            "verified-radio-streams"
+          ],
+          "sourceIds": [
+            "DK:charlie-classical",
+            "a14c1c19-6722-495a-b57e-5c825277d19a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-11T17:34:04Z"
+        },
+        {
+          "id": "aws_313da7a8e3c7febd8243",
+          "stationId": "awb_ada5fbcb5ec3573e18d9",
+          "name": "Charlie Classical",
+          "country": "DK",
+          "url": "https://stream.ocea.dk/radio/b1b81725-203f-4847-88c3-29ad711e8151/44ffc3ed-e502-4797-a4a8-873f0f788ace/320.mp3",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "365e31ea-1278-494a-ba6f-249ff49d7dda"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-12T08:20:55Z"
         }
       ]
     },
@@ -325,7 +387,7 @@
       "id": "awb_c263891fb2d4278b3867",
       "name": "Charlie Hit Radio",
       "country": "DK",
-      "subdivision": "Varde",
+      "subdivision": "Syddanmark",
       "languages": [
         "da"
       ],
@@ -335,7 +397,7 @@
       "favicon": null,
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-07T12:33:47Z",
+      "updatedAt": "2026-12-12T00:42:47Z",
       "streams": [
         {
           "id": "aws_3126f6d3aaa5da55516c",
@@ -354,7 +416,44 @@
             "9c4faca4-07bf-4049-b594-bf079f660890"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-07T12:33:47Z"
+          "lastCheckedAt": "2026-12-12T00:42:47Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_8f6342f6bca80c7a129a",
+      "name": "Charlie Min Efterskole Radio",
+      "country": "DK",
+      "subdivision": "Syddanmark",
+      "languages": [
+        "da"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://charlie.nu/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-12T13:07:34Z",
+      "streams": [
+        {
+          "id": "aws_9408e84fa1418da80e08",
+          "stationId": "awb_8f6342f6bca80c7a129a",
+          "name": "Charlie Min Efterskole Radio",
+          "country": "DK",
+          "url": "https://stream.ocea.dk/radio/b1b81725-203f-4847-88c3-29ad711e8151/3ce3167b-4f45-44ea-b183-a766e9eaab28/320.mp3",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c3de2d7c-d820-42f2-9f4b-fcc737ae2a12"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-12T13:07:44Z"
         }
       ]
     },
@@ -401,7 +500,7 @@
             "DK:charlie-tourist-sydvest"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T16:26:09Z"
+          "lastCheckedAt": "2026-12-12T00:26:27Z"
         }
       ]
     },
@@ -409,7 +508,7 @@
       "id": "awb_1cd56d71010c74661642",
       "name": "Classic 80s Rock",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -423,7 +522,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Classic+80s+Rock&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:21Z",
+      "updatedAt": "2026-12-12T02:34:41Z",
       "streams": [
         {
           "id": "aws_96feac289abba7e4be7c",
@@ -432,7 +531,7 @@
           "country": "DK",
           "url": "https://live-bauerdk.sharp-stream.com/RP32_premium_96.aac",
           "codec": "aac+",
-          "bitrate": 96,
+          "bitrate": 95,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -442,7 +541,7 @@
             "a22fc28c-a5f1-4c9a-a619-841efca71902"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:21Z"
+          "lastCheckedAt": "2026-12-12T02:34:41Z"
         }
       ]
     },
@@ -450,7 +549,7 @@
       "id": "awb_c950c6cff1acb47d6c61",
       "name": "Classic FM",
       "country": "DK",
-      "subdivision": "Vejle",
+      "subdivision": "Syddanmark",
       "languages": [
         "da"
       ],
@@ -468,7 +567,7 @@
       "favicon": "https://classicfm.dk/wp-content/uploads/2024/08/cropped-favicon_classic_fm-180x180.png",
       "type": null,
       "sourceCount": 2,
-      "updatedAt": "2026-01-15T06:09:01Z",
+      "updatedAt": "2026-12-11T21:07:51Z",
       "streams": [
         {
           "id": "aws_6677cbe02cede8e3fa8f",
@@ -487,7 +586,7 @@
             "7a17dda6-45b5-11e8-8919-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T07:09:31Z"
+          "lastCheckedAt": "2026-12-12T01:36:28Z"
         },
         {
           "id": "aws_85fec344f447c6a5b224",
@@ -506,7 +605,7 @@
             "0ce53a14-56cd-4d45-b03b-62bfbeabf04d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T21:42:22Z"
+          "lastCheckedAt": "2026-12-11T21:07:51Z"
         }
       ]
     },
@@ -601,7 +700,7 @@
             "DK:classic-rock-danmark"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T04:01:16Z"
+          "lastCheckedAt": "2026-12-12T00:48:39Z"
         }
       ]
     },
@@ -645,7 +744,7 @@
             "14c0f0ff-3aa6-4e6d-a764-0fad7c365f3c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T07:20:02Z"
+          "lastCheckedAt": "2026-12-12T00:26:32Z"
         }
       ]
     },
@@ -739,7 +838,7 @@
       "id": "awb_f513ecb5650ee95e2348",
       "name": "Danske 80'er Hits",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -753,7 +852,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Danske+80%27er+Hits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:23Z",
+      "updatedAt": "2026-12-11T20:01:15Z",
       "streams": [
         {
           "id": "aws_f5ea53faf97692164c63",
@@ -772,7 +871,7 @@
             "729db5dc-675f-4356-aa1c-128e769a40e2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:23Z"
+          "lastCheckedAt": "2026-12-11T20:01:15Z"
         }
       ]
     },
@@ -780,7 +879,7 @@
       "id": "awb_f803b99069c7a03f22cb",
       "name": "Dansktop Favoritter",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -794,7 +893,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Dansktop+Favoritter&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:20Z",
+      "updatedAt": "2026-12-12T00:37:42Z",
       "streams": [
         {
           "id": "aws_ace3d40ab499c448b50f",
@@ -813,7 +912,7 @@
             "ad0fd70d-f0ef-4b4b-be0b-230237fb33ad"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:20Z"
+          "lastCheckedAt": "2026-12-12T00:37:42Z"
         }
       ]
     },
@@ -821,7 +920,7 @@
       "id": "awb_d953db60a85b8b3d3f48",
       "name": "De Største Filmklassikere",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -835,7 +934,7 @@
       "favicon": "https://ui-avatars.com/api/?name=De+St%C3%B8rste+Filmklassikere&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:21Z",
+      "updatedAt": "2026-12-11T22:39:53Z",
       "streams": [
         {
           "id": "aws_cf9662571a1794d09da4",
@@ -854,7 +953,7 @@
             "7cd3787b-3524-4a29-a8b9-f8be6469e8cf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:21Z"
+          "lastCheckedAt": "2026-12-11T22:39:53Z"
         }
       ]
     },
@@ -903,7 +1002,7 @@
       "id": "awb_ff0901af4ab59321ace5",
       "name": "DR Nyheder",
       "country": "DK",
-      "subdivision": "København",
+      "subdivision": "Hovedstaden",
       "languages": [
         "da"
       ],
@@ -917,7 +1016,7 @@
       "favicon": "http://www.dr.dk/favicon.ico",
       "type": null,
       "sourceCount": 2,
-      "updatedAt": "2026-01-15T03:53:08Z",
+      "updatedAt": "2026-12-11T21:33:05Z",
       "streams": [
         {
           "id": "aws_046ca1a148d5a91378bc",
@@ -955,7 +1054,7 @@
             "4c5b7963-69cf-45f7-b084-f4959c8ecf6a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T22:01:38Z"
+          "lastCheckedAt": "2026-12-11T21:33:05Z"
         }
       ]
     },
@@ -1017,7 +1116,7 @@
             "960f5a18-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T04:41:57Z"
+          "lastCheckedAt": "2026-12-11T20:59:09Z"
         }
       ]
     },
@@ -1100,7 +1199,7 @@
             "960f5af4-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T13:42:56Z"
+          "lastCheckedAt": "2026-12-11T23:31:05Z"
         },
         {
           "id": "aws_432b3a99c68d6aabff09",
@@ -1200,7 +1299,7 @@
             "960f5bcd-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T14:33:56Z"
+          "lastCheckedAt": "2026-12-11T22:58:56Z"
         }
       ]
     },
@@ -1243,7 +1342,7 @@
             "b0f1b100-23b5-4c7b-bdb1-a2c68006d6bf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T06:03:18Z"
+          "lastCheckedAt": "2026-12-12T01:25:12Z"
         }
       ]
     },
@@ -1282,7 +1381,7 @@
             "960f585d-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T08:56:32Z"
+          "lastCheckedAt": "2026-12-11T22:22:35Z"
         },
         {
           "id": "aws_d684b4ac17cfd143c89b",
@@ -1301,7 +1400,7 @@
             "0d31baf5-4dc8-413f-baf5-56af69a5fefa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T09:08:25Z"
+          "lastCheckedAt": "2026-12-11T21:41:07Z"
         }
       ]
     },
@@ -1379,7 +1478,7 @@
             "960f5706-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T22:27:11Z"
+          "lastCheckedAt": "2026-12-12T01:16:25Z"
         },
         {
           "id": "aws_a5c43e2d5c40b3e72e0e",
@@ -1406,7 +1505,7 @@
       "id": "awb_a0ca6f8b17f98d434305",
       "name": "DR P4 Esbjerg (AAC)",
       "country": "DK",
-      "subdivision": "Esbjerg",
+      "subdivision": "Syddanmark",
       "languages": [
         "da"
       ],
@@ -1421,7 +1520,7 @@
       "favicon": "https://www.dr.dk/lyd/_next/static/media/p4.a9a465ed.svg",
       "type": null,
       "sourceCount": 2,
-      "updatedAt": "2026-09-28T14:30:58Z",
+      "updatedAt": "2026-12-11T23:14:37Z",
       "streams": [
         {
           "id": "aws_5ceaa6865b97cc100e2c",
@@ -1459,7 +1558,7 @@
             "aad7a29e-aba5-4b2d-8a18-57ca150cbb65"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T01:56:03Z"
+          "lastCheckedAt": "2026-12-11T23:14:37Z"
         }
       ]
     },
@@ -1499,7 +1598,7 @@
             "960f528a-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T14:20:11Z"
+          "lastCheckedAt": "2026-12-11T23:25:14Z"
         }
       ]
     },
@@ -1538,7 +1637,7 @@
             "0c468b6f-f529-41e9-9dc6-83f687d67d81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T11:02:58Z"
+          "lastCheckedAt": "2026-12-12T00:43:49Z"
         }
       ]
     },
@@ -1635,7 +1734,7 @@
             "3a0e373c-ba86-40a0-8dde-6aff355293ac"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T15:32:08Z"
+          "lastCheckedAt": "2026-12-11T23:11:35Z"
         }
       ]
     },
@@ -1680,7 +1779,7 @@
       "id": "awb_d72ba21d214435d4e95e",
       "name": "DR P4 Midt & Vest",
       "country": "DK",
-      "subdivision": "Holstebro",
+      "subdivision": "Midtjylland",
       "languages": [
         "da"
       ],
@@ -1694,7 +1793,7 @@
       "favicon": "http://www.dr.dk/favicon.ico",
       "type": null,
       "sourceCount": 4,
-      "updatedAt": "2026-08-24",
+      "updatedAt": "2026-12-11T21:07:46Z",
       "streams": [
         {
           "id": "aws_b23731def0d286ebcc34",
@@ -1753,7 +1852,7 @@
             "e8dd0971-1d03-4058-a5b4-44f48cea5e16"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T10:14:37Z"
+          "lastCheckedAt": "2026-12-11T21:07:46Z"
         }
       ]
     },
@@ -1832,7 +1931,7 @@
             "960f5583-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-11T16:44:59Z"
+          "lastCheckedAt": "2026-12-11T22:18:13Z"
         }
       ]
     },
@@ -1871,7 +1970,7 @@
             "a1631bea-d910-4fc2-bc88-a163009484d2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T05:56:19Z"
+          "lastCheckedAt": "2026-12-11T20:06:31Z"
         }
       ]
     },
@@ -1910,7 +2009,7 @@
             "4c288b10-8af2-40ff-8c11-932730a45fc2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T01:17:14Z"
+          "lastCheckedAt": "2026-12-11T23:27:45Z"
         }
       ]
     },
@@ -1949,7 +2048,7 @@
             "9610bbeb-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T21:44:52Z"
+          "lastCheckedAt": "2026-12-12T02:38:54Z"
         }
       ]
     },
@@ -2027,7 +2126,7 @@
             "1def7d71-46ce-45e8-b4f5-e3e3ccc38ee7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T03:17:29Z"
+          "lastCheckedAt": "2026-12-12T01:42:19Z"
         }
       ]
     },
@@ -2066,7 +2165,7 @@
             "960df7a4-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T14:18:04Z"
+          "lastCheckedAt": "2026-12-11T23:32:57Z"
         },
         {
           "id": "aws_ccebba4ca30e5f530093",
@@ -2085,7 +2184,7 @@
             "31b9029e-5ff7-460a-b543-c4f942a436b4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T10:14:42Z"
+          "lastCheckedAt": "2026-12-11T20:49:05Z"
         }
       ]
     },
@@ -2124,7 +2223,7 @@
             "93f651cc-1bfa-466e-aeb0-00ec61bd9ded"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T03:10:11Z"
+          "lastCheckedAt": "2026-12-11T21:37:42Z"
         }
       ]
     },
@@ -2163,7 +2262,7 @@
             "1acd0e04-ea0c-46e8-9d5c-bd7d0233532c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T00:10:47Z"
+          "lastCheckedAt": "2026-12-11T20:13:40Z"
         }
       ]
     },
@@ -2284,7 +2383,7 @@
             "94745bf8-1b99-4260-9bdc-90ef54742e7f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T01:51:06Z"
+          "lastCheckedAt": "2026-12-12T03:37:56Z"
         }
       ]
     },
@@ -2329,7 +2428,7 @@
             "7d49f2cf-253a-4e0d-a781-0d6d3b3eea88"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-06T13:57:23Z"
+          "lastCheckedAt": "2026-12-11T22:48:18Z"
         }
       ]
     },
@@ -2368,7 +2467,7 @@
             "2b50701c-3337-4264-bd4a-92b3973c8786"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T10:11:46Z"
+          "lastCheckedAt": "2026-12-11T21:13:11Z"
         }
       ]
     },
@@ -2450,7 +2549,7 @@
             "65490fd6-c55b-4704-9638-35445a4c4f1a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T06:17:20Z"
+          "lastCheckedAt": "2026-12-11T22:22:29Z"
         }
       ]
     },
@@ -2528,7 +2627,7 @@
             "72efb250-a217-495a-ac1a-2b7f3fc134b5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T01:58:57Z"
+          "lastCheckedAt": "2026-12-11T21:54:37Z"
         }
       ]
     },
@@ -2575,7 +2674,7 @@
       "id": "awb_e06fc89e878122ebd586",
       "name": "dr p5 sjælland",
       "country": "DK",
-      "subdivision": "Zeeland",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -2585,7 +2684,7 @@
       "favicon": null,
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-09-16T09:55:27Z",
+      "updatedAt": "2026-12-12T01:33:06Z",
       "streams": [
         {
           "id": "aws_9c66f6dcba176a44fdfa",
@@ -2604,7 +2703,7 @@
             "66f4f367-07b4-46c2-b564-319260f97122"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T04:42:49Z"
+          "lastCheckedAt": "2026-12-12T01:33:06Z"
         }
       ]
     },
@@ -2643,7 +2742,7 @@
             "cab6fb5c-c9f3-43fd-aa7f-536dab0f1a46"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T12:16:38Z"
+          "lastCheckedAt": "2026-12-11T21:10:07Z"
         }
       ]
     },
@@ -2682,7 +2781,7 @@
             "176bd1f9-0033-46fe-b39a-348ba4e2e7b9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T23:48:29Z"
+          "lastCheckedAt": "2026-12-12T02:09:13Z"
         }
       ]
     },
@@ -2787,7 +2886,7 @@
       "id": "awb_2fc874de22410f9b42a3",
       "name": "DR P6 BEAT (AAC)",
       "country": "DK",
-      "subdivision": null,
+      "subdivision": "Hovedstaden",
       "languages": [
         "da"
       ],
@@ -2799,7 +2898,7 @@
       "favicon": "https://www.dr.dk/lyd/_next/static/media/p6beat.4efb4634.svg",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-01-15T05:36:39Z",
+      "updatedAt": "2026-12-12T00:08:29Z",
       "streams": [
         {
           "id": "aws_65506977ec506357cb46",
@@ -2818,7 +2917,7 @@
             "2d422514-5893-4845-808b-1292447d3144"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T02:45:34Z"
+          "lastCheckedAt": "2026-12-12T00:08:29Z"
         }
       ]
     },
@@ -2863,7 +2962,7 @@
             "9610c01b-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-11T18:39:44Z"
+          "lastCheckedAt": "2026-12-11T22:53:04Z"
         },
         {
           "id": "aws_087743adfa59cde4d213",
@@ -2882,7 +2981,7 @@
             "2cdb7309-4428-4068-a2e2-af5b034cec0f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T05:53:59Z"
+          "lastCheckedAt": "2026-12-11T21:20:25Z"
         }
       ]
     },
@@ -2890,7 +2989,7 @@
       "id": "awb_54e602e585a126a070f3",
       "name": "DR P8 JAZZ (AAC)",
       "country": "DK",
-      "subdivision": null,
+      "subdivision": "Hovedstaden",
       "languages": [
         "da"
       ],
@@ -2904,7 +3003,7 @@
       "favicon": "https://www.dr.dk/lyd/_next/static/media/p8jazz.3748d702.svg",
       "type": null,
       "sourceCount": 2,
-      "updatedAt": "2026-09-28T14:27:27Z",
+      "updatedAt": "2026-12-12T02:54:36Z",
       "streams": [
         {
           "id": "aws_ff93ca1750957c9003b4",
@@ -2923,7 +3022,7 @@
             "9298e58e-3dd2-418c-bd39-6798f59b8b10"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T22:20:55Z"
+          "lastCheckedAt": "2026-12-12T02:54:36Z"
         },
         {
           "id": "aws_c39c330d0d96cdd9782c",
@@ -2987,7 +3086,7 @@
       "id": "awb_3467f3d9f5e8d26b5153",
       "name": "Folkets Radio",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -3001,7 +3100,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Folkets+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:22Z",
+      "updatedAt": "2026-12-11T19:31:44Z",
       "streams": [
         {
           "id": "aws_3bab177fa08562a8f80f",
@@ -3028,7 +3127,7 @@
       "id": "awb_ebe16642ce1180aac5b0",
       "name": "Free FM World - Denmark",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -3042,7 +3141,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Free+FM+World+-+Denmark&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:20Z",
+      "updatedAt": "2026-12-11T21:57:03Z",
       "streams": [
         {
           "id": "aws_ba30a1540e7d1d9c6c54",
@@ -3061,7 +3160,7 @@
             "a9554ba2-4d04-4d7e-844d-b3933f66ad51"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:20Z"
+          "lastCheckedAt": "2026-12-11T21:57:03Z"
         }
       ]
     },
@@ -3227,7 +3326,7 @@
             "DK:globus-guld-country"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T04:52:25Z"
+          "lastCheckedAt": "2026-12-11T22:39:50Z"
         }
       ]
     },
@@ -3272,7 +3371,7 @@
             "DK:globus-guld-jul"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T03:33:49Z"
+          "lastCheckedAt": "2026-12-11T22:18:23Z"
         }
       ]
     },
@@ -3366,7 +3465,7 @@
       "id": "awb_80d8302062e3982f4871",
       "name": "Hits 1 Danmark",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -3380,7 +3479,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Hits+1+Danmark&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:21Z",
+      "updatedAt": "2026-12-12T02:53:13Z",
       "streams": [
         {
           "id": "aws_a1c91a0134d2798233a2",
@@ -3399,7 +3498,7 @@
             "2588a5be-d25f-433f-805b-6b8e361e92ca"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:21Z"
+          "lastCheckedAt": "2026-12-12T02:53:13Z"
         }
       ]
     },
@@ -3407,7 +3506,7 @@
       "id": "awb_443eb20025c6a9e2a773",
       "name": "Julekanalen (Classic FM Jul)",
       "country": "DK",
-      "subdivision": "Danmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -3424,7 +3523,7 @@
       "favicon": "https://classicfm.dk/wp-content/uploads/2024/08/cropped-favicon_classic_fm-180x180.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-11-08T08:57:57Z",
+      "updatedAt": "2026-12-11T20:36:20Z",
       "streams": [
         {
           "id": "aws_559f717dc2ad6d678d70",
@@ -3443,7 +3542,7 @@
             "d181c551-b869-4cf8-b50c-682c34dc0272"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-28T17:10:57Z"
+          "lastCheckedAt": "2026-12-11T20:36:20Z"
         }
       ]
     },
@@ -3480,7 +3579,7 @@
             "961bfd41-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T10:12:35Z"
+          "lastCheckedAt": "2026-12-11T20:35:26Z"
         }
       ]
     },
@@ -3517,7 +3616,7 @@
             "961bfe0e-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T08:40:27Z"
+          "lastCheckedAt": "2026-12-12T02:21:02Z"
         }
       ]
     },
@@ -3572,7 +3671,7 @@
       "id": "awb_d0b030e36feed1d67275",
       "name": "Meditation",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -3586,7 +3685,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Meditation&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:19Z",
+      "updatedAt": "2026-12-12T00:40:35Z",
       "streams": [
         {
           "id": "aws_e07cdc6360f36cc63d4d",
@@ -3595,7 +3694,7 @@
           "country": "DK",
           "url": "https://live-bauerdk.sharp-stream.com/RP12_premium_96.aac",
           "codec": "aac+",
-          "bitrate": 96,
+          "bitrate": 95,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -3605,7 +3704,7 @@
             "f9e1aace-678d-43ff-ac5a-bd27fd54bd06"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:19Z"
+          "lastCheckedAt": "2026-12-12T00:40:35Z"
         }
       ]
     },
@@ -3858,7 +3957,7 @@
       "id": "awb_731b1f6e8c12bda24bcf",
       "name": "Northernsounds",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -3872,7 +3971,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Northernsounds&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:19Z",
+      "updatedAt": "2026-12-12T00:29:25Z",
       "streams": [
         {
           "id": "aws_a682c25c5a70086ffb75",
@@ -3891,7 +3990,7 @@
             "adf91c97-4b41-45b4-8858-05c4abb65949"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:20Z"
+          "lastCheckedAt": "2026-12-12T00:29:25Z"
         }
       ]
     },
@@ -3923,7 +4022,7 @@
           "country": "DK",
           "url": "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac",
           "codec": "aac+",
-          "bitrate": 95,
+          "bitrate": 96,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -3935,7 +4034,7 @@
             "effb3b79-8c7f-41c9-83d4-b7bdc393b937"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T14:11:06Z"
+          "lastCheckedAt": "2026-12-11T21:21:31Z"
         }
       ]
     },
@@ -3988,7 +4087,7 @@
             "43f3f332-d3eb-4dae-b89b-a13148e9a513"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T03:53:02Z"
+          "lastCheckedAt": "2026-12-12T03:23:36Z"
         }
       ]
     },
@@ -3996,7 +4095,7 @@
       "id": "awb_4a4d87bac10bc66c1cdd",
       "name": "PartyRadio.pro",
       "country": "DK",
-      "subdivision": null,
+      "subdivision": "Sjælland",
       "languages": [
         "da"
       ],
@@ -4008,7 +4107,7 @@
       "favicon": "https://stream.partyradio.pro/static/uploads/partyradio/album_art.1785776464.png",
       "type": null,
       "sourceCount": 2,
-      "updatedAt": "2026-11-07T00:31:36Z",
+      "updatedAt": "2026-12-11T20:43:10Z",
       "streams": [
         {
           "id": "aws_379c5a40f0d358dc4118",
@@ -4029,7 +4128,7 @@
             "DK:partyradio-pro"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T10:11:39Z"
+          "lastCheckedAt": "2026-12-11T20:43:10Z"
         }
       ]
     },
@@ -4078,7 +4177,7 @@
       "id": "awb_f5fb02e180d3fa927716",
       "name": "Pop FM - Premium",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -4092,7 +4191,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Pop+FM+-+Premium&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:45Z",
+      "updatedAt": "2026-12-11T21:50:24Z",
       "streams": [
         {
           "id": "aws_08a4af35d3a8af591e8f",
@@ -4101,7 +4200,7 @@
           "country": "DK",
           "url": "https://live-bauerdk.sharp-stream.com/popfm-premium_96.aac",
           "codec": "aac+",
-          "bitrate": 96,
+          "bitrate": 95,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -4111,7 +4210,7 @@
             "214f0330-2483-478f-91ca-3fc99df7e0d8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:45Z"
+          "lastCheckedAt": "2026-12-11T21:50:24Z"
         }
       ]
     },
@@ -4119,7 +4218,7 @@
       "id": "awb_eb6c1ed6da167286b7f8",
       "name": "POP FM 80er",
       "country": "DK",
-      "subdivision": "Copenhagen",
+      "subdivision": "Hovedstaden",
       "languages": [
         "da"
       ],
@@ -4136,7 +4235,7 @@
       "favicon": "https://static.mytuner.mobi/media/tvos_radios/hmpru8q4znst.jpg",
       "type": null,
       "sourceCount": 2,
-      "updatedAt": "2026-08-24",
+      "updatedAt": "2026-12-11T23:39:56Z",
       "streams": [
         {
           "id": "aws_516272acb11e1a7f05a6",
@@ -4157,7 +4256,7 @@
             "d5080e47-531e-4871-a4c2-bd98ba726311"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T13:34:10Z"
+          "lastCheckedAt": "2026-12-11T23:39:57Z"
         }
       ]
     },
@@ -4246,7 +4345,7 @@
             "1a0b0f6c-23d2-42ab-9525-32f878a36b7f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T07:30:41Z"
+          "lastCheckedAt": "2026-12-11T22:01:29Z"
         }
       ]
     },
@@ -4415,7 +4514,7 @@
       "id": "awb_208f15951aaeac1ff79b",
       "name": "Radio 10FM",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -4429,7 +4528,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Radio+10FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:44Z",
+      "updatedAt": "2026-12-12T00:20:37Z",
       "streams": [
         {
           "id": "aws_b898c411db3e8f82ca6f",
@@ -4448,7 +4547,7 @@
             "8a7712ee-8aae-4edf-bba7-4e991838fa5f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:45Z"
+          "lastCheckedAt": "2026-12-12T00:20:38Z"
         }
       ]
     },
@@ -4510,7 +4609,7 @@
             "DK:radio-abc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T13:38:30Z"
+          "lastCheckedAt": "2026-12-11T20:47:05Z"
         }
       ]
     },
@@ -4547,7 +4646,7 @@
             "371c0687-f877-4c9c-b538-d759fc0793d7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T04:12:14Z"
+          "lastCheckedAt": "2026-12-11T20:02:17Z"
         }
       ]
     },
@@ -4592,7 +4691,7 @@
       "id": "awb_00220d7a1f68fd34d672",
       "name": "Radio Dexter",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -4606,7 +4705,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Radio+Dexter&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:45Z",
+      "updatedAt": "2026-12-12T02:26:59Z",
       "streams": [
         {
           "id": "aws_2e30f8d4e36864df6ddf",
@@ -4625,7 +4724,7 @@
             "1366027e-42fa-4b18-a82d-710f1272e60a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:45Z"
+          "lastCheckedAt": "2026-12-12T02:26:59Z"
         }
       ]
     },
@@ -4678,7 +4777,7 @@
       "id": "awb_49baaf23c09b2aef6b1f",
       "name": "Radio Faaborg Classic 24/7",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -4692,7 +4791,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Radio+Faaborg+Classic+24%2F7&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:46Z",
+      "updatedAt": "2026-12-12T01:06:05Z",
       "streams": [
         {
           "id": "aws_9b1d5ece7e4fd5a2421d",
@@ -4711,7 +4810,7 @@
             "31bd1485-4e33-4bb1-8bb7-f25018f79d4d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:46Z"
+          "lastCheckedAt": "2026-12-12T01:06:05Z"
         }
       ]
     },
@@ -4902,7 +5001,7 @@
       "id": "awb_eacb9e53b7dad861d710",
       "name": "Radio Jazz",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -4916,7 +5015,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Radio+Jazz&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:43Z",
+      "updatedAt": "2026-12-11T20:37:34Z",
       "streams": [
         {
           "id": "aws_09a69aef62c52adaff35",
@@ -4935,7 +5034,7 @@
             "321a5433-2adc-4bf0-8c9c-e6a02fc5c315"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:43Z"
+          "lastCheckedAt": "2026-12-11T20:37:34Z"
         }
       ]
     },
@@ -5013,7 +5112,7 @@
             "960df605-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T03:09:21Z"
+          "lastCheckedAt": "2026-12-12T00:06:08Z"
         }
       ]
     },
@@ -5021,7 +5120,7 @@
       "id": "awb_a41f756df2e086698c58",
       "name": "Radio Marlab",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -5035,7 +5134,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Radio+Marlab&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:46Z",
+      "updatedAt": "2026-12-11T19:26:28Z",
       "streams": [
         {
           "id": "aws_1726f53e9293cd3dedac",
@@ -5133,7 +5232,7 @@
             "962b031f-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T04:42:46Z"
+          "lastCheckedAt": "2026-12-11T22:47:30Z"
         },
         {
           "id": "aws_9eae13b887d2cb82b9be",
@@ -5154,7 +5253,7 @@
             "DK:radio-playback"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T05:25:08Z"
+          "lastCheckedAt": "2026-12-11T19:50:28Z"
         }
       ]
     },
@@ -5162,7 +5261,7 @@
       "id": "awb_6b8977045272a5f6cadb",
       "name": "Radio Silkeborg",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -5176,7 +5275,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Radio+Silkeborg&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:45Z",
+      "updatedAt": "2026-12-12T02:57:20Z",
       "streams": [
         {
           "id": "aws_8414493e953700b643a7",
@@ -5185,7 +5284,7 @@
           "country": "DK",
           "url": "https://radioserver.dk/silkeborg",
           "codec": "mp3",
-          "bitrate": 128,
+          "bitrate": 256,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -5195,7 +5294,7 @@
             "2f72bf9f-ec15-4de9-a04d-c00c9532fdca"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:45Z"
+          "lastCheckedAt": "2026-12-12T02:57:20Z"
         }
       ]
     },
@@ -5285,7 +5384,7 @@
       "id": "awb_7ccd59d2ff5004b4e98f",
       "name": "Radio Soft",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -5299,7 +5398,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Radio+Soft&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:43Z",
+      "updatedAt": "2026-12-11T23:58:05Z",
       "streams": [
         {
           "id": "aws_68c651be3e6fdd9ce791",
@@ -5318,7 +5417,7 @@
             "4d5e8076-26f3-4a85-ac1a-f07971598722"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:43Z"
+          "lastCheckedAt": "2026-12-11T23:58:06Z"
         }
       ]
     },
@@ -5451,7 +5550,7 @@
       "id": "awb_c37c63657f23744527af",
       "name": "Radio Viborg",
       "country": "DK",
-      "subdivision": "Viborg",
+      "subdivision": "Midtjylland",
       "languages": [
         "da"
       ],
@@ -5468,7 +5567,7 @@
       "favicon": "https://radioviborg.dk/wp-content/uploads/2017/09/cropped-favicon-180x180.png",
       "type": null,
       "sourceCount": 2,
-      "updatedAt": "2026-08-24",
+      "updatedAt": "2026-12-11T22:13:58Z",
       "streams": [
         {
           "id": "aws_943ce7456790875b908d",
@@ -5489,7 +5588,7 @@
             "a401551f-88a3-400c-9f02-2bfb592a1ae0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T22:48:30Z"
+          "lastCheckedAt": "2026-12-11T22:13:58Z"
         }
       ]
     },
@@ -5619,7 +5718,7 @@
             "6397fc3c-fca0-11e9-bbf2-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T11:20:36Z"
+          "lastCheckedAt": "2026-12-11T21:32:10Z"
         }
       ]
     },
@@ -5659,7 +5758,7 @@
             "81b665cb-7867-48f3-92a7-968acbf5ae06"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T03:43:51Z"
+          "lastCheckedAt": "2026-12-12T03:02:37Z"
         }
       ]
     },
@@ -5837,7 +5936,7 @@
             "1bcec07c-48df-11e8-b1b0-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T06:20:35Z"
+          "lastCheckedAt": "2026-12-11T23:17:51Z"
         }
       ]
     },
@@ -5880,7 +5979,7 @@
             "f5345ab1-45b3-11e8-8919-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T02:54:41Z"
+          "lastCheckedAt": "2026-12-11T21:20:24Z"
         },
         {
           "id": "aws_8992f986b82736b05c05",
@@ -5950,7 +6049,7 @@
       "id": "awb_e79ec0a6030fade8b2b2",
       "name": "The Lake Radio",
       "country": "DK",
-      "subdivision": "Copenhagen",
+      "subdivision": "Hovedstaden",
       "languages": [
         "da",
         "en"
@@ -5965,7 +6064,7 @@
       "favicon": "http://thelakeradio.com/favicon.ico",
       "type": null,
       "sourceCount": 2,
-      "updatedAt": "2026-07-01T00:13:45Z",
+      "updatedAt": "2026-12-11T22:48:15Z",
       "streams": [
         {
           "id": "aws_e5963bc0b49a0a8d3be8",
@@ -5984,7 +6083,7 @@
             "4821c495-7c75-11e9-aa30-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T07:49:58Z"
+          "lastCheckedAt": "2026-12-11T21:10:00Z"
         },
         {
           "id": "aws_03e0b6b7a3139405b8bd",
@@ -6003,7 +6102,7 @@
             "c076addc-ad49-4b3d-8fc9-8c8db787e4fa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T08:16:55Z"
+          "lastCheckedAt": "2026-12-11T22:48:16Z"
         }
       ]
     },
@@ -6089,7 +6188,7 @@
       "id": "awb_9f4df83e53c42bd570f1",
       "name": "TNT Radio",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -6103,7 +6202,7 @@
       "favicon": "https://ui-avatars.com/api/?name=TNT+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:44Z",
+      "updatedAt": "2026-12-11T22:06:26Z",
       "streams": [
         {
           "id": "aws_e789914efa434158db96",
@@ -6122,7 +6221,7 @@
             "a0fdffe6-e283-41ae-a198-5a94e6348708"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:44Z"
+          "lastCheckedAt": "2026-12-11T22:06:26Z"
         }
       ]
     },
@@ -6163,7 +6262,7 @@
             "51720211-d1ed-4e1e-bf63-bb56c9d4843f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-29T12:10:35Z"
+          "lastCheckedAt": "2026-12-11T20:54:55Z"
         }
       ]
     },
@@ -6171,7 +6270,7 @@
       "id": "awb_c778f7dc238f959e5a9c",
       "name": "Valentines Radio",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -6185,7 +6284,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Valentines+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:46Z",
+      "updatedAt": "2026-12-12T02:05:37Z",
       "streams": [
         {
           "id": "aws_0c3828e2abf571f51768",
@@ -6204,7 +6303,7 @@
             "b882842d-4e5b-4044-943e-e32484761a18"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:46Z"
+          "lastCheckedAt": "2026-12-12T02:05:37Z"
         }
       ]
     },
@@ -6248,7 +6347,7 @@
             "7a91980e-b725-4460-8e6f-a494d23db5cf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T11:12:56Z"
+          "lastCheckedAt": "2026-12-12T02:58:54Z"
         }
       ]
     },
@@ -6287,7 +6386,7 @@
             "a3e3aed5-9adb-4fc9-baae-0e0f3b09d50f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T01:07:28Z"
+          "lastCheckedAt": "2026-12-12T00:29:24Z"
         }
       ]
     },
@@ -6372,7 +6471,7 @@
             "067fd720-6c67-11ea-b1cf-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T08:19:52Z"
+          "lastCheckedAt": "2026-12-11T23:51:02Z"
         }
       ]
     },
@@ -6380,7 +6479,7 @@
       "id": "awb_79e97efaf81610d96c63",
       "name": "VIPradio One World",
       "country": "DK",
-      "subdivision": "Denmark",
+      "subdivision": null,
       "languages": [
         "da"
       ],
@@ -6394,7 +6493,7 @@
       "favicon": "https://ui-avatars.com/api/?name=VIPradio+One+World&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-01T14:56:45Z",
+      "updatedAt": "2026-12-12T00:06:10Z",
       "streams": [
         {
           "id": "aws_25e3aaf7e89a9781c718",
@@ -6413,7 +6512,7 @@
             "3894cf0d-c96b-413b-ab23-9bcb164d38d9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T14:56:45Z"
+          "lastCheckedAt": "2026-12-12T00:06:10Z"
         }
       ]
     },
@@ -6463,7 +6562,7 @@
       "id": "awb_4944e9ebf11ab8da75bb",
       "name": "Radio Fusión Alternativa",
       "country": "GL",
-      "subdivision": "Greenland",
+      "subdivision": null,
       "languages": [
         "da",
         "kl"
@@ -6478,7 +6577,7 @@
       "favicon": "https://ui-avatars.com/api/?name=Radio+Fusi%C3%B3n+Alternativa&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-02T14:00:23Z",
+      "updatedAt": "2026-12-12T00:20:36Z",
       "streams": [
         {
           "id": "aws_05399209aec3bdb9d8ae",
@@ -6497,7 +6596,7 @@
             "30833189-822f-4841-884f-b4ec13e67d3b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T14:00:23Z"
+          "lastCheckedAt": "2026-12-12T00:20:36Z"
         }
       ]
     },
@@ -6505,7 +6604,7 @@
       "id": "awb_fa723a5923d31e323bbe",
       "name": "DansBandsRadio.se",
       "country": "SE",
-      "subdivision": "Skåne",
+      "subdivision": "Skåne län [SE-12]",
       "languages": [
         "da",
         "en",
@@ -6530,7 +6629,7 @@
       "favicon": "https://dansbandsradio.se/images/dbr2.png",
       "type": null,
       "sourceCount": 3,
-      "updatedAt": "2026-12-11T15:48:44Z",
+      "updatedAt": "2026-12-11T21:10:01Z",
       "streams": [
         {
           "id": "aws_56c85297ce570e1cc2c2",
@@ -6551,7 +6650,7 @@
             "SE:dansbandsradio-se"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T09:30:38Z"
+          "lastCheckedAt": "2026-12-11T21:10:02Z"
         },
         {
           "id": "aws_5a72116b4cbed7128587",
@@ -6628,7 +6727,7 @@
             "fe7677ae-c00f-46f8-a8e2-53202159f348"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-01T19:58:35Z"
+          "lastCheckedAt": "2026-12-11T20:49:13Z"
         }
       ]
     },
@@ -6665,7 +6764,7 @@
             "6c4fb4f7-e52a-11e9-a96c-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-02T09:13:27Z"
+          "lastCheckedAt": "2026-12-11T23:21:29Z"
         }
       ]
     }

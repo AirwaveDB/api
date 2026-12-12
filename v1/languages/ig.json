@@ -1,6 +1,6 @@
 {
   "code": "ig",
-  "stationCount": 4,
+  "stationCount": 5,
   "stations": [
     {
       "id": "awb_5ea3a90e317b14893a1b",
@@ -29,7 +29,7 @@
       "favicon": "https://1radio.ng/assets/img/logo/favicon.png",
       "type": null,
       "sourceCount": 2,
-      "updatedAt": "2026-11-11T23:56:33Z",
+      "updatedAt": "2026-12-11T19:28:17Z",
       "streams": [
         {
           "id": "aws_6f24fbda4c20bba73ef4",
@@ -55,10 +55,61 @@
       ]
     },
     {
+      "id": "awb_a300756820475a8e7034",
+      "name": "Netfirms Radio Live",
+      "country": "NG",
+      "subdivision": "Lagos",
+      "languages": [
+        "en",
+        "fr",
+        "ha",
+        "ig",
+        "yo"
+      ],
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "business",
+        "education",
+        "entertainment",
+        "markets",
+        "music",
+        "news",
+        "religion"
+      ],
+      "homepage": "https://radio.nea.ng/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-12T07:48:26Z",
+      "streams": [
+        {
+          "id": "aws_a4afcf318ace4ce79919",
+          "stationId": "awb_a300756820475a8e7034",
+          "name": "Netfirms Radio Live",
+          "country": "NG",
+          "url": "https://stream.zeno.fm/varmm92p7x8uv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6ac45ba4-971d-4ff5-9616-eb1426f79d7a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-12T07:48:29Z"
+        }
+      ]
+    },
+    {
       "id": "awb_ca51c82c8fa6e1c33322",
       "name": "Obi Kwankwaso Network",
       "country": "NG",
-      "subdivision": "FCT",
+      "subdivision": null,
       "languages": [
         "en",
         "ha",
@@ -72,7 +123,7 @@
       "favicon": "https://ngx.1network.com.ng/logos/radio/radio-06.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-11-24T21:03:54Z",
+      "updatedAt": "2026-12-11T19:30:46Z",
       "streams": [
         {
           "id": "aws_19eb8ad3b920e6e121ec",
@@ -99,7 +150,7 @@
       "id": "awb_85ee8bfde6e12c87ab53",
       "name": "Voice of Hope Africa",
       "country": "NG",
-      "subdivision": "imo",
+      "subdivision": "Imo",
       "languages": [
         "en",
         "ig"
@@ -114,7 +165,7 @@
       "favicon": "https://on.voha-radio.com.ng/logo.png",
       "type": "community",
       "sourceCount": 1,
-      "updatedAt": "2026-11-03T21:49:04Z",
+      "updatedAt": "2026-12-12T00:43:43Z",
       "streams": [
         {
           "id": "aws_c9446c4201eae6da2cf3",
@@ -133,7 +184,7 @@
             "04185e68-7262-42c3-9956-482574f141b8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-11-28T22:12:11Z"
+          "lastCheckedAt": "2026-12-12T00:43:44Z"
         }
       ]
     },
