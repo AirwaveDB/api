@@ -1,12 +1,15 @@
 #!/usr/bin/env node
+import { execFile } from 'node:child_process';
 import { mkdir, rm, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { promisify } from 'node:util';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'v1');
 const USER_AGENT = 'AirwaveDB-api/1.5 (+https://github.com/AirwaveDB/api)';
 const TIMEOUT_MS = 20_000;
+const run = promisify(execFile);
 const pretty = (value) => JSON.stringify(value, null, 2) + '\n';
 
 async function getJson(url) {
@@ -25,11 +28,26 @@ async function getArray(url) {
 }
 
 async function resolveMainSha(repo) {
-  const value = await getJson(`https://api.github.com/repos/AirwaveDB/${repo}/commits/main`);
-  if (!/^[0-9a-f]{40}$/.test(value?.sha || '')) {
+  // Git's ref advertisement avoids the shared unauthenticated REST quota on
+  // hosted runners. Never fall back to fetching raw files from a moving branch.
+  const { stdout } = await run('git', [
+    'ls-remote', '--exit-code', '--refs', `https://github.com/AirwaveDB/${repo}.git`, 'refs/heads/main',
+  ], { timeout: TIMEOUT_MS, env: { ...process.env, GIT_TERMINAL_PROMPT: '0' } });
+  const sha = /^([0-9a-f]{40})\trefs\/heads\/main$/.exec(stdout.trimEnd())?.[1];
+  if (!sha || /^0+$/.test(sha)) {
     throw new Error(`Could not resolve immutable main commit for AirwaveDB/${repo}`);
   }
-  return value.sha;
+  return sha;
+}
+
+function snapshotTime(value, field) {
+  // Both canonical generators use Date#toISOString. Round-trip to reject
+  // impossible calendar dates that Date.parse silently normalizes.
+  const time = typeof value === 'string' ? Date.parse(value) : NaN;
+  if (!Number.isFinite(time) || new Date(time).toISOString() !== value) {
+    throw new Error(`Invalid source snapshot timestamp: ${field}`);
+  }
+  return time;
 }
 
 function addTo(map, key, value) {
@@ -60,14 +78,17 @@ async function main() {
   if (Number(streamIndex.schemaVersion) !== 1) {
     throw new Error(`Unsupported streams schema version: ${streamIndex.schemaVersion}`);
   }
-  if (!dbIndex.generatedAt || !streamIndex.generatedAt || !streamIndex.databaseGeneratedAt) {
-    throw new Error('Source indexes are missing required snapshot timestamps');
-  }
+  const databaseTime = snapshotTime(dbIndex.generatedAt, 'database.generatedAt');
+  const streamsTime = snapshotTime(streamIndex.generatedAt, 'streams.generatedAt');
+  snapshotTime(streamIndex.databaseGeneratedAt, 'streams.databaseGeneratedAt');
   if (streamIndex.databaseGeneratedAt !== dbIndex.generatedAt) {
     throw new Error(
       `Source snapshots are inconsistent: streams were built from database ${streamIndex.databaseGeneratedAt}, ` +
       `but pinned database ${databaseCommit.slice(0, 12)} contains ${dbIndex.generatedAt}`,
     );
+  }
+  if (streamsTime < databaseTime) {
+    throw new Error('Source snapshots are inconsistent: streams predate their database');
   }
 
   const streamCountries = new Set((streamIndex.countries || []).map((item) => item.code));

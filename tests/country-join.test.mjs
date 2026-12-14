@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { spawnSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { copyFile, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
@@ -9,8 +9,6 @@ import test from 'node:test';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const FETCH_MOCK = join(ROOT, 'tests', 'support', 'offline-fetch.mjs');
-const DATABASE_SHA = 'd'.repeat(40);
-const STREAMS_SHA = 'e'.repeat(40);
 const GENERATED_AT = '2026-12-03T00:31:57.700Z';
 const DANCE_ID = 'awb_12f4d75fe91165f196d0';
 const RETRO_ID = 'awb_79a9e8272fa6b4410b75';
@@ -39,7 +37,10 @@ function makeStream(station, index, overrides = {}) {
 // This is a downstream contract fixture, not a replacement for testing the
 // database generator. Its broken form reproduces the six production errors;
 // its canonical form specifies the input contract that database must produce.
-function responses({ broken = false, mismatchedSnapshot = false } = {}) {
+function responses(databaseSha, streamsSha, {
+  broken = false, mismatchedSnapshot = false,
+  databaseTime = GENERATED_AT, streamsTime = '2026-12-03T02:34:00.000Z',
+} = {}) {
   const stations = [
     makeStation('awb_aaaaaaaaaaaaaaaaaaaa', 'DE', 'German control', ['de']),
     makeStation('awb_bbbbbbbbbbbbbbbbbbbb', 'HU', 'Hungarian control', ['hu']),
@@ -66,17 +67,15 @@ function responses({ broken = false, mismatchedSnapshot = false } = {}) {
   const countries = ['DE', 'HU', 'ZZ'].map((code) => ({
     code, stationCount: stations.filter((item) => item.country === code).length,
   }));
-  const db = `https://raw.githubusercontent.com/AirwaveDB/database/${DATABASE_SHA}/data`;
-  const st = `https://raw.githubusercontent.com/AirwaveDB/streams/${STREAMS_SHA}/data`;
+  const db = `https://raw.githubusercontent.com/AirwaveDB/database/${databaseSha}/data`;
+  const st = `https://raw.githubusercontent.com/AirwaveDB/streams/${streamsSha}/data`;
   const result = {
-    'https://api.github.com/repos/AirwaveDB/database/commits/main': { sha: DATABASE_SHA },
-    'https://api.github.com/repos/AirwaveDB/streams/commits/main': { sha: STREAMS_SHA },
     [`${db}/index.json`]: {
-      schemaVersion: 1, generatedAt: GENERATED_AT, stationCount: stations.length, countries,
+      schemaVersion: 1, generatedAt: databaseTime, stationCount: stations.length, countries,
     },
     [`${st}/index.json`]: {
-      schemaVersion: 1, generatedAt: '2026-12-03T02:34:00.000Z',
-      databaseGeneratedAt: mismatchedSnapshot ? '2026-12-02T00:00:00.000Z' : GENERATED_AT,
+      schemaVersion: 1, generatedAt: streamsTime,
+      databaseGeneratedAt: mismatchedSnapshot ? '2026-12-02T00:00:00.000Z' : databaseTime,
       streamCount: streams.length, idStrategy: 'source-provenance-v1',
       countries: countries.map(({ code }) => ({ code, streamCount: streams.filter((item) => item.country === code).length })),
     },
@@ -101,15 +100,33 @@ async function fixture(t, options) {
   for (const name of ['build.mjs', 'build-language-aliases.mjs', 'validate.mjs', 'validate-language-aliases.mjs']) {
     await copyFile(join(ROOT, 'scripts', name), join(root, 'scripts', name));
   }
-  const data = responses(options);
+  // Exercise the real git ls-remote command against isolated, file-only repos.
+  // No HTTP ref lookup (including the formerly rate-limited REST API) is mocked.
+  const env = {
+    ...Object.fromEntries(Object.entries(process.env).filter(([key]) => !key.startsWith('GIT_'))),
+    GIT_CONFIG_NOSYSTEM: '1', GIT_CONFIG_GLOBAL: join(root, 'empty.gitconfig'),
+    GIT_ALLOW_PROTOCOL: 'file', GIT_CONFIG_COUNT: '1',
+    GIT_CONFIG_KEY_0: `url.${pathToFileURL(root).href}/.insteadOf`,
+    GIT_CONFIG_VALUE_0: 'https://github.com/AirwaveDB/',
+  };
+  const git = (...args) => execFileSync('git', args, { env, cwd: root, encoding: 'utf8' }).trim();
+  function source(repo) {
+    git('init', '-q', '--initial-branch=main', '--object-format=sha1', repo);
+    git('-C', repo, '-c', 'user.name=Fixture', '-c', 'user.email=fixture@example.test',
+      'commit', '-q', '--allow-empty', '-m', repo);
+    return git('-C', repo, 'rev-parse', 'HEAD');
+  }
+  const databaseSha = source('database.git');
+  const streamsSha = source('streams.git');
+  const data = responses(databaseSha, streamsSha, options);
   const responsePath = join(root, 'responses.json');
   await writeFile(responsePath, JSON.stringify(data.result));
   const run = (script) => spawnSync(process.execPath, ['--import', FETCH_MOCK, join(root, 'scripts', script)], {
     cwd: root, encoding: 'utf8', timeout: 30_000, maxBuffer: 1024 * 1024,
-    env: { ...process.env, AIRWAVEDB_TEST_RESPONSES: responsePath },
+    env: { ...env, AIRWAVEDB_TEST_RESPONSES: responsePath },
   });
   const read = async (name) => JSON.parse(await readFile(join(root, 'v1', name), 'utf8'));
-  return { root, ...data, run, read };
+  return { root, ...data, run, read, git, databaseSha, streamsSha };
 }
 
 function success(result) {
@@ -153,8 +170,8 @@ test('canonical country inputs preserve the public API and all joined stream set
     assert.equal(index.stationCount, 4);
     assert.equal(index.streamCount, 11);
     assert.equal(index.languageAliasCount, 3);
-    assert.equal(index.sourceSnapshots.database.commit, DATABASE_SHA);
-    assert.equal(index.sourceSnapshots.streams.commit, STREAMS_SHA);
+    assert.equal(index.sourceSnapshots.database.commit, f.databaseSha);
+    assert.equal(index.sourceSnapshots.streams.commit, f.streamsSha);
   });
 
   await t.test('country, station, category, language and alias joins contain all endpoints', async () => {
@@ -248,3 +265,31 @@ test('a mismatched database snapshot is still rejected before output is written'
   assert.match(result.stderr, /Source snapshots are inconsistent/);
   await assert.rejects(readFile(join(f.root, 'v1', 'index.json')), { code: 'ENOENT' });
 });
+
+test('a missing main branch cannot fall back to HEAD, a tag, or mutable source URLs', async (t) => {
+  const f = await fixture(t);
+  f.git('-C', 'streams.git', 'branch', '-m', 'other');
+  f.git('-C', 'streams.git', 'tag', 'main');
+  const result = f.run('build.mjs');
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /git ls-remote.*streams\.git refs\/heads\/main/);
+  assert.doesNotMatch(result.stderr, /Unmocked request/);
+  await assert.rejects(readFile(join(f.root, 'v1', 'index.json')), { code: 'ENOENT' });
+});
+
+for (const [name, options, message] of [
+  ['equal but invalid dates', { databaseTime: '2026-02-30T00:00:00.000Z' }, /Invalid source snapshot timestamp: database.generatedAt/],
+  ['non-string dates', { streamsTime: 1 }, /Invalid source snapshot timestamp: streams.generatedAt/],
+  ['missing dates', { streamsTime: null }, /Invalid source snapshot timestamp: streams.generatedAt/],
+  ['streams older than the database', { streamsTime: '2026-12-02T00:00:00.000Z' }, /streams predate/],
+]) {
+  test(`${name} leave a previous build untouched`, async (t) => {
+    const f = await fixture(t, options);
+    await mkdir(join(f.root, 'v1'));
+    await writeFile(join(f.root, 'v1', 'index.json'), '{"previous":true}');
+    const result = f.run('build.mjs');
+    assert.equal(result.status, 1);
+    assert.match(result.stderr, message);
+    assert.deepEqual(await f.read('index.json'), { previous: true });
+  });
+}
