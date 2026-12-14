@@ -1,8 +1,68 @@
 {
   "code": "pan",
   "canonicalCode": "pa",
-  "stationCount": 1,
+  "stationCount": 2,
   "stations": [
+    {
+      "id": "awb_9ba15c51a8ec9dbfb169",
+      "name": "Oye Radio",
+      "country": "AU",
+      "subdivision": "Queensland",
+      "languages": [
+        "bn",
+        "en",
+        "hi",
+        "kn",
+        "ml",
+        "pa",
+        "ta",
+        "te"
+      ],
+      "categories": [
+        "news",
+        "talk"
+      ],
+      "tags": [
+        "australia",
+        "bhajan",
+        "bollywood",
+        "brisbane",
+        "desi",
+        "indian",
+        "kollywood",
+        "multilingual",
+        "news",
+        "punjabi",
+        "talk",
+        "tollywood"
+      ],
+      "homepage": "https://oye.radio/",
+      "favicon": "https://oye.radio/wp-content/uploads/2022/07/cropped-Oye-radio-logo-270x270.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-13T23:31:34Z",
+      "streams": [
+        {
+          "id": "aws_2144295707808956539a",
+          "stationId": "awb_9ba15c51a8ec9dbfb169",
+          "name": "Oye Radio",
+          "country": "AU",
+          "url": "https://stream.oye.radio/listen/oye_radio/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "022ee200-6337-418d-b497-530fb365191e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-13T23:31:34Z"
+        }
+      ]
+    },
     {
       "id": "awb_25359bd5f6e990357c33",
       "name": "Translation of the Quran in Punjabi",
@@ -44,7 +104,7 @@
             "b94e8e4f-2784-4374-a5c4-64193a38da4c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-11T22:55:09Z"
+          "lastCheckedAt": "2026-12-13T23:56:57Z"
         }
       ]
     }
