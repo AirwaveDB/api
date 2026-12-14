@@ -23,7 +23,8 @@ async function asset(env, path, request) {
   if (response.status === 404) return notFound(request.method);
   const headers = new Headers(response.headers);
   headers.set('access-control-allow-origin', '*');
-  headers.set('cache-control', 'public, max-age=300');
+  headers.set('cache-control', response.status >= 500 ? 'no-store' : 'public, max-age=300');
+  if (path.endsWith('.ndjson') && response.ok) headers.set('content-type', 'application/x-ndjson');
   headers.set('x-content-type-options', 'nosniff');
   return new Response(response.body, { status: response.status, headers });
 }

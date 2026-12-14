@@ -1,9 +1,13 @@
 name = "airwavedb-api"
-main = "src/worker.js"
+main = "src/deploy.js"
 compatibility_date = "2026-10-13"
 workers_dev = true
 
+[build]
+command = "node scripts/prepare-worker-assets.mjs"
+watch_dir = ["v1", "scripts/prepare-worker-assets.mjs"]
+
 [assets]
-directory = "./v1"
+directory = "./.worker-assets/files"
 binding = "ASSETS"
 run_worker_first = true
