@@ -1668,7 +1668,7 @@
           "59ccd101-c9a6-4429-8b0f-3dd764f3ac32"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:22:57Z"
+        "lastCheckedAt": "2026-12-17T09:23:06Z"
       }
     ]
   },
@@ -2460,7 +2460,7 @@
           "a1b4c1ac-9164-49be-8524-b4a7c42647a5"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T15:14:28Z"
+        "lastCheckedAt": "2026-12-16T15:14:41Z"
       },
       {
         "id": "aws_db3705989b5419e79281",
@@ -2949,7 +2949,7 @@
           "659cfb96-86e3-4abf-a256-6fe30ebde19a"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:53:52Z"
+        "lastCheckedAt": "2026-12-17T09:57:25Z"
       }
     ]
   },
@@ -4772,7 +4772,7 @@
         "stationId": "awb_29bbde7d3632f3d27ea7",
         "name": "Radio 50/50",
         "country": "FR",
-        "url": "http://stream.radio5050.com/",
+        "url": "http://stream.radio5050.com/stream",
         "codec": "aac",
         "bitrate": 128,
         "protocol": "http",
@@ -4784,7 +4784,7 @@
           "76aad6ab-167e-43e1-8bed-81fb82543969"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:46:38Z"
+        "lastCheckedAt": "2026-12-17T09:56:13Z"
       },
       {
         "id": "aws_408f1b428d197fde3a2c",
@@ -4977,7 +4977,52 @@
           "2dd9ec68-b0e7-47c8-bc52-86579a8de0af"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:44:50Z"
+        "lastCheckedAt": "2026-12-17T09:47:44Z"
+      }
+    ]
+  },
+  "awb_29a896b5d6fd7e8aed2c": {
+    "id": "awb_29a896b5d6fd7e8aed2c",
+    "name": "LDC Radio 97.8FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "electronic"
+    ],
+    "tags": [
+      "community radio",
+      "dance",
+      "drum and bass",
+      "house"
+    ],
+    "homepage": "https://ldcradio.co.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/ldc-radio.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:45Z",
+    "streams": [
+      {
+        "id": "aws_b7d6a5543b4603a3b80f",
+        "stationId": "awb_29a896b5d6fd7e8aed2c",
+        "name": "LDC Radio 97.8FM",
+        "country": "GB",
+        "url": "https://stream.ldcradio.co.uk/radio/8000/aac2",
+        "codec": "aac+",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "60caa2bd-4dac-4511-8d24-e9c7803bdc41"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T07:40:10Z"
       }
     ]
   },
@@ -6163,6 +6208,54 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-15T11:04:59Z"
+      }
+    ]
+  },
+  "awb_29a4d5ba6f29d62edef4": {
+    "id": "awb_29a4d5ba6f29d62edef4",
+    "name": "Radio Freccia",
+    "country": "IT",
+    "subdivision": "Lombardia",
+    "languages": [
+      "it"
+    ],
+    "categories": [
+      "pop",
+      "punk",
+      "rock"
+    ],
+    "tags": [
+      "alternative rock",
+      "classic rock",
+      "pop rock",
+      "punk rock",
+      "rock",
+      "soft rock"
+    ],
+    "homepage": "https://radiofreccia.rtl.it/",
+    "favicon": "https://radiofreccia.rtl.it/favicon-96x96.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T19:29:23Z",
+    "streams": [
+      {
+        "id": "aws_04b251943a405b0ea940",
+        "stationId": "awb_29a4d5ba6f29d62edef4",
+        "name": "Radio Freccia",
+        "country": "IT",
+        "url": "https://streamingv2.shoutcast.com/radiofreccia",
+        "codec": "mp3",
+        "bitrate": 256,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "06a73bd2-d95d-4292-b54c-129b12cbda6c"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-16T19:29:35Z"
       }
     ]
   },
@@ -10446,7 +10539,7 @@
           "6a9dc55e-7992-4821-967c-9498d6182b35"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T22:25:32Z"
+        "lastCheckedAt": "2026-12-16T22:25:41Z"
       }
     ]
   },

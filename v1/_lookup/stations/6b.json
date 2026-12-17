@@ -1270,7 +1270,7 @@
           "814df383-ee29-4939-9606-3348af3971ad"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T17:01:02Z"
+        "lastCheckedAt": "2026-12-16T17:01:09Z"
       }
     ]
   },
@@ -1880,7 +1880,7 @@
           "0f1807e3-50a2-4d6d-bbba-f5cf4dfc9753"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T15:14:26Z"
+        "lastCheckedAt": "2026-12-16T15:14:51Z"
       },
       {
         "id": "aws_2fca126411214fcf2fd1",
@@ -2219,7 +2219,7 @@
           "0395535a-6dc8-4ec8-a17f-4ee82db0e161"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:50:47Z"
+        "lastCheckedAt": "2026-12-17T09:56:14Z"
       }
     ]
   },
@@ -3903,19 +3903,23 @@
     "id": "awb_6b22e476ce61fe389888",
     "name": "Capital (Nottinghamshire)",
     "country": "GB",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
     "categories": [
       "pop"
     ],
     "tags": [
+      "nottinghamshire",
+      "pop",
       "top 40"
     ],
     "homepage": "https://www.capitalfm.com/",
     "favicon": "https://www.capitalfm.com/assets_v4r/capital/img/favicon-196x196.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T23:39:33Z",
     "streams": [
       {
         "id": "aws_7b3b0229baa2c062867d",
@@ -3935,6 +3939,69 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-15T21:25:27Z"
+      },
+      {
+        "id": "aws_aafe76aedbb35cb9f5df",
+        "stationId": "awb_6b22e476ce61fe389888",
+        "name": "Capital Nottinghamshire",
+        "country": "GB",
+        "url": "https://media-ssl.musicradio.com/CapitalNottinghamshireMP3",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "10789ba7-d8c7-4456-bced-362c5570c066"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-16T23:39:41Z"
+      }
+    ]
+  },
+  "awb_6b89b7364c96414da02a": {
+    "id": "awb_6b89b7364c96414da02a",
+    "name": "Nation Radio West Wales",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-radio-wales/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-radio-west-wales.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:02Z",
+    "streams": [
+      {
+        "id": "aws_7e9031b788e0f1d35eb3",
+        "stationId": "awb_6b89b7364c96414da02a",
+        "name": "Nation Radio West Wales",
+        "country": "GB",
+        "url": "https://listen-nation.sharp-stream.com/nationwest.mp3",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "d1168678-c537-4d59-85e3-20fe152f6cd4"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T07:31:08Z"
       }
     ]
   },
@@ -4084,6 +4151,48 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-15T20:29:46Z"
+      }
+    ]
+  },
+  "awb_6bf286298f16117b19bf": {
+    "id": "awb_6bf286298f16117b19bf",
+    "name": "Wycombe Sound",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local"
+    ],
+    "homepage": "https://wycombesound.org.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s257718/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:27Z",
+    "streams": [
+      {
+        "id": "aws_f9fdcaecc5287e1ebe57",
+        "stationId": "awb_6bf286298f16117b19bf",
+        "name": "Wycombe Sound",
+        "country": "GB",
+        "url": "https://wycsostream.radioca.st/stream",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "327c5b46-a714-4165-96b7-1ae4e507a21e"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T07:40:14Z"
       }
     ]
   },
@@ -4237,7 +4346,7 @@
           "778d2a4e-78ae-450e-9256-eefb56142f41"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T19:44:29Z"
+        "lastCheckedAt": "2026-12-16T19:44:35Z"
       }
     ]
   },
@@ -7372,7 +7481,7 @@
           "e181ed13-4ac7-40fc-8cb4-60a6857aca09"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:44:48Z"
+        "lastCheckedAt": "2026-12-17T09:47:49Z"
       }
     ]
   },

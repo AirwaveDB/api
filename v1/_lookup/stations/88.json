@@ -968,6 +968,47 @@
       }
     ]
   },
+  "awb_886dae218aa758c32eb7": {
+    "id": "awb_886dae218aa758c32eb7",
+    "name": "Radio Carolina FM",
+    "country": "BR",
+    "subdivision": "Paraná",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "almirante tamandare",
+      "generalista",
+      "parana"
+    ],
+    "homepage": "https://www.radiocarolinafm.com.br/",
+    "favicon": "https://www.radiocarolinafm.com.br/admin/assets/img/logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T19:20:19Z",
+    "streams": [
+      {
+        "id": "aws_c7927e4e47b45925faf7",
+        "stationId": "awb_886dae218aa758c32eb7",
+        "name": "Radio Carolina FM",
+        "country": "BR",
+        "url": "https://stm21.voxhd.com.br:12016/",
+        "codec": "aac+",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "9414600d-6ef4-463d-a777-274dee646c6f"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-16T19:20:22Z"
+      }
+    ]
+  },
   "awb_8887b4c75398883a8c99": {
     "id": "awb_8887b4c75398883a8c99",
     "name": "Radio Energia Dance",
@@ -1905,7 +1946,7 @@
           "11028fb0-2799-4dfc-9765-432d4fa44240"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T15:08:21Z"
+        "lastCheckedAt": "2026-12-16T15:08:37Z"
       },
       {
         "id": "aws_5785245a1bf220544ed1",
@@ -1968,7 +2009,7 @@
           "eaa1fe74-22f5-4bbf-b818-08221f197e22"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T15:14:31Z"
+        "lastCheckedAt": "2026-12-16T15:15:20Z"
       },
       {
         "id": "aws_8ef4a89b5020261d62a6",
@@ -4276,6 +4317,47 @@
       }
     ]
   },
+  "awb_88bec4fd410d146e88b2": {
+    "id": "awb_88bec4fd410d146e88b2",
+    "name": "Smooth Gloucester",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "gloucester"
+    ],
+    "homepage": "https://www.smoothradio.com/gloucester/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-gloucester.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:44Z",
+    "streams": [
+      {
+        "id": "aws_3918b451e363f81f96d7",
+        "stationId": "awb_88bec4fd410d146e88b2",
+        "name": "Smooth Gloucester",
+        "country": "GB",
+        "url": "https://media-ssl.musicradio.com/SmoothGloucesterMP3",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "ef441602-44aa-412e-9f23-60b9c3ddfd08"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-16T22:38:57Z"
+      }
+    ]
+  },
   "awb_88ddce8a02dccbad504c": {
     "id": "awb_88ddce8a02dccbad504c",
     "name": "True Flavas",
@@ -4770,7 +4852,7 @@
           "HR:club-music-radio-70-s-80-s-90-s"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:39:51Z"
+        "lastCheckedAt": "2026-12-17T09:41:23Z"
       }
     ]
   },
@@ -5521,14 +5603,24 @@
     "name": "RTL 102.5",
     "country": "IT",
     "subdivision": "Bologna",
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "languages": [
+      "it"
+    ],
+    "categories": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "pop music",
+      "talk"
+    ],
     "homepage": "https://www.rtl.it/",
     "favicon": "https://cloud.rtl.it/assets/www.rtl.it/3.0.64/img/logo/favicon-96x96.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T00:03:55Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T19:20:26Z",
     "streams": [
       {
         "id": "aws_c31caa5dfb9f2334907d",
@@ -5548,6 +5640,25 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-16T06:02:52Z"
+      },
+      {
+        "id": "aws_f4b6a1e4487ef3b8b882",
+        "stationId": "awb_889d5c9a62296428da5b",
+        "name": "RTL 102.5",
+        "country": "IT",
+        "url": "https://streamingv2.shoutcast.com/rtl-1025",
+        "codec": "mp3",
+        "bitrate": 256,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "42b36b0b-0768-445c-977e-0d05ea43cbf6"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-16T19:20:35Z"
       }
     ]
   },
@@ -5867,7 +5978,7 @@
           "dde9c831-e7e4-4eb0-b26f-bdc806537b36"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:50:50Z"
+        "lastCheckedAt": "2026-12-17T09:57:35Z"
       }
     ]
   },
@@ -6307,7 +6418,7 @@
           "431ade01-6897-4244-8adc-1a67caa7f22d"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:49:23Z"
+        "lastCheckedAt": "2026-12-17T09:53:10Z"
       }
     ]
   },
@@ -8375,7 +8486,7 @@
           "15e3febd-6f60-41a9-be87-dada694c1858"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:42:12Z"
+        "lastCheckedAt": "2026-12-17T09:44:18Z"
       }
     ]
   },
@@ -8573,7 +8684,7 @@
           "fa0cde28-45f6-442d-8f2e-599be559f2da"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:50:48Z"
+        "lastCheckedAt": "2026-12-17T09:55:43Z"
       }
     ]
   },

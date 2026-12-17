@@ -1389,7 +1389,7 @@
           "2fa31dff-ba83-4f6f-a320-e5853d48fc2d"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:24:14Z"
+        "lastCheckedAt": "2026-12-17T09:24:55Z"
       }
     ]
   },
@@ -1430,7 +1430,7 @@
           "3c71de96-433e-497b-ba31-ad0759c994e3"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:24:04Z"
+        "lastCheckedAt": "2026-12-17T09:24:48Z"
       }
     ]
   },
@@ -1512,7 +1512,7 @@
           "286d79cf-729a-474a-991d-fb2fc54b8fad"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:39:47Z"
+        "lastCheckedAt": "2026-12-17T09:41:25Z"
       }
     ]
   },
@@ -2369,7 +2369,7 @@
           "74805f82-c858-469c-96bd-b3a4e0c2cd39"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T15:08:20Z"
+        "lastCheckedAt": "2026-12-16T15:08:35Z"
       },
       {
         "id": "aws_99cad450fd9fccb576c2",
@@ -2466,7 +2466,7 @@
           "e86d8695-483a-4fc3-8181-ab23cdcb5669"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T15:07:53Z"
+        "lastCheckedAt": "2026-12-16T15:08:14Z"
       },
       {
         "id": "aws_9a2fcefc1a5cb5de6c9a",
@@ -2786,16 +2786,40 @@
     "id": "awb_2cda0b9ceb6b72e47b23",
     "name": "Dani's Kulthitradio",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "kult",
+      "music"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/tower-town-radio",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/d95c57582fa7800f6afd3acb56218bde?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T15:45:10Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:15:37Z",
     "streams": [
+      {
+        "id": "aws_5280f5adfcff4b7b9483",
+        "stationId": "awb_2cda0b9ceb6b72e47b23",
+        "name": "Dani's Kulthitradio",
+        "country": "DE",
+        "url": "https://dani-s-kulthitradio.stream.laut.fm/dani-s-kulthitradio",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "a6dd9cf6-1129-487e-9929-4e22b944afc7"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-16T15:15:44Z"
+      },
       {
         "id": "aws_5d2f935c031074cb6809",
         "stationId": "awb_2cda0b9ceb6b72e47b23",
@@ -4729,6 +4753,52 @@
       }
     ]
   },
+  "awb_2ca244ff33974f90eee5": {
+    "id": "awb_2ca244ff33974f90eee5",
+    "name": "Crescent Radio 97FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en",
+      "pa",
+      "ur"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "asian",
+      "community radio",
+      "punjabi",
+      "urdu"
+    ],
+    "homepage": "https://www.crescentradio.net/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/crescent-radio.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:39Z",
+    "streams": [
+      {
+        "id": "aws_e1c8f8b83e6c9085a3ca",
+        "stationId": "awb_2ca244ff33974f90eee5",
+        "name": "Crescent Radio 97FM",
+        "country": "GB",
+        "url": "https://radio.canstream.co.uk:8152/live.mp3",
+        "codec": "mp3",
+        "bitrate": 82,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "094f5bfd-ca4f-4439-ae95-0359b17a811a"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T07:40:11Z"
+      }
+    ]
+  },
   "awb_2c37bc9f0b8af7e903e9": {
     "id": "awb_2c37bc9f0b8af7e903e9",
     "name": "Eagle Radio",
@@ -5938,7 +6008,7 @@
           "afbb4b6d-5c45-4404-a421-83ddc3e22a55"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:49:35Z"
+        "lastCheckedAt": "2026-12-17T09:53:08Z"
       }
     ]
   },
@@ -7364,6 +7434,46 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-08-24"
+      }
+    ]
+  },
+  "awb_2c5a89e8076a96543a5e": {
+    "id": "awb_2c5a89e8076a96543a5e",
+    "name": "Rádio Clube da Covilhã 95.6",
+    "country": "PT",
+    "subdivision": "Castelo Branco",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "covilhã",
+      "local radio"
+    ],
+    "homepage": "https://radio-covilha.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-clube-da-covilha.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:57:51Z",
+    "streams": [
+      {
+        "id": "aws_02584087cc759e47f7ad",
+        "stationId": "awb_2c5a89e8076a96543a5e",
+        "name": "Rádio Clube da Covilhã 95.6",
+        "country": "PT",
+        "url": "https://centova.radio.com.pt/proxy/450?mp=/stream",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "2dec0803-c02a-4e85-8d98-54515cba97a2"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T00:58:06Z"
       }
     ]
   },

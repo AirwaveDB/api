@@ -1,6 +1,6 @@
 {
   "code": "mk",
-  "stationCount": 33,
+  "stationCount": 34,
   "stations": [
     {
       "id": "awb_12430942b397046eba66",
@@ -318,6 +318,48 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-15T15:09:07Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_754afd993f52c2c6a0a1",
+      "name": "City Radio 94.7 FM",
+      "country": "MK",
+      "subdivision": null,
+      "languages": [
+        "mk"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "pop",
+        "top 40"
+      ],
+      "homepage": "http://www.cityradio.com.mk/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-16T13:42:01Z",
+      "streams": [
+        {
+          "id": "aws_78f20d50af4c8d971c78",
+          "stationId": "awb_754afd993f52c2c6a0a1",
+          "name": "City Radio 94.7 FM",
+          "country": "MK",
+          "url": "https://fms.off.net.mk:8000/city.stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "bdd92d27-b4ae-4d6d-891e-9df85cb3583a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-16T13:42:17Z"
         }
       ]
     },

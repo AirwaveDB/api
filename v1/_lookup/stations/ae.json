@@ -2799,7 +2799,7 @@
           "ac63593f-cef6-44bb-82ae-276228db7f2a"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T08:38:26Z"
+        "lastCheckedAt": "2026-12-17T08:43:28Z"
       }
     ]
   },
@@ -3844,7 +3844,7 @@
           "63a4d736-3797-4033-baaa-373e812a4d77"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T20:30:33Z"
+        "lastCheckedAt": "2026-12-16T20:30:39Z"
       }
     ]
   },
@@ -4245,6 +4245,51 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-15T11:40:26Z"
+      }
+    ]
+  },
+  "awb_aeca6623d8e5c93f30cd": {
+    "id": "awb_aeca6623d8e5c93f30cd",
+    "name": "Ribble FM 106.7",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "pop"
+    ],
+    "homepage": "https://ribblefm.com/",
+    "favicon": "https://cdn-profiles.tunein.com/s206619/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:39:20Z",
+    "streams": [
+      {
+        "id": "aws_30e0037f5f08c29f7f49",
+        "stationId": "awb_aeca6623d8e5c93f30cd",
+        "name": "Ribble FM 106.7",
+        "country": "GB",
+        "url": "https://streaming.broadcast.radio/ribblefm",
+        "codec": "mp3",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "a87acdc1-6e50-430a-a0f9-07f6af8299f6"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T07:40:12Z"
       }
     ]
   },
@@ -9321,25 +9366,6 @@
     "updatedAt": "2026-12-11T09:47:40Z",
     "streams": [
       {
-        "id": "aws_82fc5ed758c0917d085f",
-        "stationId": "awb_ae3fc51af113e2a34430",
-        "name": "SomaFM Groove Salad (64k AAC)",
-        "country": "US",
-        "url": "https://ice2.somafm.com/groovesalad-64-aac",
-        "codec": "aac",
-        "bitrate": 64,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "84bcd49b-3f3e-11e8-b74d-52543be04c81"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:50:50Z"
-      },
-      {
         "id": "aws_13e076713fbfce20b4b8",
         "stationId": "awb_ae3fc51af113e2a34430",
         "name": "SomaFM Groove Salad (64k AAC)",
@@ -9357,6 +9383,25 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-08-24"
+      },
+      {
+        "id": "aws_82fc5ed758c0917d085f",
+        "stationId": "awb_ae3fc51af113e2a34430",
+        "name": "SomaFM Groove Salad (64k AAC)",
+        "country": "US",
+        "url": "https://ice6.somafm.com/groovesalad-64-aac",
+        "codec": "aac",
+        "bitrate": 64,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "84bcd49b-3f3e-11e8-b74d-52543be04c81"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T09:56:08Z"
       }
     ]
   },

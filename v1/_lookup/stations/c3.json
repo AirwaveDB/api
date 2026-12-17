@@ -370,7 +370,7 @@
           "4418483e-e675-452d-8a84-e469f0145f34"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:42:23Z"
+        "lastCheckedAt": "2026-12-17T09:45:03Z"
       }
     ]
   },
@@ -1163,7 +1163,7 @@
           "bdcdce9b-cc7b-480f-95af-0f1593bee240"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T02:07:16Z"
+        "lastCheckedAt": "2026-12-17T02:07:23Z"
       }
     ]
   },
@@ -1395,7 +1395,7 @@
           "29d7dfa3-e616-4277-b505-70400ed99145"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:24:21Z"
+        "lastCheckedAt": "2026-12-17T09:24:53Z"
       }
     ]
   },
@@ -1436,7 +1436,7 @@
           "7e0a43a7-68ad-429e-9c78-6c4f85fd40c2"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:24:19Z"
+        "lastCheckedAt": "2026-12-17T09:25:24Z"
       }
     ]
   },
@@ -1477,7 +1477,7 @@
           "4924d3cb-74ef-4fa0-a14a-c721f69b99f8"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:24:24Z"
+        "lastCheckedAt": "2026-12-17T09:27:07Z"
       }
     ]
   },
@@ -1518,7 +1518,7 @@
           "99313a4f-3ec5-4b2e-a6cd-1a3b365cda17"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:24:52Z"
+        "lastCheckedAt": "2026-12-17T09:27:39Z"
       }
     ]
   },
@@ -2522,7 +2522,7 @@
           "2efffdb2-abb5-477e-979b-529f31bd7d9e"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:56:33Z"
+        "lastCheckedAt": "2026-12-17T10:00:27Z"
       }
     ]
   },
@@ -3178,7 +3178,7 @@
           "961c41bd-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:42:12Z"
+        "lastCheckedAt": "2026-12-17T09:44:18Z"
       }
     ]
   },
@@ -3508,7 +3508,7 @@
           "960d42e2-0601-11e8-ae97-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:53:44Z"
+        "lastCheckedAt": "2026-12-17T09:57:29Z"
       }
     ]
   },
@@ -4244,6 +4244,48 @@
       }
     ]
   },
+  "awb_c373ea0d345fcf072479": {
+    "id": "awb_c373ea0d345fcf072479",
+    "name": "DCR FM 104.9",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local"
+    ],
+    "homepage": "https://dcrfm.co.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/dcr-fm.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:02Z",
+    "streams": [
+      {
+        "id": "aws_1fbd0d386c0ae2848eb9",
+        "stationId": "awb_c373ea0d345fcf072479",
+        "name": "DCR FM 104.9",
+        "country": "GB",
+        "url": "https://stream1.hippynet.co.uk:8119/stream",
+        "codec": "mp3",
+        "bitrate": 256,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "56273f79-20c4-4f4a-9802-e73be7bbd10f"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T07:39:51Z"
+      }
+    ]
+  },
   "awb_c38c8c5df71bf4a76d9e": {
     "id": "awb_c38c8c5df71bf4a76d9e",
     "name": "Koast Radio 106.6 FM",
@@ -4335,14 +4377,20 @@
     "name": "Smooth West Midlands",
     "country": "GB",
     "subdivision": "England",
-    "languages": [],
+    "languages": [
+      "en"
+    ],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "west midlands"
+    ],
     "homepage": "https://www.smoothradio.com/westmids/",
     "favicon": "https://www.smoothradio.com/westmids/assets_v4r/smooth/img/favicon32x32.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:56:23Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T22:39:08Z",
     "streams": [
       {
         "id": "aws_6723dc5a9a77d3bdcdb4",
@@ -4362,6 +4410,25 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-16T04:52:26Z"
+      },
+      {
+        "id": "aws_f6e8df74f058ae43124b",
+        "stationId": "awb_c341e2d161f1413d576e",
+        "name": "Smooth West Midlands",
+        "country": "GB",
+        "url": "https://media-ssl.musicradio.com/SmoothWestMidsMP3",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "916873fc-a87c-4fff-9259-656c832c0c3a"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-16T22:39:35Z"
       }
     ]
   },
@@ -4487,6 +4554,49 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-15T11:55:53Z"
+      }
+    ]
+  },
+  "awb_c378512a62f6a56d4584": {
+    "id": "awb_c378512a62f6a56d4584",
+    "name": "Warminster Community Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "wiltshire"
+    ],
+    "homepage": "https://www.wcrfm.org.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/warminster-community-radio.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:12:15Z",
+    "streams": [
+      {
+        "id": "aws_1af35abfc45f637cac54",
+        "stationId": "awb_c378512a62f6a56d4584",
+        "name": "Warminster Community Radio",
+        "country": "GB",
+        "url": "https://streaming.broadcast.radio/wcrcommunityradio",
+        "codec": "mp3",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "265f55a2-39ee-4e4c-a94b-a3affee2a2e3"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T07:12:25Z"
       }
     ]
   },
@@ -4818,7 +4928,7 @@
           "7379d21e-627a-48d5-a69e-47c79d9b254f"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T18:33:24Z"
+        "lastCheckedAt": "2026-12-16T18:33:29Z"
       }
     ]
   },

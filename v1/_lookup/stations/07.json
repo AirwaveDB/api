@@ -1320,6 +1320,50 @@
       }
     ]
   },
+  "awb_0733861ac1b03fb3fbdc": {
+    "id": "awb_0733861ac1b03fb3fbdc",
+    "name": "Oldies Online Radio",
+    "country": "CA",
+    "subdivision": null,
+    "languages": [
+      "de",
+      "en",
+      "nl"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "classic hits 60s 70a 80s"
+    ],
+    "homepage": "https://oldiesonlineradio.com/",
+    "favicon": "https://oldiesonlineradio.com/wp-content/uploads/2026/11/logo-vierkant.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:24:14Z",
+    "streams": [
+      {
+        "id": "aws_60d48d8a959d9511f394",
+        "stationId": "awb_0733861ac1b03fb3fbdc",
+        "name": "Oldies Online Radio",
+        "country": "CA",
+        "url": "https://stream320.oldiesonlineradio.com/",
+        "codec": "mp3",
+        "bitrate": 320,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "f9eee546-5110-440f-a2d7-e61fd566430f"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-16T22:24:22Z"
+      }
+    ]
+  },
   "awb_0734c3ae419634bd96f4": {
     "id": "awb_0734c3ae419634bd96f4",
     "name": "Radio Quebec Country.com - Thetford Mines, QC",
@@ -1631,7 +1675,7 @@
         "name": "Radio InfoArica Online",
         "country": "CL",
         "url": "https://cast.radioservicios.cl/listen/infoarica/web",
-        "codec": "aac",
+        "codec": "mp3",
         "bitrate": 128,
         "protocol": "https",
         "hls": false,
@@ -1642,7 +1686,7 @@
           "84f87797-a82e-4b9c-b4ae-548ef25fe2fa"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:39:52Z"
+        "lastCheckedAt": "2026-12-17T09:41:25Z"
       }
     ]
   },
@@ -3145,15 +3189,22 @@
     "id": "awb_07d94e8221bb2b03bdc2",
     "name": "TOWER TOWN Oldies",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "music",
+      "oldies"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/20d394b763da0832674fa60e4ec4e321?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T15:50:52Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:12:24Z",
     "streams": [
       {
         "id": "aws_c88ce00c40d8d4c16362",
@@ -3173,6 +3224,25 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-15T15:48:56Z"
+      },
+      {
+        "id": "aws_0d2a228a984d51d1b3a4",
+        "stationId": "awb_07d94e8221bb2b03bdc2",
+        "name": "TOWER TOWN Oldies",
+        "country": "DE",
+        "url": "https://tower-town-oldies.stream.laut.fm/tower-town-oldies",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "69c22e3d-a80d-4704-a631-7c27f183df10"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-16T15:12:35Z"
       }
     ]
   },
@@ -4528,6 +4598,49 @@
       }
     ]
   },
+  "awb_07755ffb02a5ac8ab642": {
+    "id": "awb_07755ffb02a5ac8ab642",
+    "name": "Heart Harlow",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "harlow",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/harlow/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-harlow.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:25:04Z",
+    "streams": [
+      {
+        "id": "aws_98ea8dbfa4357f3705df",
+        "stationId": "awb_07755ffb02a5ac8ab642",
+        "name": "Heart Harlow",
+        "country": "GB",
+        "url": "https://media-ssl.musicradio.com/HeartHarlowMP3",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "37158336-31fa-443a-96e2-320e8a283467"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T00:25:10Z"
+      }
+    ]
+  },
   "awb_07aed53e1a0da2f6487a": {
     "id": "awb_07aed53e1a0da2f6487a",
     "name": "Hospital Radio Bedford",
@@ -4604,6 +4717,97 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-16T02:16:27Z"
+      }
+    ]
+  },
+  "awb_0705a39024c523637742": {
+    "id": "awb_0705a39024c523637742",
+    "name": "Radio Dawn 107.6 FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "ar",
+      "en",
+      "pa",
+      "ur",
+      "yo"
+    ],
+    "categories": [
+      "community",
+      "religious"
+    ],
+    "tags": [
+      "community radio",
+      "islamic",
+      "multicultural"
+    ],
+    "homepage": "https://www.radiodawn.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-dawn-orange.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:28Z",
+    "streams": [
+      {
+        "id": "aws_232a72676e0829c80d87",
+        "stationId": "awb_0705a39024c523637742",
+        "name": "Radio Dawn 107.6 FM",
+        "country": "GB",
+        "url": "https://radiodawn.radioca.st/stream",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "3fba760a-dd5e-4b6b-8762-aedde5fa6c94"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T07:04:39Z"
+      }
+    ]
+  },
+  "awb_07fe8026d49928cfbed1": {
+    "id": "awb_07fe8026d49928cfbed1",
+    "name": "Smooth 70s",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "70s",
+      "easy listening",
+      "oldies"
+    ],
+    "homepage": "https://www.smoothradio.com/70s/",
+    "favicon": "https://www.globalplayer.com/assets/track-placeholders/smooth70s.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:39:10Z",
+    "streams": [
+      {
+        "id": "aws_702353f32fbc474afa41",
+        "stationId": "awb_07fe8026d49928cfbed1",
+        "name": "Smooth 70s",
+        "country": "GB",
+        "url": "https://media-ssl.musicradio.com/Smooth70sMP3",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "504b8f37-25b7-4fc2-b2ec-c15a16c8e897"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-16T22:39:34Z"
       }
     ]
   },
@@ -7206,6 +7410,49 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-15T17:54:26Z"
+      }
+    ]
+  },
+  "awb_070af79fdc71eac23844": {
+    "id": "awb_070af79fdc71eac23844",
+    "name": "Rádio Cávado 102.4",
+    "country": "PT",
+    "subdivision": "Braga",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "barcelos",
+      "local radio",
+      "news"
+    ],
+    "homepage": "https://www.radiocavado.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-cavado.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T01:41:30Z",
+    "streams": [
+      {
+        "id": "aws_c9a6d9e323f709b6ffdd",
+        "stationId": "awb_070af79fdc71eac23844",
+        "name": "Rádio Cávado 102.4",
+        "country": "PT",
+        "url": "https://stream.azfm.com/radiocavado",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "23ba06c1-e60d-46ed-b56e-6ee6d8c5652f"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T01:41:44Z"
       }
     ]
   },

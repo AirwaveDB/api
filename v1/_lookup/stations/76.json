@@ -197,7 +197,7 @@
           "33a078ae-dd5a-4cf5-9fd3-fcc264b9b60f"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:42:06Z"
+        "lastCheckedAt": "2026-12-17T09:44:10Z"
       }
     ]
   },
@@ -2493,7 +2493,7 @@
           "096bc6e4-0478-4576-b446-1c90ac3bc95b"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T15:08:21Z"
+        "lastCheckedAt": "2026-12-16T15:08:39Z"
       },
       {
         "id": "aws_b9f4196717fcc52ceeb5",
@@ -2676,7 +2676,7 @@
           "a305e47b-c64d-4685-b25a-0a0b12cfc9af"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T15:14:23Z"
+        "lastCheckedAt": "2026-12-16T15:14:57Z"
       },
       {
         "id": "aws_cb38ff8e78c4e8b92201",
@@ -5190,18 +5190,22 @@
       "en"
     ],
     "categories": [
-      "news"
+      "news",
+      "pop"
     ],
     "tags": [
+      "adult contemporary",
       "local news",
       "music",
+      "north wales",
+      "pop",
       "traffic"
     ],
     "homepage": "http://www.heart.co.uk/northwales/",
     "favicon": "http://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:35:09Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T00:25:19Z",
     "streams": [
       {
         "id": "aws_fe7ce10bf7614d46afd7",
@@ -5221,6 +5225,25 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-15T23:55:13Z"
+      },
+      {
+        "id": "aws_8877ae1f5a63ee32a7ec",
+        "stationId": "awb_76bb50bc45aa54bbe25f",
+        "name": "Heart North Wales",
+        "country": "GB",
+        "url": "https://media-ssl.musicradio.com/HeartNorthWalesMP3",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "c1df740b-dd49-4b63-bea4-f6e605171571"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T00:25:25Z"
       }
     ]
   },
@@ -5256,6 +5279,49 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-16T00:56:37Z"
+      }
+    ]
+  },
+  "awb_76fda340d5da1012979e": {
+    "id": "awb_76fda340d5da1012979e",
+    "name": "Lyca Radio 90s",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "hi"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "90s",
+      "asian",
+      "bollywood"
+    ],
+    "homepage": "https://lycaradio.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/lyca-radio-90s.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T02:12:34Z",
+    "streams": [
+      {
+        "id": "aws_67dc46479af6d287af75",
+        "stationId": "awb_76fda340d5da1012979e",
+        "name": "Lyca Radio 90s",
+        "country": "GB",
+        "url": "https://listen-lycaradio.sharp-stream.com/lyca_radio_90s.mp3",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "0bb67ffc-73d7-4c2e-a137-d2364d46a95e"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T02:12:40Z"
       }
     ]
   },

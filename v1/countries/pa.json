@@ -1,7 +1,7 @@
 {
   "code": "PA",
   "stationCount": 74,
-  "streamCount": 77,
+  "streamCount": 76,
   "stations": [
     {
       "id": "awb_096fe649b7510659a4a6",
@@ -1729,25 +1729,6 @@
       "updatedAt": "2026-12-13T09:44:47Z",
       "streams": [
         {
-          "id": "aws_1adf4d931d65d6af2b7e",
-          "stationId": "awb_618c09216dc9dab6a7ef",
-          "name": "Okey 96.3 FM",
-          "country": "PA",
-          "url": "https://gra15-eu-icy.clrd.net/5b3fc6b1",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "b201735f-bade-4b10-9da7-672044b9c319"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-15T09:46:43Z"
-        },
-        {
           "id": "aws_61a59e122170e7806eaf",
           "stationId": "awb_618c09216dc9dab6a7ef",
           "name": "Okey 96.3 FM",
@@ -1758,13 +1739,15 @@
           "protocol": "https",
           "hls": false,
           "sources": [
+            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "PA:okey-96-3-fm"
+            "PA:okey-96-3-fm",
+            "b201735f-bade-4b10-9da7-672044b9c319"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-08-23"
+          "lastCheckedAt": "2026-12-17T09:53:08Z"
         }
       ]
     },
@@ -2546,7 +2529,7 @@
             "7b92fca9-3d66-44c8-946b-bbc513b69330"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-15T09:46:51Z"
+          "lastCheckedAt": "2026-12-17T09:55:39Z"
         }
       ]
     },

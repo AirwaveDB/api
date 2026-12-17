@@ -1,7 +1,7 @@
 {
   "code": "gla",
   "canonicalCode": "gd",
-  "stationCount": 7,
+  "stationCount": 8,
   "stations": [
     {
       "id": "awb_bd82db9e3ddfa3603766",
@@ -92,6 +92,51 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-15T19:34:07Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_abb9f395ebb5dd2dfac5",
+      "name": "Isles FM",
+      "country": "GB",
+      "subdivision": "Scotland",
+      "languages": [
+        "en",
+        "gd"
+      ],
+      "categories": [
+        "community",
+        "news"
+      ],
+      "tags": [
+        "community radio",
+        "gaelic",
+        "local news"
+      ],
+      "homepage": "http://www.islesfm.com/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/isles-fm.png",
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-17T05:08:58Z",
+      "streams": [
+        {
+          "id": "aws_6e3050ee7dd157f240da",
+          "stationId": "awb_abb9f395ebb5dd2dfac5",
+          "name": "Isles FM",
+          "country": "GB",
+          "url": "http://islesfm.reefnet.co.uk:8000/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6b98814f-fe3d-480e-92da-3f7bf25cb385"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-17T05:09:02Z"
         }
       ]
     },

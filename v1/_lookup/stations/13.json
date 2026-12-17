@@ -2150,7 +2150,7 @@
           "68025442-1632-4676-8eed-0f1594d090b0"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T15:14:32Z"
+        "lastCheckedAt": "2026-12-16T15:15:20Z"
       },
       {
         "id": "aws_5c95b15f9dcb84cc6db0",
@@ -2369,7 +2369,7 @@
           "dcf81026-3ccc-4943-8912-b069cb9ce978"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T15:14:25Z"
+        "lastCheckedAt": "2026-12-16T15:14:56Z"
       },
       {
         "id": "aws_ff45eebf440c2037f081",
@@ -2889,7 +2889,7 @@
           "fe0ea3a8-aeb2-48ed-8b41-1d74fc3991dc"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:56:39Z"
+        "lastCheckedAt": "2026-12-17T10:00:21Z"
       }
     ]
   },
@@ -4758,6 +4758,50 @@
       }
     ]
   },
+  "awb_13c2293bce4ff176dde7": {
+    "id": "awb_13c2293bce4ff176dde7",
+    "name": "Nomad Radio 92.2FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en",
+      "so"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "african",
+      "community radio",
+      "somali"
+    ],
+    "homepage": "https://www.nomadradio.co.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nomad-radio.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:14Z",
+    "streams": [
+      {
+        "id": "aws_336b53e26d8e715bc0c0",
+        "stationId": "awb_13c2293bce4ff176dde7",
+        "name": "Nomad Radio 92.2FM",
+        "country": "GB",
+        "url": "https://artemis.streamerr.co/listen/nomad_radio/radio.mp3",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "06b86a4f-31e4-45a8-820d-e8558112dd62"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T07:40:15Z"
+      }
+    ]
+  },
   "awb_13af3ca87039fbec498e": {
     "id": "awb_13af3ca87039fbec498e",
     "name": "Radio Northumberland",
@@ -4813,9 +4857,28 @@
     "homepage": "https://thecat.radio/",
     "favicon": "https://thecat.radio/favicon.ico?i=5365",
     "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:18:24Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T07:39:29Z",
     "streams": [
+      {
+        "id": "aws_376447e7c4bdef72f3fc",
+        "stationId": "awb_13ea6fdfd30de4ec6595",
+        "name": "The Cat 107.9",
+        "country": "GB",
+        "url": "https://uksoutha.streaming.broadcast.radio/thecatcloud",
+        "codec": "mp3",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "4b8a0c55-09b2-4cde-a6d6-acce52bd2d32"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T07:40:14Z"
+      },
       {
         "id": "aws_c4e07f0846f44ebad4b5",
         "stationId": "awb_13ea6fdfd30de4ec6595",
@@ -6867,6 +6930,49 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-16T00:02:53Z"
+      }
+    ]
+  },
+  "awb_13ca315af7eaa5ed941e": {
+    "id": "awb_13ca315af7eaa5ed941e",
+    "name": "Radio Tarma",
+    "country": "PE",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "folcklore",
+      "noticias",
+      "tropical andino"
+    ],
+    "homepage": "https://www.radiotarma.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T02:22:18Z",
+    "streams": [
+      {
+        "id": "aws_7a1508bc88b2d3bc3936",
+        "stationId": "awb_13ca315af7eaa5ed941e",
+        "name": "Radio Tarma",
+        "country": "PE",
+        "url": "https://cloud9.ldwebstudios.net:7003/;",
+        "codec": "aac+",
+        "bitrate": 56,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "f2c1c6e7-2751-4384-9e5b-31a32968177d"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T02:22:30Z"
       }
     ]
   },

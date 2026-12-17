@@ -996,7 +996,7 @@
           "55ec2b31-2bca-4021-b301-fbb71a55d920"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:22:54Z"
+        "lastCheckedAt": "2026-12-17T09:23:10Z"
       }
     ]
   },
@@ -2687,7 +2687,7 @@
         "stationId": "awb_fcadf7a7821e0bbd5506",
         "name": "GH1",
         "country": "DE",
-        "url": "https://gh1.stream.laut.fm/gh1?t302=2026-12-15_10-45-33&uuid=b26917d4-0ef9-06f8-0864-3f1777d74db6",
+        "url": "https://stream.laut.fm/gh1",
         "codec": "mp3",
         "bitrate": 128,
         "protocol": "https",
@@ -2699,7 +2699,7 @@
           "b63e8aba-c726-4f1b-a2f4-8ba994b41715"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:46:52Z"
+        "lastCheckedAt": "2026-12-17T09:56:00Z"
       }
     ]
   },
@@ -3283,15 +3283,23 @@
     "id": "awb_fc9512705458842069a3",
     "name": "TOWER TOWN Classic Pop",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "classics",
+      "music",
+      "pop"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/2ce29f4e9ad26fa93c81222439a916a8?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T15:58:20Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:11:43Z",
     "streams": [
       {
         "id": "aws_d5eb2edd70ce21332a11",
@@ -3311,6 +3319,25 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-15T20:06:02Z"
+      },
+      {
+        "id": "aws_5bfea07dae7722e3b838",
+        "stationId": "awb_fc9512705458842069a3",
+        "name": "TOWER TOWN Classic Pop",
+        "country": "DE",
+        "url": "https://tower-town-classic-pop.stream.laut.fm/tower-town-classic-pop",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "04732099-a973-4c09-ae23-5cadf0058d90"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-16T15:11:50Z"
       }
     ]
   },
@@ -4299,6 +4326,50 @@
       }
     ]
   },
+  "awb_fc0c4bf29140d524db32": {
+    "id": "awb_fc0c4bf29140d524db32",
+    "name": "Nevis Radio",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "variety"
+    ],
+    "homepage": "https://www.nevisradio.co.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s45520/images/logog.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:23Z",
+    "streams": [
+      {
+        "id": "aws_e7afc4458106d9c18dd9",
+        "stationId": "awb_fc0c4bf29140d524db32",
+        "name": "Nevis Radio",
+        "country": "GB",
+        "url": "https://streaming04.liveboxstream.uk/proxy/nevisrad/stream",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "8384d752-1314-452e-bb1c-94a341fe29b4"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T06:04:31Z"
+      }
+    ]
+  },
   "awb_fccd7bf6b5cae74c6f10": {
     "id": "awb_fccd7bf6b5cae74c6f10",
     "name": "PLAYBACKUK",
@@ -4366,6 +4437,47 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-15T23:55:59Z"
+      }
+    ]
+  },
+  "awb_fc254b4e354eb982a303": {
+    "id": "awb_fc254b4e354eb982a303",
+    "name": "Smooth North West",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "north west"
+    ],
+    "homepage": "https://www.smoothradio.com/northwest/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-north-west.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:55Z",
+    "streams": [
+      {
+        "id": "aws_71eff62eefd5de6624f5",
+        "stationId": "awb_fc254b4e354eb982a303",
+        "name": "Smooth North West",
+        "country": "GB",
+        "url": "https://media-ssl.musicradio.com/SmoothNorthWestMP3",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "66822f47-60d0-46ec-addc-4742f129f379"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-16T22:39:19Z"
       }
     ]
   },
@@ -7121,7 +7233,47 @@
           "cd35f9e1-2ad4-4a92-9664-29a7a77410aa"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T14:55:42Z"
+        "lastCheckedAt": "2026-12-16T14:56:03Z"
+      }
+    ]
+  },
+  "awb_fc837f4c86c1e715ada5": {
+    "id": "awb_fc837f4c86c1e715ada5",
+    "name": "91FM Rádio",
+    "country": "PT",
+    "subdivision": "Leiria",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "local radio",
+      "óbidos"
+    ],
+    "homepage": "https://91fm.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/91fm-radio.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T01:21:20Z",
+    "streams": [
+      {
+        "id": "aws_56f39ea26c399a7500d0",
+        "stationId": "awb_fc837f4c86c1e715ada5",
+        "name": "91FM Rádio",
+        "country": "PT",
+        "url": "https://sp0.redeaudio.com/9878/stream",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "93d3a620-2991-4ad8-ab77-4bbb383bc057"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T01:21:31Z"
       }
     ]
   },

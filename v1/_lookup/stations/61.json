@@ -562,11 +562,15 @@
       "en",
       "sr"
     ],
-    "categories": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
     "tags": [
       "balkan",
       "muzika",
       "narodna",
+      "pop rock",
       "sevdah",
       "zabavna",
       "zabavna - narodna"
@@ -574,8 +578,8 @@
     "homepage": "https://velimir62.github.io/moja-muzika/",
     "favicon": "https://velimir62.github.io/moja-muzika/radio.png",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-13T14:28:28Z",
+    "sourceCount": 3,
+    "updatedAt": "2026-12-16T23:48:49Z",
     "streams": [
       {
         "id": "aws_f8baf7ad18c98547a828",
@@ -595,6 +599,25 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-15T23:52:05Z"
+      },
+      {
+        "id": "aws_db6ab9c90598f8112059",
+        "stationId": "awb_61ef842cb5a10a2e2cf8",
+        "name": "veljo radio",
+        "country": "BA",
+        "url": "https://stream.rcast.net/2662770",
+        "codec": "mp3",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "64f31c07-749f-4d29-ac6a-ec480fda4be9"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-16T23:49:17Z"
       },
       {
         "id": "aws_4e01637181207045eba2",
@@ -652,7 +675,7 @@
           "283ff0b4-6fcf-4178-be8c-bded51c0a374"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:56:40Z"
+        "lastCheckedAt": "2026-12-17T10:00:07Z"
       }
     ]
   },
@@ -1152,6 +1175,45 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-16T04:21:02Z"
+      }
+    ]
+  },
+  "awb_6115f6bfe4dac5a20935": {
+    "id": "awb_6115f6bfe4dac5a20935",
+    "name": "Rádio Pernambucanidade",
+    "country": "BR",
+    "subdivision": "Pernambuco",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "forró",
+      "frevo",
+      "mpb"
+    ],
+    "homepage": "https://player.pousadavirtual.com.br/7064",
+    "favicon": "https://cdn.onlineradiobox.com/img/l/7/124627.v11.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T19:29:43Z",
+    "streams": [
+      {
+        "id": "aws_e422f3af6829ca310748",
+        "stationId": "awb_6115f6bfe4dac5a20935",
+        "name": "Rádio Pernambucanidade",
+        "country": "BR",
+        "url": "https://stm1.pousadavirtual.com.br:7064/",
+        "codec": "aac+",
+        "bitrate": 64,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "6b3f3e8a-d12d-42a9-8029-e23a2967967e"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-16T19:29:47Z"
       }
     ]
   },
@@ -2083,7 +2145,7 @@
           "66fea09a-9792-478c-80df-6da735813edf"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T15:07:54Z"
+        "lastCheckedAt": "2026-12-16T15:08:15Z"
       },
       {
         "id": "aws_46d86bf5a4f986658ffa",
@@ -2189,7 +2251,7 @@
           "36f45676-e3e9-48bd-b442-30f16888b25c"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-14T15:14:29Z"
+        "lastCheckedAt": "2026-12-16T15:14:44Z"
       },
       {
         "id": "aws_6a63512f4c1eef1cffe4",
@@ -4337,7 +4399,7 @@
           "5db77a8c-c04b-4dcc-b39e-21414acd7495"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:46:47Z"
+        "lastCheckedAt": "2026-12-17T09:56:13Z"
       }
     ]
   },
@@ -4640,6 +4702,51 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-15T20:14:12Z"
+      }
+    ]
+  },
+  "awb_610c06188abdabf35060": {
+    "id": "awb_610c06188abdabf35060",
+    "name": "Legacy 90.1FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "reggae"
+    ],
+    "tags": [
+      "african-caribbean",
+      "community radio",
+      "reggae",
+      "soul"
+    ],
+    "homepage": "https://legacy901.com/",
+    "favicon": "https://legacy901.com/wp-content/uploads/2026/02/cropped-favicon.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:47Z",
+    "streams": [
+      {
+        "id": "aws_ca79045ba7dce6f75147",
+        "stationId": "awb_610c06188abdabf35060",
+        "name": "Legacy 90.1FM",
+        "country": "GB",
+        "url": "https://live.sarc.co.uk/listen/legacy/radio.mp3",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "691cf52a-4f36-4441-a85d-855e81e74282"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T07:40:06Z"
       }
     ]
   },
@@ -5484,7 +5591,7 @@
           "fed41beb-8e09-4b0f-ba17-819694cdc7f5"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T07:11:20Z"
+        "lastCheckedAt": "2026-12-17T07:11:26Z"
       }
     ]
   },
@@ -6996,25 +7103,6 @@
     "updatedAt": "2026-12-13T09:44:47Z",
     "streams": [
       {
-        "id": "aws_1adf4d931d65d6af2b7e",
-        "stationId": "awb_618c09216dc9dab6a7ef",
-        "name": "Okey 96.3 FM",
-        "country": "PA",
-        "url": "https://gra15-eu-icy.clrd.net/5b3fc6b1",
-        "codec": "mp3",
-        "bitrate": 128,
-        "protocol": "https",
-        "hls": false,
-        "sources": [
-          "radio-browser"
-        ],
-        "sourceIds": [
-          "b201735f-bade-4b10-9da7-672044b9c319"
-        ],
-        "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:46:43Z"
-      },
-      {
         "id": "aws_61a59e122170e7806eaf",
         "stationId": "awb_618c09216dc9dab6a7ef",
         "name": "Okey 96.3 FM",
@@ -7025,13 +7113,15 @@
         "protocol": "https",
         "hls": false,
         "sources": [
+          "radio-browser",
           "verified-radio-streams"
         ],
         "sourceIds": [
-          "PA:okey-96-3-fm"
+          "PA:okey-96-3-fm",
+          "b201735f-bade-4b10-9da7-672044b9c319"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-08-23"
+        "lastCheckedAt": "2026-12-17T09:53:08Z"
       }
     ]
   },
@@ -7930,7 +8020,7 @@
           "02f27fd6-26a7-4d42-8f33-046e7001bfd7"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:53:41Z"
+        "lastCheckedAt": "2026-12-17T09:57:35Z"
       }
     ]
   },
@@ -10731,7 +10821,7 @@
           "6b6eb7ce-e2f5-4012-a20f-23aac92c4c3b"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:49:37Z"
+        "lastCheckedAt": "2026-12-17T09:52:59Z"
       }
     ]
   },

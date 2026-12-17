@@ -4037,7 +4037,7 @@
           "9108a643-e96d-4d4e-96e0-5b524147d361"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-15T09:42:11Z"
+        "lastCheckedAt": "2026-12-17T09:44:06Z"
       }
     ]
   },
@@ -4117,6 +4117,50 @@
       }
     ]
   },
+  "awb_ee51803ab329a268f6e7": {
+    "id": "awb_ee51803ab329a268f6e7",
+    "name": "Andover Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "oldies"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "oldies"
+    ],
+    "homepage": "https://loveandover.com/",
+    "favicon": "https://cdn-profiles.tunein.com/s306778/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:37:56Z",
+    "streams": [
+      {
+        "id": "aws_59538ef9c2aad809478f",
+        "stationId": "awb_ee51803ab329a268f6e7",
+        "name": "Andover Radio",
+        "country": "GB",
+        "url": "https://securestreams5.autopo.st:1965/stream.mp3",
+        "codec": "aac+",
+        "bitrate": 48,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "6781492b-5884-456e-b13d-29190791d729"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T07:39:51Z"
+      }
+    ]
+  },
   "awb_ee7af2e84b2a0c1afdad": {
     "id": "awb_ee7af2e84b2a0c1afdad",
     "name": "BBC Radio Berkshire",
@@ -4161,20 +4205,24 @@
     "id": "awb_eefdce504787ab448db5",
     "name": "Heart South Hams",
     "country": "GB",
-    "subdivision": null,
+    "subdivision": "England",
     "languages": [
       "en"
     ],
-    "categories": [],
+    "categories": [
+      "pop"
+    ],
     "tags": [
       "adult contemporary",
-      "commercial"
+      "commercial",
+      "pop",
+      "south hams"
     ],
     "homepage": "http://www.heart.co.uk/southhams/",
     "favicon": "http://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:11:51Z",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T00:25:33Z",
     "streams": [
       {
         "id": "aws_70f34f8f444d75013ef0",
@@ -4194,6 +4242,71 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-16T06:32:47Z"
+      },
+      {
+        "id": "aws_c9e7017659c174eaf48a",
+        "stationId": "awb_eefdce504787ab448db5",
+        "name": "Heart South Hams",
+        "country": "GB",
+        "url": "https://media-ssl.musicradio.com/HeartSouthHamsMP3",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "1ea0f0c7-63f5-4d19-8bad-49bce513c23d"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T00:25:38Z"
+      }
+    ]
+  },
+  "awb_ee99eb1330e4fff9eb69": {
+    "id": "awb_ee99eb1330e4fff9eb69",
+    "name": "NLive Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://nliveradio.com/",
+    "favicon": "https://nliveradio.com/uploads/site-XCNUAYKBERQVBBAETJNH.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:26Z",
+    "streams": [
+      {
+        "id": "aws_51fa42f3ada9f67d1a61",
+        "stationId": "awb_ee99eb1330e4fff9eb69",
+        "name": "NLive Radio",
+        "country": "GB",
+        "url": "https://nliveradio.radioca.st/stream",
+        "codec": "mp3",
+        "bitrate": 320,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "b3249a36-68a2-4f80-8c54-e007807f0ce7"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T07:04:40Z"
       }
     ]
   },
@@ -5056,6 +5169,47 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-15T18:57:54Z"
+      }
+    ]
+  },
+  "awb_eecebe39d4a0960c44d9": {
+    "id": "awb_eecebe39d4a0960c44d9",
+    "name": "Al-Masyhudiyah Dakwah Streaming",
+    "country": "ID",
+    "subdivision": "Jawa Timur",
+    "languages": [
+      "id"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "religious"
+    ],
+    "homepage": "https://radioalmasyhudiyah.my.id/",
+    "favicon": "https://radioalmasyhudiyah.my.id/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T04:50:03Z",
+    "streams": [
+      {
+        "id": "aws_7c4c51d407243970170c",
+        "stationId": "awb_eecebe39d4a0960c44d9",
+        "name": "Al-Masyhudiyah Dakwah Streaming",
+        "country": "ID",
+        "url": "https://c.alhastream.com:5164/radio",
+        "codec": "ogg",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "431a9dad-68ab-44e7-9bd6-1fc556479096"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-17T04:50:13Z"
       }
     ]
   },
@@ -8528,6 +8682,51 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-15T16:19:57Z"
+      }
+    ]
+  },
+  "awb_ee482ab691fb2f07fe40": {
+    "id": "awb_ee482ab691fb2f07fe40",
+    "name": "ANOTHER DAY ANOTHER WAY RADIO",
+    "country": "US",
+    "subdivision": "Louisiana",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "blues",
+      "hip-hop"
+    ],
+    "tags": [
+      "blues",
+      "hip-hop",
+      "neo-soul",
+      "r&b"
+    ],
+    "homepage": "https://anotherdayanotherway.com/listen/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T21:53:50Z",
+    "streams": [
+      {
+        "id": "aws_87c3ef30d03a5da7c3f0",
+        "stationId": "awb_ee482ab691fb2f07fe40",
+        "name": "ANOTHER DAY ANOTHER WAY RADIO",
+        "country": "US",
+        "url": "http://178.156.208.170/listen/another_day_another_way_radio/radio.mp3",
+        "codec": "mp3",
+        "bitrate": 192,
+        "protocol": "http",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "59ff01dc-3858-4542-963d-d0d3c843dee1"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-16T21:54:04Z"
       }
     ]
   },

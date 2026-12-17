@@ -1,7 +1,7 @@
 {
   "code": "MC",
-  "stationCount": 18,
-  "streamCount": 18,
+  "stationCount": 19,
+  "streamCount": 20,
   "stations": [
     {
       "id": "awb_baaa3d9108de2e14f296",
@@ -547,13 +547,19 @@
       "languages": [
         "en"
       ],
-      "categories": [],
-      "tags": [],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "adult contemporary",
+        "english",
+        "pop"
+      ],
       "homepage": "https://www.rivieraradio.mc/",
       "favicon": "https://www.rivieraradio.mc/favicon-96x96.png",
       "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-10-14T21:52:34Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-16T23:05:15Z",
       "streams": [
         {
           "id": "aws_07cf4cef8328d6c28669",
@@ -573,6 +579,66 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-15T11:28:44Z"
+        },
+        {
+          "id": "aws_446d056b86774852d51f",
+          "stationId": "awb_e3820dac7f6b639bb5c0",
+          "name": "Riviera Radio",
+          "country": "MC",
+          "url": "https://media-ssl.musicradio.com/RivieraRadioMP3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7ed6daa3-f839-4729-b8ca-9ea3aba42ef0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-16T23:05:18Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d357e10f1454597014c1",
+      "name": "Riviera Relax",
+      "country": "MC",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [],
+      "tags": [
+        "easy listening",
+        "english",
+        "relaxing"
+      ],
+      "homepage": "https://www.rivieraradio.mc/riviera-relax/",
+      "favicon": "https://www.globalplayer.com/assets/track-placeholders/rivierarelax.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-16T23:05:18Z",
+      "streams": [
+        {
+          "id": "aws_38027e7c270100bf89c3",
+          "stationId": "awb_d357e10f1454597014c1",
+          "name": "Riviera Relax",
+          "country": "MC",
+          "url": "https://media-ssl.musicradio.com/RivieraRelaxMP3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7da6eca0-6561-49ea-bc60-4a85e9fd1296"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-16T23:05:31Z"
         }
       ]
     },

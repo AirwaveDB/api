@@ -1,7 +1,7 @@
 {
   "code": "cym",
   "canonicalCode": "cy",
-  "stationCount": 5,
+  "stationCount": 6,
   "stations": [
     {
       "id": "awb_51d329181de9faebf9cf",
@@ -180,6 +180,52 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-15T13:33:12Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b81883c912f4e33664ae",
+      "name": "Môn FM",
+      "country": "GB",
+      "subdivision": "Wales [Cymru GB-CYM]",
+      "languages": [
+        "cy",
+        "en"
+      ],
+      "categories": [
+        "community",
+        "pop"
+      ],
+      "tags": [
+        "community radio",
+        "local",
+        "pop",
+        "welsh"
+      ],
+      "homepage": "https://www.monfm.co.uk/",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/8e/57/228e57af-06f9-79dd-18f8-b4ec19832bd3/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/800x800bb.jpg",
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-17T06:04:37Z",
+      "streams": [
+        {
+          "id": "aws_e60894bd764d302d438e",
+          "stationId": "awb_b81883c912f4e33664ae",
+          "name": "Môn FM",
+          "country": "GB",
+          "url": "https://monfm.streammachine.co.uk/stream/monfm1",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e0678595-328c-477d-a7d3-5e78a84ebe8b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-17T06:04:45Z"
         }
       ]
     },
