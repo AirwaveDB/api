@@ -1,7 +1,7 @@
 {
   "code": "nld",
   "canonicalCode": "nl",
-  "stationCount": 1036,
+  "stationCount": 1038,
   "stations": [
     {
       "id": "awb_0bde72f5a7cb95e846d5",
@@ -11129,6 +11129,50 @@
       ]
     },
     {
+      "id": "awb_11c5d69ed138fdeff48f",
+      "name": "Top Radio",
+      "country": "BE",
+      "subdivision": "Vlaams Gewest",
+      "languages": [
+        "nl"
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "dance",
+        "electronic",
+        "electronic dance music",
+        "eurodance"
+      ],
+      "homepage": "https://topradio.be/",
+      "favicon": "https://topradio.be/favicons/favicon-196x196.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T15:38:19Z",
+      "streams": [
+        {
+          "id": "aws_1fb7b71b84fbbc8fa7d7",
+          "stationId": "awb_11c5d69ed138fdeff48f",
+          "name": "Top Radio",
+          "country": "BE",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/TOP_RADIO.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "03612af0-486c-4127-b082-ff24c66fbdd7"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T15:38:20Z"
+        }
+      ]
+    },
+    {
       "id": "awb_05da9374593681c11797",
       "name": "Top Techno",
       "country": "BE",
@@ -11504,7 +11548,7 @@
       ],
       "categories": [],
       "tags": [],
-      "homepage": "https://trudofm.be/",
+      "homepage": "http://www.trudofm.be/",
       "favicon": null,
       "type": null,
       "sourceCount": 2,
@@ -12449,6 +12493,43 @@
       ]
     },
     {
+      "id": "awb_da0e77258f5c98d249bf",
+      "name": "VRT Radio 2 West-Vlaanderen",
+      "country": "BE",
+      "subdivision": "West-Vlaanderen",
+      "languages": [
+        "nl"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://radio2.be/regios/west-vlaanderen",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T08:18:11Z",
+      "streams": [
+        {
+          "id": "aws_59822395d0f971b76be5",
+          "stationId": "awb_da0e77258f5c98d249bf",
+          "name": "VRT Radio 2 West-Vlaanderen",
+          "country": "BE",
+          "url": "http://icecast.vrtcdn.be/ra2wvl.aac",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "05054368-7b98-407b-a410-6c91c1b8c31d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T08:18:13Z"
+        }
+      ]
+    },
+    {
       "id": "awb_fc0cd9196c5aa15efc6d",
       "name": "VRT Radio 2 West-Vlaanderen",
       "country": "BE",
@@ -13382,7 +13463,7 @@
             "f9eee546-5110-440f-a2d7-e61fd566430f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:24:22Z"
+          "lastCheckedAt": "2026-12-18T22:24:40Z"
         }
       ]
     },
@@ -13390,7 +13471,7 @@
       "id": "awb_cf382fe62cb9b653c02b",
       "name": "Radio 854",
       "country": "CA",
-      "subdivision": "Ontario",
+      "subdivision": "Toronto",
       "languages": [
         "en",
         "nl"
@@ -22031,7 +22112,7 @@
             "06c81826-c8aa-476a-b651-50489450c793"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T12:43:58Z"
+          "lastCheckedAt": "2026-12-18T12:44:00Z"
         }
       ]
     },
@@ -22231,7 +22312,7 @@
             "3f260cc8-2129-45f4-b907-b2452ea794f8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:19:53Z"
+          "lastCheckedAt": "2026-12-19T07:20:01Z"
         }
       ]
     },
@@ -28949,7 +29030,7 @@
             "193690b5-5069-40b1-9baa-b493d56d482f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T09:06:47Z"
+          "lastCheckedAt": "2026-12-19T09:07:01Z"
         }
       ]
     },
@@ -43561,7 +43642,7 @@
     },
     {
       "id": "awb_b16cb8fb0301d988230e",
-      "name": "Wonderjaren - Streaming radio",
+      "name": "Wonderjaren streaming radio",
       "country": "NL",
       "subdivision": "Noord-Brabant",
       "languages": [
@@ -43584,7 +43665,7 @@
         "internet radio",
         "pop music"
       ],
-      "homepage": "https://wonderjaren.nl/",
+      "homepage": "https://www.wonderjaren.nl/",
       "favicon": null,
       "type": "internet",
       "sourceCount": 2,

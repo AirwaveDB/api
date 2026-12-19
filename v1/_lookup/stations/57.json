@@ -2214,7 +2214,7 @@
           "4a202056-30de-4cf6-bb25-8cca91a2f34f"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-16T15:15:18Z"
+        "lastCheckedAt": "2026-12-18T15:15:49Z"
       },
       {
         "id": "aws_8610826fb8dfd7e55688",
@@ -2233,7 +2233,7 @@
           "accb9b91-83b2-4cf4-9c08-26209db29b1a"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-16T11:27:27Z"
+        "lastCheckedAt": "2026-12-18T11:27:35Z"
       }
     ]
   },
@@ -2696,7 +2696,7 @@
     "id": "awb_57a7c6623f3b848ad6d8",
     "name": "BN-Radio",
     "country": "DE",
-    "subdivision": "Nordrhein-Westfalen",
+    "subdivision": "Sachsen",
     "languages": [
       "de"
     ],
@@ -2707,7 +2707,7 @@
       "electronic"
     ],
     "homepage": "http://www.bn-radio.de/",
-    "favicon": "https://stream.bn-radio.de/images/Logo-BN_Radio.png",
+    "favicon": "https://stream.radio-unicc.de/images/Logo-Radio_UNiCC.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-11T14:21:30Z",
@@ -4523,7 +4523,7 @@
           "83d9c6c5-0601-40e9-855c-3d14627fcbea"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-17T08:29:09Z"
+        "lastCheckedAt": "2026-12-19T08:29:15Z"
       }
     ]
   },
@@ -4781,7 +4781,7 @@
           "2914580b-8cb0-420c-9658-51c33c89b9f2"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-17T06:04:45Z"
+        "lastCheckedAt": "2026-12-19T06:04:49Z"
       }
     ]
   },
@@ -4824,7 +4824,7 @@
           "240d8dcb-dde2-400e-958d-8647bc40ec8f"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-17T06:05:01Z"
+        "lastCheckedAt": "2026-12-19T06:05:12Z"
       }
     ]
   },
@@ -7038,6 +7038,45 @@
         ],
         "lastCheckOk": true,
         "lastCheckedAt": "2026-12-17T12:24:13Z"
+      }
+    ]
+  },
+  "awb_5700ceb26383da8a630e": {
+    "id": "awb_5700ceb26383da8a630e",
+    "name": "SACHAL sport live",
+    "country": "PK",
+    "subdivision": "Sindh",
+    "languages": [],
+    "categories": [
+      "sports"
+    ],
+    "tags": [
+      "sport new"
+    ],
+    "homepage": "https://usa3.fastcast4u.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T14:51:04Z",
+    "streams": [
+      {
+        "id": "aws_0834c1e015ff77b10d8d",
+        "stationId": "awb_5700ceb26383da8a630e",
+        "name": "SACHAL sport live",
+        "country": "PK",
+        "url": "http://167.114.131.90:2758/stream2",
+        "codec": "mp3",
+        "bitrate": 32,
+        "protocol": "http",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "9a221407-de61-4299-8483-683bc3d82e83"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-18T14:51:07Z"
       }
     ]
   },
@@ -9981,7 +10020,58 @@
           "9e604f32-4fe4-4081-9c61-992bfafa53de"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-16T22:45:57Z"
+        "lastCheckedAt": "2026-12-18T22:46:05Z"
+      }
+    ]
+  },
+  "awb_57a281e59e9da92e14d8": {
+    "id": "awb_57a281e59e9da92e14d8",
+    "name": "Third Eye Radio Network",
+    "country": "US",
+    "subdivision": "Georgia",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "blues",
+      "country",
+      "religious",
+      "rock"
+    ],
+    "tags": [
+      "blues",
+      "country",
+      "funk",
+      "gospel",
+      "rnb",
+      "rock",
+      "soul",
+      "southern soul"
+    ],
+    "homepage": "https://thirdeyeradionetwork.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T22:24:25Z",
+    "streams": [
+      {
+        "id": "aws_686748b9e3b2d5363c8f",
+        "stationId": "awb_57a281e59e9da92e14d8",
+        "name": "Third Eye Radio Network",
+        "country": "US",
+        "url": "https://streaming.live365.com/a71106",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "8cb2f773-2ce1-4d53-8357-2ba91e8ad2aa"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-18T22:24:29Z"
       }
     ]
   },

@@ -1,7 +1,7 @@
 {
   "code": "CR",
-  "stationCount": 63,
-  "streamCount": 64,
+  "stationCount": 64,
+  "streamCount": 65,
   "stations": [
     {
       "id": "awb_264640d3335ca9d0ed09",
@@ -1150,6 +1150,57 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-17T22:05:15Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_e1094fc4f402443368a4",
+      "name": "MIXIA FM Latinoamérica (MP3)",
+      "country": "CR",
+      "subdivision": null,
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "latin",
+        "news",
+        "pop",
+        "talk"
+      ],
+      "tags": [
+        "ai",
+        "dance",
+        "hits",
+        "latin",
+        "news",
+        "pop",
+        "reggaeton",
+        "talk"
+      ],
+      "homepage": "https://www.mixiafm.com/radio/costa-rica",
+      "favicon": "https://www.mixiafm.com/_api/app/icon?size=512",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-19T06:12:48Z",
+      "streams": [
+        {
+          "id": "aws_41accf8b826522232a14",
+          "stationId": "awb_e1094fc4f402443368a4",
+          "name": "MIXIA FM Latinoamérica (MP3)",
+          "country": "CR",
+          "url": "https://www.mixiafm.com/_api/radio/mp3?ed=cr",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "bf5e2351-f521-4a8e-9328-e11f42f4ce27"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-19T06:13:02Z"
         }
       ]
     },

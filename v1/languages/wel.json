@@ -1,7 +1,7 @@
 {
   "code": "wel",
   "canonicalCode": "cy",
-  "stationCount": 8,
+  "stationCount": 9,
   "stations": [
     {
       "id": "awb_51d329181de9faebf9cf",
@@ -276,6 +276,43 @@
       ]
     },
     {
+      "id": "awb_997a44fae6519c8e9736",
+      "name": "Cymru FM",
+      "country": "GB",
+      "subdivision": "Wales [Cymru GB-CYM]",
+      "languages": [
+        "cy"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://www.cymru.fm/",
+      "favicon": "https://ypod.cymru/images/cymrufm.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T22:40:35Z",
+      "streams": [
+        {
+          "id": "aws_0d5ad0f8e0fa80280a62",
+          "stationId": "awb_997a44fae6519c8e9736",
+          "name": "Cymru FM",
+          "country": "GB",
+          "url": "https://streamer.radio.co/s6832865c1/listen",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "9ac7c634-49f3-4b72-a505-a0be280c4d96"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T22:40:42Z"
+        }
+      ]
+    },
+    {
       "id": "awb_b81883c912f4e33664ae",
       "name": "Môn FM",
       "country": "GB",
@@ -317,7 +354,7 @@
             "e0678595-328c-477d-a7d3-5e78a84ebe8b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:45Z"
+          "lastCheckedAt": "2026-12-19T06:04:49Z"
         }
       ]
     },

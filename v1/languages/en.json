@@ -1,6 +1,6 @@
 {
   "code": "en",
-  "stationCount": 18579,
+  "stationCount": 18601,
   "stations": [
     {
       "id": "awb_a48c28992be1efe109c2",
@@ -21550,7 +21550,7 @@
             "1ce09bdd-3a3e-41b1-8f75-a29ca89d0cd4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T03:00:54Z"
+          "lastCheckedAt": "2026-12-19T03:00:57Z"
         }
       ]
     },
@@ -22650,7 +22650,7 @@
             "5956a5a5-24cb-43f8-984e-eecf6fa9effa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:29:56Z"
+          "lastCheckedAt": "2026-12-18T23:30:03Z"
         }
       ]
     },
@@ -24966,7 +24966,7 @@
             "7a9c93fc-03b5-47b7-8d35-e2829f627821"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T11:42:26Z"
+          "lastCheckedAt": "2026-12-18T11:42:31Z"
         }
       ]
     },
@@ -25706,7 +25706,7 @@
       "id": "awb_f31a513d5a5e4465827f",
       "name": "104.1 Territory FM - Darwin - 104.1 FM (MP3)",
       "country": "AU",
-      "subdivision": "Northern Territory",
+      "subdivision": "Darwin NT",
       "languages": [
         "en"
       ],
@@ -36656,7 +36656,7 @@
         "public radio",
         "talk"
       ],
-      "homepage": "https://www.abc.net.au/listen/live/goulburnmurray",
+      "homepage": "https://www.abc.net.au/listen/live/goulburnmurray/",
       "favicon": "https://live-production.wcms.abc-cdn.net.au/dcb14254d898b30957b98605ea57385f",
       "type": "public",
       "sourceCount": 2,
@@ -37199,6 +37199,75 @@
       ]
     },
     {
+      "id": "awb_68839ee58cc16ac36ef0",
+      "name": "ABC Radio National (SA)",
+      "country": "AU",
+      "subdivision": "South Australia",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "arts",
+        "culture",
+        "education",
+        "national radio",
+        "news",
+        "news talk",
+        "public radio",
+        "talk"
+      ],
+      "homepage": "https://www.abc.net.au/listen/radionational/",
+      "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
+      "type": "public",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-12T02:07:04Z",
+      "streams": [
+        {
+          "id": "aws_7aa3cd249bfe0421da65",
+          "stationId": "awb_68839ee58cc16ac36ef0",
+          "name": "ABC Radio National (SA)",
+          "country": "AU",
+          "url": "https://streaming.abc-cdn.net.au/audio/hls/rnsa.m3u8?source=web",
+          "codec": "aac",
+          "bitrate": 115,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3270d97b-7d24-4a82-b57e-e6cb8fdd84dc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-17T14:17:38Z"
+        },
+        {
+          "id": "aws_9c265e9dde107d28c427",
+          "stationId": "awb_68839ee58cc16ac36ef0",
+          "name": "ABC Radio National SA",
+          "country": "AU",
+          "url": "https://abc.streamguys1.com/live/rnsa/icecast.audio",
+          "codec": "aac+",
+          "bitrate": 56,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1a912bf9-e1d6-43eb-9319-7914db830b35"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T03:33:57Z"
+        }
+      ]
+    },
+    {
       "id": "awb_e37d9162bcf397ae1645",
       "name": "ABC Radio National (TAS)",
       "country": "AU",
@@ -37482,75 +37551,6 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-18T00:46:25Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_68839ee58cc16ac36ef0",
-      "name": "ABC Radio National SA",
-      "country": "AU",
-      "subdivision": "South Australia",
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "news",
-        "public",
-        "talk"
-      ],
-      "tags": [
-        "arts",
-        "culture",
-        "education",
-        "national radio",
-        "news",
-        "news talk",
-        "public radio",
-        "talk"
-      ],
-      "homepage": "https://www.abc.net.au/listen/radionational",
-      "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
-      "type": "public",
-      "sourceCount": 2,
-      "updatedAt": "2026-12-12T02:07:04Z",
-      "streams": [
-        {
-          "id": "aws_7aa3cd249bfe0421da65",
-          "stationId": "awb_68839ee58cc16ac36ef0",
-          "name": "ABC Radio National (SA)",
-          "country": "AU",
-          "url": "https://streaming.abc-cdn.net.au/audio/hls/rnsa.m3u8?source=web",
-          "codec": "aac",
-          "bitrate": 115,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "3270d97b-7d24-4a82-b57e-e6cb8fdd84dc"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T14:17:38Z"
-        },
-        {
-          "id": "aws_9c265e9dde107d28c427",
-          "stationId": "awb_68839ee58cc16ac36ef0",
-          "name": "ABC Radio National SA",
-          "country": "AU",
-          "url": "https://abc.streamguys1.com/live/rnsa/icecast.audio",
-          "codec": "aac+",
-          "bitrate": 56,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "1a912bf9-e1d6-43eb-9319-7914db830b35"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-18T03:33:57Z"
         }
       ]
     },
@@ -70934,7 +70934,7 @@
       "id": "awb_14d24fdd2cda96b838aa",
       "name": "Newy 87.8 FM - Newcastle - 87.8 FM (MP3)",
       "country": "AU",
-      "subdivision": "New South Wales",
+      "subdivision": "Newcastle NSW",
       "languages": [
         "en"
       ],
@@ -76643,7 +76643,7 @@
             "a1a8566e-cb57-408c-acb6-1865a62d4f29"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T21:22:49Z"
+          "lastCheckedAt": "2026-12-18T21:22:54Z"
         }
       ]
     },
@@ -88707,7 +88707,7 @@
             "64f31c07-749f-4d29-ac6a-ec480fda4be9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:49:17Z"
+          "lastCheckedAt": "2026-12-18T23:49:21Z"
         },
         {
           "id": "aws_4e01637181207045eba2",
@@ -91406,7 +91406,7 @@
             "ab11ce36-4ef9-4a88-8f87-9278ce5daf7b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:39:20Z"
+          "lastCheckedAt": "2026-12-19T08:39:32Z"
         }
       ]
     },
@@ -91871,7 +91871,7 @@
             "c30d6d44-ee75-4e54-b050-d5cbfed6439e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T13:32:51Z"
+          "lastCheckedAt": "2026-12-18T13:32:53Z"
         }
       ]
     },
@@ -94264,7 +94264,7 @@
             "e4b725ae-1f4e-4c50-810a-5662edc9f3a5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:52:51Z"
+          "lastCheckedAt": "2026-12-18T22:52:55Z"
         }
       ]
     },
@@ -107142,7 +107142,7 @@
             "f192b1de-7349-466e-9fc4-8b969d25ddb3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T16:15:24Z"
+          "lastCheckedAt": "2026-12-18T16:15:35Z"
         }
       ]
     },
@@ -115384,7 +115384,7 @@
           "country": "CA",
           "url": "https://stingray.leanstream.co/CIZZFM-MP3",
           "codec": "aac",
-          "bitrate": 131,
+          "bitrate": 132,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -115394,7 +115394,7 @@
             "4cc0498c-4d9e-4376-a625-2dccf7f7aeb5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T03:26:45Z"
+          "lastCheckedAt": "2026-12-19T03:26:49Z"
         }
       ]
     },
@@ -129547,7 +129547,7 @@
             "02100405-2878-4965-8f4c-3e3ebb5f3507"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T12:29:49Z"
+          "lastCheckedAt": "2026-12-18T12:30:01Z"
         }
       ]
     },
@@ -132878,7 +132878,7 @@
             "60b6d031-9afa-4f9e-b9c4-98a582cc269a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T18:52:27Z"
+          "lastCheckedAt": "2026-12-18T18:52:31Z"
         }
       ]
     },
@@ -133202,7 +133202,7 @@
           "country": "CA",
           "url": "https://live.tambayan.app/levelup.mp3",
           "codec": "mp3",
-          "bitrate": 0,
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -133212,7 +133212,7 @@
             "d61257fb-418e-4cde-9871-cdadeb010f47"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T17:05:10Z"
+          "lastCheckedAt": "2026-12-18T17:05:17Z"
         }
       ]
     },
@@ -134906,7 +134906,7 @@
             "f9eee546-5110-440f-a2d7-e61fd566430f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:24:22Z"
+          "lastCheckedAt": "2026-12-18T22:24:40Z"
         }
       ]
     },
@@ -134948,6 +134948,48 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-18T05:45:41Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_e3e74bf99008e194f151",
+      "name": "OpenAir Free Radio",
+      "country": "CA",
+      "subdivision": "British Columbia",
+      "languages": [
+        "en"
+      ],
+      "categories": [],
+      "tags": [
+        "freeform",
+        "music",
+        "open submissions",
+        "variety"
+      ],
+      "homepage": "https://openairfreeradio.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T22:46:58Z",
+      "streams": [
+        {
+          "id": "aws_74bb41958e2d53035e87",
+          "stationId": "awb_e3e74bf99008e194f151",
+          "name": "OpenAir Free Radio",
+          "country": "CA",
+          "url": "https://streaming.live365.com/a57413",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "9ee7f4a7-a27f-44dc-b9ac-04525139430c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T22:47:01Z"
         }
       ]
     },
@@ -135292,7 +135334,7 @@
         "ofw",
         "saudi arabia"
       ],
-      "homepage": "https://tambayan.app/",
+      "homepage": "https://tambayan.app/livestream-map",
       "favicon": null,
       "type": null,
       "sourceCount": 2,
@@ -135334,7 +135376,7 @@
             "304d926b-7213-4f2d-a83b-c07f1ca921ad"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T17:06:16Z"
+          "lastCheckedAt": "2026-12-18T17:06:21Z"
         }
       ]
     },
@@ -135457,7 +135499,7 @@
           "country": "CA",
           "url": "https://77-216-152-19.sslip.io/peoplesradio.mp3",
           "codec": "mp3",
-          "bitrate": 0,
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -135467,7 +135509,7 @@
             "8c09c614-7d18-4a41-bc7b-65cc30c62290"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T15:49:05Z"
+          "lastCheckedAt": "2026-12-18T15:49:10Z"
         }
       ]
     },
@@ -136459,7 +136501,7 @@
             "1878efa2-a760-479d-b41c-6c876a3a2422"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T17:01:37Z"
+          "lastCheckedAt": "2026-12-18T17:01:43Z"
         }
       ]
     },
@@ -136558,7 +136600,7 @@
       "id": "awb_cf382fe62cb9b653c02b",
       "name": "Radio 854",
       "country": "CA",
-      "subdivision": "Ontario",
+      "subdivision": "Toronto",
       "languages": [
         "en",
         "nl"
@@ -136629,7 +136671,7 @@
           "country": "CA",
           "url": "https://live.tambayan.app/radio925.mp3",
           "codec": "mp3",
-          "bitrate": 0,
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -136639,7 +136681,7 @@
             "1e915408-1d61-4f47-8737-dc56b6d96c58"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T17:04:04Z"
+          "lastCheckedAt": "2026-12-18T17:04:12Z"
         }
       ]
     },
@@ -149798,7 +149840,7 @@
       "id": "awb_d03f9d45999c854e2f22",
       "name": "Radio Colombina",
       "country": "CL",
-      "subdivision": "Libertador General Bernardo O'Higgins",
+      "subdivision": "Ohiggins",
       "languages": [
         "en",
         "es"
@@ -150461,7 +150503,7 @@
             "8e8d3459-3585-4ca7-ab9b-a461acc99fcf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T15:17:55Z"
+          "lastCheckedAt": "2026-12-18T15:18:00Z"
         },
         {
           "id": "aws_27d36292df6dbf943d73",
@@ -153239,7 +153281,7 @@
       "id": "awb_adf399baac4c8688c839",
       "name": "RENCORDRADIO",
       "country": "CO",
-      "subdivision": "Antioquia",
+      "subdivision": "ANTIOQUIA",
       "languages": [
         "en",
         "es"
@@ -154346,6 +154388,49 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-08-23"
+        }
+      ]
+    },
+    {
+      "id": "awb_d0957cd2bf7a0aab80d2",
+      "name": "mix4me",
+      "country": "CY",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "balearic",
+        "trance",
+        "vocal trance"
+      ],
+      "homepage": "https://www.mix4.me/",
+      "favicon": "https://www.mix4.me/logo_mix4.me.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T13:33:01Z",
+      "streams": [
+        {
+          "id": "aws_747ecc7ff4dd5552a919",
+          "stationId": "awb_d0957cd2bf7a0aab80d2",
+          "name": "mix4me",
+          "country": "CY",
+          "url": "https://s10.webradio-hosting.com/proxy/mix4me/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "81eb97aa-6366-43b3-b7a4-297dc1e96e22"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T13:33:04Z"
         }
       ]
     },
@@ -165522,7 +165607,7 @@
             "d5c87f2f-4140-4734-9612-02b9f002d2c4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T17:57:21Z"
+          "lastCheckedAt": "2026-12-18T17:57:22Z"
         }
       ]
     },
@@ -165876,6 +165961,52 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-17T22:13:24Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d44ce760907e0770348f",
+      "name": "Aspasia P Music",
+      "country": "DE",
+      "subdivision": "Rheinland-Pfalz",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "dance & electronic",
+        "house",
+        "melodic house",
+        "organic house",
+        "progressive house",
+        "trance"
+      ],
+      "homepage": "https://laut.fm/aspasia-p-music",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-19T00:19:16Z",
+      "streams": [
+        {
+          "id": "aws_0bf81af7c4049271f4b5",
+          "stationId": "awb_d44ce760907e0770348f",
+          "name": "Aspasia P Music",
+          "country": "DE",
+          "url": "https://stream.laut.fm/aspasia-p-music",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "61b029ae-11d6-4fae-9724-11437dbf2368"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-19T00:19:19Z"
         }
       ]
     },
@@ -179187,7 +179318,7 @@
             "3cd5d3b8-dcbb-4847-97c9-37618627dc3e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T17:43:47Z"
+          "lastCheckedAt": "2026-12-18T17:43:57Z"
         }
       ]
     },
@@ -181844,6 +181975,45 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-17T22:06:50Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_07e8d1cda8cf899a95e9",
+      "name": "Schooltools Flute",
+      "country": "DE",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [],
+      "tags": [
+        "flute"
+      ],
+      "homepage": "https://schooltools.stream.laut.fm/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T15:49:38Z",
+      "streams": [
+        {
+          "id": "aws_f21e2e0986241ec588b5",
+          "stationId": "awb_07e8d1cda8cf899a95e9",
+          "name": "Schooltools Flute",
+          "country": "DE",
+          "url": "https://schooltools.stream.laut.fm/schooltools",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f1f86933-0ca7-45cd-9e18-091829169e42"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T15:49:42Z"
         }
       ]
     },
@@ -187897,10 +188067,10 @@
         "news"
       ],
       "homepage": "https://radioeurope.net/",
-      "favicon": "https://radioeurope.net/wp-content/uploads/favicon-512.png",
+      "favicon": "https://radioeurope.net/wp-content/uploads/2026/12/ren-square-1000.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-10T11:52:31Z",
+      "updatedAt": "2026-12-18T11:53:12Z",
       "streams": [
         {
           "id": "aws_6205ef995410f14266d5",
@@ -187919,7 +188089,7 @@
             "6d6de9a4-da28-44f6-ab3c-b1f415cc70d0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T11:53:05Z"
+          "lastCheckedAt": "2026-12-18T11:53:12Z"
         }
       ]
     },
@@ -189309,8 +189479,8 @@
         "rock",
         "toxic"
       ],
-      "homepage": "https://alexwolfradio.com/?from=radio_browser",
-      "favicon": "https://alexwolfradio.com/assets/radio-logo.jpg",
+      "homepage": "https://alexwolfradio.com/",
+      "favicon": "https://dabplus.live/logo/3487909e60c040fd8cc4534dd3f7f44a.png",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-11-14T23:05:03Z",
@@ -189860,6 +190030,56 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-17T17:54:54Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b9d43f25cf30254f9103",
+      "name": "COD3 R4D1O - Code Radio",
+      "country": "ES",
+      "subdivision": "Canarias",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "categories": [
+        "ambient",
+        "electronic",
+        "hip-hop"
+      ],
+      "tags": [
+        "ambient",
+        "chillout",
+        "cinematic",
+        "electronic",
+        "hip-hop",
+        "meditation",
+        "spiritual"
+      ],
+      "homepage": "https://cod3radio.netlify.app/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T14:12:52Z",
+      "streams": [
+        {
+          "id": "aws_9902aacba4812ebd029e",
+          "stationId": "awb_b9d43f25cf30254f9103",
+          "name": "COD3 R4D1O - Code Radio",
+          "country": "ES",
+          "url": "https://a10.asurahosting.com/listen/code_radio_/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6d2ee9a6-58f5-46a0-a43a-ce67bcc3e74c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T14:12:55Z"
         }
       ]
     },
@@ -194148,7 +194368,7 @@
             "71c61e71-041b-48e8-8cdd-7a060fc010d0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T17:00:02Z"
+          "lastCheckedAt": "2026-12-18T17:00:14Z"
         }
       ]
     },
@@ -194831,6 +195051,48 @@
       ]
     },
     {
+      "id": "awb_8e9d64029be3493b7e41",
+      "name": "Happy Holidays! (Jouluradio)",
+      "country": "FI",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "christmas"
+      ],
+      "tags": [
+        "christmas",
+        "christmas music"
+      ],
+      "homepage": "https://www.jouluradio.fi/kanavat/happy-holiday/",
+      "favicon": "https://jouluradio-wp.production.geniem.io/uploads/2018/08/d4ce8c2a-happyholidays.svg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T19:58:35Z",
+      "streams": [
+        {
+          "id": "aws_475caea1fbbdcb4bb1d8",
+          "stationId": "awb_8e9d64029be3493b7e41",
+          "name": "Happy Holidays! (Jouluradio)",
+          "country": "FI",
+          "url": "https://aud-stream-jouluradio08.nm-elemental.nelonenmedia.fi/master.m3u8",
+          "codec": "aac",
+          "bitrate": 137,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f8c7e3df-bc41-467f-9bf1-068adc390452"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T19:58:40Z"
+        }
+      ]
+    },
+    {
       "id": "awb_65660475a389783e9cc1",
       "name": "HYPR demoscene radio",
       "country": "FI",
@@ -194943,6 +195205,52 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "awb_3643e7b8f49d68c235ad",
+      "name": "PopJoulu (Jouluradio)",
+      "country": "FI",
+      "subdivision": null,
+      "languages": [
+        "en",
+        "fi"
+      ],
+      "categories": [
+        "christmas",
+        "pop"
+      ],
+      "tags": [
+        "christmas",
+        "christmas music",
+        "joulumusiikki",
+        "pop"
+      ],
+      "homepage": "https://www.jouluradio.fi/",
+      "favicon": "https://www.jouluradio.fi/static/jouluradio-favicon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T18:51:27Z",
+      "streams": [
+        {
+          "id": "aws_1232f3508bf5fabd97c5",
+          "stationId": "awb_3643e7b8f49d68c235ad",
+          "name": "PopJoulu (Jouluradio)",
+          "country": "FI",
+          "url": "https://aud-stream-jouluradio05.nm-elemental.nelonenmedia.fi/master.m3u8",
+          "codec": "aac",
+          "bitrate": 137,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d8ef084b-2fc7-4abc-808e-77eac44c119d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T18:51:33Z"
         }
       ]
     },
@@ -198096,7 +198404,7 @@
       "id": "awb_2c1bb25235e7854bb394",
       "name": "Egregore Radio",
       "country": "FR",
-      "subdivision": "Haute-Garonne",
+      "subdivision": "Toulouse",
       "languages": [
         "en",
         "fr"
@@ -198655,7 +198963,7 @@
             "2485967d-1e6e-4b54-bb3e-be87de742e4d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T19:49:04Z"
+          "lastCheckedAt": "2026-12-18T19:49:15Z"
         }
       ]
     },
@@ -198977,7 +199285,7 @@
             "e2b2d1da-3ce6-46ee-9efe-8727d64eaa0c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T13:29:33Z"
+          "lastCheckedAt": "2026-12-18T13:29:41Z"
         }
       ]
     },
@@ -201388,7 +201696,7 @@
             "e4e41f91-1c50-4c65-9e98-c9be3175889e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:04:53Z"
+          "lastCheckedAt": "2026-12-19T08:04:57Z"
         }
       ]
     },
@@ -201878,7 +202186,7 @@
             "5bfd5aab-d469-488c-b628-5216b254c619"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T11:38:59Z"
+          "lastCheckedAt": "2026-12-18T11:39:09Z"
         }
       ]
     },
@@ -203109,7 +203417,7 @@
             "584963c7-f29e-40e9-af43-a81350f3f8dd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:37:57Z"
+          "lastCheckedAt": "2026-12-19T07:38:02Z"
         }
       ]
     },
@@ -203151,7 +203459,7 @@
             "b547847a-0a83-4fa5-bd93-8f2eadefa6f7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:39:50Z"
+          "lastCheckedAt": "2026-12-19T07:40:00Z"
         }
       ]
     },
@@ -204568,7 +204876,7 @@
             "b72aa8b4-fabf-4072-9b3a-999958d3124b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:19Z"
+          "lastCheckedAt": "2026-12-19T06:04:24Z"
         }
       ]
     },
@@ -204862,7 +205170,7 @@
             "99f91bbc-b6b4-458a-980e-eb88a786f3bc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:39:51Z"
+          "lastCheckedAt": "2026-12-19T07:40:00Z"
         },
         {
           "id": "aws_8746e97a122c043069a3",
@@ -205067,7 +205375,7 @@
             "08d2765a-8935-44c4-a25c-c49b28cce0e4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:29:07Z"
+          "lastCheckedAt": "2026-12-19T08:29:15Z"
         }
       ]
     },
@@ -205245,7 +205553,7 @@
           "country": "GB",
           "url": "https://stream-ar.hellorayo.co.uk/absolute10shigh.aac?direct=true&aw_0_1st.skey=1602676850",
           "codec": "aac",
-          "bitrate": 128,
+          "bitrate": 127,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -205255,7 +205563,7 @@
             "081011d8-2093-40b2-b006-48d5a1978c01"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:28:53Z"
+          "lastCheckedAt": "2026-12-19T08:29:03Z"
         }
       ]
     },
@@ -205301,7 +205609,7 @@
             "cbab1752-c877-4796-a391-1a48f556f6b0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:27:27Z"
+          "lastCheckedAt": "2026-12-19T08:27:36Z"
         }
       ]
     },
@@ -205694,7 +206002,7 @@
             "9a1ab723-d7a6-4e58-8a6d-117524a13631"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:11:53Z"
+          "lastCheckedAt": "2026-12-19T07:12:00Z"
         }
       ]
     },
@@ -206314,7 +206622,7 @@
             "6781492b-5884-456e-b13d-29190791d729"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:39:51Z"
+          "lastCheckedAt": "2026-12-19T07:40:01Z"
         }
       ]
     },
@@ -206566,7 +206874,7 @@
             "f77fc0c0-1c16-4320-92df-4ddfb24e12a5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:11:53Z"
+          "lastCheckedAt": "2026-12-19T07:12:01Z"
         }
       ]
     },
@@ -207002,7 +207310,7 @@
             "ff8bc0e6-ed6f-4022-a98c-0033f3c2f9c2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T11:06:07Z"
+          "lastCheckedAt": "2026-12-18T11:06:14Z"
         }
       ]
     },
@@ -212497,7 +212805,7 @@
             "69054a6b-282e-4715-8638-20f625f7896a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:10Z"
+          "lastCheckedAt": "2026-12-19T07:40:13Z"
         }
       ]
     },
@@ -212540,7 +212848,7 @@
             "98cc1d33-879a-426f-8a29-1fde50153715"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:11:54Z"
+          "lastCheckedAt": "2026-12-19T07:12:00Z"
         }
       ]
     },
@@ -212771,7 +213079,7 @@
             "53bef531-3753-4599-a7b3-31f5f0ef9dcf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:16Z"
+          "lastCheckedAt": "2026-12-19T07:40:28Z"
         }
       ]
     },
@@ -212950,7 +213258,7 @@
             "d06ccc60-91b7-4beb-954e-58b2e08dca50"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:45Z"
+          "lastCheckedAt": "2026-12-19T06:04:48Z"
         }
       ]
     },
@@ -213175,7 +213483,7 @@
             "6dabf273-8f56-41ae-a757-f0b1cd7d5795"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:53Z"
+          "lastCheckedAt": "2026-12-19T07:05:03Z"
         }
       ]
     },
@@ -213266,7 +213574,7 @@
             "4a9e3dc4-07f1-4819-9745-6fe47c6b28ae"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:58Z"
+          "lastCheckedAt": "2026-12-19T06:05:01Z"
         }
       ]
     },
@@ -213822,7 +214130,7 @@
             "3ab3403e-6465-4f3f-976c-1aa9f3c559ce"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:11:54Z"
+          "lastCheckedAt": "2026-12-19T07:12:00Z"
         }
       ]
     },
@@ -214352,7 +214660,7 @@
             "0e8b95a1-bed1-463b-b902-48adf5f323bc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:18Z"
+          "lastCheckedAt": "2026-12-19T06:04:24Z"
         }
       ]
     },
@@ -214609,7 +214917,7 @@
             "9f653d11-768b-48ee-8894-16a131acb6e8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:19Z"
+          "lastCheckedAt": "2026-12-19T06:04:24Z"
         }
       ]
     },
@@ -214654,7 +214962,7 @@
             "fd06297a-599e-4985-9cde-f0db8a7abba7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:13Z"
+          "lastCheckedAt": "2026-12-19T07:40:31Z"
         }
       ]
     },
@@ -214699,7 +215007,7 @@
             "e8e56ffe-8a19-4c02-87b2-8ca4b20a715c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:14Z"
+          "lastCheckedAt": "2026-12-19T07:40:29Z"
         }
       ]
     },
@@ -214819,7 +215127,7 @@
             "10789ba7-d8c7-4456-bced-362c5570c066"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:39:41Z"
+          "lastCheckedAt": "2026-12-18T23:39:44Z"
         }
       ]
     },
@@ -214908,7 +215216,7 @@
             "d2b652d2-b6e1-4c54-97e6-73056ff25e04"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:39:26Z"
+          "lastCheckedAt": "2026-12-18T23:39:32Z"
         }
       ]
     },
@@ -214952,7 +215260,7 @@
             "4dcd64c5-ff53-4215-a0ef-81c095e1b05c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:39:26Z"
+          "lastCheckedAt": "2026-12-18T23:39:32Z"
         }
       ]
     },
@@ -215037,7 +215345,7 @@
             "200400f7-77ae-4793-bbfb-8ee18fe19c00"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:39:27Z"
+          "lastCheckedAt": "2026-12-18T23:39:31Z"
         }
       ]
     },
@@ -215121,7 +215429,7 @@
             "32296ba2-5d4a-4165-bf58-8164ca89dbaf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:39:27Z"
+          "lastCheckedAt": "2026-12-18T23:39:33Z"
         }
       ]
     },
@@ -215164,7 +215472,7 @@
             "77e5ab9f-0f88-4979-83b2-0a982c9312fb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:39:26Z"
+          "lastCheckedAt": "2026-12-18T23:39:32Z"
         }
       ]
     },
@@ -215576,7 +215884,7 @@
             "60ea1cc5-ddcb-4766-a769-0e15912b3378"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:39:26Z"
+          "lastCheckedAt": "2026-12-18T23:39:32Z"
         }
       ]
     },
@@ -215660,7 +215968,7 @@
             "7dd9c52f-5b3c-40a1-a4eb-f8d8bef9fd60"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:39:27Z"
+          "lastCheckedAt": "2026-12-18T23:39:32Z"
         }
       ]
     },
@@ -215746,7 +216054,7 @@
             "19159c9e-fb96-4139-af83-293fd8c75e52"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:39:42Z"
+          "lastCheckedAt": "2026-12-18T23:39:44Z"
         }
       ]
     },
@@ -215789,7 +216097,7 @@
             "30d3f2de-03c3-41c4-8b59-d84382e01d25"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:39:41Z"
+          "lastCheckedAt": "2026-12-18T23:39:45Z"
         }
       ]
     },
@@ -215832,7 +216140,7 @@
             "6c512394-8863-433f-a924-033cf1e909d5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:39:41Z"
+          "lastCheckedAt": "2026-12-18T23:39:44Z"
         }
       ]
     },
@@ -215875,7 +216183,7 @@
             "09160855-3801-47b0-bda1-3f3d3ea19b44"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:39:41Z"
+          "lastCheckedAt": "2026-12-18T23:39:45Z"
         }
       ]
     },
@@ -215918,7 +216226,7 @@
             "f1b78601-ad2f-4359-91bd-0e5bed4b3881"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:39:41Z"
+          "lastCheckedAt": "2026-12-18T23:39:45Z"
         }
       ]
     },
@@ -215962,7 +216270,7 @@
             "671d7734-cdc6-4793-81a7-8332eac01574"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:39:39Z"
+          "lastCheckedAt": "2026-12-18T23:39:44Z"
         }
       ]
     },
@@ -216129,7 +216437,7 @@
             "5f361ec8-d67e-476e-8ed9-ced53e2bf75e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:52:12Z"
+          "lastCheckedAt": "2026-12-18T23:52:13Z"
         }
       ]
     },
@@ -216214,7 +216522,7 @@
             "88858150-85a9-437c-8955-8c7996e51fe1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:52:12Z"
+          "lastCheckedAt": "2026-12-18T23:52:13Z"
         }
       ]
     },
@@ -216340,7 +216648,7 @@
             "7b197082-b832-4fd4-8cd1-1f83ba01c78f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:54Z"
+          "lastCheckedAt": "2026-12-19T07:05:03Z"
         }
       ]
     },
@@ -216426,7 +216734,7 @@
             "808355d4-2069-45cd-9671-005884313c52"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:11:54Z"
+          "lastCheckedAt": "2026-12-19T07:12:00Z"
         }
       ]
     },
@@ -216470,7 +216778,7 @@
             "f71d463d-e100-4006-a5a2-7649e6346c16"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:55Z"
+          "lastCheckedAt": "2026-12-19T07:05:02Z"
         }
       ]
     },
@@ -216897,7 +217205,7 @@
             "67c75500-96f6-4e85-a41d-49e2fe6f528e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T05:09:03Z"
+          "lastCheckedAt": "2026-12-19T05:09:05Z"
         }
       ]
     },
@@ -216985,7 +217293,7 @@
             "95e1c8ab-d91a-4a75-ba84-181d1e4b682e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T05:08:49Z"
+          "lastCheckedAt": "2026-12-19T05:08:54Z"
         }
       ]
     },
@@ -217500,7 +217808,7 @@
             "b4c061d0-fbcc-4734-94ba-0e5b5bba7df8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:19:59Z"
+          "lastCheckedAt": "2026-12-18T23:20:10Z"
         }
       ]
     },
@@ -218013,7 +218321,7 @@
             "21063e45-b681-4644-a61d-7ba0b6c6e057"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T09:17:43Z"
+          "lastCheckedAt": "2026-12-19T09:17:55Z"
         }
       ]
     },
@@ -218056,7 +218364,7 @@
             "816ddec2-83dd-4259-96d2-cf4299783729"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:31:15Z"
+          "lastCheckedAt": "2026-12-19T08:31:18Z"
         }
       ]
     },
@@ -218232,7 +218540,7 @@
             "ee5102ba-c706-4a87-b721-5c0c7b83d5c0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:13Z"
+          "lastCheckedAt": "2026-12-19T07:40:27Z"
         }
       ]
     },
@@ -218366,7 +218674,7 @@
             "e7e03e03-eba8-48c1-8f6d-f2dd397f34c8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:55Z"
+          "lastCheckedAt": "2026-12-19T07:05:02Z"
         }
       ]
     },
@@ -218454,7 +218762,7 @@
             "952abe48-6cfd-46b5-ba38-02f8dacb3920"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T05:09:18Z"
+          "lastCheckedAt": "2026-12-19T05:09:30Z"
         }
       ]
     },
@@ -218543,7 +218851,7 @@
             "8b9608d0-6439-4802-9366-755d86e41c6d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:26Z"
+          "lastCheckedAt": "2026-12-19T07:04:37Z"
         }
       ]
     },
@@ -218586,7 +218894,7 @@
             "23aa7d46-e235-41fa-a2fc-d4e59ade6202"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T05:09:03Z"
+          "lastCheckedAt": "2026-12-19T05:09:06Z"
         }
       ]
     },
@@ -218906,7 +219214,7 @@
             "094f5bfd-ca4f-4439-ae95-0359b17a811a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:11Z"
+          "lastCheckedAt": "2026-12-19T07:40:31Z"
         }
       ]
     },
@@ -218951,7 +219259,7 @@
             "240e14d7-da1c-4557-910a-5d5569f13b9c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:15Z"
+          "lastCheckedAt": "2026-12-19T07:40:27Z"
         }
       ]
     },
@@ -219210,7 +219518,7 @@
             "111b1228-be4c-4b1d-896f-3e138547760d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:39:52Z"
+          "lastCheckedAt": "2026-12-19T07:40:00Z"
         }
       ]
     },
@@ -219279,6 +219587,50 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-17T11:49:01Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_afd315455f22f699a5e8",
+      "name": "Cush FM",
+      "country": "GB",
+      "subdivision": "Luton",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "deep house",
+        "r&b",
+        "soul",
+        "soulful house"
+      ],
+      "homepage": "https://cush.fm/",
+      "favicon": "https://cush.fm/cush-fm-logo-512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T15:14:48Z",
+      "streams": [
+        {
+          "id": "aws_bdea4613cdd41bc556ad",
+          "stationId": "awb_afd315455f22f699a5e8",
+          "name": "Cush FM",
+          "country": "GB",
+          "url": "https://stream.radiojar.com/99gc14zh1tpwv",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e99642b4-ef42-42fb-a911-e4fa259b35ed"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T15:15:04Z"
         }
       ]
     },
@@ -219570,7 +219922,7 @@
         "music",
         "the best dance music mix"
       ],
-      "homepage": "https://danceuk.danceradiouk.com/both-channels/",
+      "homepage": "https://danceuk.danceradiouk.com/",
       "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240224_044329769.jpg?alt=media&token=87304d76-106f-47e3-beb5-ea733ecba274",
       "type": null,
       "sourceCount": 2,
@@ -219910,7 +220262,7 @@
             "56273f79-20c4-4f4a-9802-e73be7bbd10f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:39:51Z"
+          "lastCheckedAt": "2026-12-19T07:40:01Z"
         }
       ]
     },
@@ -220156,7 +220508,7 @@
             "8f30c6cd-8e11-4ae3-9564-2f0b849b7b99"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:18Z"
+          "lastCheckedAt": "2026-12-19T06:04:25Z"
         }
       ]
     },
@@ -220199,7 +220551,7 @@
             "b7a4fc3d-4007-4f42-bfd7-034d252700e3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:11:53Z"
+          "lastCheckedAt": "2026-12-19T07:12:00Z"
         }
       ]
     },
@@ -220657,7 +221009,7 @@
             "e48389c7-4008-44ee-96c0-7f9d278a3322"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:54Z"
+          "lastCheckedAt": "2026-12-19T07:05:02Z"
         }
       ]
     },
@@ -220872,7 +221224,7 @@
             "bd646e95-85f6-419a-9ecb-931ec6e67ed6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:31:31Z"
+          "lastCheckedAt": "2026-12-19T08:31:52Z"
         }
       ]
     },
@@ -220915,7 +221267,7 @@
             "576f9e3f-1187-4574-b45c-aa175078e00e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:58:12Z"
+          "lastCheckedAt": "2026-12-19T08:58:23Z"
         }
       ]
     },
@@ -220957,7 +221309,7 @@
             "a2c554b6-2249-4a0b-a553-525a17805bb7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:40Z"
+          "lastCheckedAt": "2026-12-19T07:31:50Z"
         }
       ]
     },
@@ -221414,7 +221766,7 @@
             "86a8545e-8ee0-4f19-b9ca-708ba0ce5c03"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:18Z"
+          "lastCheckedAt": "2026-12-19T06:04:24Z"
         }
       ]
     },
@@ -222591,7 +222943,7 @@
             "f0c8bd6e-acec-45c0-ae9a-5f77deee7635"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:54Z"
+          "lastCheckedAt": "2026-12-19T07:05:03Z"
         }
       ]
     },
@@ -222679,7 +223031,7 @@
             "4ef98fbe-f676-4a5c-989d-d94d5db1af78"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:12Z"
+          "lastCheckedAt": "2026-12-19T07:40:27Z"
         }
       ]
     },
@@ -222914,7 +223266,7 @@
             "caca3d48-a5df-4f5d-bd1a-ac00e52e305e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:05:01Z"
+          "lastCheckedAt": "2026-12-19T06:05:12Z"
         }
       ]
     },
@@ -223588,7 +223940,7 @@
             "0aeca291-4e3f-4003-8226-004841aa1b69"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:12:08Z"
+          "lastCheckedAt": "2026-12-19T07:12:13Z"
         }
       ]
     },
@@ -223672,7 +224024,7 @@
             "373f0468-9511-4702-902f-2a1f86e1e4fb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T05:09:19Z"
+          "lastCheckedAt": "2026-12-19T05:09:29Z"
         }
       ]
     },
@@ -223827,7 +224179,7 @@
             "04e2e6ba-178a-47f6-bab5-b99da18ee29c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:05:03Z"
+          "lastCheckedAt": "2026-12-19T06:05:13Z"
         }
       ]
     },
@@ -223950,7 +224302,7 @@
             "b8747131-939c-425f-ac0c-d8b3f1917132"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:54Z"
+          "lastCheckedAt": "2026-12-19T07:05:03Z"
         }
       ]
     },
@@ -224428,7 +224780,7 @@
             "a4d58af2-a7e6-428b-9b1e-f68390600144"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T05:09:01Z"
+          "lastCheckedAt": "2026-12-19T05:09:06Z"
         }
       ]
     },
@@ -224597,7 +224949,7 @@
         "pop"
       ],
       "homepage": "https://www.glitterbeam.co.uk/",
-      "favicon": "https://www.glitterbeam.co.uk/wp-content/uploads/2023/09/G-flat-color-scaled.png",
+      "favicon": "https://usercontent.one/wp/www.glitterbeam.co.uk/wp-content/uploads/2023/09/GBRECSMALL4.png",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-12-13T17:18:51Z",
@@ -224766,7 +225118,7 @@
             "5b125cee-319c-4138-a7c7-6b5c11bbb936"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:39:51Z"
+          "lastCheckedAt": "2026-12-19T07:39:59Z"
         }
       ]
     },
@@ -225071,7 +225423,7 @@
             "691d0dd3-c50a-479e-87b0-d0347f6413fc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:30:51Z"
+          "lastCheckedAt": "2026-12-19T08:30:55Z"
         },
         {
           "id": "aws_a457a23c07fbda7290e8",
@@ -225135,7 +225487,7 @@
             "57c26e5f-8b4f-4efb-96f8-c42cde7fa1f3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:40:47Z"
+          "lastCheckedAt": "2026-12-19T08:41:05Z"
         }
       ]
     },
@@ -225180,7 +225532,7 @@
             "13b5693c-e8d5-4634-85a4-ab08fed2da6c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:41:02Z"
+          "lastCheckedAt": "2026-12-19T08:41:17Z"
         }
       ]
     },
@@ -225225,7 +225577,7 @@
             "0bb1bbd1-3708-4efc-9f24-eda054a53ab7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:41:16Z"
+          "lastCheckedAt": "2026-12-19T08:41:30Z"
         }
       ]
     },
@@ -225270,7 +225622,7 @@
             "8041f6dd-91a9-4812-9f0f-a33b43dc55db"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:41:18Z"
+          "lastCheckedAt": "2026-12-19T08:41:30Z"
         }
       ]
     },
@@ -225315,7 +225667,7 @@
             "4b74c7b9-3a5d-4e28-a992-467fb4ad7fdc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:41:32Z"
+          "lastCheckedAt": "2026-12-19T08:41:43Z"
         }
       ]
     },
@@ -225360,7 +225712,7 @@
             "464c5848-2e59-4ae5-bf33-d802b5bb65c6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:41:46Z"
+          "lastCheckedAt": "2026-12-19T08:41:55Z"
         }
       ]
     },
@@ -225405,7 +225757,7 @@
             "47745932-f77e-44e8-b184-14beee19496a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:42:01Z"
+          "lastCheckedAt": "2026-12-19T08:42:08Z"
         }
       ]
     },
@@ -225450,7 +225802,7 @@
             "81692bd1-565f-4bac-a69e-de223da3fca9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:41:59Z"
+          "lastCheckedAt": "2026-12-19T08:42:08Z"
         }
       ]
     },
@@ -225495,7 +225847,7 @@
             "7812aa83-95f0-4ed4-ae47-af2137b132ad"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:42:18Z"
+          "lastCheckedAt": "2026-12-19T08:42:31Z"
         }
       ]
     },
@@ -225540,7 +225892,7 @@
             "026d56bf-6fb6-4ad8-a0ba-5fb49852aef6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:42:33Z"
+          "lastCheckedAt": "2026-12-19T08:42:44Z"
         }
       ]
     },
@@ -225626,7 +225978,7 @@
             "00fd6198-9d43-485f-a6bf-b91685d81c39"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:42:51Z"
+          "lastCheckedAt": "2026-12-19T08:42:58Z"
         }
       ]
     },
@@ -225671,7 +226023,7 @@
             "2d6d0685-b2e2-4cda-88cc-95226559bab2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:42:49Z"
+          "lastCheckedAt": "2026-12-19T08:42:58Z"
         }
       ]
     },
@@ -225716,7 +226068,7 @@
             "b001322c-6797-4b3e-8591-0c30e4a7a66a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:43:07Z"
+          "lastCheckedAt": "2026-12-19T08:43:11Z"
         }
       ]
     },
@@ -225761,7 +226113,7 @@
             "950ff160-c385-4768-b85d-e100ddf4843c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:43:45Z"
+          "lastCheckedAt": "2026-12-19T08:43:56Z"
         }
       ]
     },
@@ -225806,7 +226158,7 @@
             "6cbb8cb0-6b7f-4b67-bb55-41b13c9f33de"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:43:47Z"
+          "lastCheckedAt": "2026-12-19T08:43:56Z"
         }
       ]
     },
@@ -225851,7 +226203,7 @@
             "362a6c9f-f5ee-48ea-b08e-f88b3ca24a2c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:44:01Z"
+          "lastCheckedAt": "2026-12-19T08:44:09Z"
         }
       ]
     },
@@ -225896,7 +226248,7 @@
             "3de4a8df-42bb-4958-bef0-0a73e87d9479"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:44:16Z"
+          "lastCheckedAt": "2026-12-19T08:44:22Z"
         }
       ]
     },
@@ -225941,7 +226293,7 @@
             "340721d6-0327-4f4f-a188-02955787f921"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:44:18Z"
+          "lastCheckedAt": "2026-12-19T08:44:22Z"
         }
       ]
     },
@@ -225986,7 +226338,7 @@
             "75574be9-9fdb-4f92-b752-f7d22c32b777"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:44:33Z"
+          "lastCheckedAt": "2026-12-19T08:44:45Z"
         }
       ]
     },
@@ -226031,7 +226383,7 @@
             "14af98db-59a5-4351-adce-05d9e5718a11"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:44:51Z"
+          "lastCheckedAt": "2026-12-19T08:44:58Z"
         }
       ]
     },
@@ -226076,7 +226428,7 @@
             "ff302817-11c4-4358-8859-82d38f7dbcac"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:44:48Z"
+          "lastCheckedAt": "2026-12-19T08:44:58Z"
         }
       ]
     },
@@ -226121,7 +226473,7 @@
             "5e47d307-cd4e-4e13-90fd-db06dcb86abd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:45:07Z"
+          "lastCheckedAt": "2026-12-19T08:45:10Z"
         }
       ]
     },
@@ -226166,7 +226518,7 @@
             "25cba3c7-5137-4420-8039-b1abf371f4c8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:45:22Z"
+          "lastCheckedAt": "2026-12-19T08:45:33Z"
         }
       ]
     },
@@ -226211,7 +226563,7 @@
             "fe0e186a-14b3-4e07-a472-183051876b63"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:53:51Z"
+          "lastCheckedAt": "2026-12-19T08:53:58Z"
         }
       ]
     },
@@ -226256,7 +226608,7 @@
             "310805f2-e352-4972-b82b-9c4003f9204d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:45:24Z"
+          "lastCheckedAt": "2026-12-19T08:45:33Z"
         }
       ]
     },
@@ -226301,7 +226653,7 @@
             "b99c65a2-e41a-4fbc-8ea8-54f1b39707d4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:45:42Z"
+          "lastCheckedAt": "2026-12-19T08:45:46Z"
         }
       ]
     },
@@ -226346,7 +226698,7 @@
             "110f4092-accf-4710-92ef-a6d4d5535e41"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:45:57Z"
+          "lastCheckedAt": "2026-12-19T08:46:20Z"
         }
       ]
     },
@@ -226391,7 +226743,7 @@
             "b113dd2f-1ce7-4ee9-a97f-f5e37d3e0864"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:45:58Z"
+          "lastCheckedAt": "2026-12-19T08:46:20Z"
         }
       ]
     },
@@ -226436,7 +226788,7 @@
             "c60a1595-1c88-4747-bded-aea5e14737c1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:46:13Z"
+          "lastCheckedAt": "2026-12-19T08:46:20Z"
         }
       ]
     },
@@ -226481,7 +226833,7 @@
             "a0b51705-0719-4701-aae1-4df1b256c0c0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:46:28Z"
+          "lastCheckedAt": "2026-12-19T08:46:33Z"
         }
       ]
     },
@@ -226526,7 +226878,7 @@
             "bcefad11-816b-4928-b62b-8c5c91511a43"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:46:42Z"
+          "lastCheckedAt": "2026-12-19T08:46:45Z"
         }
       ]
     },
@@ -226571,7 +226923,7 @@
             "23b4b9ae-1899-4342-858e-e2efee496265"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:47:17Z"
+          "lastCheckedAt": "2026-12-19T08:47:29Z"
         }
       ]
     },
@@ -226616,7 +226968,7 @@
             "a00fbca0-a657-4d49-a104-c124f048f8bb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:47:35Z"
+          "lastCheckedAt": "2026-12-19T08:47:42Z"
         }
       ]
     },
@@ -226661,7 +227013,7 @@
             "20a812c9-843c-41cb-8fc8-c4e0e571c845"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:47:33Z"
+          "lastCheckedAt": "2026-12-19T08:47:42Z"
         }
       ]
     },
@@ -226706,7 +227058,7 @@
             "b6820f8c-bb55-4173-aa20-6330d708b1ba"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:47:49Z"
+          "lastCheckedAt": "2026-12-19T08:47:54Z"
         }
       ]
     },
@@ -226751,7 +227103,7 @@
             "a05335ea-6667-4d1c-8a45-74f26f9ed7ba"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:48:04Z"
+          "lastCheckedAt": "2026-12-19T08:48:17Z"
         }
       ]
     },
@@ -226796,7 +227148,7 @@
             "af41359d-a763-4e7c-a7b5-dcddde7ef44f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:04Z"
+          "lastCheckedAt": "2026-12-19T08:51:08Z"
         }
       ]
     },
@@ -226841,7 +227193,7 @@
             "858f254f-e6f7-4435-b76a-642922b2fec0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:21Z"
+          "lastCheckedAt": "2026-12-19T08:51:35Z"
         }
       ]
     },
@@ -226886,7 +227238,7 @@
             "a3f29375-b2cf-49b1-9241-2a9a9178e1f7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:03Z"
+          "lastCheckedAt": "2026-12-19T08:51:08Z"
         }
       ]
     },
@@ -226931,7 +227283,7 @@
             "41532bb0-bad7-4375-93db-1f19d4c698cf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:16Z"
+          "lastCheckedAt": "2026-12-19T08:51:21Z"
         }
       ]
     },
@@ -226976,7 +227328,7 @@
             "ae8c9afa-aa64-4d1b-a751-475c9914a43d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:15Z"
+          "lastCheckedAt": "2026-12-19T08:51:21Z"
         }
       ]
     },
@@ -227021,7 +227373,7 @@
             "4c33a29b-8d97-48aa-9636-29de44b05a61"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:13Z"
+          "lastCheckedAt": "2026-12-19T08:51:22Z"
         }
       ]
     },
@@ -227066,7 +227418,7 @@
             "70b0a07a-6987-4163-a784-ffb038eab464"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:10Z"
+          "lastCheckedAt": "2026-12-19T08:51:22Z"
         }
       ]
     },
@@ -227111,7 +227463,7 @@
             "f8b4bdb0-134c-4fc4-bae8-044e0122939b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:06Z"
+          "lastCheckedAt": "2026-12-19T08:51:22Z"
         }
       ]
     },
@@ -227156,7 +227508,7 @@
             "ef846388-5d65-4fc0-8acf-847f34d61f90"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:14Z"
+          "lastCheckedAt": "2026-12-19T08:51:21Z"
         }
       ]
     },
@@ -227201,7 +227553,7 @@
             "aa03f19c-b2bc-4cb4-a348-b61ea5e2b943"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:23Z"
+          "lastCheckedAt": "2026-12-19T08:51:35Z"
         }
       ]
     },
@@ -227246,7 +227598,7 @@
             "49538114-7843-47c2-9b90-1d6b6d882eee"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:20Z"
+          "lastCheckedAt": "2026-12-19T08:51:35Z"
         }
       ]
     },
@@ -227291,7 +227643,7 @@
             "f9192ccb-79f4-4eff-a140-4f91b8dea34c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:11Z"
+          "lastCheckedAt": "2026-12-19T08:51:22Z"
         }
       ]
     },
@@ -227336,7 +227688,7 @@
             "a65d586e-d544-455e-97a9-958af1dc0ed4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:18Z"
+          "lastCheckedAt": "2026-12-19T08:51:35Z"
         }
       ]
     },
@@ -227381,7 +227733,7 @@
             "b2222bd3-2763-4ebb-a816-0aaae8a10dee"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:08Z"
+          "lastCheckedAt": "2026-12-19T08:51:21Z"
         }
       ]
     },
@@ -227426,7 +227778,7 @@
             "3f9362c0-c3b6-4703-a75a-891ef4c2c328"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:41Z"
+          "lastCheckedAt": "2026-12-19T08:51:49Z"
         }
       ]
     },
@@ -227471,7 +227823,7 @@
             "84e0efca-ff5c-4598-a43a-10dd117c2b37"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:38Z"
+          "lastCheckedAt": "2026-12-19T08:51:48Z"
         }
       ]
     },
@@ -227516,7 +227868,7 @@
             "8e31be33-0caf-46ab-b314-4d2f5d780c8a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:40Z"
+          "lastCheckedAt": "2026-12-19T08:51:48Z"
         }
       ]
     },
@@ -227561,7 +227913,7 @@
             "ac72cd80-d382-4d18-bff5-cd71278a9050"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:37Z"
+          "lastCheckedAt": "2026-12-19T08:51:48Z"
         }
       ]
     },
@@ -227606,7 +227958,7 @@
             "6451b2b8-4277-4a4d-9f47-8e63a83369aa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:51:55Z"
+          "lastCheckedAt": "2026-12-19T08:52:01Z"
         }
       ]
     },
@@ -227670,7 +228022,7 @@
             "0bb77111-f7b5-4c34-865d-ae9e4b326810"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:29:25Z"
+          "lastCheckedAt": "2026-12-19T08:29:28Z"
         }
       ]
     },
@@ -227733,7 +228085,7 @@
             "683cb915-fdaa-4fb5-82ed-15313fd4ca82"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:29:23Z"
+          "lastCheckedAt": "2026-12-19T08:29:28Z"
         }
       ]
     },
@@ -227797,7 +228149,7 @@
             "dff52af2-f478-4d2b-ac51-63c31d347a74"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:29:39Z"
+          "lastCheckedAt": "2026-12-19T08:29:51Z"
         }
       ]
     },
@@ -228210,7 +228562,7 @@
             "95495305-2c25-4e5b-bbf6-fd2b2f20e65a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:12:09Z"
+          "lastCheckedAt": "2026-12-19T07:12:13Z"
         }
       ]
     },
@@ -229013,7 +229365,7 @@
             "15b42711-23da-41f7-a42c-9d11d03335e3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:24:43Z"
+          "lastCheckedAt": "2026-12-19T00:24:46Z"
         }
       ]
     },
@@ -229216,7 +229568,7 @@
             "d2cc4b18-0ae7-4ded-ac57-8fd6394aa473"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:24:42Z"
+          "lastCheckedAt": "2026-12-19T00:24:46Z"
         }
       ]
     },
@@ -229298,7 +229650,7 @@
             "144959bc-181e-4516-9fa1-2d777ca3fd85"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:24:55Z"
+          "lastCheckedAt": "2026-12-19T00:24:59Z"
         }
       ]
     },
@@ -229343,7 +229695,7 @@
             "0bc15ff6-054e-45ce-98ba-4ae234d8afff"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:24:54Z"
+          "lastCheckedAt": "2026-12-19T00:24:58Z"
         }
       ]
     },
@@ -229386,7 +229738,7 @@
             "340343c7-a509-4566-a214-5d4a3dee3295"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:24:55Z"
+          "lastCheckedAt": "2026-12-19T00:24:59Z"
         }
       ]
     },
@@ -229488,7 +229840,7 @@
             "12b7f954-abd2-449d-9ef8-5a561c1038c7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:24:54Z"
+          "lastCheckedAt": "2026-12-19T00:24:57Z"
         }
       ]
     },
@@ -229570,7 +229922,7 @@
             "6e6c8847-0c6a-4aca-9f0f-f0ea1242a5ac"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:24:54Z"
+          "lastCheckedAt": "2026-12-19T00:24:58Z"
         }
       ]
     },
@@ -229652,7 +230004,7 @@
             "75997a93-3971-4602-9a06-503b96e6cd75"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:24:55Z"
+          "lastCheckedAt": "2026-12-19T00:24:58Z"
         }
       ]
     },
@@ -229695,7 +230047,7 @@
             "f8e1b8f5-a015-41bc-b430-33d54bc297a5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:24:55Z"
+          "lastCheckedAt": "2026-12-19T00:24:58Z"
         }
       ]
     },
@@ -229777,7 +230129,7 @@
             "e5e20ad8-93a6-42f4-9348-ec7690d60968"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:06Z"
+          "lastCheckedAt": "2026-12-19T00:25:10Z"
         }
       ]
     },
@@ -229891,7 +230243,7 @@
             "6c60bb12-3dcf-48bc-8ddb-c3987c372c42"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:09Z"
+          "lastCheckedAt": "2026-12-19T00:25:21Z"
         }
       ]
     },
@@ -229971,7 +230323,7 @@
             "7a302e8b-6748-40ac-9196-302daea4326a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:10Z"
+          "lastCheckedAt": "2026-12-19T00:25:21Z"
         }
       ]
     },
@@ -230054,7 +230406,7 @@
             "aa1a0f57-47c7-4147-a1d2-363228f8af2b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:10Z"
+          "lastCheckedAt": "2026-12-19T00:25:21Z"
         }
       ]
     },
@@ -230192,7 +230544,7 @@
             "82988b8b-9e92-4009-8f6f-ed781312a6ed"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:08Z"
+          "lastCheckedAt": "2026-12-19T00:25:10Z"
         }
       ]
     },
@@ -230235,7 +230587,7 @@
             "47e6ff26-1736-4db7-b42d-035bf44aaa79"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:09Z"
+          "lastCheckedAt": "2026-12-19T00:25:21Z"
         }
       ]
     },
@@ -230278,7 +230630,7 @@
             "37158336-31fa-443a-96e2-320e8a283467"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:10Z"
+          "lastCheckedAt": "2026-12-19T00:25:22Z"
         }
       ]
     },
@@ -230321,7 +230673,7 @@
             "210503e0-0f27-4405-9c53-92fb79a4dd23"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:06Z"
+          "lastCheckedAt": "2026-12-19T00:25:10Z"
         }
       ]
     },
@@ -230365,7 +230717,7 @@
             "f9dee535-904f-4619-9f66-8d4a5ab0cf1a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:24Z"
+          "lastCheckedAt": "2026-12-19T00:25:33Z"
         }
       ]
     },
@@ -230408,7 +230760,7 @@
             "8ea3c4ab-d80e-48a1-adce-24c512d76916"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:25Z"
+          "lastCheckedAt": "2026-12-19T00:25:34Z"
         }
       ]
     },
@@ -230490,7 +230842,7 @@
             "3d96d3f8-af3f-4893-a45a-c2db66c4bfa5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:25Z"
+          "lastCheckedAt": "2026-12-19T00:25:33Z"
         }
       ]
     },
@@ -230593,7 +230945,7 @@
             "1629c2b9-d1f2-436e-a80f-dd21de8e55f3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:24Z"
+          "lastCheckedAt": "2026-12-19T00:25:33Z"
         }
       ]
     },
@@ -230636,7 +230988,7 @@
             "107284bb-71fc-4f30-9858-ac4c6de1db80"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:23Z"
+          "lastCheckedAt": "2026-12-19T00:25:34Z"
         }
       ]
     },
@@ -230696,7 +231048,7 @@
             "27113340-02f2-42b4-ab30-94569dbb4fef"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:24Z"
+          "lastCheckedAt": "2026-12-19T00:25:33Z"
         }
       ]
     },
@@ -230739,7 +231091,7 @@
             "4d0029c3-ba73-4881-bc4b-836c2e263c6d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:25Z"
+          "lastCheckedAt": "2026-12-19T00:25:34Z"
         }
       ]
     },
@@ -230822,7 +231174,7 @@
             "f3e2aa34-3ba0-4d14-acd3-6c054c18d6f0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:25Z"
+          "lastCheckedAt": "2026-12-19T00:25:34Z"
         }
       ]
     },
@@ -230888,7 +231240,7 @@
             "c1df740b-dd49-4b63-bea4-f6e605171571"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:25Z"
+          "lastCheckedAt": "2026-12-19T00:25:33Z"
         }
       ]
     },
@@ -230931,7 +231283,7 @@
             "6922bbab-c64c-435b-ac25-f0068a378579"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:38Z"
+          "lastCheckedAt": "2026-12-19T00:25:46Z"
         }
       ]
     },
@@ -231013,7 +231365,7 @@
             "cb07d479-897d-42a2-a7d1-0499bc02a4e6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:41Z"
+          "lastCheckedAt": "2026-12-19T00:25:46Z"
         }
       ]
     },
@@ -231096,7 +231448,7 @@
             "303ab45c-f64e-4c18-b307-1e370d0b0cf9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:41Z"
+          "lastCheckedAt": "2026-12-19T00:25:46Z"
         }
       ]
     },
@@ -231139,7 +231491,7 @@
             "906586d2-fc6d-42ef-9f74-0b5be5eb2383"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:39Z"
+          "lastCheckedAt": "2026-12-19T00:25:45Z"
         }
       ]
     },
@@ -231244,7 +231596,7 @@
             "219e7b43-9503-4959-817c-5c7ce310bc4e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:41Z"
+          "lastCheckedAt": "2026-12-19T00:25:46Z"
         }
       ]
     },
@@ -231287,7 +231639,7 @@
             "f9e183c4-0b59-432b-b653-bc0d78d456d7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:38Z"
+          "lastCheckedAt": "2026-12-19T00:25:45Z"
         }
       ]
     },
@@ -231370,7 +231722,7 @@
             "1dbc7e0e-ef91-4723-ae01-a9c44e26db80"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:38Z"
+          "lastCheckedAt": "2026-12-19T00:25:45Z"
         }
       ]
     },
@@ -231472,7 +231824,7 @@
             "1ea0f0c7-63f5-4d19-8bad-49bce513c23d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:38Z"
+          "lastCheckedAt": "2026-12-19T00:25:46Z"
         }
       ]
     },
@@ -231644,7 +231996,7 @@
             "771eea2e-5336-497b-a7c9-5085b7bae871"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:38Z"
+          "lastCheckedAt": "2026-12-19T00:25:46Z"
         }
       ]
     },
@@ -231727,7 +232079,7 @@
             "ce464a08-f4d2-426a-851e-3f0284f405ae"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:53Z"
+          "lastCheckedAt": "2026-12-19T00:25:58Z"
         }
       ]
     },
@@ -231770,7 +232122,7 @@
             "e6704303-8620-46ff-a4c3-5ae446c213c5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:54Z"
+          "lastCheckedAt": "2026-12-19T00:25:58Z"
         }
       ]
     },
@@ -231854,7 +232206,7 @@
             "239c304c-9a12-4881-98c8-293287a79061"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:54Z"
+          "lastCheckedAt": "2026-12-19T00:25:57Z"
         }
       ]
     },
@@ -231964,7 +232316,7 @@
             "079575e9-2ef9-47c7-a998-0d84144ac8ce"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:54Z"
+          "lastCheckedAt": "2026-12-19T00:25:58Z"
         }
       ]
     },
@@ -232028,7 +232380,7 @@
             "fce8a4d5-f8ee-4f9c-9c40-761ad0094d7e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:54Z"
+          "lastCheckedAt": "2026-12-19T00:25:58Z"
         }
       ]
     },
@@ -232127,7 +232479,7 @@
             "7e72286f-4f46-4b7c-9018-1cdc438f591b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:25:54Z"
+          "lastCheckedAt": "2026-12-19T00:25:57Z"
         }
       ]
     },
@@ -232214,7 +232566,7 @@
             "603170c7-5040-4c5d-ac49-77f1f9f0c923"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:28:24Z"
+          "lastCheckedAt": "2026-12-19T08:28:27Z"
         }
       ]
     },
@@ -232407,7 +232759,7 @@
             "78c99b8b-839b-47f1-9266-8ab5a14d7654"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:26Z"
+          "lastCheckedAt": "2026-12-19T07:04:37Z"
         }
       ]
     },
@@ -232450,7 +232802,7 @@
             "eaf0b3d1-792c-4939-b28f-f778fcd38f1d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:32:00Z"
+          "lastCheckedAt": "2026-12-19T08:32:05Z"
         }
       ]
     },
@@ -232493,7 +232845,7 @@
             "c817d4af-e0b4-466f-8976-f75d1afeac42"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:32:16Z"
+          "lastCheckedAt": "2026-12-19T08:32:28Z"
         }
       ]
     },
@@ -232536,7 +232888,7 @@
             "f99d1eb6-e897-4d79-9ed1-293084e5b437"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:32:29Z"
+          "lastCheckedAt": "2026-12-19T08:32:51Z"
         }
       ]
     },
@@ -232579,7 +232931,7 @@
             "c5b52381-4918-49f2-a58b-6613d68c993a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:32:45Z"
+          "lastCheckedAt": "2026-12-19T08:32:51Z"
         }
       ]
     },
@@ -232622,7 +232974,7 @@
             "579cd896-1368-496b-9bf5-d7b1616c179d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:32:43Z"
+          "lastCheckedAt": "2026-12-19T08:32:51Z"
         }
       ]
     },
@@ -232665,7 +233017,7 @@
             "5577c48f-0ba4-4f32-b19a-2c613c65bae7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:33:09Z"
+          "lastCheckedAt": "2026-12-19T08:33:14Z"
         }
       ]
     },
@@ -232708,7 +233060,7 @@
             "18eb3b31-244c-4867-8cb5-0c8b9b9a76aa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:33:23Z"
+          "lastCheckedAt": "2026-12-19T08:33:38Z"
         }
       ]
     },
@@ -232751,7 +233103,7 @@
             "1311dcff-a6a4-41f1-9dd0-1647e5443f9c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:33:38Z"
+          "lastCheckedAt": "2026-12-19T08:33:50Z"
         }
       ]
     },
@@ -232794,7 +233146,7 @@
             "a4ca9248-b805-485c-8527-4cdcdb908b99"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:33:39Z"
+          "lastCheckedAt": "2026-12-19T08:33:51Z"
         }
       ]
     },
@@ -232837,7 +233189,7 @@
             "39be7a7b-10f1-4242-bed8-2bd964826f3b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:33:55Z"
+          "lastCheckedAt": "2026-12-19T08:34:03Z"
         }
       ]
     },
@@ -232880,7 +233232,7 @@
             "e5dcc212-a1e3-4306-91d7-e3cbc0f03380"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:34:11Z"
+          "lastCheckedAt": "2026-12-19T08:34:26Z"
         }
       ]
     },
@@ -232923,7 +233275,7 @@
             "fc79066a-4bd3-4bb8-81e2-371d0e11d9fc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:34:14Z"
+          "lastCheckedAt": "2026-12-19T08:34:26Z"
         }
       ]
     },
@@ -232966,7 +233318,7 @@
             "347e1271-3d43-4869-bc44-5f959fea1e13"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:34:27Z"
+          "lastCheckedAt": "2026-12-19T08:34:38Z"
         }
       ]
     },
@@ -233009,7 +233361,7 @@
             "387af365-29b8-4d51-83c6-8fce779cca4d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:34:41Z"
+          "lastCheckedAt": "2026-12-19T08:34:50Z"
         }
       ]
     },
@@ -233052,7 +233404,7 @@
             "163509a4-f5a3-4477-a7da-1d2bd781905d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:34:55Z"
+          "lastCheckedAt": "2026-12-19T08:35:03Z"
         }
       ]
     },
@@ -233095,7 +233447,7 @@
             "50b8d58c-fb6c-4f08-bac4-50ef10e09a66"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:35:09Z"
+          "lastCheckedAt": "2026-12-19T08:35:15Z"
         }
       ]
     },
@@ -233138,7 +233490,7 @@
             "021c50b7-fcac-4f48-b534-4ffe2aef8c38"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:35:11Z"
+          "lastCheckedAt": "2026-12-19T08:35:15Z"
         }
       ]
     },
@@ -233181,7 +233533,7 @@
             "6c17c659-8a47-4f9b-b45e-915d8e9322f7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:35:24Z"
+          "lastCheckedAt": "2026-12-19T08:35:29Z"
         }
       ]
     },
@@ -233224,7 +233576,7 @@
             "f3966685-5f77-441a-afbb-6c7b4f4b742e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:35:37Z"
+          "lastCheckedAt": "2026-12-19T08:35:41Z"
         }
       ]
     },
@@ -233267,7 +233619,7 @@
             "22b237ee-77eb-4a5e-84f9-6d4a2b5e67da"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:35:51Z"
+          "lastCheckedAt": "2026-12-19T08:36:04Z"
         }
       ]
     },
@@ -233310,7 +233662,7 @@
             "cbab05ff-e114-48b5-9ebe-fdb7f97bd16d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:35:52Z"
+          "lastCheckedAt": "2026-12-19T08:36:04Z"
         }
       ]
     },
@@ -233353,7 +233705,7 @@
             "8a1d46fb-dad7-4adf-8a75-0161071b7c5f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:36:06Z"
+          "lastCheckedAt": "2026-12-19T08:36:16Z"
         }
       ]
     },
@@ -233396,7 +233748,7 @@
             "772c0242-21ac-4611-8ae4-eb5e20807e44"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:36:34Z"
+          "lastCheckedAt": "2026-12-19T08:36:41Z"
         }
       ]
     },
@@ -233439,7 +233791,7 @@
             "84391c2e-ce2f-4d00-acf7-1b14bc96ac4f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:36:48Z"
+          "lastCheckedAt": "2026-12-19T08:36:54Z"
         }
       ]
     },
@@ -233482,7 +233834,7 @@
             "c52fe53f-5bc9-48c0-a093-766960485f6a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:36:51Z"
+          "lastCheckedAt": "2026-12-19T08:36:54Z"
         }
       ]
     },
@@ -233525,7 +233877,7 @@
             "cec8d110-2126-4713-b868-1e69e0a2ac83"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:37:05Z"
+          "lastCheckedAt": "2026-12-19T08:37:17Z"
         }
       ]
     },
@@ -233568,7 +233920,7 @@
             "edc71718-9548-4000-9c59-bac9f5d8146a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:37:19Z"
+          "lastCheckedAt": "2026-12-19T08:37:30Z"
         }
       ]
     },
@@ -233611,7 +233963,7 @@
             "53d5408a-c6fa-438e-b2c6-3abd25322135"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:37:20Z"
+          "lastCheckedAt": "2026-12-19T08:37:30Z"
         }
       ]
     },
@@ -233654,7 +234006,7 @@
             "ccfb4a5e-8343-4cdd-9432-49699da8889e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:37:34Z"
+          "lastCheckedAt": "2026-12-19T08:37:42Z"
         }
       ]
     },
@@ -233697,7 +234049,7 @@
             "fc707485-c0db-4999-bf82-5115875aba7e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:37:48Z"
+          "lastCheckedAt": "2026-12-19T08:37:55Z"
         }
       ]
     },
@@ -233740,7 +234092,7 @@
             "4066165f-06e3-4574-94a4-d58e7be04c33"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:38:05Z"
+          "lastCheckedAt": "2026-12-19T08:38:32Z"
         }
       ]
     },
@@ -233783,7 +234135,7 @@
             "ad530e4d-d52f-4b91-bda1-05c94e6814bb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:38:20Z"
+          "lastCheckedAt": "2026-12-19T08:38:31Z"
         }
       ]
     },
@@ -233826,7 +234178,7 @@
             "ec546821-1602-4f40-bbab-98fc848d4dd3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:38:19Z"
+          "lastCheckedAt": "2026-12-19T08:38:31Z"
         }
       ]
     },
@@ -233869,7 +234221,7 @@
             "a09a7433-0470-446a-be98-2a837bc9f1a8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:38:34Z"
+          "lastCheckedAt": "2026-12-19T08:38:44Z"
         }
       ]
     },
@@ -233912,7 +234264,7 @@
             "a94cc2d5-2aea-4b09-9870-b393e9c093d6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:38:50Z"
+          "lastCheckedAt": "2026-12-19T08:38:57Z"
         }
       ]
     },
@@ -233955,7 +234307,7 @@
             "7c3b9c98-dd89-4af2-9d16-85668045c017"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:38:49Z"
+          "lastCheckedAt": "2026-12-19T08:38:56Z"
         }
       ]
     },
@@ -233998,7 +234350,7 @@
             "b142d4c5-6fee-45e2-900e-139ef9f3f830"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:39:04Z"
+          "lastCheckedAt": "2026-12-19T08:39:09Z"
         }
       ]
     },
@@ -234041,7 +234393,7 @@
             "12114795-b447-43c4-b0df-3b0cc721bdf5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:39:18Z"
+          "lastCheckedAt": "2026-12-19T08:39:21Z"
         }
       ]
     },
@@ -234084,7 +234436,7 @@
             "57df2d9b-3fee-4a92-a078-7426fa455682"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:39:36Z"
+          "lastCheckedAt": "2026-12-19T08:39:56Z"
         }
       ]
     },
@@ -234127,7 +234479,7 @@
             "5ee51d06-3099-426b-b494-3e4751bb829e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:39:35Z"
+          "lastCheckedAt": "2026-12-19T08:39:56Z"
         }
       ]
     },
@@ -234170,7 +234522,7 @@
             "a7ec6b51-bb92-4f5a-8708-600ad90b2cb2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:39:50Z"
+          "lastCheckedAt": "2026-12-19T08:39:56Z"
         }
       ]
     },
@@ -234213,7 +234565,7 @@
             "a8e1d67c-0b97-4d97-979e-37f5765670d8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:40:04Z"
+          "lastCheckedAt": "2026-12-19T08:40:09Z"
         }
       ]
     },
@@ -234256,7 +234608,7 @@
             "528e63a1-d19c-4b57-8825-fcad5fa2594b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:40:18Z"
+          "lastCheckedAt": "2026-12-19T08:40:21Z"
         }
       ]
     },
@@ -234299,7 +234651,7 @@
             "4bf0f186-5d47-4398-b9a1-e46430c0d862"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:40:32Z"
+          "lastCheckedAt": "2026-12-19T08:40:50Z"
         }
       ]
     },
@@ -234342,7 +234694,7 @@
             "3d82528f-1898-4774-8ad8-4a4e76a4d5d2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:40:34Z"
+          "lastCheckedAt": "2026-12-19T08:40:50Z"
         }
       ]
     },
@@ -234385,7 +234737,7 @@
             "20c0d2a7-978b-4753-bcc7-248eb49c8c98"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:27:57Z"
+          "lastCheckedAt": "2026-12-19T08:28:02Z"
         }
       ]
     },
@@ -234429,7 +234781,7 @@
             "21ffe1a6-7787-4595-ab7c-75f930ce49d5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:27:41Z"
+          "lastCheckedAt": "2026-12-19T08:27:49Z"
         }
       ]
     },
@@ -234473,7 +234825,7 @@
             "20a29661-871b-405a-bc0e-ef419ff4d064"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:27:55Z"
+          "lastCheckedAt": "2026-12-19T08:28:02Z"
         }
       ]
     },
@@ -234516,7 +234868,7 @@
             "3ce17030-953b-48c0-a11d-63232ed0d233"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:36:20Z"
+          "lastCheckedAt": "2026-12-19T08:36:29Z"
         },
         {
           "id": "aws_ce0d300f29837e1d5175",
@@ -234578,7 +234930,7 @@
             "3ae76465-3984-4ef0-84ab-f4a2d5b4b741"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:28:10Z"
+          "lastCheckedAt": "2026-12-19T08:28:27Z"
         }
       ]
     },
@@ -235271,7 +235623,7 @@
             "418540b1-f8f6-48f1-85a0-da464ffab5eb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:13Z"
+          "lastCheckedAt": "2026-12-19T07:40:30Z"
         }
       ]
     },
@@ -235317,7 +235669,7 @@
             "603df7c7-824e-479b-9abb-4d5c4bea4acc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:10Z"
+          "lastCheckedAt": "2026-12-19T07:40:13Z"
         }
       ]
     },
@@ -235956,7 +236308,7 @@
             "96707f3b-b1be-4894-8773-b838cd1681e6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:39:50Z"
+          "lastCheckedAt": "2026-12-19T07:40:00Z"
         }
       ]
     },
@@ -236001,7 +236353,7 @@
             "eb03933c-bc49-4da6-873c-afdd9b1b9837"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:39Z"
+          "lastCheckedAt": "2026-12-19T07:04:50Z"
         }
       ]
     },
@@ -236045,7 +236397,7 @@
             "6d81a9ed-3750-4022-a31f-ab6f294e438f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:05:09Z"
+          "lastCheckedAt": "2026-12-19T07:05:16Z"
         }
       ]
     },
@@ -236224,7 +236576,7 @@
             "728e3d6e-f5a8-4504-ac38-dcf683f1f97c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:05:09Z"
+          "lastCheckedAt": "2026-12-19T07:05:17Z"
         }
       ]
     },
@@ -236269,7 +236621,7 @@
             "1d5b7056-0ebf-4aa5-b0f2-2968c96dc2e1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:30Z"
+          "lastCheckedAt": "2026-12-19T06:04:37Z"
         }
       ]
     },
@@ -236312,7 +236664,7 @@
             "c05eac54-cdcc-4344-864d-fb986fa9028e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:12:07Z"
+          "lastCheckedAt": "2026-12-19T07:12:13Z"
         }
       ]
     },
@@ -236396,7 +236748,7 @@
             "6b98814f-fe3d-480e-92da-3f7bf25cb385"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T05:09:02Z"
+          "lastCheckedAt": "2026-12-19T05:09:06Z"
         }
       ]
     },
@@ -236477,7 +236829,7 @@
             "d5b0b461-790e-4866-b9b7-7347e70d032b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:59Z"
+          "lastCheckedAt": "2026-12-19T06:05:01Z"
         }
       ]
     },
@@ -236649,7 +237001,7 @@
             "ac80d266-8184-48bd-b227-4cff08c72886"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:28:38Z"
+          "lastCheckedAt": "2026-12-19T08:28:50Z"
         }
       ]
     },
@@ -236900,7 +237252,7 @@
             "bf69a0cd-237c-4c72-b3ca-6d9bc23ea3ba"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:30Z"
+          "lastCheckedAt": "2026-12-19T06:04:36Z"
         }
       ]
     },
@@ -237052,7 +237404,7 @@
             "147cfb7b-2442-4c23-887f-8092d24791a8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:29:53Z"
+          "lastCheckedAt": "2026-12-19T08:30:06Z"
         }
       ]
     },
@@ -237981,7 +238333,7 @@
             "72370f8c-5592-43d5-a406-7aa84ebbd3bf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:12:10Z"
+          "lastCheckedAt": "2026-12-19T07:12:13Z"
         }
       ]
     },
@@ -238678,7 +239030,7 @@
             "60caa2bd-4dac-4511-8d24-e9c7803bdc41"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:10Z"
+          "lastCheckedAt": "2026-12-19T07:40:13Z"
         }
       ]
     },
@@ -238874,7 +239226,7 @@
             "691cf52a-4f36-4441-a85d-855e81e74282"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:06Z"
+          "lastCheckedAt": "2026-12-19T07:40:14Z"
         }
       ]
     },
@@ -239981,7 +240333,7 @@
             "33e2c550-38de-43ed-b438-cc64bd27d459"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:11Z"
+          "lastCheckedAt": "2026-12-19T07:40:30Z"
         }
       ]
     },
@@ -240212,7 +240564,7 @@
             "5451fea3-9883-4a87-80db-47fe3452f855"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:31Z"
+          "lastCheckedAt": "2026-12-19T06:04:36Z"
         }
       ]
     },
@@ -241299,7 +241651,7 @@
             "c3c49974-721a-4446-850e-e62f9c8ac712"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T02:12:40Z"
+          "lastCheckedAt": "2026-12-19T02:12:49Z"
         }
       ]
     },
@@ -241513,7 +241865,7 @@
           "country": "GB",
           "url": "https://stream-mz.hellorayo.co.uk/scalahigh.aac?direct=true&aw_0_1st.skey=1602676850",
           "codec": "aac",
-          "bitrate": 127,
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -241523,7 +241875,7 @@
             "0751505b-c2e0-4af8-b2c0-2bdc739fcbe4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:30:20Z"
+          "lastCheckedAt": "2026-12-19T08:30:30Z"
         }
       ]
     },
@@ -241574,7 +241926,7 @@
           "country": "GB",
           "url": "https://stream-mz.hellorayo.co.uk/magicmusicalshigh.aac?direct=true&aw_0_1st.skey=1602676850",
           "codec": "aac",
-          "bitrate": 127,
+          "bitrate": 128,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -241584,7 +241936,7 @@
             "75c0289b-6296-41da-a440-563c372e1e36"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:30:36Z"
+          "lastCheckedAt": "2026-12-19T08:30:43Z"
         }
       ]
     },
@@ -241665,7 +242017,7 @@
           "country": "GB",
           "url": "https://stream-mz.hellorayo.co.uk/magicsoul.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&aw_0_1st.bauer_listenerid=undefined",
           "codec": "aac+",
-          "bitrate": 48,
+          "bitrate": 47,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -241675,7 +242027,7 @@
             "cb524516-d1e8-453f-8c8a-1c3d2a213d5d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T19:09:33Z"
+          "lastCheckedAt": "2026-12-18T19:09:46Z"
         }
       ]
     },
@@ -241716,7 +242068,7 @@
             "688a9c78-cd5a-4d86-a483-848966a8a67d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:30:34Z"
+          "lastCheckedAt": "2026-12-19T08:30:42Z"
         }
       ]
     },
@@ -242110,7 +242462,7 @@
             "c1e7dd62-6c9f-48d6-b77c-805a2158ae49"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:15Z"
+          "lastCheckedAt": "2026-12-19T07:40:26Z"
         }
       ]
     },
@@ -242155,7 +242507,7 @@
             "5ca84677-19aa-4b78-8db6-ec228817e34c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:11Z"
+          "lastCheckedAt": "2026-12-19T07:40:29Z"
         }
       ]
     },
@@ -242273,7 +242625,7 @@
             "233b0e68-0003-489e-b6c8-3b2ec4c96b43"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:28:39Z"
+          "lastCheckedAt": "2026-12-19T08:28:50Z"
         }
       ]
     },
@@ -242396,7 +242748,7 @@
             "5d5dbf71-5a34-4d50-bef2-3c5b7b44fdae"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:31:29Z"
+          "lastCheckedAt": "2026-12-19T08:31:52Z"
         }
       ]
     },
@@ -242518,7 +242870,7 @@
             "ce4bc6a1-ac2e-425c-bb46-87091b033942"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:09Z"
+          "lastCheckedAt": "2026-12-19T07:40:14Z"
         }
       ]
     },
@@ -242826,7 +243178,7 @@
             "e0678595-328c-477d-a7d3-5e78a84ebe8b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:45Z"
+          "lastCheckedAt": "2026-12-19T06:04:49Z"
         }
       ]
     },
@@ -242989,7 +243341,7 @@
             "b652612f-d313-4509-862c-a230c59f1106"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:39Z"
+          "lastCheckedAt": "2026-12-19T07:31:49Z"
         }
       ]
     },
@@ -243031,7 +243383,7 @@
             "d8a70ed5-8e00-408e-8523-021d83ae4f80"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:40Z"
+          "lastCheckedAt": "2026-12-19T07:31:49Z"
         }
       ]
     },
@@ -243073,7 +243425,7 @@
             "2f9b5b3c-ca64-4543-950d-d28fd156412d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:40Z"
+          "lastCheckedAt": "2026-12-19T07:31:50Z"
         }
       ]
     },
@@ -243115,7 +243467,7 @@
             "645c58e6-5d90-497c-b0f7-c3ff77f47949"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:39Z"
+          "lastCheckedAt": "2026-12-19T07:31:50Z"
         }
       ]
     },
@@ -243402,7 +243754,7 @@
             "04eaa322-16ac-4b3b-bd47-8c733f0618b6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:17Z"
+          "lastCheckedAt": "2026-12-19T07:40:27Z"
         }
       ]
     },
@@ -243836,7 +244188,7 @@
             "26ea6d9d-2058-4b4f-a232-7ccd3a48969c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:26Z"
+          "lastCheckedAt": "2026-12-19T07:31:34Z"
         }
       ]
     },
@@ -243875,7 +244227,7 @@
             "7088bf1a-8a79-427c-a2dd-adae1807c041"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:39Z"
+          "lastCheckedAt": "2026-12-19T07:31:51Z"
         }
       ]
     },
@@ -243914,7 +244266,7 @@
             "2bf97f09-7465-4644-8854-718563d19e38"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:40Z"
+          "lastCheckedAt": "2026-12-19T07:31:49Z"
         }
       ]
     },
@@ -244003,7 +244355,7 @@
             "589e8c66-d6f5-4782-b956-28162b8a050b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:58:26Z"
+          "lastCheckedAt": "2026-12-19T08:58:36Z"
         }
       ]
     },
@@ -244047,7 +244399,7 @@
             "96a54aa4-0725-4758-92af-664cd0f2c3bb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:24Z"
+          "lastCheckedAt": "2026-12-19T07:31:35Z"
         }
       ]
     },
@@ -244091,7 +244443,7 @@
             "bf3aeb9e-4db9-4053-80ee-15c6405f5960"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:25Z"
+          "lastCheckedAt": "2026-12-19T07:31:35Z"
         }
       ]
     },
@@ -244135,7 +244487,7 @@
             "1868ec8a-3068-4de3-9bff-347552566c37"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:06Z"
+          "lastCheckedAt": "2026-12-19T07:31:11Z"
         }
       ]
     },
@@ -244179,7 +244531,7 @@
             "89697574-56e5-4754-bcaf-d18531b7d60e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:23Z"
+          "lastCheckedAt": "2026-12-19T07:31:36Z"
         }
       ]
     },
@@ -244223,7 +244575,7 @@
             "83d9c6c5-0601-40e9-855c-3d14627fcbea"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:29:09Z"
+          "lastCheckedAt": "2026-12-19T08:29:15Z"
         }
       ]
     },
@@ -244267,7 +244619,7 @@
             "1253ffb4-ff82-45c7-adf2-02b79301ed81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:25Z"
+          "lastCheckedAt": "2026-12-19T07:31:35Z"
         }
       ]
     },
@@ -244311,7 +244663,7 @@
             "7071b6a6-bf29-4700-8014-66cd8c1a2259"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:25Z"
+          "lastCheckedAt": "2026-12-19T07:31:35Z"
         }
       ]
     },
@@ -244355,7 +244707,7 @@
             "a7aeb8e6-1db8-4010-bf03-3b332ae6bb18"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:08Z"
+          "lastCheckedAt": "2026-12-19T07:31:11Z"
         }
       ]
     },
@@ -244399,7 +244751,7 @@
             "b69424cf-44fe-460d-9086-6562da0c8f7d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:25Z"
+          "lastCheckedAt": "2026-12-19T07:31:35Z"
         }
       ]
     },
@@ -244443,7 +244795,7 @@
             "d8ffd0a8-f782-4300-a390-beecd2edd8f4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:24Z"
+          "lastCheckedAt": "2026-12-19T07:31:36Z"
         }
       ]
     },
@@ -244487,7 +244839,7 @@
             "d1168678-c537-4d59-85e3-20fe152f6cd4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:08Z"
+          "lastCheckedAt": "2026-12-19T07:31:11Z"
         }
       ]
     },
@@ -244531,7 +244883,7 @@
             "81dffd85-ce0d-4a9c-b933-532446abe8cb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:24Z"
+          "lastCheckedAt": "2026-12-19T07:31:35Z"
         }
       ]
     },
@@ -244793,7 +245145,7 @@
             "8384d752-1314-452e-bb1c-94a341fe29b4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:31Z"
+          "lastCheckedAt": "2026-12-19T06:04:37Z"
         }
       ]
     },
@@ -244883,7 +245235,7 @@
             "b3249a36-68a2-4f80-8c54-e007807f0ce7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:40Z"
+          "lastCheckedAt": "2026-12-19T07:04:48Z"
         }
       ]
     },
@@ -245067,7 +245419,7 @@
             "06b86a4f-31e4-45a8-820d-e8558112dd62"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:15Z"
+          "lastCheckedAt": "2026-12-19T07:40:31Z"
         }
       ]
     },
@@ -245320,7 +245672,7 @@
             "01c3ee0b-4f3d-41db-a2cb-583a064b1552"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:31:46Z"
+          "lastCheckedAt": "2026-12-19T08:31:52Z"
         }
       ]
     },
@@ -245406,7 +245758,7 @@
             "c5042719-ba39-4fcc-bb96-03f60b07551d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:15Z"
+          "lastCheckedAt": "2026-12-19T07:40:27Z"
         }
       ]
     },
@@ -246098,7 +246450,7 @@
             "7950e1a2-f3d8-452a-9a5f-0c8297125e12"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:14Z"
+          "lastCheckedAt": "2026-12-19T07:40:29Z"
         }
       ]
     },
@@ -246320,7 +246672,7 @@
             "6c29d43c-9c69-47a0-9bbf-60a20504e7f1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:05:09Z"
+          "lastCheckedAt": "2026-12-19T07:05:16Z"
         }
       ]
     },
@@ -247381,7 +247733,7 @@
             "7a446ab6-dcee-4475-8164-adcdaad4002a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:29:54Z"
+          "lastCheckedAt": "2026-12-19T08:30:07Z"
         }
       ]
     },
@@ -247485,7 +247837,7 @@
             "6c49251b-9295-4284-9d4a-67568c58a3b1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:16Z"
+          "lastCheckedAt": "2026-12-19T07:40:31Z"
         }
       ]
     },
@@ -247877,7 +248229,7 @@
             "512bb3bf-23d4-4c76-be72-f3a17197f05a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T02:24:29Z"
+          "lastCheckedAt": "2026-12-19T02:24:34Z"
         }
       ]
     },
@@ -248007,7 +248359,7 @@
             "4f93f672-3894-45b5-8014-2ccaf268c26d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T02:24:29Z"
+          "lastCheckedAt": "2026-12-19T02:24:34Z"
         }
       ]
     },
@@ -248614,7 +248966,7 @@
             "d1facc4e-1736-4b26-8adf-5f9cd7fadd17"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T05:09:21Z"
+          "lastCheckedAt": "2026-12-19T05:09:30Z"
         }
       ]
     },
@@ -249647,7 +249999,7 @@
             "3fba760a-dd5e-4b6b-8762-aedde5fa6c94"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:39Z"
+          "lastCheckedAt": "2026-12-19T07:04:50Z"
         }
       ]
     },
@@ -250595,7 +250947,7 @@
             "6dfe6f9e-f8a7-4600-a5f0-21e54542ea0f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:05:09Z"
+          "lastCheckedAt": "2026-12-19T07:05:16Z"
         }
       ]
     },
@@ -250895,7 +251247,7 @@
             "af84d579-cc43-4870-a81d-2f5c57146a30"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:39Z"
+          "lastCheckedAt": "2026-12-19T07:04:49Z"
         }
       ]
     },
@@ -250988,7 +251340,7 @@
             "e238f808-eeff-4eaf-b5c3-87eed60f79e0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:39Z"
+          "lastCheckedAt": "2026-12-19T07:31:50Z"
         }
       ]
     },
@@ -251271,7 +251623,7 @@
             "35d35469-c899-4deb-ab39-dad7f54eb654"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:31Z"
+          "lastCheckedAt": "2026-12-19T06:04:36Z"
         }
       ]
     },
@@ -251403,7 +251755,7 @@
             "6bd482c1-c33c-4e56-80c4-217eedd5f1c0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T05:09:01Z"
+          "lastCheckedAt": "2026-12-19T05:09:05Z"
         }
       ]
     },
@@ -251447,7 +251799,7 @@
             "1d3fd342-1f91-469a-820d-04c54219474e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:40Z"
+          "lastCheckedAt": "2026-12-19T07:04:49Z"
         }
       ]
     },
@@ -251705,7 +252057,7 @@
             "90e364e9-d40d-4b8e-9a4f-cf6ba880b764"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:12:11Z"
+          "lastCheckedAt": "2026-12-19T07:12:25Z"
         }
       ]
     },
@@ -252168,7 +252520,7 @@
             "e11fea44-086e-464b-b607-b930eafabefd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:08:13Z"
+          "lastCheckedAt": "2026-12-18T22:08:14Z"
         }
       ]
     },
@@ -252394,7 +252746,7 @@
             "c8ba3367-4137-4cfe-bed6-bb661ec4def5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:17Z"
+          "lastCheckedAt": "2026-12-19T07:40:30Z"
         }
       ]
     },
@@ -253390,7 +253742,7 @@
             "2a71ac1b-8c17-4e1e-9309-0673ef20114a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T05:09:03Z"
+          "lastCheckedAt": "2026-12-19T05:09:06Z"
         }
       ]
     },
@@ -253434,7 +253786,7 @@
             "37c0e8bc-3a50-4906-bddc-0ff3cc6e8fec"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:44Z"
+          "lastCheckedAt": "2026-12-19T06:04:49Z"
         }
       ]
     },
@@ -253541,7 +253893,7 @@
             "a87acdc1-6e50-430a-a0f9-07f6af8299f6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:12Z"
+          "lastCheckedAt": "2026-12-19T07:40:28Z"
         }
       ]
     },
@@ -253745,7 +254097,7 @@
         "rock"
       ],
       "homepage": "https://rock.scot/",
-      "favicon": "https://rock.scot/assets/images/logo.webp",
+      "favicon": "https://rf.broadcast.radio/api/image/a47741f3-6103-40c4-9e21-0453a30fc67e.png?g=center&w=600&h=600&f=png",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-12-13T17:15:39Z",
@@ -254838,7 +255190,7 @@
             "4b8fd123-86e6-44e5-bedd-b47bcaaef614"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:05:08Z"
+          "lastCheckedAt": "2026-12-19T07:05:16Z"
         }
       ]
     },
@@ -254912,7 +255264,7 @@
             "fd279358-efa4-4d2e-868e-64501a6bce2b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T20:36:33Z"
+          "lastCheckedAt": "2026-12-18T20:36:37Z"
         }
       ]
     },
@@ -254957,7 +255309,7 @@
             "635533bd-bc9b-4307-86eb-6ac24b3ec257"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:14Z"
+          "lastCheckedAt": "2026-12-19T07:40:30Z"
         }
       ]
     },
@@ -255000,7 +255352,7 @@
             "9cdfdab7-6674-41c6-95ee-169a8fc4f26e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:12:24Z"
+          "lastCheckedAt": "2026-12-19T07:12:38Z"
         }
       ]
     },
@@ -255259,7 +255611,7 @@
             "97127def-85c0-4539-a182-08cefb973881"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:30Z"
+          "lastCheckedAt": "2026-12-19T06:04:36Z"
         }
       ]
     },
@@ -255954,7 +256306,7 @@
             "504b8f37-25b7-4fc2-b2ec-c15a16c8e897"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:39:34Z"
+          "lastCheckedAt": "2026-12-18T22:39:37Z"
         }
       ]
     },
@@ -256040,7 +256392,7 @@
             "e36863f8-018d-4942-ad6b-75b9b7a8c771"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:39:19Z"
+          "lastCheckedAt": "2026-12-18T22:39:26Z"
         },
         {
           "id": "aws_0051b8c70fbe871b484a",
@@ -256313,7 +256665,7 @@
             "6e811f1a-6686-4640-ab1d-0e3531501e57"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:38:54Z"
+          "lastCheckedAt": "2026-12-18T22:39:01Z"
         }
       ]
     },
@@ -256354,7 +256706,7 @@
             "0e68c26e-7def-457f-8b15-bc8fe77e9a25"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:38:56Z"
+          "lastCheckedAt": "2026-12-18T22:38:59Z"
         }
       ]
     },
@@ -256414,7 +256766,7 @@
             "7bfaa2e4-d463-4fd1-8b8c-9b7752999c31"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:39:18Z"
+          "lastCheckedAt": "2026-12-18T22:39:25Z"
         }
       ]
     },
@@ -256455,7 +256807,7 @@
             "b9e30013-136c-4c32-89ee-9e1c1fb7f4a9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:39:20Z"
+          "lastCheckedAt": "2026-12-18T22:39:26Z"
         }
       ]
     },
@@ -256496,7 +256848,7 @@
             "3ae36e60-99e1-43b3-8eec-240502154372"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:38:55Z"
+          "lastCheckedAt": "2026-12-18T22:39:00Z"
         }
       ]
     },
@@ -256537,7 +256889,7 @@
             "ef441602-44aa-412e-9f23-60b9c3ddfd08"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:38:57Z"
+          "lastCheckedAt": "2026-12-18T22:39:01Z"
         }
       ]
     },
@@ -256578,7 +256930,7 @@
             "004190a8-0278-4cb8-a018-ded8c02733f9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:38:57Z"
+          "lastCheckedAt": "2026-12-18T22:39:00Z"
         }
       ]
     },
@@ -256621,7 +256973,7 @@
             "d89df0c2-10fa-4232-9161-a61043c263cf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:38:56Z"
+          "lastCheckedAt": "2026-12-18T22:39:00Z"
         }
       ]
     },
@@ -256662,7 +257014,7 @@
             "8ac61882-fad8-4a95-9b3e-ebe31e1051b7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:38:55Z"
+          "lastCheckedAt": "2026-12-18T22:39:02Z"
         }
       ]
     },
@@ -256703,7 +257055,7 @@
             "5f6349c5-f989-468e-a86c-10b74c4a950c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:38:57Z"
+          "lastCheckedAt": "2026-12-18T22:39:01Z"
         }
       ]
     },
@@ -256744,7 +257096,7 @@
             "6f18dca3-bba0-4eca-b88e-ba827477941e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:38:56Z"
+          "lastCheckedAt": "2026-12-18T22:39:01Z"
         }
       ]
     },
@@ -256786,7 +257138,7 @@
             "42e5fd7c-8083-4e30-a555-9d7bfdeb9234"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:39:14Z"
+          "lastCheckedAt": "2026-12-18T22:39:25Z"
         }
       ]
     },
@@ -256827,7 +257179,7 @@
             "66822f47-60d0-46ec-addc-4742f129f379"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:39:19Z"
+          "lastCheckedAt": "2026-12-18T22:39:24Z"
         }
       ]
     },
@@ -256869,7 +257221,7 @@
             "9d3b7fb4-065b-4bd8-bb4f-3e71a9e61464"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:39:18Z"
+          "lastCheckedAt": "2026-12-18T22:39:25Z"
         }
       ]
     },
@@ -257120,7 +257472,7 @@
             "fda05fe3-ea12-4916-a32f-7325e8fc2a3f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:39:12Z"
+          "lastCheckedAt": "2026-12-18T22:39:25Z"
         }
       ]
     },
@@ -257161,7 +257513,7 @@
             "6d9ada9b-bedb-41af-bab1-5c4804bc5041"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:39:10Z"
+          "lastCheckedAt": "2026-12-18T22:39:13Z"
         }
       ]
     },
@@ -257202,7 +257554,7 @@
             "c81a8fae-f8ef-4f53-a8da-39fd26040f29"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:39:16Z"
+          "lastCheckedAt": "2026-12-18T22:39:24Z"
         }
       ]
     },
@@ -257244,7 +257596,7 @@
             "b2348855-1d3f-4126-95bd-44f7436753d4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:39:20Z"
+          "lastCheckedAt": "2026-12-18T22:39:24Z"
         }
       ]
     },
@@ -257327,7 +257679,7 @@
             "68c435fa-6bcd-44f4-835f-5d13a368e793"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:39:17Z"
+          "lastCheckedAt": "2026-12-18T22:39:26Z"
         }
       ]
     },
@@ -257387,7 +257739,7 @@
             "916873fc-a87c-4fff-9259-656c832c0c3a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:39:35Z"
+          "lastCheckedAt": "2026-12-18T22:39:37Z"
         }
       ]
     },
@@ -257469,7 +257821,7 @@
             "0453dd7d-d3b5-4f42-b84c-96d81e2fb5b9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:39:33Z"
+          "lastCheckedAt": "2026-12-18T22:39:37Z"
         }
       ]
     },
@@ -257754,7 +258106,7 @@
             "4a4b1e6c-24ab-49bb-b010-68d8b1e55db0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:12:23Z"
+          "lastCheckedAt": "2026-12-19T07:12:25Z"
         }
       ]
     },
@@ -258653,7 +259005,7 @@
             "57de074e-cbf0-4940-802b-c9464c889a8e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:14Z"
+          "lastCheckedAt": "2026-12-19T07:40:32Z"
         }
       ]
     },
@@ -258740,7 +259092,7 @@
             "1edf8f6f-4126-4bda-acb1-3e5116cbd65d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:44Z"
+          "lastCheckedAt": "2026-12-19T06:04:49Z"
         }
       ]
     },
@@ -259017,7 +259369,7 @@
             "46c3c93c-9c0c-44b6-86ff-a9b6df47530b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T14:02:23Z"
+          "lastCheckedAt": "2026-12-18T14:02:30Z"
         }
       ]
     },
@@ -259753,7 +260105,7 @@
             "c707eeed-975a-48c2-b121-4ba83a79abef"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:10Z"
+          "lastCheckedAt": "2026-12-19T07:40:14Z"
         }
       ]
     },
@@ -259795,7 +260147,7 @@
             "d3507d2b-8c63-43a6-9156-e5bdc1dcda48"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:31:38Z"
+          "lastCheckedAt": "2026-12-19T07:31:50Z"
         }
       ]
     },
@@ -259838,7 +260190,7 @@
             "d119687c-ffe8-45f9-a79b-e01f86e0666e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:12:24Z"
+          "lastCheckedAt": "2026-12-19T07:12:37Z"
         }
       ]
     },
@@ -260054,7 +260406,7 @@
             "1d940b4a-8956-442e-ad5e-10575ed0d864"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:39Z"
+          "lastCheckedAt": "2026-12-19T07:04:50Z"
         }
       ]
     },
@@ -260185,7 +260537,7 @@
             "0e680c07-f965-41a3-ae6b-8105aeffca91"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:13Z"
+          "lastCheckedAt": "2026-12-19T07:40:29Z"
         }
       ]
     },
@@ -260228,7 +260580,7 @@
             "c3fc5197-02d8-43c1-af7f-810938343e02"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T08:32:01Z"
+          "lastCheckedAt": "2026-12-19T08:32:05Z"
         }
       ]
     },
@@ -260568,7 +260920,7 @@
             "4b8a0c55-09b2-4cde-a6d6-acce52bd2d32"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:14Z"
+          "lastCheckedAt": "2026-12-19T07:40:28Z"
         },
         {
           "id": "aws_c4e07f0846f44ebad4b5",
@@ -260761,7 +261113,7 @@
             "797df78e-18cf-4930-9087-042bc4ce5fe6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:26Z"
+          "lastCheckedAt": "2026-12-19T07:04:37Z"
         }
       ]
     },
@@ -261279,7 +261631,7 @@
             "625760b6-3623-44ef-b34b-66145c129e1f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:12:24Z"
+          "lastCheckedAt": "2026-12-19T07:12:38Z"
         }
       ]
     },
@@ -261323,7 +261675,7 @@
             "af27b0fc-5d42-4f84-858b-bb3d69526ea7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:12:23Z"
+          "lastCheckedAt": "2026-12-19T07:12:25Z"
         }
       ]
     },
@@ -262028,7 +262380,7 @@
             "f0100237-49f6-4321-a5cd-5ce2c0e4c589"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:12:11Z"
+          "lastCheckedAt": "2026-12-19T07:12:25Z"
         }
       ]
     },
@@ -262643,7 +262995,7 @@
             "8216c18d-933f-4139-b395-7dfde40901dd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T03:19:28Z"
+          "lastCheckedAt": "2026-12-19T03:19:34Z"
         }
       ]
     },
@@ -263433,7 +263785,7 @@
             "49e2095d-eea8-4a5e-b800-ff0ba4706aea"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T01:34:24Z"
+          "lastCheckedAt": "2026-12-19T01:34:28Z"
         }
       ]
     },
@@ -263478,7 +263830,7 @@
             "ebe7200f-aa40-40f2-9551-83c906bea2fa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T01:34:24Z"
+          "lastCheckedAt": "2026-12-19T01:34:28Z"
         }
       ]
     },
@@ -263806,7 +264158,7 @@
             "9ec61e46-cfcf-436d-a253-e1d429f53149"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:16Z"
+          "lastCheckedAt": "2026-12-19T07:40:26Z"
         }
       ]
     },
@@ -263849,7 +264201,7 @@
             "265f55a2-39ee-4e4c-a94b-a3affee2a2e3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:12:25Z"
+          "lastCheckedAt": "2026-12-19T07:12:37Z"
         }
       ]
     },
@@ -263936,7 +264288,7 @@
             "c3cd6f72-2bcd-4eb8-8b0f-4a7126cf830f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:04:39Z"
+          "lastCheckedAt": "2026-12-19T07:04:49Z"
         }
       ]
     },
@@ -264070,7 +264422,7 @@
             "2914580b-8cb0-420c-9658-51c33c89b9f2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:04:45Z"
+          "lastCheckedAt": "2026-12-19T06:04:49Z"
         }
       ]
     },
@@ -264155,7 +264507,7 @@
             "370fbf93-d41b-48fd-848c-549892a291ac"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:12:24Z"
+          "lastCheckedAt": "2026-12-19T07:12:38Z"
         }
       ]
     },
@@ -264241,7 +264593,7 @@
             "0fe127e6-2564-4263-8741-fabc5be7ec60"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:08Z"
+          "lastCheckedAt": "2026-12-19T07:40:13Z"
         }
       ]
     },
@@ -264406,7 +264758,7 @@
             "84872ed2-ea51-4bae-bdd8-7f6847c4ab2c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:05:02Z"
+          "lastCheckedAt": "2026-12-19T06:05:12Z"
         }
       ]
     },
@@ -264449,7 +264801,7 @@
             "3f9707ee-27a1-4cf5-9667-f3cb3468fb80"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:09Z"
+          "lastCheckedAt": "2026-12-19T07:40:14Z"
         }
       ]
     },
@@ -264534,7 +264886,7 @@
             "327c5b46-a714-4165-96b7-1ae4e507a21e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:14Z"
+          "lastCheckedAt": "2026-12-19T07:40:31Z"
         }
       ]
     },
@@ -264578,7 +264930,7 @@
             "8710f9cc-5aba-455d-8139-735fc66be9de"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:40:16Z"
+          "lastCheckedAt": "2026-12-19T07:40:28Z"
         }
       ]
     },
@@ -265516,7 +265868,7 @@
             "240d8dcb-dde2-400e-958d-8647bc40ec8f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:05:01Z"
+          "lastCheckedAt": "2026-12-19T06:05:12Z"
         }
       ]
     },
@@ -273180,7 +273532,7 @@
       "id": "awb_ec31539c6db7969243b3",
       "name": "1st Greek New Age FLAC Radio AAC+ 320kbps",
       "country": "GR",
-      "subdivision": "Attikí",
+      "subdivision": "Attica, Athens",
       "languages": [
         "el",
         "en"
@@ -275230,7 +275582,7 @@
             "17fe0dda-70f6-4050-9f99-09c0715b0ccb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T19:49:17Z"
+          "lastCheckedAt": "2026-12-18T19:49:26Z"
         },
         {
           "id": "aws_2f997d2025d165465c47",
@@ -275249,7 +275601,7 @@
             "f5411fc2-be9f-44d7-b192-9b992efa697c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T16:20:18Z"
+          "lastCheckedAt": "2026-12-18T16:20:20Z"
         }
       ]
     },
@@ -286318,7 +286670,7 @@
             "dc8b464e-3980-40f8-be3f-9ebb22f2433d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T14:02:26Z"
+          "lastCheckedAt": "2026-12-18T14:02:30Z"
         }
       ]
     },
@@ -290483,7 +290835,7 @@
         "pop dance"
       ],
       "homepage": "https://www.beat102103.com/",
-      "favicon": "https://www.beat102103.com/images/ico/android-icon-192x192.png",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource122/v4/d0/c0/db/d0c0dbf6-cbee-ed1f-7a47-f7ae868d87f9/70aabc5c-2d63-43ab-ad31-12d2592c7c32.png/1200x1200bf-60.jpg",
       "type": null,
       "sourceCount": 4,
       "updatedAt": "2026-12-13T12:16:54Z",
@@ -291578,7 +291930,7 @@
             "c99eee79-5115-4bd9-8843-21042bc0cd10"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T01:14:05Z"
+          "lastCheckedAt": "2026-12-19T01:14:08Z"
         }
       ]
     },
@@ -294805,7 +295157,7 @@
             "4ae26643-ed84-4550-bee5-d993c3380c95"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T21:02:28Z"
+          "lastCheckedAt": "2026-12-18T21:02:39Z"
         }
       ]
     },
@@ -295059,7 +295411,7 @@
             "00495caf-5c97-4a71-86e1-6c15d9992369"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T15:43:38Z"
+          "lastCheckedAt": "2026-12-18T15:43:40Z"
         },
         {
           "id": "aws_7dd834035353d8ebd0e3",
@@ -295700,6 +296052,63 @@
       ]
     },
     {
+      "id": "awb_20559b245eb7d1c5a253",
+      "name": "This-is-Dungeon",
+      "country": "IE",
+      "subdivision": "Louth",
+      "languages": [
+        "de",
+        "en"
+      ],
+      "categories": [
+        "ambient",
+        "electronic"
+      ],
+      "tags": [
+        "ambient",
+        "dnb",
+        "drone",
+        "drum and bass",
+        "drumfunk",
+        "dubstep",
+        "experimental",
+        "hard techno",
+        "hardcore",
+        "hardstyle",
+        "industrial",
+        "jungle",
+        "riddim",
+        "skullstep",
+        "underground"
+      ],
+      "homepage": "https://this-is-dungeon.com/",
+      "favicon": "https://this-is-dungeon.com/favicon.ico",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-19T02:42:23Z",
+      "streams": [
+        {
+          "id": "aws_8e950f46ec9840843826",
+          "stationId": "awb_20559b245eb7d1c5a253",
+          "name": "This-is-Dungeon",
+          "country": "IE",
+          "url": "https://radio.this-is-dungeon.com/dungeon.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7fba629e-9bad-4b14-825b-01f571fd5055"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-19T02:42:27Z"
+        }
+      ]
+    },
+    {
       "id": "awb_b24ad486625324376884",
       "name": "Tipp FM",
       "country": "IE",
@@ -296157,7 +296566,7 @@
             "80b67d16-303d-494b-8dfe-f6971d57e32b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T01:14:07Z"
+          "lastCheckedAt": "2026-12-19T01:14:20Z"
         }
       ]
     },
@@ -296833,7 +297242,7 @@
             "fed41beb-8e09-4b0f-ba17-819694cdc7f5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:11:26Z"
+          "lastCheckedAt": "2026-12-19T07:11:35Z"
         }
       ]
     },
@@ -299039,7 +299448,7 @@
             "b1b83d7e-841f-4ee1-a382-b2ff80198bb0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T05:09:20Z"
+          "lastCheckedAt": "2026-12-19T05:09:30Z"
         }
       ]
     },
@@ -299083,7 +299492,7 @@
             "1a0bc985-7c43-4dad-8c10-ffa2cffa066b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T05:09:21Z"
+          "lastCheckedAt": "2026-12-19T05:09:29Z"
         }
       ]
     },
@@ -299126,7 +299535,7 @@
             "75c31530-8e90-489b-bc64-ceba6f46574c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T05:21:35Z"
+          "lastCheckedAt": "2026-12-19T05:21:40Z"
         }
       ]
     },
@@ -299473,7 +299882,7 @@
             "a2964ecf-6034-4ee2-8d88-1a0c921719ad"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:50:46Z"
+          "lastCheckedAt": "2026-12-19T07:50:54Z"
         }
       ]
     },
@@ -299511,7 +299920,7 @@
             "92474663-e21e-41b2-b138-f887f2552f29"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T13:01:03Z"
+          "lastCheckedAt": "2026-12-18T13:01:07Z"
         }
       ]
     },
@@ -302802,7 +303211,7 @@
             "4904c750-3512-4ecd-b65e-5a104ae79140"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:03:08Z"
+          "lastCheckedAt": "2026-12-18T22:03:17Z"
         }
       ]
     },
@@ -304861,6 +305270,48 @@
       ]
     },
     {
+      "id": "awb_add3c1876cb3db0bcdfc",
+      "name": "Radio Groovix",
+      "country": "IT",
+      "subdivision": "Marche",
+      "languages": [
+        "en",
+        "it"
+      ],
+      "categories": [],
+      "tags": [
+        "classic soul",
+        "disco",
+        "funk"
+      ],
+      "homepage": "https://radiogroovix.com/",
+      "favicon": "https://radiogroovix.com/favicon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T11:42:00Z",
+      "streams": [
+        {
+          "id": "aws_6bbdd92bcd3bfc8bb5de",
+          "stationId": "awb_add3c1876cb3db0bcdfc",
+          "name": "Radio Groovix",
+          "country": "IT",
+          "url": "https://a1.asurahosting.com/listen/radio_groovix/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "df89755d-5bdf-4413-8c36-9865e5f81fd8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T11:42:09Z"
+        }
+      ]
+    },
+    {
       "id": "awb_51f100f3fc3c457975a8",
       "name": "Radio Italysongs",
       "country": "IT",
@@ -306311,7 +306762,7 @@
       "id": "awb_50928a0ec2d6834948ee",
       "name": "TeleRadio1",
       "country": "IT",
-      "subdivision": "Veneto",
+      "subdivision": "Verona",
       "languages": [
         "de",
         "en"
@@ -318422,7 +318873,7 @@
             "fecd661e-cc9d-4222-a75c-6b81c0753e29"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T12:21:48Z"
+          "lastCheckedAt": "2026-12-18T12:21:55Z"
         }
       ]
     },
@@ -321575,7 +322026,7 @@
             "7ed6daa3-f839-4729-b8ca-9ea3aba42ef0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:05:18Z"
+          "lastCheckedAt": "2026-12-18T23:06:13Z"
         }
       ]
     },
@@ -321616,7 +322067,7 @@
             "7da6eca0-6561-49ea-bc60-4a85e9fd1296"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:05:31Z"
+          "lastCheckedAt": "2026-12-18T23:06:13Z"
         }
       ]
     },
@@ -321993,7 +322444,7 @@
             "4f560667-b367-4ec5-aeed-c778ac5b3a04"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T13:48:31Z"
+          "lastCheckedAt": "2026-12-18T13:48:33Z"
         }
       ]
     },
@@ -326893,6 +327344,53 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-17T23:22:23Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_9cb789a64a8265b48139",
+      "name": "Rock 101 Online",
+      "country": "MX",
+      "subdivision": "Ciudad de México",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "categories": [
+        "oldies",
+        "punk",
+        "rock"
+      ],
+      "tags": [
+        "indie",
+        "punk",
+        "rock 80s",
+        "rock 90s"
+      ],
+      "homepage": "https://www.rock101online.mx/",
+      "favicon": "https://static.wixstatic.com/media/646761_a3b5a9ab296d42d4a1a75d010bec8a82%7Emv2.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-19T01:45:25Z",
+      "streams": [
+        {
+          "id": "aws_5faefd927bbab70fe456",
+          "stationId": "awb_9cb789a64a8265b48139",
+          "name": "Rock 101 Online",
+          "country": "MX",
+          "url": "https://s3.radio.co/s2c1cebae5/listen?.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "320b2842-c0a5-4c0c-b1f9-b091f58f1064"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-19T01:45:36Z"
         }
       ]
     },
@@ -335353,7 +335851,7 @@
             "e5a4cdb8-0d6c-4266-a68c-2334369aea9e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T14:06:39Z"
+          "lastCheckedAt": "2026-12-18T14:07:00Z"
         }
       ]
     },
@@ -335820,7 +336318,7 @@
             "06c81826-c8aa-476a-b651-50489450c793"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T12:43:58Z"
+          "lastCheckedAt": "2026-12-18T12:44:00Z"
         }
       ]
     },
@@ -335874,7 +336372,7 @@
             "3f260cc8-2129-45f4-b907-b2452ea794f8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:19:53Z"
+          "lastCheckedAt": "2026-12-19T07:20:01Z"
         }
       ]
     },
@@ -343002,7 +343500,7 @@
         "soft rock",
         "various"
       ],
-      "homepage": "https://eastfm.nz/",
+      "homepage": "https://www.eastfm.nz/",
       "favicon": "https://listen.eastfm.nz/logo.png",
       "type": null,
       "sourceCount": 3,
@@ -346918,6 +347416,51 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-18T00:53:18Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ae0bbab3ced060f04ab7",
+      "name": "Rock It FM Porrt Calmers",
+      "country": "NZ",
+      "subdivision": "Otago",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "metal",
+        "rock"
+      ],
+      "tags": [
+        "classic rock",
+        "hard rock",
+        "heavy metal",
+        "rock"
+      ],
+      "homepage": "https://rockitfm.co.nz/",
+      "favicon": "https://rockitfm.co.nz/wp-content/uploads/2024/11/cropped-1c850928-28d7-4fe3-acf3-023be50163c2-1.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-19T01:50:08Z",
+      "streams": [
+        {
+          "id": "aws_1f8e29df30c9094d5aa1",
+          "stationId": "awb_ae0bbab3ced060f04ab7",
+          "name": "Rock It FM Porrt Calmers",
+          "country": "NZ",
+          "url": "https://listen.streamaudio.co/proxy/rockitfm/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a655afd8-6a7e-4e57-8563-630af9c64541"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-19T01:50:17Z"
         }
       ]
     },
@@ -355392,6 +355935,49 @@
       ]
     },
     {
+      "id": "awb_0dedfcdf973cfd841adc",
+      "name": "Blade Runner Ambient Radio",
+      "country": "PL",
+      "subdivision": "Śląskie",
+      "languages": [
+        "en",
+        "pl"
+      ],
+      "categories": [
+        "ambient"
+      ],
+      "tags": [
+        "ambient",
+        "ambient and relaxation music"
+      ],
+      "homepage": "https://bladerunner.on-air.fm/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T21:58:47Z",
+      "streams": [
+        {
+          "id": "aws_a62965f45c13c5678bbd",
+          "stationId": "awb_0dedfcdf973cfd841adc",
+          "name": "Blade Runner Ambient Radio",
+          "country": "PL",
+          "url": "https://s33.myradiostream.com:19474/listen.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ad6d3c47-9798-4233-9ae5-d6c318b01122"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T21:58:51Z"
+        }
+      ]
+    },
+    {
       "id": "awb_ca648bded64349e6aa0e",
       "name": "Chillizet Ladies -om",
       "country": "PL",
@@ -355550,7 +356136,7 @@
             "372acb38-21d2-48c1-b83d-8b6589ffed4e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T20:59:36Z"
+          "lastCheckedAt": "2026-12-18T20:59:39Z"
         },
         {
           "id": "aws_03bca2038efc2a7e567d",
@@ -355569,7 +356155,7 @@
             "85a067e0-a2c5-4fb7-8f65-3f8de8ac37ba"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T20:50:22Z"
+          "lastCheckedAt": "2026-12-18T20:50:28Z"
         }
       ]
     },
@@ -356095,7 +356681,7 @@
             "84807177-7151-4361-9b8b-40bceeb5574c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T20:13:30Z"
+          "lastCheckedAt": "2026-12-18T20:13:39Z"
         }
       ]
     },
@@ -356763,7 +357349,7 @@
             "38a69520-fb61-49bf-874c-c348bd5ce256"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T15:32:39Z"
+          "lastCheckedAt": "2026-12-18T15:32:46Z"
         }
       ]
     },
@@ -360338,7 +360924,7 @@
             "77444b43-7e7a-4026-8f17-71d6b5a19d25"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T18:03:21Z"
+          "lastCheckedAt": "2026-12-18T18:03:28Z"
         }
       ]
     },
@@ -361748,7 +362334,7 @@
             "eeea589d-ceef-4cd6-9911-818abba99471"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T13:15:13Z"
+          "lastCheckedAt": "2026-12-18T13:15:21Z"
         }
       ]
     },
@@ -362565,7 +363151,7 @@
             "87955d42-aa9a-4bb2-b69d-0fa92f09b33c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:27:04Z"
+          "lastCheckedAt": "2026-12-18T22:27:12Z"
         }
       ]
     },
@@ -366646,7 +367232,7 @@
             "210be86d-2b06-4c60-9a96-c48717d9d891"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T12:28:00Z"
+          "lastCheckedAt": "2026-12-18T12:28:04Z"
         }
       ]
     },
@@ -366775,6 +367361,45 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-18T05:34:38Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_bcda7fc4d22ae6076e3a",
+      "name": "F05 Flute Caprice",
+      "country": "RU",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [],
+      "tags": [
+        "flute"
+      ],
+      "homepage": "http://79.111.14.76/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T15:28:08Z",
+      "streams": [
+        {
+          "id": "aws_686daa25e33f296ba6e0",
+          "stationId": "awb_bcda7fc4d22ae6076e3a",
+          "name": "F05 Flute Caprice",
+          "country": "RU",
+          "url": "http://79.111.14.76:8000/flute",
+          "codec": "aac+",
+          "bitrate": 320,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2d9a1b01-319b-4f0e-aff1-81b30acee4fd"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T15:28:10Z"
         }
       ]
     },
@@ -369111,7 +369736,7 @@
             "5dee94e5-b262-4c9d-bfb5-67927c08322e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T13:41:26Z"
+          "lastCheckedAt": "2026-12-18T13:41:31Z"
         }
       ]
     },
@@ -398894,7 +399519,7 @@
             "e2cc21db-c1f4-463c-8028-51f61587d474"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T01:14:54Z"
+          "lastCheckedAt": "2026-12-19T01:15:03Z"
         }
       ]
     },
@@ -401706,7 +402331,7 @@
             "c4896d1e-0b5e-45c8-8eac-3b331bac6b88"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T12:43:34Z"
+          "lastCheckedAt": "2026-12-18T12:43:39Z"
         }
       ]
     },
@@ -423265,7 +423890,7 @@
             "eb10e54a-e4b5-48e4-95ee-f5e116017041"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T03:00:10Z"
+          "lastCheckedAt": "2026-12-19T03:00:15Z"
         }
       ]
     },
@@ -425201,8 +425826,8 @@
       "tags": [
         "christian contemporary"
       ],
-      "homepage": "https://www.ksgn.com/",
-      "favicon": "https://www.ksgn.com/apple-icon-120x120.png",
+      "homepage": "https://ksgn.com/",
+      "favicon": "https://ksgn.com/templates/ksgn2021/img/logo.png",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-12-13T14:05:18Z",
@@ -443947,6 +444572,46 @@
       ]
     },
     {
+      "id": "awb_e4f34517135256e4e6ae",
+      "name": "Abyss Radio",
+      "country": "US",
+      "subdivision": "New York",
+      "languages": [
+        "en"
+      ],
+      "categories": [],
+      "tags": [
+        "eclectic"
+      ],
+      "homepage": "https://abyssradio.net/",
+      "favicon": "https://www.abyssrecords.com/images/abysslogo-front.jpg",
+      "type": null,
+      "sourceCount": 2,
+      "updatedAt": "2026-12-18T23:45:10Z",
+      "streams": [
+        {
+          "id": "aws_64b791891224ccb2ca96",
+          "stationId": "awb_e4f34517135256e4e6ae",
+          "name": "Abyss Radio",
+          "country": "US",
+          "url": "http://s6.voscast.com:12020/",
+          "codec": "aac+",
+          "bitrate": 192,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "14ca66e1-a682-444d-97a2-672eb7c91076",
+            "3afe146a-128c-4e0a-a322-ea41bacedbc9"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T23:45:16Z"
+        }
+      ]
+    },
+    {
       "id": "awb_0adc4ba3b716be59cd1c",
       "name": "AC La Perrona Radio",
       "country": "US",
@@ -446459,7 +447124,7 @@
             "6a1f38f2-e746-47f0-b41d-be888bc19f4e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T12:34:20Z"
+          "lastCheckedAt": "2026-12-18T12:34:27Z"
         }
       ]
     },
@@ -446508,7 +447173,7 @@
             "3e2239c5-e219-4868-8b94-4bccb8f899ca"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:46:24Z"
+          "lastCheckedAt": "2026-12-19T00:46:35Z"
         }
       ]
     },
@@ -449317,7 +449982,7 @@
             "9c8375a1-f2e1-40c3-8e28-421285e1e042"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T18:28:00Z"
+          "lastCheckedAt": "2026-12-18T18:28:08Z"
         },
         {
           "id": "aws_e929512be8ea4dca7bde",
@@ -452591,7 +453256,7 @@
             "59ff01dc-3858-4542-963d-d0d3c843dee1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T21:54:04Z"
+          "lastCheckedAt": "2026-12-18T21:54:13Z"
         }
       ]
     },
@@ -456597,7 +457262,7 @@
             "2b57d7d1-9a8c-45ad-90c0-2fe08db5a2ed"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T01:49:25Z"
+          "lastCheckedAt": "2026-12-19T01:49:34Z"
         }
       ]
     },
@@ -458664,7 +459329,7 @@
             "f55d7ee0-e1d7-496e-9d0c-dd076f84e2c8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T09:53:16Z"
+          "lastCheckedAt": "2026-12-18T09:53:23Z"
         }
       ]
     },
@@ -459357,7 +460022,7 @@
             "d77fca2f-3660-48a3-8dde-c1cad484da51"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T04:46:08Z"
+          "lastCheckedAt": "2026-12-19T04:46:16Z"
         }
       ]
     },
@@ -461284,6 +461949,55 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-18T02:17:16Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_3897e4dcd0a91aaf7dec",
+      "name": "Beatz360 Radio",
+      "country": "US",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "electronic",
+        "hip-hop",
+        "pop",
+        "rock"
+      ],
+      "tags": [
+        "classic rock",
+        "hip hop",
+        "pop",
+        "r&b",
+        "soul",
+        "techno"
+      ],
+      "homepage": "https://muse.ai/s/beatz360-radio-listen-live-xna6xvxtx0xevx0er/wHxRCksZOtPq_YbisbGANDEd6r4gVADsNMx4xHU4qZs",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-19T07:38:15Z",
+      "streams": [
+        {
+          "id": "aws_cab6aa040f29df928d40",
+          "stationId": "awb_3897e4dcd0a91aaf7dec",
+          "name": "Beatz360 Radio",
+          "country": "US",
+          "url": "https://listen.radioking.com/radio/963941/stream/1036376",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8d509c96-af11-424c-9897-2831446df6e8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-19T07:38:24Z"
         }
       ]
     },
@@ -467509,7 +468223,7 @@
             "14673210-79ae-46d1-aef5-d4be3a6f958c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T19:43:36Z"
+          "lastCheckedAt": "2026-12-18T19:43:43Z"
         }
       ]
     },
@@ -487425,7 +488139,7 @@
             "7a703101-c23f-4522-836b-a2047c395bda"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T14:32:33Z"
+          "lastCheckedAt": "2026-12-18T14:32:40Z"
         }
       ]
     },
@@ -491833,7 +492547,7 @@
             "a010acc5-2df8-47a6-b39c-8680fd48d384"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T03:32:16Z"
+          "lastCheckedAt": "2026-12-19T03:32:18Z"
         }
       ]
     },
@@ -492207,7 +492921,7 @@
             "660684b0-557c-420c-a3fd-e3bb64620e9e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:13:10Z"
+          "lastCheckedAt": "2026-12-18T22:13:19Z"
         }
       ]
     },
@@ -492818,7 +493532,7 @@
       "tags": [
         "progressive rock"
       ],
-      "homepage": "https://www.deliciousagony.com/",
+      "homepage": "http://deliciousagony.com/",
       "favicon": "https://play-lh.googleusercontent.com/pp32Zr2cyVWZ2sT25Wls5YWZ_1Jr0-UQI5YC0CAIhbxZyuI1PYc1XwBolIjWnf9mCXU",
       "type": null,
       "sourceCount": 3,
@@ -494269,6 +494983,51 @@
       ]
     },
     {
+      "id": "awb_5b49f4a4bf84e1feed28",
+      "name": "DisnDat Radio",
+      "country": "US",
+      "subdivision": "Florida",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "hip-hop",
+        "reggae"
+      ],
+      "tags": [
+        "afrobeats",
+        "hip-hop",
+        "r&b",
+        "reggae"
+      ],
+      "homepage": "https://disndatradio.com/",
+      "favicon": "https://disndatradio.com/wp-content/uploads/2020/06/cropped-didndat-radio-logo-R.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T19:38:11Z",
+      "streams": [
+        {
+          "id": "aws_9c81d6975c7f53702663",
+          "stationId": "awb_5b49f4a4bf84e1feed28",
+          "name": "DisnDat Radio",
+          "country": "US",
+          "url": "https://dashboard.disndatradio.com/listen/disndat_hitz/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "40735104-ff9c-4249-85b6-d43382d41ebd"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T19:38:17Z"
+        }
+      ]
+    },
+    {
       "id": "awb_5f70198437ab52bc1307",
       "name": "Disney Resorts Radio",
       "country": "US",
@@ -495188,7 +495947,7 @@
             "d88d1892-ab58-44ef-8d85-b1d80b52032f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T18:02:44Z"
+          "lastCheckedAt": "2026-12-18T18:02:55Z"
         }
       ]
     },
@@ -501537,7 +502296,7 @@
             "f69fbd02-f403-4b87-b730-b3daedf3d764"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T17:26:32Z"
+          "lastCheckedAt": "2026-12-18T17:26:41Z"
         }
       ]
     },
@@ -505170,7 +505929,7 @@
       "id": "awb_9ca2ff2d38aa9fe260f7",
       "name": "Family Radio",
       "country": "US",
-      "subdivision": "Maryland",
+      "subdivision": "Pennsylvania",
       "languages": [
         "en"
       ],
@@ -505485,7 +506244,7 @@
       "id": "awb_dfc7f4157503b0946bd3",
       "name": "Federal News Radio",
       "country": "US",
-      "subdivision": "Virginia",
+      "subdivision": "District of Columbia",
       "languages": [
         "en"
       ],
@@ -511669,7 +512428,7 @@
       "id": "awb_ba183fc73f333013e54f",
       "name": "G93",
       "country": "US",
-      "subdivision": "Mississippi",
+      "subdivision": "Tennessee",
       "languages": [
         "en"
       ],
@@ -515225,7 +515984,7 @@
             "c4476038-c346-4d16-a690-92dbfc3fc56d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T12:18:13Z"
+          "lastCheckedAt": "2026-12-18T12:18:22Z"
         }
       ]
     },
@@ -518213,7 +518972,7 @@
             "e60c571a-2f03-4a63-bb2f-12516a84084d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T15:44:23Z"
+          "lastCheckedAt": "2026-12-18T15:44:34Z"
         }
       ]
     },
@@ -518300,7 +519059,7 @@
       "id": "awb_634da1283890609abf9c",
       "name": "Guadalupe Radio Network",
       "country": "US",
-      "subdivision": "Maryland",
+      "subdivision": "Texas",
       "languages": [
         "en"
       ],
@@ -520102,7 +520861,7 @@
             "721c2fe9-f0db-4b9b-bf32-5beabeaccd44"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T14:08:23Z"
+          "lastCheckedAt": "2026-12-18T14:08:36Z"
         }
       ]
     },
@@ -520787,7 +521546,7 @@
             "937e2bff-a1d8-4567-9f97-f8a9977ea6e7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T21:44:14Z"
+          "lastCheckedAt": "2026-12-18T21:44:20Z"
         }
       ]
     },
@@ -522690,7 +523449,7 @@
             "1e335092-d265-47c9-9d01-8e1df944823a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T21:58:04Z"
+          "lastCheckedAt": "2026-12-18T21:58:09Z"
         }
       ]
     },
@@ -528381,6 +529140,48 @@
       ]
     },
     {
+      "id": "awb_807e42fd0dc54cd0a34a",
+      "name": "i100 99.9",
+      "country": "US",
+      "subdivision": "New York",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "rock"
+      ],
+      "tags": [
+        "classic rock",
+        "rock"
+      ],
+      "homepage": "https://i100rocks.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T19:02:25Z",
+      "streams": [
+        {
+          "id": "aws_28873dd03b356f46bdaa",
+          "stationId": "awb_807e42fd0dc54cd0a34a",
+          "name": "i100 99.9",
+          "country": "US",
+          "url": "https://live.amperwave.net/manifest/saga-wiiifmaac-hlsc.m3u8",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3fed9e6d-8b14-4a0c-a688-5aa48839ae20"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T19:02:32Z"
+        }
+      ]
+    },
+    {
       "id": "awb_cf029a8f0ef38e29c200",
       "name": "I101 Radio",
       "country": "US",
@@ -529751,7 +530552,7 @@
             "97f0353f-b336-4ac2-b285-6a690ea73064"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:14:55Z"
+          "lastCheckedAt": "2026-12-18T23:15:03Z"
         }
       ]
     },
@@ -549801,7 +550602,7 @@
             "5d680dfc-1c8c-42fc-9f4b-50c2216a9874"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T12:24:48Z"
+          "lastCheckedAt": "2026-12-18T12:24:52Z"
         }
       ]
     },
@@ -551184,7 +551985,7 @@
             "32f63613-c9da-40a5-a31e-24a0413c7b1b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:39:54Z"
+          "lastCheckedAt": "2026-12-19T00:40:05Z"
         }
       ]
     },
@@ -551725,6 +552526,58 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-17T10:40:57Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_04c6dcc52209ac9d098a",
+      "name": "KFIU Frank Is Up Radio",
+      "country": "US",
+      "subdivision": "Texas",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "blues",
+        "jazz",
+        "news",
+        "oldies"
+      ],
+      "tags": [
+        "78rpm",
+        "audiobooks",
+        "blues",
+        "jazz",
+        "local news",
+        "oldies",
+        "public domain",
+        "soul",
+        "texas"
+      ],
+      "homepage": "https://www.frankisup.com/kfiu",
+      "favicon": "https://www.frankisup.com/kfiu-icon-512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T19:37:20Z",
+      "streams": [
+        {
+          "id": "aws_48fa17d0ddf831b83e11",
+          "stationId": "awb_04c6dcc52209ac9d098a",
+          "name": "KFIU Frank Is Up Radio",
+          "country": "US",
+          "url": "https://www.frankisup.com/kfiu/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e4eea2b9-e3d9-4268-a9d3-8a403b8de02f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T19:37:54Z"
         }
       ]
     },
@@ -553104,6 +553957,60 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-17T22:35:49Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_45b97d3994b38e035ee2",
+      "name": "KGBO Gumbo Radio",
+      "country": "US",
+      "subdivision": "Louisiana",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "categories": [
+        "blues",
+        "jazz",
+        "news",
+        "oldies"
+      ],
+      "tags": [
+        "78rpm",
+        "acadiana",
+        "blues",
+        "cajun",
+        "jazz",
+        "local news",
+        "louisiana",
+        "new orleans",
+        "oldies",
+        "public domain"
+      ],
+      "homepage": "https://www.frankisup.com/gumbo",
+      "favicon": "https://www.frankisup.com/gumbo-icon-512.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T19:37:19Z",
+      "streams": [
+        {
+          "id": "aws_d1d1eb929156383bac2c",
+          "stationId": "awb_45b97d3994b38e035ee2",
+          "name": "KGBO Gumbo Radio",
+          "country": "US",
+          "url": "https://www.frankisup.com/gumbo/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "242647ba-9809-4535-b1e9-f8cb909f1c69"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T19:37:54Z"
         }
       ]
     },
@@ -568714,7 +569621,7 @@
             "8ef066a5-0619-4aed-b129-8876a648b914"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:36:59Z"
+          "lastCheckedAt": "2026-12-19T06:37:12Z"
         }
       ]
     },
@@ -572937,6 +573844,48 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-17T10:33:20Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c3cb688dff5de010418f",
+      "name": "KRTU 91.7",
+      "country": "US",
+      "subdivision": "Texas",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "jazz"
+      ],
+      "tags": [
+        "jazz",
+        "non-commercial"
+      ],
+      "homepage": "https://trinity.edu/krtu",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T13:37:39Z",
+      "streams": [
+        {
+          "id": "aws_fd0b380ad9dd9ea378a7",
+          "stationId": "awb_c3cb688dff5de010418f",
+          "name": "KRTU 91.7",
+          "country": "US",
+          "url": "https://prod-44-211-192-142.amperwave.net/krtu-krtufmaac-hlsc1.m3u8?",
+          "codec": "aac",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "cbe8067a-60ef-4a3a-b3bf-57256d6f6424"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T13:37:48Z"
         }
       ]
     },
@@ -577735,7 +578684,7 @@
             "eed0a25a-0692-4db3-a5e0-85687ea8c835"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T23:41:12Z"
+          "lastCheckedAt": "2026-12-18T23:41:21Z"
         }
       ]
     },
@@ -598081,7 +599030,7 @@
             "8400662d-0fb5-4a0a-a155-172d37defc99"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T21:01:53Z"
+          "lastCheckedAt": "2026-12-18T21:01:56Z"
         }
       ]
     },
@@ -599003,7 +599952,7 @@
             "ca04f11e-4231-47f9-8dbb-678c420b6760"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T13:42:32Z"
+          "lastCheckedAt": "2026-12-18T13:42:39Z"
         }
       ]
     },
@@ -600030,7 +600979,7 @@
             "1429bce5-1aa8-44bf-8d24-e3bfcac5e5d8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T06:16:52Z"
+          "lastCheckedAt": "2026-12-19T06:16:53Z"
         }
       ]
     },
@@ -600983,7 +601932,7 @@
             "c45158f3-c160-41a0-9072-4b86aa5dd4db"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T10:19:50Z"
+          "lastCheckedAt": "2026-12-18T10:19:55Z"
         }
       ]
     },
@@ -602885,7 +603834,7 @@
           "country": "US",
           "url": "https://azuracast-germany.myautodj.com/listen/station_812_1789060168/320k",
           "codec": "mp3",
-          "bitrate": 320,
+          "bitrate": 256,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -602895,7 +603844,7 @@
             "559abce4-1bf9-4aa8-af2e-0088317292fa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T14:41:32Z"
+          "lastCheckedAt": "2026-12-18T14:41:37Z"
         }
       ]
     },
@@ -623693,7 +624642,7 @@
             "428cf571-38ca-4304-bc9d-f39a3fa3ebd1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T15:34:56Z"
+          "lastCheckedAt": "2026-12-18T15:35:04Z"
         }
       ]
     },
@@ -627937,7 +628886,7 @@
             "cafb35b3-ed21-4e0a-a05d-5473a2d38131"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T11:32:08Z"
+          "lastCheckedAt": "2026-12-18T11:32:11Z"
         }
       ]
     },
@@ -630648,7 +631597,7 @@
     },
     {
       "id": "awb_af73dbbcf090d98ef0dc",
-      "name": "Power Of the Cross Radio",
+      "name": "Power of the Cross Radio",
       "country": "US",
       "subdivision": "Mississippi",
       "languages": [
@@ -630661,7 +631610,7 @@
         "christian"
       ],
       "homepage": "https://cross.radio/",
-      "favicon": "https://cross.radio/wp-content/uploads/2023/11/POTC-Christian-Radio.webp",
+      "favicon": "https://cross.radio/wp-content/uploads/2021/02/cropped-radio-favicon-180x180.jpg",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-12-13T17:54:58Z",
@@ -637326,6 +638275,50 @@
       ]
     },
     {
+      "id": "awb_501e95929ad75d1b1d88",
+      "name": "Queen City 417",
+      "country": "US",
+      "subdivision": "Missouri",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "hip-hop"
+      ],
+      "tags": [
+        "hip hop",
+        "r&b",
+        "springfield",
+        "urban contemporary"
+      ],
+      "homepage": "https://queencity417.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-19T03:58:54Z",
+      "streams": [
+        {
+          "id": "aws_3f2dc76979580c8a0e05",
+          "stationId": "awb_501e95929ad75d1b1d88",
+          "name": "Queen City 417",
+          "country": "US",
+          "url": "https://streaming.live365.com/a62640",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "790c5e43-9417-4393-bb6a-488a3bb2a74c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-19T03:59:02Z"
+        }
+      ]
+    },
+    {
       "id": "awb_8baa19dd58f48607062f",
       "name": "Quiet Village Radio",
       "country": "US",
@@ -637489,7 +638482,7 @@
             "cd8020aa-5e5a-4b92-a1f6-7181defe6e47"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:18:08Z"
+          "lastCheckedAt": "2026-12-18T22:18:18Z"
         }
       ]
     },
@@ -637528,7 +638521,7 @@
             "49add132-8db3-44e2-b72d-3436ca6fc333"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:18:08Z"
+          "lastCheckedAt": "2026-12-18T22:18:18Z"
         }
       ]
     },
@@ -637567,7 +638560,7 @@
             "2d0c4fb2-63b7-4492-802e-47f6beba1296"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:18:08Z"
+          "lastCheckedAt": "2026-12-18T22:18:18Z"
         }
       ]
     },
@@ -637606,7 +638599,7 @@
             "71fbc157-fa74-4dfd-8ff3-6e89eb2b8c31"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:18:09Z"
+          "lastCheckedAt": "2026-12-18T22:18:18Z"
         }
       ]
     },
@@ -637645,7 +638638,7 @@
             "e2db1157-591f-4e78-a418-55c796954daf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:18:09Z"
+          "lastCheckedAt": "2026-12-18T22:18:18Z"
         }
       ]
     },
@@ -637684,7 +638677,7 @@
             "ce954e75-9442-449a-acea-d36706907a22"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:18:39Z"
+          "lastCheckedAt": "2026-12-18T22:18:43Z"
         }
       ]
     },
@@ -637723,7 +638716,7 @@
             "dbb89997-745a-4a50-8278-b62928830d3f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:18:39Z"
+          "lastCheckedAt": "2026-12-18T22:18:43Z"
         }
       ]
     },
@@ -637762,7 +638755,7 @@
             "3268e9ba-4acf-4857-8871-1b1661b908c7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:18:37Z"
+          "lastCheckedAt": "2026-12-18T22:18:43Z"
         }
       ]
     },
@@ -637801,7 +638794,7 @@
             "dad7ae54-156c-420e-a720-5872d5b62f5c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:18:57Z"
+          "lastCheckedAt": "2026-12-18T22:19:07Z"
         }
       ]
     },
@@ -637840,7 +638833,7 @@
             "f89b23eb-7ba5-4a0f-a9b6-c257f508b8b7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:18:59Z"
+          "lastCheckedAt": "2026-12-18T22:19:08Z"
         }
       ]
     },
@@ -637879,7 +638872,7 @@
             "77745050-993c-4592-9b7d-8fbe3296b519"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:18:54Z"
+          "lastCheckedAt": "2026-12-18T22:19:07Z"
         }
       ]
     },
@@ -637918,7 +638911,7 @@
             "fd33b2c3-0e96-498f-9749-43023e0ea9ce"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:19:15Z"
+          "lastCheckedAt": "2026-12-18T22:19:22Z"
         }
       ]
     },
@@ -637957,7 +638950,7 @@
             "2334d2f9-ba8a-4f40-ad8d-f2edc4d32459"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:19:15Z"
+          "lastCheckedAt": "2026-12-18T22:19:23Z"
         }
       ]
     },
@@ -637996,7 +638989,7 @@
             "6c2d3890-d4e6-49b6-8c07-971dd205c488"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:19:15Z"
+          "lastCheckedAt": "2026-12-18T22:19:22Z"
         }
       ]
     },
@@ -638035,7 +639028,7 @@
             "4eff4285-b1f3-4880-9781-0772ce93740a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:19:15Z"
+          "lastCheckedAt": "2026-12-18T22:19:23Z"
         }
       ]
     },
@@ -638074,7 +639067,7 @@
             "91167b8a-3f5b-4a0e-8ac9-e65c07ee9fdf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T21:27:50Z"
+          "lastCheckedAt": "2026-12-18T21:28:02Z"
         }
       ]
     },
@@ -638113,7 +639106,7 @@
             "a4f2e37c-8507-4adc-a7d5-0f598ae78010"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:21:17Z"
+          "lastCheckedAt": "2026-12-18T22:21:20Z"
         }
       ]
     },
@@ -638152,7 +639145,7 @@
             "395b30c2-229f-45ac-85a0-18822e2b30cf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:21:20Z"
+          "lastCheckedAt": "2026-12-18T22:21:32Z"
         }
       ]
     },
@@ -638191,7 +639184,7 @@
             "9d83fb73-4bdf-4545-9d0d-39fea336b712"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:21:35Z"
+          "lastCheckedAt": "2026-12-18T22:21:45Z"
         }
       ]
     },
@@ -638230,7 +639223,7 @@
             "6b8f18fe-1458-4230-9e9b-c3cca5335188"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:21:35Z"
+          "lastCheckedAt": "2026-12-18T22:21:45Z"
         }
       ]
     },
@@ -638269,7 +639262,7 @@
             "d4895cc3-a8ff-4ee5-a318-a56ab81a02d8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:21:36Z"
+          "lastCheckedAt": "2026-12-18T22:21:45Z"
         }
       ]
     },
@@ -638308,7 +639301,7 @@
             "30bd4079-7143-49de-b95f-08489a31781f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:15:55Z"
+          "lastCheckedAt": "2026-12-18T22:16:02Z"
         }
       ]
     },
@@ -638347,7 +639340,7 @@
             "62962d74-e333-4349-bcbc-ce6d7b793991"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:15:56Z"
+          "lastCheckedAt": "2026-12-18T22:16:02Z"
         }
       ]
     },
@@ -638386,7 +639379,7 @@
             "c237084a-cced-4887-8ac1-51b650d73103"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:16:30Z"
+          "lastCheckedAt": "2026-12-18T22:16:35Z"
         }
       ]
     },
@@ -638425,7 +639418,7 @@
             "261ba148-c019-4673-ad4d-efc3ec8f6596"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:16:55Z"
+          "lastCheckedAt": "2026-12-18T22:16:57Z"
         }
       ]
     },
@@ -638464,7 +639457,7 @@
             "5d8c7e86-a8ba-4273-b108-60b714c3a33f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:16:58Z"
+          "lastCheckedAt": "2026-12-18T22:17:09Z"
         }
       ]
     },
@@ -638503,7 +639496,7 @@
             "fd3f77bd-de2b-405e-be92-5d3c7edd2cc9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:16:57Z"
+          "lastCheckedAt": "2026-12-18T22:17:09Z"
         }
       ]
     },
@@ -638542,7 +639535,7 @@
             "d7459d16-c742-47fb-be32-b85dc8568741"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:26:36Z"
+          "lastCheckedAt": "2026-12-18T22:26:47Z"
         }
       ]
     },
@@ -638581,7 +639574,7 @@
             "23b79a79-03b7-4c25-863b-43e32509590a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:26:34Z"
+          "lastCheckedAt": "2026-12-18T22:26:48Z"
         }
       ]
     },
@@ -638620,7 +639613,7 @@
             "b4eb158b-009e-4824-ac1c-529b608abbc8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:26:32Z"
+          "lastCheckedAt": "2026-12-18T22:26:35Z"
         }
       ]
     },
@@ -638659,7 +639652,7 @@
             "3ba2e953-7f68-4390-bdc3-3ef7a8aa7358"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:26:50Z"
+          "lastCheckedAt": "2026-12-18T22:27:01Z"
         }
       ]
     },
@@ -638698,7 +639691,7 @@
             "e6acfcca-4f1a-4edd-a463-4688f1dc11c0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:26:50Z"
+          "lastCheckedAt": "2026-12-18T22:27:01Z"
         }
       ]
     },
@@ -638737,7 +639730,7 @@
             "94223f5c-82fc-4a40-8b54-588a710211f9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:26:50Z"
+          "lastCheckedAt": "2026-12-18T22:27:01Z"
         }
       ]
     },
@@ -638776,7 +639769,7 @@
             "1619c25b-82ec-4253-a55f-6583e4d96e96"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:24:55Z"
+          "lastCheckedAt": "2026-12-18T22:25:02Z"
         }
       ]
     },
@@ -638815,7 +639808,7 @@
             "5e5ff332-920e-4018-ae39-c06746307752"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:25:24Z"
+          "lastCheckedAt": "2026-12-18T22:25:37Z"
         }
       ]
     },
@@ -638854,7 +639847,7 @@
             "3fc71147-ce88-4ae6-9f9c-bc729a785ee6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:25:24Z"
+          "lastCheckedAt": "2026-12-18T22:25:37Z"
         }
       ]
     },
@@ -638893,7 +639886,7 @@
             "911a9c5b-cd38-479c-ae90-3ab3b154ae45"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:25:21Z"
+          "lastCheckedAt": "2026-12-18T22:25:24Z"
         }
       ]
     },
@@ -638932,7 +639925,7 @@
             "c63c28df-7036-477f-829b-15cb4e4656b9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:25:23Z"
+          "lastCheckedAt": "2026-12-18T22:25:37Z"
         }
       ]
     },
@@ -638971,7 +639964,7 @@
             "3f3e2be2-b51a-475a-a373-f173c006b1de"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:25:44Z"
+          "lastCheckedAt": "2026-12-18T22:25:52Z"
         }
       ]
     },
@@ -639010,7 +640003,7 @@
             "93fa0ce0-7822-4e7c-88a2-635e3d7c4aa4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:25:43Z"
+          "lastCheckedAt": "2026-12-18T22:25:52Z"
         }
       ]
     },
@@ -639049,7 +640042,7 @@
             "6a9dc55e-7992-4821-967c-9498d6182b35"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:25:41Z"
+          "lastCheckedAt": "2026-12-18T22:25:52Z"
         }
       ]
     },
@@ -639088,7 +640081,7 @@
             "b3c5d4aa-b5d6-4e22-bf41-12743b38e166"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:25:44Z"
+          "lastCheckedAt": "2026-12-18T22:25:52Z"
         }
       ]
     },
@@ -645011,7 +646004,7 @@
             "fe5a5eac-ddec-462b-a463-94a8b429e890"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T20:49:26Z"
+          "lastCheckedAt": "2026-12-18T20:49:35Z"
         }
       ]
     },
@@ -666665,7 +667658,7 @@
             "fbe9ed5e-3567-4ebc-8f7e-50e117a64fed"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T02:05:45Z"
+          "lastCheckedAt": "2026-12-19T02:05:55Z"
         }
       ]
     },
@@ -667617,7 +668610,7 @@
             "fc6a2b8b-99e2-4097-afb0-070eb5e8325a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T00:16:37Z"
+          "lastCheckedAt": "2026-12-19T00:16:40Z"
         },
         {
           "id": "aws_6efc089df5ae6de6529c",
@@ -672270,7 +673263,7 @@
             "27666a1a-281d-47b1-b366-72942fee599d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T21:56:48Z"
+          "lastCheckedAt": "2026-12-18T21:56:54Z"
         }
       ]
     },
@@ -679559,7 +680552,7 @@
             "e2800817-97b6-470f-b6ae-13f5cacb55cd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:27:06Z"
+          "lastCheckedAt": "2026-12-18T22:27:12Z"
         }
       ]
     },
@@ -686696,7 +687689,7 @@
             "2413513c-48e3-43e6-a981-39a31d56f43f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T13:53:14Z"
+          "lastCheckedAt": "2026-12-18T13:53:18Z"
         }
       ]
     },
@@ -702207,7 +703200,7 @@
       "id": "awb_f47473688a4913072417",
       "name": "The Bridge Christian Radio",
       "country": "US",
-      "subdivision": "New York",
+      "subdivision": "New Jersey",
       "languages": [
         "en"
       ],
@@ -704113,7 +705106,7 @@
       "id": "awb_eaf36bf9d26b5018b420",
       "name": "The Eagle",
       "country": "US",
-      "subdivision": "Virginia",
+      "subdivision": "South Dakota",
       "languages": [
         "en"
       ],
@@ -704127,7 +705120,7 @@
         "virginia"
       ],
       "homepage": "https://ais-sa1.streamon.fm/",
-      "favicon": "https://ui-avatars.com/api/?name=The+Eagle&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fais-sa1.streamon.fm&size=128",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-12-13T12:41:12Z",
@@ -707923,7 +708916,7 @@
             "d2ac1a97-6d8d-47d3-ae27-0b3027f4f553"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:45:43Z"
+          "lastCheckedAt": "2026-12-18T22:45:50Z"
         }
       ]
     },
@@ -707969,7 +708962,7 @@
             "072661c8-51ae-446a-a27f-6cfc46252bfc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:45:49Z"
+          "lastCheckedAt": "2026-12-18T22:46:04Z"
         }
       ]
     },
@@ -708012,7 +709005,7 @@
             "c86f723a-df73-4fcd-a27e-77d18a9f7206"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:45:57Z"
+          "lastCheckedAt": "2026-12-18T22:46:03Z"
         }
       ]
     },
@@ -708058,7 +709051,7 @@
             "dc972793-6bc0-48ea-b671-9b2cf2258377"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:45:55Z"
+          "lastCheckedAt": "2026-12-18T22:46:04Z"
         }
       ]
     },
@@ -708100,7 +709093,7 @@
             "cd1c6bf8-05ff-4058-a37a-58101f879c6a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:45:57Z"
+          "lastCheckedAt": "2026-12-18T22:46:06Z"
         }
       ]
     },
@@ -708144,7 +709137,7 @@
             "f7282c91-aceb-4064-8138-0e994abfb024"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:45:56Z"
+          "lastCheckedAt": "2026-12-18T22:46:05Z"
         }
       ]
     },
@@ -708185,7 +709178,7 @@
             "9e604f32-4fe4-4081-9c61-992bfafa53de"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:45:57Z"
+          "lastCheckedAt": "2026-12-18T22:46:05Z"
         }
       ]
     },
@@ -708232,7 +709225,7 @@
             "4fd894af-6f47-4b80-8e6b-b3ed8b0f8679"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:45:58Z"
+          "lastCheckedAt": "2026-12-18T22:46:05Z"
         }
       ]
     },
@@ -708273,7 +709266,7 @@
             "cfee91a1-68e2-4287-8395-6911692ff5c4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:45:58Z"
+          "lastCheckedAt": "2026-12-18T22:46:04Z"
         }
       ]
     },
@@ -708318,7 +709311,7 @@
             "e2d273ff-1276-4653-af59-74add34595dd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:45:59Z"
+          "lastCheckedAt": "2026-12-18T22:46:04Z"
         }
       ]
     },
@@ -713132,7 +714125,7 @@
             "8c8666ba-bb1c-477d-8f3a-29127e885411"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T01:23:19Z"
+          "lastCheckedAt": "2026-12-19T01:23:23Z"
         }
       ]
     },
@@ -715477,7 +716470,7 @@
             "e002aca8-d375-4ec6-a315-3edf6160bf3c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T15:22:35Z"
+          "lastCheckedAt": "2026-12-18T15:22:41Z"
         }
       ]
     },
@@ -716191,6 +717184,57 @@
       ]
     },
     {
+      "id": "awb_57a281e59e9da92e14d8",
+      "name": "Third Eye Radio Network",
+      "country": "US",
+      "subdivision": "Georgia",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "blues",
+        "country",
+        "religious",
+        "rock"
+      ],
+      "tags": [
+        "blues",
+        "country",
+        "funk",
+        "gospel",
+        "rnb",
+        "rock",
+        "soul",
+        "southern soul"
+      ],
+      "homepage": "https://thirdeyeradionetwork.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-18T22:24:25Z",
+      "streams": [
+        {
+          "id": "aws_686748b9e3b2d5363c8f",
+          "stationId": "awb_57a281e59e9da92e14d8",
+          "name": "Third Eye Radio Network",
+          "country": "US",
+          "url": "https://streaming.live365.com/a71106",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8cb2f773-2ce1-4d53-8357-2ba91e8ad2aa"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T22:24:29Z"
+        }
+      ]
+    },
+    {
       "id": "awb_aa191f8a8297e7f3dc63",
       "name": "Third Rock Radio",
       "country": "US",
@@ -716828,7 +717872,7 @@
             "2c977a5c-4371-4421-af7b-2cb4e44e976e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T07:30:15Z"
+          "lastCheckedAt": "2026-12-19T07:30:27Z"
         },
         {
           "id": "aws_6e6c6cf8865e97d2425b",
@@ -726240,20 +727284,24 @@
       ],
       "tags": [
         "alternative rock",
+        "bilingual",
         "classic rock",
+        "houston",
         "indie rock",
         "latin rock",
         "reggae",
         "rock",
         "rock en espanol",
         "ska",
-        "spanish rock"
+        "spanish rock",
+        "texas",
+        "zero payola"
       ],
       "homepage": "https://vivarockradio.com/",
       "favicon": "https://vivarockradio.com/assets/img/vivarock-logo-512.png",
       "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-12-12T08:41:11Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-19T06:48:51Z",
       "streams": [
         {
           "id": "aws_471de959d0d224799806",
@@ -726273,6 +727321,25 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-18T08:45:32Z"
+        },
+        {
+          "id": "aws_fb0c08a9a17bf3153515",
+          "stationId": "awb_e2d8bf37295fbe7f8997",
+          "name": "Viva Rock Radio",
+          "country": "US",
+          "url": "https://vivarockradio.com/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8010e088-5498-4fb4-a2a3-253951c29c0c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-19T06:48:59Z"
         }
       ]
     },
@@ -729136,7 +730203,7 @@
             "d374d395-2d12-427f-a9b4-fd0fe9fc0795"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T17:41:45Z"
+          "lastCheckedAt": "2026-12-18T17:41:51Z"
         }
       ]
     },
@@ -730626,7 +731693,7 @@
       "id": "awb_30731ce40ab31a05ddca",
       "name": "Way-FM",
       "country": "US",
-      "subdivision": "Kentucky",
+      "subdivision": "Texas",
       "languages": [
         "en"
       ],
@@ -742316,7 +743383,7 @@
             "ac1c2419-a24c-4b06-bd40-7b099f7952ae"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T14:15:24Z"
+          "lastCheckedAt": "2026-12-18T14:15:35Z"
         }
       ]
     },
@@ -752137,7 +753204,7 @@
             "3e4d8301-ac91-4d06-9421-3bc7407be409"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T18:43:23Z"
+          "lastCheckedAt": "2026-12-18T18:43:25Z"
         }
       ]
     },
@@ -766888,7 +767955,7 @@
             "59c0643d-5ca6-408f-9bbf-3e8e6c63d50d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T16:08:28Z"
+          "lastCheckedAt": "2026-12-18T16:08:32Z"
         }
       ]
     },
@@ -767666,50 +768733,6 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-17T22:42:00Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_f66ac64eff7673ba0947",
-      "name": "Wonder Radio",
-      "country": "US",
-      "subdivision": "Illinois",
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "sports",
-        "talk"
-      ],
-      "tags": [
-        "sports",
-        "talk",
-        "variety"
-      ],
-      "homepage": "https://lyvewonder.pages.dev/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-12-14T14:47:37Z",
-      "streams": [
-        {
-          "id": "aws_9ee38d1d96307c4b3d13",
-          "stationId": "awb_f66ac64eff7673ba0947",
-          "name": "Wonder Radio",
-          "country": "US",
-          "url": "https://laptop-nb608qhl.tail023a06.ts.net/listen/wonder_radio/radio.mp3",
-          "codec": "mp3",
-          "bitrate": 192,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "4b99c3be-242e-4942-ad5c-528f3da78fae"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T14:49:21Z"
         }
       ]
     },
@@ -775790,7 +776813,7 @@
             "db0d3aff-92d4-4caa-b3fd-186a6281900f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:15:19Z"
+          "lastCheckedAt": "2026-12-18T22:15:29Z"
         }
       ]
     },
@@ -802991,7 +804014,7 @@
             "b6b1aa50-d4d7-4493-b74b-e0e5da9a0715"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T17:28:00Z"
+          "lastCheckedAt": "2026-12-18T17:28:05Z"
         }
       ]
     },

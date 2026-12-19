@@ -464,7 +464,7 @@
       "id": "awb_f31a513d5a5e4465827f",
       "name": "104.1 Territory FM - Darwin - 104.1 FM (MP3)",
       "country": "AU",
-      "subdivision": "Northern Territory",
+      "subdivision": "Darwin NT",
       "languages": [
         "en"
       ],
@@ -2623,7 +2623,7 @@
             "9220082d-7c1a-4588-bcec-01232e7e2ccc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T22:19:27Z"
+          "lastCheckedAt": "2026-12-18T22:19:34Z"
         }
       ]
     },
@@ -13639,7 +13639,7 @@
         "public radio",
         "talk"
       ],
-      "homepage": "https://www.abc.net.au/listen/live/goulburnmurray",
+      "homepage": "https://www.abc.net.au/listen/live/goulburnmurray/",
       "favicon": "https://live-production.wcms.abc-cdn.net.au/dcb14254d898b30957b98605ea57385f",
       "type": "public",
       "sourceCount": 2,
@@ -14217,6 +14217,75 @@
       ]
     },
     {
+      "id": "awb_68839ee58cc16ac36ef0",
+      "name": "ABC Radio National (SA)",
+      "country": "AU",
+      "subdivision": "South Australia",
+      "languages": [
+        "en"
+      ],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "arts",
+        "culture",
+        "education",
+        "national radio",
+        "news",
+        "news talk",
+        "public radio",
+        "talk"
+      ],
+      "homepage": "https://www.abc.net.au/listen/radionational/",
+      "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
+      "type": "public",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-12T02:07:04Z",
+      "streams": [
+        {
+          "id": "aws_7aa3cd249bfe0421da65",
+          "stationId": "awb_68839ee58cc16ac36ef0",
+          "name": "ABC Radio National (SA)",
+          "country": "AU",
+          "url": "https://streaming.abc-cdn.net.au/audio/hls/rnsa.m3u8?source=web",
+          "codec": "aac",
+          "bitrate": 115,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3270d97b-7d24-4a82-b57e-e6cb8fdd84dc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-17T14:17:38Z"
+        },
+        {
+          "id": "aws_9c265e9dde107d28c427",
+          "stationId": "awb_68839ee58cc16ac36ef0",
+          "name": "ABC Radio National SA",
+          "country": "AU",
+          "url": "https://abc.streamguys1.com/live/rnsa/icecast.audio",
+          "codec": "aac+",
+          "bitrate": 56,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1a912bf9-e1d6-43eb-9319-7914db830b35"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-18T03:33:57Z"
+        }
+      ]
+    },
+    {
       "id": "awb_e37d9162bcf397ae1645",
       "name": "ABC Radio National (TAS)",
       "country": "AU",
@@ -14500,75 +14569,6 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-18T00:46:25Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_68839ee58cc16ac36ef0",
-      "name": "ABC Radio National SA",
-      "country": "AU",
-      "subdivision": "South Australia",
-      "languages": [
-        "en"
-      ],
-      "categories": [
-        "news",
-        "public",
-        "talk"
-      ],
-      "tags": [
-        "arts",
-        "culture",
-        "education",
-        "national radio",
-        "news",
-        "news talk",
-        "public radio",
-        "talk"
-      ],
-      "homepage": "https://www.abc.net.au/listen/radionational",
-      "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
-      "type": "public",
-      "sourceCount": 2,
-      "updatedAt": "2026-12-12T02:07:04Z",
-      "streams": [
-        {
-          "id": "aws_7aa3cd249bfe0421da65",
-          "stationId": "awb_68839ee58cc16ac36ef0",
-          "name": "ABC Radio National (SA)",
-          "country": "AU",
-          "url": "https://streaming.abc-cdn.net.au/audio/hls/rnsa.m3u8?source=web",
-          "codec": "aac",
-          "bitrate": 115,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "3270d97b-7d24-4a82-b57e-e6cb8fdd84dc"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T14:17:38Z"
-        },
-        {
-          "id": "aws_9c265e9dde107d28c427",
-          "stationId": "awb_68839ee58cc16ac36ef0",
-          "name": "ABC Radio National SA",
-          "country": "AU",
-          "url": "https://abc.streamguys1.com/live/rnsa/icecast.audio",
-          "codec": "aac+",
-          "bitrate": 56,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "1a912bf9-e1d6-43eb-9319-7914db830b35"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-18T03:33:57Z"
         }
       ]
     },
@@ -42167,7 +42167,7 @@
             "908c1578-03fe-496d-a778-5cc3a4b02d09"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-17T05:35:18Z"
+          "lastCheckedAt": "2026-12-19T05:35:22Z"
         }
       ]
     },
@@ -51152,7 +51152,7 @@
       "id": "awb_14d24fdd2cda96b838aa",
       "name": "Newy 87.8 FM - Newcastle - 87.8 FM (MP3)",
       "country": "AU",
-      "subdivision": "New South Wales",
+      "subdivision": "Newcastle NSW",
       "languages": [
         "en"
       ],
@@ -58104,7 +58104,7 @@
             "a1a8566e-cb57-408c-acb6-1865a62d4f29"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-16T21:22:49Z"
+          "lastCheckedAt": "2026-12-18T21:22:54Z"
         }
       ]
     },

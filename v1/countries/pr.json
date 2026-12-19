@@ -1,7 +1,7 @@
 {
   "code": "PR",
-  "stationCount": 55,
-  "streamCount": 58,
+  "stationCount": 56,
+  "streamCount": 59,
   "stations": [
     {
       "id": "awb_8243df21aec063858453",
@@ -935,6 +935,57 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-18T04:18:32Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_765963dd12c983f95437",
+      "name": "MIXIA FM USA Hispana (MP3)",
+      "country": "PR",
+      "subdivision": null,
+      "languages": [
+        "es"
+      ],
+      "categories": [
+        "latin",
+        "news",
+        "pop",
+        "talk"
+      ],
+      "tags": [
+        "ai",
+        "dance",
+        "hits",
+        "latin",
+        "news",
+        "pop",
+        "reggaeton",
+        "talk"
+      ],
+      "homepage": "https://www.mixiafm.com/radio/puerto-rico",
+      "favicon": "https://www.mixiafm.com/_api/app/icon?size=512",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-19T06:12:49Z",
+      "streams": [
+        {
+          "id": "aws_9641d2b6269df35be3d3",
+          "stationId": "awb_765963dd12c983f95437",
+          "name": "MIXIA FM USA Hispana (MP3)",
+          "country": "PR",
+          "url": "https://www.mixiafm.com/_api/radio/mp3?ed=us&pais=pr",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0ad4174f-2aa3-4f40-81b8-d182fc4cf35e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-19T06:13:00Z"
         }
       ]
     },
