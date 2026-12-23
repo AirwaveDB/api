@@ -87,67 +87,6 @@
       ]
     },
     {
-      "id": "awb_d3e81a9c9b9a3c9f2177",
-      "name": "Al Jazeera - Arabic",
-      "country": "QA",
-      "subdivision": null,
-      "languages": [],
-      "categories": [
-        "news",
-        "talk"
-      ],
-      "tags": [
-        "news",
-        "news talk",
-        "talk"
-      ],
-      "homepage": "http://www.aljazeera.net/",
-      "favicon": "http://i.ibb.co/ngQWtpY/Al-Jazeera-Arabic.png",
-      "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-06-27T16:09:11Z",
-      "streams": [
-        {
-          "id": "aws_f451bf34d500810e84c3",
-          "stationId": "awb_d3e81a9c9b9a3c9f2177",
-          "name": "Al Jazeera - Arabic",
-          "country": "QA",
-          "url": "http://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8",
-          "codec": "aac",
-          "bitrate": 99,
-          "protocol": "http",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "e4046469-8cef-4ffd-a95d-528e57e4641b"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-22T02:57:49Z"
-        },
-        {
-          "id": "aws_45b1b1dc52883f61b046",
-          "stationId": "awb_d3e81a9c9b9a3c9f2177",
-          "name": "Al Jazeera Arabic",
-          "country": "QA",
-          "url": "https://live-hls-web-aja-gcp.thehlive.com/VOICE-AJA/index.m3u8",
-          "codec": "aac",
-          "bitrate": 99,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "a93d497f-74d9-43b9-bb61-fe376ebe240e"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-22T04:39:20Z"
-        }
-      ]
-    },
-    {
       "id": "awb_c73ad9753086dbe97c1a",
       "name": "Al Jazeera - English",
       "country": "QA",
@@ -193,6 +132,67 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-22T06:44:03Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d3e81a9c9b9a3c9f2177",
+      "name": "Al Jazeera Arabic",
+      "country": "QA",
+      "subdivision": null,
+      "languages": [],
+      "categories": [
+        "news",
+        "talk"
+      ],
+      "tags": [
+        "news",
+        "news talk",
+        "talk"
+      ],
+      "homepage": "https://www.aljazeera.net/video/live",
+      "favicon": "https://www.aljazeera.net/wp-content/uploads/2025/05/arabic-live-1747222223.jpg",
+      "type": null,
+      "sourceCount": 2,
+      "updatedAt": "2026-06-27T16:09:11Z",
+      "streams": [
+        {
+          "id": "aws_f451bf34d500810e84c3",
+          "stationId": "awb_d3e81a9c9b9a3c9f2177",
+          "name": "Al Jazeera - Arabic",
+          "country": "QA",
+          "url": "http://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8",
+          "codec": "aac",
+          "bitrate": 99,
+          "protocol": "http",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e4046469-8cef-4ffd-a95d-528e57e4641b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-22T02:57:49Z"
+        },
+        {
+          "id": "aws_45b1b1dc52883f61b046",
+          "stationId": "awb_d3e81a9c9b9a3c9f2177",
+          "name": "Al Jazeera Arabic",
+          "country": "QA",
+          "url": "https://live-hls-web-aja-gcp.thehlive.com/VOICE-AJA/index.m3u8",
+          "codec": "aac",
+          "bitrate": 99,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a93d497f-74d9-43b9-bb61-fe376ebe240e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-22T04:39:20Z"
         }
       ]
     },

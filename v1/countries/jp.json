@@ -1,7 +1,7 @@
 {
   "code": "JP",
-  "stationCount": 141,
-  "streamCount": 155,
+  "stationCount": 143,
+  "streamCount": 157,
   "stations": [
     {
       "id": "awb_0d9922b2e2c35ceed7d1",
@@ -740,6 +740,65 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-21T19:49:37Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b45675bdfe7e3c3b336c",
+      "name": "Beacon FM",
+      "country": "JP",
+      "subdivision": "Kanagawa",
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "categories": [
+        "ambient",
+        "electronic"
+      ],
+      "tags": [
+        "ambient",
+        "ambient and relaxation music",
+        "ambient space",
+        "atmospheric electronica",
+        "drawing",
+        "exploration",
+        "focus",
+        "gaming",
+        "music for study",
+        "sleep",
+        "sleeping",
+        "space",
+        "space music",
+        "spacesynth",
+        "study",
+        "work music",
+        "writing"
+      ],
+      "homepage": "https://greetingsearthlings.net/funzone/beacon-radio/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-22T11:39:09Z",
+      "streams": [
+        {
+          "id": "aws_2714e5342445985d514f",
+          "stationId": "awb_b45675bdfe7e3c3b336c",
+          "name": "Beacon FM",
+          "country": "JP",
+          "url": "https://cast5.asurahosting.com/proxy/sunesis/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c982c4e8-900a-4491-ab25-dea8e14e73d2"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-22T11:48:21Z"
         }
       ]
     },
@@ -2801,6 +2860,45 @@
       ]
     },
     {
+      "id": "awb_e6e3f72ffe9f9cd56a78",
+      "name": "MONTMORORADIO",
+      "country": "JP",
+      "subdivision": "Tokyo",
+      "languages": [],
+      "categories": [
+        "hip-hop"
+      ],
+      "tags": [
+        "rap"
+      ],
+      "homepage": "https://euroasia-radio.ai.studio/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-22T21:20:57Z",
+      "streams": [
+        {
+          "id": "aws_aaf9f4e966e54c419bdc",
+          "stationId": "awb_e6e3f72ffe9f9cd56a78",
+          "name": "MONTMORORADIO",
+          "country": "JP",
+          "url": "http://uk24freenew.listen2myradio.com:8315/;stream.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a846a60d-d44d-47b9-bc3b-1c413c69b08c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-22T21:22:36Z"
+        }
+      ]
+    },
+    {
       "id": "awb_ee6ae551b51db54741a1",
       "name": "Moon Mission",
       "country": "JP",
@@ -3259,6 +3357,62 @@
       ]
     },
     {
+      "id": "awb_51455743b8d2484a1954",
+      "name": "NHK WORLD RADIO 4",
+      "country": "JP",
+      "subdivision": "Tokyo",
+      "languages": [],
+      "categories": [],
+      "tags": [
+        "international"
+      ],
+      "homepage": "https://www3.nhk.or.jp/nhkworld/",
+      "favicon": "https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg",
+      "type": null,
+      "sourceCount": 2,
+      "updatedAt": "2026-12-13T15:24:09Z",
+      "streams": [
+        {
+          "id": "aws_a4b52119eb77c60d2f10",
+          "stationId": "awb_51455743b8d2484a1954",
+          "name": "NHK WORLD RADIO 4",
+          "country": "JP",
+          "url": "http://streaming.edmradio.online:8025/nhk41left",
+          "codec": "mp3",
+          "bitrate": 112,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3ffcb994-70f1-4040-bc24-142e680ecc96"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-22T00:44:37Z"
+        },
+        {
+          "id": "aws_4020b7472961c5497e02",
+          "stationId": "awb_51455743b8d2484a1954",
+          "name": "NHK WORLD RADIO-4",
+          "country": "JP",
+          "url": "https://nhkworld-radio.nhkworld.jp/hls/live/nhkworld-radio-media13/index.m3u8",
+          "codec": "unknown",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b031573d-4d75-4b3b-beef-57724438e63d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-22T01:44:19Z"
+        }
+      ]
+    },
+    {
       "id": "awb_f7e0fe1be43d26d4d089",
       "name": "NHK WORLD RADIO 5",
       "country": "JP",
@@ -3347,7 +3501,7 @@
             "db95c0e2-057b-4062-bc91-37debd447eff"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-22T08:22:49Z"
+          "lastCheckedAt": "2026-12-23T09:55:10Z"
         }
       ]
     },
@@ -3496,62 +3650,6 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-22T05:53:40Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_51455743b8d2484a1954",
-      "name": "NHK WORLD RADIO-4",
-      "country": "JP",
-      "subdivision": "Tokyo",
-      "languages": [],
-      "categories": [],
-      "tags": [
-        "international"
-      ],
-      "homepage": "https://www3.nhk.or.jp/nhkworld/",
-      "favicon": "https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg",
-      "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-12-13T15:24:09Z",
-      "streams": [
-        {
-          "id": "aws_a4b52119eb77c60d2f10",
-          "stationId": "awb_51455743b8d2484a1954",
-          "name": "NHK WORLD RADIO 4",
-          "country": "JP",
-          "url": "http://streaming.edmradio.online:8025/nhk41left",
-          "codec": "mp3",
-          "bitrate": 112,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "3ffcb994-70f1-4040-bc24-142e680ecc96"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-22T00:44:37Z"
-        },
-        {
-          "id": "aws_4020b7472961c5497e02",
-          "stationId": "awb_51455743b8d2484a1954",
-          "name": "NHK WORLD RADIO-4",
-          "country": "JP",
-          "url": "https://nhkworld-radio.nhkworld.jp/hls/live/nhkworld-radio-media13/index.m3u8",
-          "codec": "unknown",
-          "bitrate": 0,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "b031573d-4d75-4b3b-beef-57724438e63d"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-22T01:44:19Z"
         }
       ]
     },
@@ -4397,7 +4495,7 @@
             "baa56155-7308-4085-bcf6-174e5bb22494"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-21T21:07:13Z"
+          "lastCheckedAt": "2026-12-23T10:03:38Z"
         }
       ]
     },
@@ -5277,7 +5375,7 @@
             "4468b58f-7e19-417c-bb46-1fc58bd87f51"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-21T18:31:27Z"
+          "lastCheckedAt": "2026-12-22T22:46:08Z"
         }
       ]
     },
@@ -5771,7 +5869,7 @@
             "484cd5b8-d0d3-47cb-88e9-de96f723082e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-22T06:16:58Z"
+          "lastCheckedAt": "2026-12-23T06:23:01Z"
         }
       ]
     },

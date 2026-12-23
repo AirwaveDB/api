@@ -556,7 +556,7 @@
           "8c6dca02-422e-404e-9b69-fa3fcee639a1"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-21T20:06:26Z"
+        "lastCheckedAt": "2026-12-23T09:50:52Z"
       }
     ]
   },
@@ -726,7 +726,7 @@
           "BR:bons-tempos-fm"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-22T03:47:49Z"
+        "lastCheckedAt": "2026-12-23T09:58:35Z"
       }
     ]
   },
@@ -2185,7 +2185,7 @@
           "a78f9244-4efd-481c-9ad8-0b358cd2cbf8"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-21T17:48:40Z"
+        "lastCheckedAt": "2026-12-22T15:05:34Z"
       },
       {
         "id": "aws_aae39f5439862c8b3cd8",
@@ -2204,7 +2204,7 @@
           "77291a14-abc3-48e9-a02c-06c91d520222"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-22T01:13:13Z"
+        "lastCheckedAt": "2026-12-22T11:19:50Z"
       }
     ]
   },
@@ -2494,7 +2494,7 @@
           "48543313-b1ea-4d01-a60c-414f27a2a18d"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-21T00:18:39Z"
+        "lastCheckedAt": "2026-12-23T00:21:49Z"
       }
     ]
   },
@@ -3342,7 +3342,7 @@
   },
   "awb_8e8651bd410e2dc79a6e": {
     "id": "awb_8e8651bd410e2dc79a6e",
-    "name": "Radio SAW - Relax",
+    "name": "radio SAW-Relax",
     "country": "DE",
     "subdivision": "Sachsen-Anhalt",
     "languages": [
@@ -3977,6 +3977,56 @@
       }
     ]
   },
+  "awb_8e76e2e7804ed5de70e9": {
+    "id": "awb_8e76e2e7804ed5de70e9",
+    "name": "Maratón Radio On Air",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "news",
+      "pop",
+      "sports"
+    ],
+    "tags": [
+      "creative commons",
+      "deporte",
+      "indie",
+      "news",
+      "noticias",
+      "pop",
+      "running",
+      "sports"
+    ],
+    "homepage": "https://maratonradio.com/on-air/",
+    "favicon": "https://maratonradio.com/wp-content/uploads/2024/05/cropped-Logo696x696-1.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T07:44:27Z",
+    "streams": [
+      {
+        "id": "aws_876ad85745d90944a891",
+        "stationId": "awb_8e76e2e7804ed5de70e9",
+        "name": "Maratón Radio On Air",
+        "country": "ES",
+        "url": "https://a12.asurahosting.com/listen/maratonradio/radio.mp3",
+        "codec": "mp3",
+        "bitrate": 192,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "e5ec386d-d65c-4a5a-bb92-d08b2533d7dc"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-23T07:51:10Z"
+      }
+    ]
+  },
   "awb_8efde95940964d2235c4": {
     "id": "awb_8efde95940964d2235c4",
     "name": "Onda Cero Las Palmas",
@@ -4230,7 +4280,7 @@
           "f8c7e3df-bc41-467f-9bf1-068adc390452"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-21T19:17:06Z"
+        "lastCheckedAt": "2026-12-22T19:58:54Z"
       }
     ]
   },
@@ -4877,7 +4927,53 @@
           "ac72cd80-d382-4d18-bff5-cd71278a9050"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-21T19:55:12Z"
+        "lastCheckedAt": "2026-12-23T08:52:12Z"
+      }
+    ]
+  },
+  "awb_8e66ec2431a78a9a80b9": {
+    "id": "awb_8e66ec2431a78a9a80b9",
+    "name": "HearMe.fm - Piano Works Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "classical"
+    ],
+    "tags": [
+      "classical",
+      "complex",
+      "elegant",
+      "general",
+      "melodic",
+      "piano music"
+    ],
+    "homepage": "https://hearme.fm/radio/piano-works/",
+    "favicon": "https://hearme.fm/wp-content/uploads/2026/02/8238-Piano-Works.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T23:33:44Z",
+    "streams": [
+      {
+        "id": "aws_d7dbe1aba924b524b331",
+        "stationId": "awb_8e66ec2431a78a9a80b9",
+        "name": "HearMe.fm - Piano Works Radio",
+        "country": "GB",
+        "url": "https://radio.hearme.fm:8238/stream",
+        "codec": "mp3",
+        "bitrate": 0,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "d45699f2-4c04-406d-a290-bd15cce1645e"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-22T23:41:17Z"
       }
     ]
   },
@@ -4920,7 +5016,7 @@
           "f8e1b8f5-a015-41bc-b430-33d54bc297a5"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-22T08:02:46Z"
+        "lastCheckedAt": "2026-12-23T00:25:08Z"
       }
     ]
   },
@@ -4959,7 +5055,7 @@
           "00b3762e-542a-442a-9945-7ca8086cf724"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-22T02:31:03Z"
+        "lastCheckedAt": "2026-12-23T10:17:34Z"
       }
     ]
   },
@@ -5412,7 +5508,7 @@
           "778abc24-461a-4188-b046-e1c3107d475a"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-22T09:01:11Z"
+        "lastCheckedAt": "2026-12-23T09:53:50Z"
       }
     ]
   },
@@ -7643,7 +7739,7 @@
           "NO:guovdageainnu-lagasradio"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-21T17:54:25Z"
+        "lastCheckedAt": "2026-12-23T10:20:42Z"
       }
     ]
   },
@@ -8665,7 +8761,7 @@
           "ddcaf5ef-78f4-4ac9-94db-64a1946815d1"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-21T23:55:01Z"
+        "lastCheckedAt": "2026-12-23T09:59:49Z"
       }
     ]
   },
@@ -10257,7 +10353,7 @@
           "f89b23eb-7ba5-4a0f-a9b6-c257f508b8b7"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-21T21:12:13Z"
+        "lastCheckedAt": "2026-12-22T22:20:03Z"
       }
     ]
   },
@@ -10916,7 +11012,7 @@
         "country": "VN",
         "url": "https://618b88f69e53b.streamlock.net/THDTR/thdtradio/playlist.m3u8",
         "codec": "aac",
-        "bitrate": 705,
+        "bitrate": 701,
         "protocol": "https",
         "hls": true,
         "sources": [
@@ -10926,7 +11022,7 @@
           "7c7bb385-1f50-42f2-a16b-1b65114a9da9"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-22T03:47:49Z"
+        "lastCheckedAt": "2026-12-22T14:27:47Z"
       }
     ]
   },

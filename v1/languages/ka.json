@@ -1,7 +1,50 @@
 {
   "code": "ka",
-  "stationCount": 22,
+  "stationCount": 25,
   "stations": [
+    {
+      "id": "awb_b7c8dfa2417bcc6acd1a",
+      "name": "adio Hereti FM 102.8 / რადიო ჰერეთი",
+      "country": "GE",
+      "subdivision": "Tbilisi",
+      "languages": [
+        "ka"
+      ],
+      "categories": [
+        "news",
+        "pop"
+      ],
+      "tags": [
+        "news",
+        "pop music"
+      ],
+      "homepage": "https://heretifm.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-23T01:25:38Z",
+      "streams": [
+        {
+          "id": "aws_cb3a4c1260e95e9b0353",
+          "stationId": "awb_b7c8dfa2417bcc6acd1a",
+          "name": "adio Hereti FM 102.8 / რადიო ჰერეთი",
+          "country": "GE",
+          "url": "http://stream.iis.ge:8000/hereti.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1b66ca8c-cf44-4c51-b4f5-9571406a27ab"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-23T01:33:03Z"
+        }
+      ]
+    },
     {
       "id": "awb_13f798336759d8483303",
       "name": "Hereti FM",
@@ -130,6 +173,51 @@
       ]
     },
     {
+      "id": "awb_99c8b372e8278515b6b1",
+      "name": "Radio Citrus FM 97.3 / რადიო ციტრუსი",
+      "country": "GE",
+      "subdivision": "Ajaria",
+      "languages": [
+        "ka"
+      ],
+      "categories": [
+        "news",
+        "pop",
+        "talk"
+      ],
+      "tags": [
+        "news",
+        "pop music",
+        "talk"
+      ],
+      "homepage": "https://heretifm.com/radio-tsitrusi/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-23T02:38:00Z",
+      "streams": [
+        {
+          "id": "aws_2543b4ab9d5b603d6614",
+          "stationId": "awb_99c8b372e8278515b6b1",
+          "name": "Radio Citrus FM 97.3 / რადიო ციტრუსი",
+          "country": "GE",
+          "url": "http://stream.iis.ge:8000/CitrusFm.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "47b02ebf-6d65-4014-b808-820d2e9598b9"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-23T02:39:12Z"
+        }
+      ]
+    },
+    {
       "id": "awb_27a249625b958ef7194f",
       "name": "Radio Punjab",
       "country": "GE",
@@ -167,6 +255,50 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-22T01:44:19Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_5e95beb87c3da8c2e4b0",
+      "name": "Radio Tbilisi FM 93.5 / რადიო თბილისი",
+      "country": "GE",
+      "subdivision": "Tbilisi",
+      "languages": [
+        "en",
+        "ka"
+      ],
+      "categories": [
+        "news",
+        "pop"
+      ],
+      "tags": [
+        "news",
+        "pop music"
+      ],
+      "homepage": "https://tbilisifm.ge/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-23T01:21:32Z",
+      "streams": [
+        {
+          "id": "aws_051444b5ebb9c3341b03",
+          "stationId": "awb_5e95beb87c3da8c2e4b0",
+          "name": "Radio Tbilisi FM 93.5 / რადიო თბილისი",
+          "country": "GE",
+          "url": "http://stream.iis.ge:8000/radiotbilisi.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6a7705c8-4ce1-4880-8ea5-c2510ff8c7b8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-23T01:27:54Z"
         }
       ]
     },
