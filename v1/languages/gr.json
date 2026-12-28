@@ -1,7 +1,51 @@
 {
   "code": "gr",
-  "stationCount": 1,
+  "stationCount": 2,
   "stations": [
+    {
+      "id": "awb_21802f14b050d762f753",
+      "name": "Radio Meraklis",
+      "country": "GR",
+      "subdivision": "Dytikí Elláda",
+      "languages": [
+        "el",
+        "en",
+        "gr"
+      ],
+      "categories": [
+        "folk"
+      ],
+      "tags": [
+        "greek folk",
+        "rebetico"
+      ],
+      "homepage": "https://meraklis.ddnsfree.com/",
+      "favicon": "https://meraklis.ddnsfree.com/logo.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-12T00:43:48Z",
+      "streams": [
+        {
+          "id": "aws_9ae4f571b504667a25c2",
+          "stationId": "awb_21802f14b050d762f753",
+          "name": "Radio Meraklis",
+          "country": "GR",
+          "url": "https://meraklis.ddnsfree.com:8443/live",
+          "codec": "ogg",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5d116c23-ddda-4b6e-9d1e-c6cbfb0e2a21"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-28T08:56:09Z"
+        }
+      ]
+    },
     {
       "id": "awb_31f3a9d9a08f212ce6d5",
       "name": "Radio Rebetikes Melodies",
@@ -41,7 +85,7 @@
             "48db2a98-8708-4c7a-a65a-5a261868c522"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-26T06:24:08Z"
+          "lastCheckedAt": "2026-12-28T06:26:07Z"
         }
       ]
     }

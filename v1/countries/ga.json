@@ -1,7 +1,7 @@
 {
   "code": "GA",
-  "stationCount": 1,
-  "streamCount": 1,
+  "stationCount": 2,
+  "streamCount": 2,
   "stations": [
     {
       "id": "awb_da4b12418a5c55c51855",
@@ -34,7 +34,44 @@
             "025f6d01-c944-4677-9c14-beea78a7bba7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-25T21:28:29Z"
+          "lastCheckedAt": "2026-12-27T21:32:15Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_dad01c24069e02eb5bf5",
+      "name": "Radio Bonne Nouvelle",
+      "country": "GA",
+      "subdivision": null,
+      "languages": [
+        "fr"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://studio.webradio.solutions/",
+      "favicon": "https://ui-avatars.com/api/?name=Radio+Bonne+Nouvelle&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-25T17:40:27Z",
+      "streams": [
+        {
+          "id": "aws_2b08b01c4d5115ccba7c",
+          "stationId": "awb_dad01c24069e02eb5bf5",
+          "name": "Radio Bonne Nouvelle",
+          "country": "GA",
+          "url": "https://studio.webradio.solutions:7001/stream",
+          "codec": "aac+",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b40ebc8e-e02e-4c6e-9a63-05a2cd53c71b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-28T03:36:47Z"
         }
       ]
     }
