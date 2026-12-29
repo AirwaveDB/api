@@ -784,7 +784,7 @@
             "c982c4e8-900a-4491-ab25-dea8e14e73d2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T11:41:37Z"
+          "lastCheckedAt": "2026-12-28T11:49:49Z"
         }
       ]
     },
@@ -1175,7 +1175,7 @@
             "961b7ba6-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T22:23:22Z"
+          "lastCheckedAt": "2026-12-29T11:03:37Z"
         }
       ]
     },
@@ -2378,7 +2378,7 @@
             "cef2fb88-40f2-4d3a-830e-41db64b79f80"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-26T12:54:57Z"
+          "lastCheckedAt": "2026-12-28T12:56:04Z"
         }
       ]
     },
@@ -2697,7 +2697,7 @@
             "1ffcdc65-c25d-44af-820f-92599bd35466"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-26T13:25:28Z"
+          "lastCheckedAt": "2026-12-28T13:26:53Z"
         }
       ]
     },
@@ -3328,62 +3328,6 @@
       ]
     },
     {
-      "id": "awb_f7e0fe1be43d26d4d089",
-      "name": "NHK WORLD RADIO 5",
-      "country": "JP",
-      "subdivision": "Tokyo",
-      "languages": [],
-      "categories": [],
-      "tags": [
-        "international"
-      ],
-      "homepage": "https://www3.nhk.or.jp/nhkworld/",
-      "favicon": "https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg",
-      "type": null,
-      "sourceCount": 2,
-      "updatedAt": "2026-12-13T14:46:08Z",
-      "streams": [
-        {
-          "id": "aws_1b6ca722b6b4b58d4595",
-          "stationId": "awb_f7e0fe1be43d26d4d089",
-          "name": "NHK WORLD RADIO 5",
-          "country": "JP",
-          "url": "http://shoutcast.wrn.org:8025/nhk41right",
-          "codec": "mp3",
-          "bitrate": 112,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "0ab05ce4-de0b-4c9d-9772-a9787354c3f7"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T01:20:02Z"
-        },
-        {
-          "id": "aws_b4a9a8075d873eb6e514",
-          "stationId": "awb_f7e0fe1be43d26d4d089",
-          "name": "NHK WORLD RADIO-5",
-          "country": "JP",
-          "url": "https://nhkworld-radio.nhkworld.jp/hls/live/nhkworld-radio-media3/index.m3u8",
-          "codec": "aac",
-          "bitrate": 0,
-          "protocol": "https",
-          "hls": true,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "ff0d02bb-1922-407b-9ae7-3b2c86c86725"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T17:32:08Z"
-        }
-      ]
-    },
-    {
       "id": "awb_86fe9dc3e20a339654b7",
       "name": "NHK WORLD RADIO 6",
       "country": "JP",
@@ -3416,7 +3360,7 @@
             "db95c0e2-057b-4062-bc91-37debd447eff"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T09:23:53Z"
+          "lastCheckedAt": "2026-12-29T09:59:34Z"
         }
       ]
     },
@@ -3621,6 +3565,62 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-28T02:14:43Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f7e0fe1be43d26d4d089",
+      "name": "NHK WORLD RADIO-5",
+      "country": "JP",
+      "subdivision": "Tokyo",
+      "languages": [],
+      "categories": [],
+      "tags": [
+        "international"
+      ],
+      "homepage": "https://www3.nhk.or.jp/nhkworld/",
+      "favicon": "https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg",
+      "type": null,
+      "sourceCount": 2,
+      "updatedAt": "2026-12-13T14:46:08Z",
+      "streams": [
+        {
+          "id": "aws_1b6ca722b6b4b58d4595",
+          "stationId": "awb_f7e0fe1be43d26d4d089",
+          "name": "NHK WORLD RADIO 5",
+          "country": "JP",
+          "url": "http://shoutcast.wrn.org:8025/nhk41right",
+          "codec": "mp3",
+          "bitrate": 112,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0ab05ce4-de0b-4c9d-9772-a9787354c3f7"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-28T01:20:02Z"
+        },
+        {
+          "id": "aws_b4a9a8075d873eb6e514",
+          "stationId": "awb_f7e0fe1be43d26d4d089",
+          "name": "NHK WORLD RADIO-5",
+          "country": "JP",
+          "url": "https://nhkworld-radio.nhkworld.jp/hls/live/nhkworld-radio-media3/index.m3u8",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ff0d02bb-1922-407b-9ae7-3b2c86c86725"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-27T17:32:08Z"
         }
       ]
     },
@@ -4468,7 +4468,7 @@
             "e2e98b71-3968-44d3-9fb8-8c60b715b42e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T04:33:08Z"
+          "lastCheckedAt": "2026-12-29T10:06:58Z"
         }
       ]
     },
@@ -5369,7 +5369,7 @@
             "4468b58f-7e19-417c-bb46-1fc58bd87f51"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T18:56:46Z"
+          "lastCheckedAt": "2026-12-28T22:46:34Z"
         }
       ]
     },
@@ -5853,7 +5853,7 @@
             "484cd5b8-d0d3-47cb-88e9-de96f723082e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T09:40:52Z"
+          "lastCheckedAt": "2026-12-29T06:23:22Z"
         }
       ]
     },

@@ -283,13 +283,20 @@
     "country": "AR",
     "subdivision": null,
     "languages": [],
-    "categories": [],
-    "tags": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "grunge",
+      "pop rock",
+      "rock"
+    ],
     "homepage": "https://fmrockandpop.com/",
     "favicon": "https://fmrockandpop.com/pwa/ios_192x192.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24",
+    "updatedAt": "2026-12-28T18:01:29Z",
     "streams": [
       {
         "id": "aws_1cbe57013218299c0bfc",
@@ -699,6 +706,52 @@
       }
     ]
   },
+  "awb_9f0df0a5e8534525a25d": {
+    "id": "awb_9f0df0a5e8534525a25d",
+    "name": "Radio CSL",
+    "country": "BE",
+    "subdivision": "Limburg",
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "country",
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "classic country",
+      "oldies",
+      "pop",
+      "schlager"
+    ],
+    "homepage": "https://www.radiocsl.be/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T18:03:23Z",
+    "streams": [
+      {
+        "id": "aws_2ef6fc738125c9b7d385",
+        "stationId": "awb_9f0df0a5e8534525a25d",
+        "name": "Radio CSL",
+        "country": "BE",
+        "url": "https://cp.streampanel.nl/stream/radio-csl",
+        "codec": "mp3",
+        "bitrate": 128,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "a9991c1e-367a-47b8-a693-91a1ec48c0c8"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-28T18:08:57Z"
+      }
+    ]
+  },
   "awb_9f52b1470928a6ab258c": {
     "id": "awb_9f52b1470928a6ab258c",
     "name": "Radio Park FM",
@@ -967,7 +1020,7 @@
           "d7dfb5e6-d3ea-47e4-b425-d66d43c03b1e"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-28T01:12:08Z"
+        "lastCheckedAt": "2026-12-28T14:29:44Z"
       }
     ]
   },
@@ -1310,7 +1363,7 @@
           "482e7658-9d8e-42fb-b337-5b3229900699"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-27T17:32:08Z"
+        "lastCheckedAt": "2026-12-28T18:44:11Z"
       }
     ]
   },
@@ -1460,7 +1513,7 @@
           "c084ee56-a02f-4ee5-b810-b551f76784df"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-28T02:37:26Z"
+        "lastCheckedAt": "2026-12-29T09:24:46Z"
       }
     ]
   },
@@ -1499,7 +1552,7 @@
           "195dbd1a-7098-4124-acf1-fc4bf8cde318"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-27T21:38:43Z"
+        "lastCheckedAt": "2026-12-29T09:25:20Z"
       }
     ]
   },
@@ -1822,7 +1875,7 @@
           "146fcbfd-c2a0-446c-b5dc-45d8928b7977"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-28T04:49:10Z"
+        "lastCheckedAt": "2026-12-28T14:05:55Z"
       }
     ]
   },
@@ -1859,7 +1912,7 @@
           "f11e1e6e-6efb-4b9a-920b-644fd13e2e1b"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-27T18:46:29Z"
+        "lastCheckedAt": "2026-12-28T15:17:07Z"
       },
       {
         "id": "aws_b216dd57dd5a3a57ccb3",
@@ -1999,7 +2052,7 @@
           "a2f2325f-7f4a-4833-9af5-cfaa6c388e04"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-27T16:59:31Z"
+        "lastCheckedAt": "2026-12-28T15:06:17Z"
       },
       {
         "id": "aws_ae2b8036ede37773c0d4",
@@ -2055,7 +2108,7 @@
           "a3919145-d343-4575-a440-07cdd6c4f5dc"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-28T04:43:40Z"
+        "lastCheckedAt": "2026-12-28T14:10:58Z"
       }
     ]
   },
@@ -2096,7 +2149,7 @@
           "c93024d2-dc96-4e6c-8cc0-2c13552673ec"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-28T08:50:57Z"
+        "lastCheckedAt": "2026-12-28T15:17:39Z"
       },
       {
         "id": "aws_89051d1eea0df7b16919",
@@ -3497,6 +3550,54 @@
       }
     ]
   },
+  "awb_9f7a30c6614948d82263": {
+    "id": "awb_9f7a30c6614948d82263",
+    "name": "TAGESSCHATTEN Radio",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "frenchcore",
+      "hard techno",
+      "hardcore",
+      "hardstyle",
+      "hardtekk",
+      "rawstyle",
+      "techno",
+      "uptempo"
+    ],
+    "homepage": "https://dj.chiemweb.de/",
+    "favicon": "https://dj.chiemweb.de/logo-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-29T01:51:11Z",
+    "streams": [
+      {
+        "id": "aws_721d3a48ea8d03136fca",
+        "stationId": "awb_9f7a30c6614948d82263",
+        "name": "TAGESSCHATTEN Radio",
+        "country": "DE",
+        "url": "https://dj.chiemweb.de/stream.mp3",
+        "codec": "mp3",
+        "bitrate": 192,
+        "protocol": "https",
+        "hls": false,
+        "sources": [
+          "radio-browser"
+        ],
+        "sourceIds": [
+          "c58b1240-a2dc-480c-b845-5c028a2b4c81"
+        ],
+        "lastCheckOk": true,
+        "lastCheckedAt": "2026-12-29T02:01:57Z"
+      }
+    ]
+  },
   "awb_9f8a90f7ec84b809f45e": {
     "id": "awb_9f8a90f7ec84b809f45e",
     "name": "WELT TV Live",
@@ -4179,7 +4280,7 @@
           "fecf742f-02cf-42ea-b664-a5ec977d8455"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-26T16:54:34Z"
+        "lastCheckedAt": "2026-12-28T16:52:21Z"
       }
     ]
   },
@@ -4757,7 +4858,7 @@
           "adba63bd-202a-4f9b-ba87-428fe5716dd0"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-26T18:10:59Z"
+        "lastCheckedAt": "2026-12-28T18:08:54Z"
       }
     ]
   },
@@ -4837,7 +4938,7 @@
           "347e1271-3d43-4869-bc44-5f959fea1e13"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-27T23:38:23Z"
+        "lastCheckedAt": "2026-12-29T08:35:16Z"
       }
     ]
   },
@@ -5780,7 +5881,7 @@
           "ff51eaba-a875-433b-8ec8-f8e7aac15645"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-28T05:48:49Z"
+        "lastCheckedAt": "2026-12-29T10:56:14Z"
       }
     ]
   },
@@ -6126,7 +6227,7 @@
           "75d9a112-bc4e-4e35-a04f-115a19453361"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-28T05:55:23Z"
+        "lastCheckedAt": "2026-12-29T10:40:35Z"
       }
     ]
   },
@@ -6652,7 +6753,7 @@
           "5769fe09-56d6-11e8-b0ce-52543be04c81"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-28T10:20:02Z"
+        "lastCheckedAt": "2026-12-29T10:30:16Z"
       }
     ]
   },
@@ -7296,7 +7397,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.discoclassicradio.nl/#",
-    "favicon": "https://www.discoclassicradio.nl/img/header-logo.png",
+    "favicon": "https://www.discoclassicradio.nl/img/logo-alt.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-05-15T14:37:44Z",
@@ -7378,7 +7479,7 @@
           "193690b5-5069-40b1-9baa-b493d56d482f"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-28T01:12:08Z"
+        "lastCheckedAt": "2026-12-29T09:07:39Z"
       }
     ]
   },
@@ -7630,7 +7731,7 @@
           "915ea3a0-219b-47f2-95d5-9bbafddac38c"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-28T01:28:43Z"
+        "lastCheckedAt": "2026-12-29T10:09:30Z"
       }
     ]
   },
@@ -7843,7 +7944,7 @@
           "9c7fd528-4f87-4beb-b0a2-786ab4199520"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-28T06:11:36Z"
+        "lastCheckedAt": "2026-12-29T11:07:05Z"
       }
     ]
   },
@@ -8541,7 +8642,7 @@
           "fa4db884-4cbc-4257-ab81-265353c4f7e4"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-27T23:38:24Z"
+        "lastCheckedAt": "2026-12-29T10:23:46Z"
       }
     ]
   },
@@ -8895,7 +8996,7 @@
           "fd632252-faa7-4ec3-8f58-f497fdef2110"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-27T10:20:09Z"
+        "lastCheckedAt": "2026-12-29T10:21:48Z"
       }
     ]
   },
@@ -9129,7 +9230,7 @@
           "79259b7b-5f99-4db5-8a64-ec6505b6ee1a"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-28T03:18:23Z"
+        "lastCheckedAt": "2026-12-29T09:58:55Z"
       }
     ]
   },
@@ -9702,7 +9803,7 @@
           "1582de72-cca8-4a76-94c7-426730bd8eb2"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-27T15:54:51Z"
+        "lastCheckedAt": "2026-12-29T09:52:28Z"
       }
     ]
   },
@@ -10375,7 +10476,7 @@
           "12489c5a-bff1-446b-87be-905e89eff3aa"
         ],
         "lastCheckOk": true,
-        "lastCheckedAt": "2026-12-28T04:06:05Z"
+        "lastCheckedAt": "2026-12-29T10:04:28Z"
       }
     ]
   },
