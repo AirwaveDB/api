@@ -1,7 +1,7 @@
 {
   "code": "kor",
   "canonicalCode": "ko",
-  "stationCount": 119,
+  "stationCount": 121,
   "stations": [
     {
       "id": "awb_3085b96fb5b72bf0f3e5",
@@ -61,7 +61,7 @@
             "AU:sbs-popasia"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T00:39:42Z"
+          "lastCheckedAt": "2026-12-30T00:42:34Z"
         }
       ]
     },
@@ -102,7 +102,7 @@
             "0c208882-559e-4a27-80c0-6b0d66464bc5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T18:14:31Z"
+          "lastCheckedAt": "2026-12-29T21:52:28Z"
         }
       ]
     },
@@ -150,7 +150,7 @@
             "628e41f5-abea-4ead-ba84-72c6d9bdd391"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T02:59:51Z"
+          "lastCheckedAt": "2026-12-30T03:01:25Z"
         }
       ]
     },
@@ -204,7 +204,7 @@
             "e58bd570-6338-470e-9872-689e5f71e303"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T16:23:41Z"
+          "lastCheckedAt": "2026-12-29T22:54:10Z"
         }
       ]
     },
@@ -250,7 +250,7 @@
             "270be28f-9cf6-4b12-8498-e374e7337b3f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T18:46:29Z"
+          "lastCheckedAt": "2026-12-29T18:48:40Z"
         }
       ]
     },
@@ -270,18 +270,20 @@
         "pt"
       ],
       "categories": [
-        "pop"
+        "ambient",
+        "jazz"
       ],
       "tags": [
-        "ai music",
-        "hits",
-        "pop"
+        "acoustic",
+        "bossa nova",
+        "jazz",
+        "lounge"
       ],
       "homepage": "https://photeo.fm/radio/photeo-bistro",
       "favicon": "https://photeo.fm/icons/icon-512.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-21T11:11:38Z",
+      "updatedAt": "2026-12-29T21:37:44Z",
       "streams": [
         {
           "id": "aws_5467740636171e81dc62",
@@ -300,7 +302,7 @@
             "883286f0-44fa-4017-815d-b29ed9f71a21"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T11:15:09Z"
+          "lastCheckedAt": "2026-12-29T21:46:24Z"
         }
       ]
     },
@@ -319,19 +321,17 @@
         "ko",
         "pt"
       ],
-      "categories": [
-        "pop"
-      ],
+      "categories": [],
       "tags": [
-        "ai music",
-        "hits",
-        "pop"
+        "cinematic score",
+        "orchestral",
+        "soundtrack"
       ],
       "homepage": "https://photeo.fm/radio/photeo-cinema",
       "favicon": "https://photeo.fm/icons/icon-512.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-26T00:28:53Z",
+      "updatedAt": "2026-12-30T00:33:14Z",
       "streams": [
         {
           "id": "aws_4bfe02e49e8b4b69d7c3",
@@ -350,7 +350,57 @@
             "cf3b001f-b5b5-4cff-84b4-a0796b68b74c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T00:39:42Z"
+          "lastCheckedAt": "2026-12-30T01:00:09Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_dcc873342b60686ef05c",
+      "name": "Photeo Classical & Maestro FM",
+      "country": "CH",
+      "subdivision": "Zürich",
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "ja",
+        "ko",
+        "pt"
+      ],
+      "categories": [
+        "classical"
+      ],
+      "tags": [
+        "classical",
+        "maestro",
+        "orchestral"
+      ],
+      "homepage": "https://photeo.fm/radio/photeo-classical",
+      "favicon": "https://photeo.fm/icons/icon-512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-29T13:10:37Z",
+      "streams": [
+        {
+          "id": "aws_d621a0d78f50d31c2ec1",
+          "stationId": "awb_dcc873342b60686ef05c",
+          "name": "Photeo Classical & Maestro FM",
+          "country": "CH",
+          "url": "https://photeo.fm/api/stream/photeo-classical.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5de4284b-66f1-4cae-bca1-772b090f5bd5"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-29T14:51:24Z"
         }
       ]
     },
@@ -370,18 +420,19 @@
         "pt"
       ],
       "categories": [
-        "pop"
+        "ambient"
       ],
       "tags": [
-        "ai music",
-        "hits",
-        "pop"
+        "ambient",
+        "deep work",
+        "instrumental",
+        "lo-fi"
       ],
       "homepage": "https://photeo.fm/radio/photeo-focus",
       "favicon": "https://photeo.fm/icons/icon-512.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-21T11:13:43Z",
+      "updatedAt": "2026-12-29T20:31:46Z",
       "streams": [
         {
           "id": "aws_ab4fa5f4482d867c3270",
@@ -400,7 +451,7 @@
             "ce4c0f4d-e104-40e8-8b40-99aecb785669"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T11:24:40Z"
+          "lastCheckedAt": "2026-12-29T20:45:34Z"
         }
       ]
     },
@@ -456,7 +507,7 @@
             "4959a641-845d-4ceb-9bd5-af58f20e012c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T04:11:15Z"
+          "lastCheckedAt": "2026-12-30T04:13:52Z"
         }
       ]
     },
@@ -466,30 +517,33 @@
       "country": "CH",
       "subdivision": "Zug",
       "languages": [
+        "ar",
         "de",
         "en",
         "es",
         "fr",
+        "hi",
         "it",
         "ja",
         "ko",
         "pt",
         "rm",
-        "sw"
+        "ru",
+        "sw",
+        "zh"
       ],
-      "categories": [
-        "pop"
-      ],
+      "categories": [],
       "tags": [
-        "ai music",
-        "hits",
-        "pop"
+        "acoustic",
+        "choral",
+        "storytelling",
+        "world"
       ],
       "homepage": "https://photeo.fm/radio/photeo-arc",
       "favicon": "https://photeo.fm/icons/icon-512.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-26T00:28:53Z",
+      "updatedAt": "2026-12-30T00:32:40Z",
       "streams": [
         {
           "id": "aws_2f5b5721f3a218479e45",
@@ -508,7 +562,7 @@
             "9b2d96eb-dc8b-40e4-9e0d-a873c637d232"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T00:39:42Z"
+          "lastCheckedAt": "2026-12-30T01:22:21Z"
         }
       ]
     },
@@ -558,7 +612,7 @@
             "23f338ad-4b61-4640-a98b-b663bbe57a67"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T08:00:07Z"
+          "lastCheckedAt": "2026-12-29T14:51:23Z"
         }
       ]
     },
@@ -572,6 +626,7 @@
         "en",
         "es",
         "fr",
+        "gsw",
         "it",
         "ja",
         "ko",
@@ -581,15 +636,16 @@
         "pop"
       ],
       "tags": [
-        "ai music",
-        "hits",
-        "pop"
+        "apres-ski",
+        "dance",
+        "mountain pop",
+        "ski"
       ],
       "homepage": "https://photeo.fm/radio/photeo-ski",
       "favicon": "https://photeo.fm/icons/icon-512.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-21T11:10:19Z",
+      "updatedAt": "2026-12-30T02:56:03Z",
       "streams": [
         {
           "id": "aws_e3114194ba64991c4cb8",
@@ -608,7 +664,7 @@
             "458f50fc-1400-4181-bde9-cfd8c54d3535"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T11:15:09Z"
+          "lastCheckedAt": "2026-12-30T03:01:25Z"
         }
       ]
     },
@@ -628,18 +684,19 @@
         "pt"
       ],
       "categories": [
-        "pop"
+        "ambient"
       ],
       "tags": [
-        "ai music",
-        "hits",
-        "pop"
+        "ambient",
+        "piano",
+        "sleep",
+        "wellness"
       ],
       "homepage": "https://photeo.fm/radio/photeo-spa",
       "favicon": "https://photeo.fm/icons/icon-512.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-21T11:13:08Z",
+      "updatedAt": "2026-12-29T18:58:54Z",
       "streams": [
         {
           "id": "aws_51a50411df709e4754dc",
@@ -658,7 +715,7 @@
             "72616e62-7d35-4d5b-a0e0-a49be84c302c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T11:15:09Z"
+          "lastCheckedAt": "2026-12-29T19:05:46Z"
         }
       ]
     },
@@ -682,15 +739,16 @@
         "pop"
       ],
       "tags": [
-        "ai music",
-        "hits",
-        "pop"
+        "dance",
+        "global charts",
+        "pop",
+        "top 40"
       ],
       "homepage": "https://photeo.fm/radio/photeo-top100",
       "favicon": "https://photeo.fm/icons/icon-512.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-21T23:17:35Z",
+      "updatedAt": "2026-12-29T23:50:04Z",
       "streams": [
         {
           "id": "aws_8a53122919eaa5bf0805",
@@ -709,7 +767,7 @@
             "efa3f8a6-3bf1-43a0-840a-d6625e2480cd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T02:19:43Z"
+          "lastCheckedAt": "2026-12-30T02:50:02Z"
         }
       ]
     },
@@ -729,18 +787,19 @@
         "pt"
       ],
       "categories": [
-        "pop"
+        "folk",
+        "rock"
       ],
       "tags": [
-        "ai music",
-        "hits",
-        "pop"
+        "alt-rock",
+        "indie rock",
+        "outdoor folk"
       ],
       "homepage": "https://photeo.fm/radio/photeo-trails",
       "favicon": "https://photeo.fm/icons/icon-512.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-21T11:12:05Z",
+      "updatedAt": "2026-12-29T22:34:35Z",
       "streams": [
         {
           "id": "aws_0c362c6e35a7cf31be37",
@@ -759,7 +818,7 @@
             "413d8382-a589-45ae-a333-2df57f3365f3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T11:15:09Z"
+          "lastCheckedAt": "2026-12-29T22:38:09Z"
         }
       ]
     },
@@ -779,18 +838,20 @@
         "pt"
       ],
       "categories": [
+        "hip-hop",
         "pop"
       ],
       "tags": [
-        "ai music",
-        "hits",
-        "pop"
+        "hip hop",
+        "pop",
+        "rnb",
+        "us chart hits"
       ],
       "homepage": "https://photeo.fm/radio/photeo-charts",
       "favicon": "https://photeo.fm/icons/icon-512.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-21T11:10:20Z",
+      "updatedAt": "2026-12-30T00:10:12Z",
       "streams": [
         {
           "id": "aws_dcd3059ac1d817f3bd27",
@@ -809,7 +870,7 @@
             "0acf147c-bbb2-401e-9c96-d00ab1abb0dd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T11:15:09Z"
+          "lastCheckedAt": "2026-12-30T00:15:11Z"
         }
       ]
     },
@@ -829,18 +890,20 @@
         "pt"
       ],
       "categories": [
-        "pop"
+        "ambient",
+        "electronic",
+        "rock"
       ],
       "tags": [
-        "ai music",
-        "hits",
-        "pop"
+        "coastal chill",
+        "surf rock",
+        "tropical house"
       ],
       "homepage": "https://photeo.fm/radio/photeo-coastal",
       "favicon": "https://photeo.fm/icons/icon-512.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-21T11:11:06Z",
+      "updatedAt": "2026-12-30T00:29:17Z",
       "streams": [
         {
           "id": "aws_7d887e93fe42ba9ab906",
@@ -859,7 +922,7 @@
             "7ecdb3b2-c368-45f0-aa77-6c7a9b73fefa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T11:15:09Z"
+          "lastCheckedAt": "2026-12-30T00:42:34Z"
         }
       ]
     },
@@ -907,7 +970,7 @@
             "CN:big-b-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T01:12:08Z"
+          "lastCheckedAt": "2026-12-30T02:10:37Z"
         }
       ]
     },
@@ -947,7 +1010,7 @@
             "aa2a5814-86ab-4c70-8f0f-35e80a5d5177"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T09:04:24Z"
+          "lastCheckedAt": "2026-12-30T09:04:56Z"
         }
       ]
     },
@@ -986,7 +1049,7 @@
             "2fb2daa2-7271-4b9d-a3f2-31a3598829df"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T07:47:20Z"
+          "lastCheckedAt": "2026-12-30T07:48:49Z"
         }
       ]
     },
@@ -1026,7 +1089,7 @@
             "328c5096-b162-472b-8c3b-f3cd4537d638"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T08:23:25Z"
+          "lastCheckedAt": "2026-12-30T08:30:57Z"
         }
       ]
     },
@@ -1065,7 +1128,7 @@
             "f8bf234d-d145-48e3-8ba7-3252bb5afc5a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T00:18:25Z"
+          "lastCheckedAt": "2026-12-30T00:18:51Z"
         }
       ]
     },
@@ -1104,7 +1167,7 @@
             "3793a99b-2299-47d3-8205-36b735652aef"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T06:38:01Z"
+          "lastCheckedAt": "2026-12-30T06:41:51Z"
         }
       ]
     },
@@ -1143,7 +1206,7 @@
             "3cb3a062-5051-4c17-98f4-4af7b24aa204"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T18:20:58Z"
+          "lastCheckedAt": "2026-12-29T18:26:10Z"
         }
       ]
     },
@@ -1184,7 +1247,7 @@
             "f7fab6a3-9af0-4070-ab00-40049db517d7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T10:37:31Z"
+          "lastCheckedAt": "2026-12-30T10:39:47Z"
         }
       ]
     },
@@ -1223,7 +1286,7 @@
             "64e2ba33-38a5-4c01-bc61-a77d85c09bbd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T11:07:05Z"
+          "lastCheckedAt": "2026-12-30T05:03:30Z"
         }
       ]
     },
@@ -1277,7 +1340,7 @@
             "9898fc31-2d22-4d64-b2f6-d2349edbf9be"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T03:22:48Z"
+          "lastCheckedAt": "2026-12-30T03:23:56Z"
         }
       ]
     },
@@ -1323,7 +1386,7 @@
             "DE:juka-radio-kpop"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T04:17:36Z"
+          "lastCheckedAt": "2026-12-30T04:18:55Z"
         }
       ]
     },
@@ -1366,7 +1429,7 @@
             "36e7d57e-06bb-4da6-8e23-9e2f1317d421"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T10:30:44Z"
+          "lastCheckedAt": "2026-12-30T10:31:34Z"
         }
       ]
     },
@@ -1431,7 +1494,7 @@
             "02fd3139-34c3-4c4a-8eb9-37cd5f8e50e1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T22:08:39Z"
+          "lastCheckedAt": "2026-12-29T22:09:14Z"
         }
       ]
     },
@@ -1482,7 +1545,7 @@
             "cef2fb88-40f2-4d3a-830e-41db64b79f80"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T12:56:04Z"
+          "lastCheckedAt": "2026-12-29T14:46:24Z"
         }
       ]
     },
@@ -1526,7 +1589,7 @@
             "a6d3e86c-0d17-4dd5-a587-5b30f31fd837"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T07:47:20Z"
+          "lastCheckedAt": "2026-12-30T07:48:49Z"
         }
       ]
     },
@@ -1570,7 +1633,7 @@
             "9a6855fe-1c7f-422b-a4bc-f15af3b347ff"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T02:08:26Z"
+          "lastCheckedAt": "2026-12-30T02:10:37Z"
         }
       ]
     },
@@ -1607,7 +1670,7 @@
             "99065172-9218-4d81-b65d-fb7a76fb7516"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T10:25:27Z"
+          "lastCheckedAt": "2026-12-30T10:27:55Z"
         }
       ]
     },
@@ -1646,7 +1709,7 @@
             "8d95cf64-8fce-4b71-b9e6-8e1e2d2fc00d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T01:23:26Z"
+          "lastCheckedAt": "2026-12-30T01:28:43Z"
         }
       ]
     },
@@ -1683,7 +1746,7 @@
             "0a83de69-837b-4a24-8e59-dbe87dc75c9f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T05:34:20Z"
+          "lastCheckedAt": "2026-12-30T05:35:17Z"
         }
       ]
     },
@@ -1722,7 +1785,7 @@
             "734f76f0-00b8-424c-9ec9-38e11f052141"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T10:08:27Z"
+          "lastCheckedAt": "2026-12-30T10:11:09Z"
         }
       ]
     },
@@ -1759,7 +1822,7 @@
             "be116145-ad80-4656-b45f-6e1ce4231ec5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T00:30:47Z"
+          "lastCheckedAt": "2026-12-30T00:33:14Z"
         }
       ]
     },
@@ -1802,7 +1865,7 @@
             "4b3269c2-5c2e-432e-9527-995f63a3c585"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T07:54:29Z"
+          "lastCheckedAt": "2026-12-30T07:55:19Z"
         }
       ]
     },
@@ -1885,7 +1948,7 @@
             "2a81bde3-9c8f-44a7-8674-dd57510040f1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T02:14:43Z"
+          "lastCheckedAt": "2026-12-30T02:16:12Z"
         }
       ]
     },
@@ -1932,7 +1995,7 @@
             "35d23dae-1d28-411e-8416-8710a7b671d0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T23:34:05Z"
+          "lastCheckedAt": "2026-12-29T23:36:27Z"
         }
       ]
     },
@@ -1971,7 +2034,7 @@
             "1c684bdc-4595-409b-8899-9f438712e8e4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T06:43:46Z"
+          "lastCheckedAt": "2026-12-30T06:47:58Z"
         }
       ]
     },
@@ -2010,7 +2073,7 @@
             "2e7e7eae-ce9e-4d5c-80c4-1304940b8f3c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T05:53:35Z"
+          "lastCheckedAt": "2026-12-30T05:55:48Z"
         }
       ]
     },
@@ -2049,7 +2112,7 @@
             "9e88147f-5156-4956-ac33-9745300ee703"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T03:19:53Z"
+          "lastCheckedAt": "2026-12-30T03:21:16Z"
         }
       ]
     },
@@ -2096,7 +2159,7 @@
             "f45521f5-8493-4281-a5e6-12195c6807d1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T16:47:05Z"
+          "lastCheckedAt": "2026-12-30T00:54:43Z"
         }
       ]
     },
@@ -2147,7 +2210,7 @@
             "427da114-be59-4272-9372-9af9e84a7f39"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T11:10:21Z"
+          "lastCheckedAt": "2026-12-30T02:38:58Z"
         }
       ]
     },
@@ -2192,7 +2255,7 @@
             "03750ff6-6222-4672-8817-864830fac0eb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T19:04:03Z"
+          "lastCheckedAt": "2026-12-29T19:05:46Z"
         },
         {
           "id": "aws_2028f081a0cff63948d6",
@@ -2211,7 +2274,7 @@
             "00f532d5-7b4b-4f6f-8195-bef905df50ab"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T21:33:01Z"
+          "lastCheckedAt": "2026-12-30T00:47:37Z"
         },
         {
           "id": "aws_3bdfade73d11bccfac40",
@@ -2230,7 +2293,7 @@
             "dad75d66-3246-434f-b16c-83854fe573a0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T23:59:33Z"
+          "lastCheckedAt": "2026-12-30T01:38:53Z"
         }
       ]
     },
@@ -2259,7 +2322,7 @@
           "country": "KR",
           "url": "https://bbstv.clouducs.com/bbstv-live/livestream/playlist.m3u8",
           "codec": "aac",
-          "bitrate": 2326,
+          "bitrate": 2278,
           "protocol": "https",
           "hls": true,
           "sources": [
@@ -2269,7 +2332,7 @@
             "af62d706-bdc0-49e7-90fb-d01b0836b36b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T08:29:15Z"
+          "lastCheckedAt": "2026-12-30T08:30:57Z"
         }
       ]
     },
@@ -2313,7 +2376,7 @@
             "KR:big-b-radio-kpop"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T10:13:44Z"
+          "lastCheckedAt": "2026-12-30T10:20:06Z"
         }
       ]
     },
@@ -2340,7 +2403,7 @@
           "country": "KR",
           "url": "http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8",
           "codec": "aac",
-          "bitrate": 2227,
+          "bitrate": 2260,
           "protocol": "http",
           "hls": true,
           "sources": [
@@ -2350,7 +2413,7 @@
             "b1339480-2b71-11e9-a35e-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T08:13:13Z"
+          "lastCheckedAt": "2026-12-30T08:13:57Z"
         }
       ]
     },
@@ -2377,7 +2440,7 @@
           "country": "KR",
           "url": "http://btn.nowcdn.co.kr/btn/btnlive01/playlist.m3u8",
           "codec": "aac,h.264",
-          "bitrate": 1249,
+          "bitrate": 1281,
           "protocol": "http",
           "hls": true,
           "sources": [
@@ -2387,7 +2450,7 @@
             "75092107-2a1f-11e9-96d1-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T07:43:04Z"
+          "lastCheckedAt": "2026-12-30T07:48:50Z"
         }
       ]
     },
@@ -2422,7 +2485,7 @@
           "country": "KR",
           "url": "https://m-aac.cbs.co.kr/mweb_cbscmc/_definst_/cbscmc.stream/playlist.m3u8",
           "codec": "aac",
-          "bitrate": 100,
+          "bitrate": 97,
           "protocol": "https",
           "hls": true,
           "sources": [
@@ -2432,7 +2495,7 @@
             "9b8512b7-436d-4da8-8777-633ad9b6671f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T07:28:16Z"
+          "lastCheckedAt": "2026-12-30T07:32:19Z"
         }
       ]
     },
@@ -2473,7 +2536,7 @@
             "KR:cbs-music-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T10:30:16Z"
+          "lastCheckedAt": "2026-12-29T18:36:17Z"
         }
       ]
     },
@@ -2515,7 +2578,7 @@
             "8e068903-fbf8-4fac-aa9d-08b2b8d5eb47"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T09:13:41Z"
+          "lastCheckedAt": "2026-12-30T09:16:59Z"
         }
       ]
     },
@@ -2540,7 +2603,7 @@
           "stationId": "awb_5a527a8b040bfd2538c5",
           "name": "CPBC",
           "country": "KR",
-          "url": "https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg0NTkzNTIsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI2MjcwMjI3Zi1lZjhiLTRkMzAtOTUzOC02ZGM3YTdmNjdkMjkiLCJpYXQiOjE3OTg0MTYxNTJ9.xahh_Yl_myQpBmBIHEM9ONTlsOjDn5D8lsgjo2ohQ3k",
+          "url": "https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MzMzNDEsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI3N2UzNzQ2NS1jOTFlLTQ3YTUtOGZmMC05ODgxYWM0NzBkMWMiLCJpYXQiOjE3OTg1OTAxNDF9.s-653wOAv763YSUbzyHrhjHkUZ_C76AI4my-6Tt-Yfs",
           "codec": "aac",
           "bitrate": 192,
           "protocol": "https",
@@ -2552,7 +2615,7 @@
             "38b5da3e-1859-47f3-9fb3-38e34741a84a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T00:23:47Z"
+          "lastCheckedAt": "2026-12-30T00:25:26Z"
         }
       ]
     },
@@ -2589,7 +2652,7 @@
             "c649b05d-2a19-11e9-96d1-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T06:11:36Z"
+          "lastCheckedAt": "2026-12-30T06:14:06Z"
         }
       ]
     },
@@ -2618,7 +2681,7 @@
           "country": "KR",
           "url": "https://ebsonair.ebs.co.kr/fmradiofamilypc/familypc1m/playlist.m3u8",
           "codec": "aac",
-          "bitrate": 622,
+          "bitrate": 623,
           "protocol": "https",
           "hls": true,
           "sources": [
@@ -2628,7 +2691,7 @@
             "4540380c-8d7c-49da-b0dc-699c1fb30ebc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T04:36:37Z"
+          "lastCheckedAt": "2026-12-30T04:36:55Z"
         }
       ]
     },
@@ -2655,7 +2718,7 @@
           "country": "KR",
           "url": "http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8",
           "codec": "aac",
-          "bitrate": 1150,
+          "bitrate": 1154,
           "protocol": "http",
           "hls": true,
           "sources": [
@@ -2665,7 +2728,7 @@
             "7fb474ed-e427-11e8-a9cc-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T03:06:13Z"
+          "lastCheckedAt": "2026-12-30T03:07:21Z"
         }
       ]
     },
@@ -2702,7 +2765,7 @@
             "066839bb-e428-11e8-a9cc-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T11:08:37Z"
+          "lastCheckedAt": "2026-12-29T23:20:40Z"
         }
       ]
     },
@@ -2729,7 +2792,7 @@
           "country": "KR",
           "url": "http://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8",
           "codec": "aac",
-          "bitrate": 1151,
+          "bitrate": 1143,
           "protocol": "http",
           "hls": true,
           "sources": [
@@ -2739,7 +2802,7 @@
             "e58a9a59-e428-11e8-a9cc-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T04:27:45Z"
+          "lastCheckedAt": "2026-12-30T04:30:38Z"
         }
       ]
     },
@@ -2766,7 +2829,7 @@
           "country": "KR",
           "url": "http://ebsonairios.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8",
           "codec": "aac",
-          "bitrate": 1145,
+          "bitrate": 1147,
           "protocol": "http",
           "hls": true,
           "sources": [
@@ -2776,7 +2839,7 @@
             "a70d424e-e428-11e8-a9cc-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T08:29:15Z"
+          "lastCheckedAt": "2026-12-30T08:30:57Z"
         }
       ]
     },
@@ -2803,7 +2866,7 @@
           "country": "KR",
           "url": "http://ebsonairios.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8",
           "codec": "aac",
-          "bitrate": 1151,
+          "bitrate": 1141,
           "protocol": "http",
           "hls": true,
           "sources": [
@@ -2813,7 +2876,7 @@
             "7a32f2f3-e429-11e8-a9cc-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T02:48:44Z"
+          "lastCheckedAt": "2026-12-30T02:50:02Z"
         }
       ]
     },
@@ -2850,7 +2913,7 @@
             "323d45ac-e429-11e8-a9cc-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T11:05:17Z"
+          "lastCheckedAt": "2026-12-30T01:59:32Z"
         }
       ]
     },
@@ -2894,7 +2957,7 @@
             "a5e6a0b8-b68e-4931-80c6-1861299fad86"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T06:53:45Z"
+          "lastCheckedAt": "2026-12-30T06:54:46Z"
         }
       ]
     },
@@ -2935,7 +2998,7 @@
             "44dc6d1c-abe5-402a-be20-3545a0a13101"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T04:43:00Z"
+          "lastCheckedAt": "2026-12-30T04:44:19Z"
         }
       ]
     },
@@ -2978,7 +3041,7 @@
             "KR:fred-film-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T08:24:35Z"
+          "lastCheckedAt": "2026-12-30T08:27:12Z"
         }
       ]
     },
@@ -3017,7 +3080,7 @@
             "ec7f2f09-085f-4145-87f3-a47f38425310"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T09:02:32Z"
+          "lastCheckedAt": "2026-12-30T09:04:57Z"
         }
       ]
     },
@@ -3058,7 +3121,7 @@
             "c72c8602-5359-4b23-95a8-a7c2b4d067de"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T01:14:33Z"
+          "lastCheckedAt": "2026-12-30T01:15:46Z"
         },
         {
           "id": "aws_ee3f80f85763a766527b",
@@ -3077,7 +3140,7 @@
             "e849a616-e2ff-4427-a2f6-a1071d2a073a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T10:09:11Z"
+          "lastCheckedAt": "2026-12-30T10:09:48Z"
         }
       ]
     },
@@ -3114,7 +3177,7 @@
             "7ecf4a00-7be0-11e9-aa30-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T17:37:10Z"
+          "lastCheckedAt": "2026-12-29T17:38:25Z"
         }
       ]
     },
@@ -3141,7 +3204,7 @@
           "country": "KR",
           "url": "http://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8",
           "codec": "aac",
-          "bitrate": 4444,
+          "bitrate": 4429,
           "protocol": "http",
           "hls": true,
           "sources": [
@@ -3151,7 +3214,7 @@
             "4e050a3d-b7c9-11e9-acb2-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T04:44:08Z"
+          "lastCheckedAt": "2026-12-30T04:44:41Z"
         }
       ]
     },
@@ -3188,7 +3251,7 @@
             "1a512cf7-f77c-49c0-b42d-4e3db0656b6a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T10:53:25Z"
+          "lastCheckedAt": "2026-12-29T17:27:57Z"
         }
       ]
     },
@@ -3225,7 +3288,7 @@
             "cb45bd69-ec15-4fe2-8a6f-0af262fb2aad"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T07:42:44Z"
+          "lastCheckedAt": "2026-12-30T07:45:09Z"
         }
       ]
     },
@@ -3264,7 +3327,7 @@
             "KR:k-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T20:17:15Z"
+          "lastCheckedAt": "2026-12-29T20:15:36Z"
         }
       ]
     },
@@ -3330,7 +3393,7 @@
           "stationId": "awb_8bdf64342a7c9ce4f582",
           "name": "KBS Classic FM",
           "country": "KR",
-          "url": "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg1ODI3ODl9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=NhgNdoiOGz-CRCIQTPYR4H7RUsYvG9FJT5c~zaP6DlF-IpYBUTI-Z85w46xpHP5E2qvbKtNb1UIJa7En4nsJE5R-iqN0S265MNEWP~1CsPdOPB8BUW-zqCoH33dD6MK0m7mhyUIW~LFLjP3nb3waAPxN~~5~0iwoeUsAr7tnPPA~m8Q8fNTRTIYnCw0KxVEOSTHtRAghukz91gxU04T5nhI6cyN6IhZI3m1FNXCgEhXSrHLSxlZdVhor2reUja70~c8U0AQOUpT8IyTUxR4rh0j4gtns3ApkOJqaH8g5s5icEGuLkOhSfzyPL9oEIJoLLXGXIRGbN4nLN6p2OgKXjQ__",
+          "url": "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjM5Mzd9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=AW~dUTyT8ZYD8q3FooekJ6siH6yamyl03hfnsZS~eV-JsktLeYy60KjUs4x0PGCEV~bz2lbxA5lSuUJNeXGeROfAD7fE2N2LxHQaa61imp~vT5iuAYyfEDJOMnnjYi1t3B03QVPT~vnlulaxzwwIpLwrVTLOoNBnT3y0GKimUi-XGmzndqUlZW45c1WJassUcHyP5zFEEpIjSlOxBPtwpsmtoaT~oHXLlyq7AHy1qTlYTYQazfeJSmI8NcrBxvLlwp-xdoJ1cfYh1PA6Db2Y0jdVDzulMF5M2AQmIHHYt95ph0Jp95N0WKzjOAVtCwDNLLTZoBLB-LI5qVoX6cTwtw__",
           "codec": "aac",
           "bitrate": 0,
           "protocol": "https",
@@ -3342,7 +3405,7 @@
             "c038a859-7be1-11e9-aa30-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T22:46:46Z"
+          "lastCheckedAt": "2026-12-30T00:54:43Z"
         }
       ]
     },
@@ -3426,7 +3489,7 @@
             "KR:listen-moe-kpop-mp3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T09:50:58Z"
+          "lastCheckedAt": "2026-12-30T09:53:16Z"
         }
       ]
     },
@@ -3471,7 +3534,7 @@
             "c6526df4-0e1f-4f95-baea-3483f8ca7bf1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T09:56:42Z"
+          "lastCheckedAt": "2026-12-30T09:58:38Z"
         }
       ]
     },
@@ -3508,7 +3571,7 @@
             "db7b598f-2428-4b7f-bae3-677091ab4648"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T03:06:13Z"
+          "lastCheckedAt": "2026-12-30T03:13:01Z"
         }
       ]
     },
@@ -3545,7 +3608,7 @@
             "3a6cf532-d730-4b92-91bf-f3d5434a2159"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T07:20:42Z"
+          "lastCheckedAt": "2026-12-30T07:23:47Z"
         }
       ]
     },
@@ -3572,7 +3635,7 @@
           "country": "KR",
           "url": "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8",
           "codec": "aac",
-          "bitrate": 136,
+          "bitrate": 153,
           "protocol": "https",
           "hls": true,
           "sources": [
@@ -3582,7 +3645,51 @@
             "c60ab0ce-723c-43a9-85a4-ff544710f27f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T06:48:54Z"
+          "lastCheckedAt": "2026-12-30T06:54:17Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_eb0da2a46b99b85e88e4",
+      "name": "Oldpop Cafe",
+      "country": "KR",
+      "subdivision": "Seoul-teukbyeolsi",
+      "languages": [
+        "ko"
+      ],
+      "categories": [
+        "oldies",
+        "pop"
+      ],
+      "tags": [
+        "oldies",
+        "pop",
+        "popular music"
+      ],
+      "homepage": "https://oldpopcafe.net/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-25T20:35:58Z",
+      "streams": [
+        {
+          "id": "aws_ef3efc6c7e0205628f82",
+          "stationId": "awb_eb0da2a46b99b85e88e4",
+          "name": "Oldpop Cafe",
+          "country": "KR",
+          "url": "http://cast.oldpopcafe.net:7080/",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "772b95cf-31e8-41f9-bad3-a2da08495e39"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-29T22:38:09Z"
         }
       ]
     },
@@ -3625,7 +3732,7 @@
             "KR:replay-news-5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T10:31:14Z"
+          "lastCheckedAt": "2026-12-30T10:34:46Z"
         }
       ]
     },
@@ -3654,9 +3761,9 @@
           "stationId": "awb_b9ed1e0f3da801482b69",
           "name": "SBS Love FM",
           "country": "KR",
-          "url": "https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg0NDM3NDQsInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiOTI1NTQ4OWMtNGYyYS00NTYzLWFiMWEtZGMwMTdkMmE4Njc0IiwiaWF0IjoxNzk4NDAwNTQ0fQ.aLj0ZAQ6cLsl2B9lxL_Q4puaOIV3hd9_HHPKjoW1f8I",
+          "url": "https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MjM3MzksInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiNDliNWNjOWUtNjFkYi00ZDM3LThmMDMtNDJlYWYwYWUzMTlhIiwiaWF0IjoxNzk4NTgwNTM5fQ.Ml2DCY0kixTsyDnPHsMy1wp7A8bkPL1nnVuCeblouAA",
           "codec": "aac",
-          "bitrate": 143,
+          "bitrate": 147,
           "protocol": "https",
           "hls": true,
           "sources": [
@@ -3666,7 +3773,7 @@
             "0fc7173f-5106-4c47-9156-621124fb0803"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T20:05:24Z"
+          "lastCheckedAt": "2026-12-29T22:08:38Z"
         }
       ]
     },
@@ -3691,9 +3798,9 @@
           "stationId": "awb_0909a0c16f3b9f3627da",
           "name": "SBS Power FM",
           "country": "KR",
-          "url": "https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg0NTkyMDksInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjY0MzZmOTBjLWJiMjktNDY2YS1hMzc2LWQ2ZGIyOGVjY2JiMiIsImlhdCI6MTc5ODQxNjAwOX0.InbAlheA1QLCRNCVkOzOoIPWHyHGWMVVzavu5F8FFSQ",
+          "url": "https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MzU2MDQsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjgwMzRhODZhLWU2MGMtNDY5Ny05N2I2LTA5OWExYTE3NDQ0OCIsImlhdCI6MTc5ODU5MjQwNH0.nO3VLVwi020cpBW3PzZqdUwjLKTxMixlaK_1wdmvSgs",
           "codec": "aac",
-          "bitrate": 145,
+          "bitrate": 146,
           "protocol": "https",
           "hls": true,
           "sources": [
@@ -3703,7 +3810,7 @@
             "1cc29b79-7be3-11e9-aa30-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T00:07:22Z"
+          "lastCheckedAt": "2026-12-30T01:16:56Z"
         }
       ]
     },
@@ -3740,7 +3847,7 @@
             "4edaf384-7c48-4852-a390-c879e2fc41aa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T05:36:02Z"
+          "lastCheckedAt": "2026-12-30T05:37:36Z"
         }
       ]
     },
@@ -3777,7 +3884,7 @@
             "7702bb1f-26bf-4df6-9209-5f10fb847058"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T21:06:31Z"
+          "lastCheckedAt": "2026-12-29T21:08:26Z"
         }
       ]
     },
@@ -3818,7 +3925,7 @@
             "80e86ed2-df7c-4378-bda7-4ba5e5aae1bb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T21:43:50Z"
+          "lastCheckedAt": "2026-12-29T21:41:22Z"
         }
       ]
     },
@@ -3857,7 +3964,7 @@
             "6240924d-bc3a-4cd6-8e09-399dbdeb0a36"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T07:26:47Z"
+          "lastCheckedAt": "2026-12-30T07:27:12Z"
         }
       ]
     },
@@ -3896,7 +4003,7 @@
             "cd7512bf-adfb-455a-b982-ce2cd55244bf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T01:46:10Z"
+          "lastCheckedAt": "2026-12-30T01:43:58Z"
         }
       ]
     },
@@ -3935,7 +4042,7 @@
             "6ad5927a-7ef7-456c-ad54-059873ff9f28"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T08:13:13Z"
+          "lastCheckedAt": "2026-12-30T08:13:57Z"
         }
       ]
     },
@@ -3977,7 +4084,7 @@
             "1cedd673-4904-412b-aed2-6eca20cb2240"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T22:40:48Z"
+          "lastCheckedAt": "2026-12-29T22:43:15Z"
         }
       ]
     },
@@ -4025,7 +4132,7 @@
             "d6441a3a-478c-46e2-b50d-3b89240a8d88"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T01:40:58Z"
+          "lastCheckedAt": "2026-12-30T01:43:05Z"
         },
         {
           "id": "aws_f34de78b8dd5b34c748d",
@@ -4044,7 +4151,7 @@
             "24163c48-89c6-4d34-99b7-a3c2e9d4cadd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T08:15:59Z"
+          "lastCheckedAt": "2026-12-30T08:17:33Z"
         }
       ]
     },
@@ -4071,7 +4178,7 @@
           "country": "KR",
           "url": "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8",
           "codec": "aac",
-          "bitrate": 144,
+          "bitrate": 132,
           "protocol": "https",
           "hls": true,
           "sources": [
@@ -4081,7 +4188,7 @@
             "10fbdfdd-2a6f-49fb-a035-8963c57f52e8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T22:18:16Z"
+          "lastCheckedAt": "2026-12-30T00:15:11Z"
         }
       ]
     },
@@ -4118,7 +4225,7 @@
             "d9db0a16-9100-4917-b5f5-bd48a42a1e70"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T00:07:22Z"
+          "lastCheckedAt": "2026-12-30T00:09:48Z"
         }
       ]
     },
@@ -4155,7 +4262,7 @@
             "3df9fa02-ae92-4423-8f01-e007129c00ee"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T16:17:54Z"
+          "lastCheckedAt": "2026-12-29T16:18:54Z"
         }
       ]
     },
@@ -4203,7 +4310,7 @@
             "3450b6f0-fad7-40b1-9be0-faedd36cb2c0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T22:28:56Z"
+          "lastCheckedAt": "2026-12-29T22:31:10Z"
         }
       ]
     },
@@ -4244,7 +4351,7 @@
             "875ed109-2dd2-47e4-b9b3-3fd10ca3d8ba"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T04:32:13Z"
+          "lastCheckedAt": "2026-12-30T04:33:46Z"
         }
       ]
     },
@@ -4285,7 +4392,7 @@
             "1814c6bf-528b-446d-8f40-f5261a2b3b7b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T04:52:19Z"
+          "lastCheckedAt": "2026-12-30T04:54:22Z"
         }
       ]
     },
@@ -4328,7 +4435,7 @@
             "b2b7599e-16b9-4225-9ffa-263b0cb541a6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T23:28:08Z"
+          "lastCheckedAt": "2026-12-29T23:31:00Z"
         }
       ]
     },
@@ -4406,7 +4513,7 @@
             "656c6a0b-f0a8-4c8f-a0ef-97c72d130eef"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T02:31:39Z"
+          "lastCheckedAt": "2026-12-30T02:33:06Z"
         }
       ]
     },
@@ -4451,7 +4558,7 @@
             "35827cdb-7512-42d2-9df5-12c60851334a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T01:16:36Z"
+          "lastCheckedAt": "2026-12-30T01:16:44Z"
         }
       ]
     },
@@ -4495,7 +4602,7 @@
             "MD:hit-fm-k-pop-hits"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T08:33:49Z"
+          "lastCheckedAt": "2026-12-30T08:35:20Z"
         }
       ]
     },
@@ -4538,7 +4645,7 @@
             "88562f33-3bed-40b5-8106-0cfb42294d19"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T22:01:35Z"
+          "lastCheckedAt": "2026-12-29T22:03:04Z"
         }
       ]
     },
@@ -4585,7 +4692,7 @@
             "5144690c-8201-4394-83a4-06243ee848c3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T07:05:54Z"
+          "lastCheckedAt": "2026-12-30T07:07:09Z"
         }
       ]
     },
@@ -4623,7 +4730,7 @@
             "816fa7ab-5da7-43b4-9e75-a6d4d35d11b3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T04:52:19Z"
+          "lastCheckedAt": "2026-12-30T04:54:23Z"
         }
       ]
     },
@@ -4682,7 +4789,7 @@
             "TW:supreme-master-tv"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T02:54:35Z"
+          "lastCheckedAt": "2026-12-30T02:56:23Z"
         }
       ]
     },
@@ -4724,7 +4831,7 @@
             "657438ec-ead9-45a6-9ad8-3ffb4d098a53"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T15:12:18Z"
+          "lastCheckedAt": "2026-12-29T23:53:24Z"
         }
       ]
     },
@@ -4765,7 +4872,7 @@
             "94610aa9-d280-4fe4-b225-5297e62ac92d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T23:38:23Z"
+          "lastCheckedAt": "2026-12-29T23:47:30Z"
         }
       ]
     },
@@ -4810,7 +4917,7 @@
             "5a7b01dc-23b1-4d9d-9a04-9476682e3b4f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T11:05:17Z"
+          "lastCheckedAt": "2026-12-29T15:52:43Z"
         }
       ]
     },
@@ -4860,7 +4967,7 @@
             "7be6c8fb-2c5c-477d-b503-5d650fc8a3a7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T08:13:13Z"
+          "lastCheckedAt": "2026-12-30T08:13:57Z"
         }
       ]
     },
@@ -4906,7 +5013,7 @@
             "aa7c28fc-d0be-47f3-89df-4ed54c8f020d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T03:12:00Z"
+          "lastCheckedAt": "2026-12-30T03:13:01Z"
         },
         {
           "id": "aws_88e9bdc98affe542e3f1",
@@ -4925,7 +5032,7 @@
             "2e53ff8e-1d21-4e04-b0e9-f68257c4e7e9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T08:50:57Z"
+          "lastCheckedAt": "2026-12-30T08:53:52Z"
         }
       ]
     },
@@ -4948,15 +5055,15 @@
         "pop"
       ],
       "tags": [
-        "ai music",
         "hits",
+        "original music",
         "pop"
       ],
       "homepage": "https://photeo.fm/radio/photeo-main",
       "favicon": "https://photeo.fm/icons/icon-512.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-20T19:32:11Z",
+      "updatedAt": "2026-12-29T18:42:02Z",
       "streams": [
         {
           "id": "aws_a6a7e7184d5b12c92a79",
@@ -4975,7 +5082,7 @@
             "91acb2a9-39c7-4395-b180-a7822f581b01"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T19:40:17Z"
+          "lastCheckedAt": "2026-12-29T18:48:40Z"
         }
       ]
     },
@@ -5025,7 +5132,7 @@
             "401a7c71-2491-4abd-a842-490d900b7881"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T19:40:17Z"
+          "lastCheckedAt": "2026-12-29T14:51:17Z"
         }
       ]
     },
@@ -5082,7 +5189,7 @@
             "2e151b7e-5b8d-4a12-b901-c21890113e99"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T23:33:18Z"
+          "lastCheckedAt": "2026-12-29T23:36:39Z"
         }
       ]
     },
@@ -5125,7 +5232,7 @@
             "ab1c5341-21a2-483a-b01c-e86fc98f9815"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T18:50:56Z"
+          "lastCheckedAt": "2026-12-30T00:42:34Z"
         }
       ]
     },
@@ -5171,7 +5278,7 @@
             "37e6f36a-992d-4fd6-b97c-fabf2bc8406a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T05:15:09Z"
+          "lastCheckedAt": "2026-12-30T05:20:21Z"
         }
       ]
     },
@@ -5208,7 +5315,7 @@
             "67a42dc7-b4b2-40b8-9142-aabb2305d96f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T07:26:47Z"
+          "lastCheckedAt": "2026-12-30T07:27:12Z"
         }
       ]
     }

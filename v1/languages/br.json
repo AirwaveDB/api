@@ -1,6 +1,6 @@
 {
   "code": "br",
-  "stationCount": 4,
+  "stationCount": 6,
   "stations": [
     {
       "id": "awb_f6587bef182fbdd59f34",
@@ -39,7 +39,7 @@
             "7ca3cbaf-8980-46ed-9565-922bb5dd97e6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T09:18:51Z"
+          "lastCheckedAt": "2026-12-30T09:16:59Z"
         }
       ]
     },
@@ -78,7 +78,7 @@
             "295eb335-8a5d-4760-97e7-689bc01256a9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-27T23:44:24Z"
+          "lastCheckedAt": "2026-12-29T23:47:30Z"
         }
       ]
     },
@@ -116,7 +116,7 @@
             "4e626fab-67d5-4e32-83dd-ef229ecd963c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T04:00:36Z"
+          "lastCheckedAt": "2026-12-30T03:57:31Z"
         }
       ]
     },
@@ -159,7 +159,102 @@
             "50d3abf9-b14c-4ac5-83a4-2c0dad327930"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-28T01:04:55Z"
+          "lastCheckedAt": "2026-12-30T01:59:32Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c704f279d4dbee773040",
+      "name": "Radio U",
+      "country": "FR",
+      "subdivision": "Bretagne",
+      "languages": [
+        "br",
+        "fr"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://www.radio-u.org/",
+      "favicon": "https://corlab.org/wp-content/uploads/2023/01/LOGO-NOIR.png",
+      "type": null,
+      "sourceCount": 2,
+      "updatedAt": "2026-12-29T16:20:09Z",
+      "streams": [
+        {
+          "id": "aws_aca14c2e20c12f7c1853",
+          "stationId": "awb_c704f279d4dbee773040",
+          "name": "Radio U",
+          "country": "FR",
+          "url": "http://icecast.infini.fr:8000/radiou.mp3",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7edb0b43-4f4b-4985-884f-3eb577ad10b9"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-29T16:34:16Z"
+        },
+        {
+          "id": "aws_a93e7bd23b1bf4ab9475",
+          "stationId": "awb_c704f279d4dbee773040",
+          "name": "Radio U",
+          "country": "FR",
+          "url": "https://icecast.infini.fr:8443/radiou.mp3",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0931873a-0672-4f10-91a8-8156561619e4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T01:57:41Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f9ae8af3b1c96d802cfb",
+      "name": "Transistoc'h",
+      "country": "FR",
+      "subdivision": "Bretagne",
+      "languages": [
+        "br",
+        "fr"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://www.transistoch.bzh/",
+      "favicon": "https://www.transistoch.bzh/logo-transistoch.svg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-29T16:28:15Z",
+      "streams": [
+        {
+          "id": "aws_864fc47e7e050a2e2bc6",
+          "stationId": "awb_f9ae8af3b1c96d802cfb",
+          "name": "Transistoc'h",
+          "country": "FR",
+          "url": "https://www.transistoch.bzh/streaming/",
+          "codec": "mp3",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b58fa866-287c-4a97-ad47-25428b8feb8a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-29T16:39:21Z"
         }
       ]
     }
