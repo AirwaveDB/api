@@ -1,6 +1,6 @@
 {
   "code": "tn",
-  "stationCount": 2,
+  "stationCount": 4,
   "stations": [
     {
       "id": "awb_35c0231567dc7cc81ebf",
@@ -75,6 +75,98 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T03:48:10Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_a49c40518dc7ae8ed40a",
+      "name": "Motsweding FM",
+      "country": "ZA",
+      "subdivision": null,
+      "languages": [
+        "tn"
+      ],
+      "categories": [
+        "hip-hop"
+      ],
+      "tags": [
+        "adult contemporary",
+        "hip hop",
+        "rnb",
+        "soul"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T17:55:11Z",
+      "streams": [
+        {
+          "id": "aws_025b33e9ff2f7df18a89",
+          "stationId": "awb_a49c40518dc7ae8ed40a",
+          "name": "Motsweding FM",
+          "country": "ZA",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MOTSWEDINGAAC.aac",
+          "codec": "aac+",
+          "bitrate": 48,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "88c35e31-4efa-4f2e-93fc-f3f2a5695d54"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T18:02:35Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_7112b48e572cd9282334",
+      "name": "Pheli FM 95.0",
+      "country": "ZA",
+      "subdivision": null,
+      "languages": [
+        "en",
+        "nso",
+        "tn",
+        "zu"
+      ],
+      "categories": [
+        "community",
+        "hip-hop",
+        "religious"
+      ],
+      "tags": [
+        "community radio",
+        "gospel",
+        "hip hop"
+      ],
+      "homepage": "https://phelifm.co.za/",
+      "favicon": null,
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T19:49:07Z",
+      "streams": [
+        {
+          "id": "aws_f67c4c0e02618dc2dcaa",
+          "stationId": "awb_7112b48e572cd9282334",
+          "name": "Pheli FM 95.0",
+          "country": "ZA",
+          "url": "http://live.streammedia.org.za/proxy/phelifm/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b2f0be33-f07a-4bcf-a47e-5c544c5e698c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T19:59:15Z"
         }
       ]
     }

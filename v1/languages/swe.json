@@ -1,7 +1,7 @@
 {
   "code": "swe",
   "canonicalCode": "sv",
-  "stationCount": 185,
+  "stationCount": 217,
   "stations": [
     {
       "id": "awb_adb5c3e57eb16e3b4d55",
@@ -110,7 +110,7 @@
             "740dffe2-1faf-4235-94cb-8f5eed09f518"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:49:08Z"
+          "lastCheckedAt": "2026-12-31T09:43:16Z"
         }
       ]
     },
@@ -149,7 +149,51 @@
             "FI:alands-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:26:30Z"
+          "lastCheckedAt": "2026-12-30T22:12:46Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_77c0ff7063b9c2f40e43",
+      "name": "Ålands Radio (MP3)",
+      "country": "FI",
+      "subdivision": "Landskapet Åland",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "news",
+        "public"
+      ],
+      "tags": [
+        "local news",
+        "news",
+        "public radio"
+      ],
+      "homepage": "https://alandsradio.ax/",
+      "favicon": "https://alandsradio.ax/icon-4usi79.png",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:04:38Z",
+      "streams": [
+        {
+          "id": "aws_dc9234888e6df62c44bb",
+          "stationId": "awb_77c0ff7063b9c2f40e43",
+          "name": "Ålands Radio (MP3)",
+          "country": "FI",
+          "url": "https://stream.alandsradio.ax/stream.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4e24339b-cfce-43d5-8ec3-26ac804c35aa"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:13:14Z"
         }
       ]
     },
@@ -187,7 +231,7 @@
             "b5634760-8ea1-4693-91e4-d6d5acc56629"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:42:23Z"
+          "lastCheckedAt": "2026-12-31T08:57:01Z"
         }
       ]
     },
@@ -228,7 +272,7 @@
             "f2ec8254-7063-4ead-bb82-899da5f7e5e6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T14:51:17Z"
+          "lastCheckedAt": "2026-12-31T02:52:05Z"
         }
       ]
     },
@@ -304,7 +348,7 @@
             "e845f9f0-b1ca-4104-8cc8-94eb3f6b52f0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:40:48Z"
+          "lastCheckedAt": "2026-12-31T06:13:20Z"
         }
       ]
     },
@@ -345,7 +389,7 @@
             "f68d81d1-4a0e-40e4-954f-d2e9dd0e314f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:42:34Z"
+          "lastCheckedAt": "2026-12-30T17:18:08Z"
         }
       ]
     },
@@ -421,7 +465,52 @@
             "5f4fd545-306a-4cfe-af50-3511baa7e091"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T18:34:13Z"
+          "lastCheckedAt": "2026-12-31T02:48:44Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_613a0bf6bc60776b2971",
+      "name": "Steel FM (Åland)",
+      "country": "FI",
+      "subdivision": "Landskapet Åland",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "news",
+        "pop"
+      ],
+      "tags": [
+        "hits",
+        "local news",
+        "local radio",
+        "pop"
+      ],
+      "homepage": "https://steelfm.ax/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/steel-fm-aland.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:04:11Z",
+      "streams": [
+        {
+          "id": "aws_5d7b560b76fc422b9d59",
+          "stationId": "awb_613a0bf6bc60776b2971",
+          "name": "Steel FM (Åland)",
+          "country": "FI",
+          "url": "https://ice31.securenetsystems.net/STEELFM",
+          "codec": "aac",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "47d89e05-fe11-4757-b361-99e2480fb99f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:13:14Z"
         }
       ]
     },
@@ -513,6 +602,182 @@
       ]
     },
     {
+      "id": "awb_30321e85e1768e957b81",
+      "name": "Yle Vega Åboland (HLS)",
+      "country": "FI",
+      "subdivision": "Varsinais-Suomi",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "news",
+        "public"
+      ],
+      "tags": [
+        "local news",
+        "news",
+        "public radio"
+      ],
+      "homepage": "https://arenan.yle.fi/poddar/program/yle-vega?_c=radio-vega-aboland",
+      "favicon": "https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-vega_vtc.png",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:04:24Z",
+      "streams": [
+        {
+          "id": "aws_3c527c69342bb052dfb5",
+          "stationId": "awb_30321e85e1768e957b81",
+          "name": "Yle Vega Åboland (HLS)",
+          "country": "FI",
+          "url": "https://yleradiolive5.akamaized.net/hls/live/20000898/ylevega-aboland/master.m3u8",
+          "codec": "aac",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0a554268-f842-44d6-a4b0-1780aaafb09f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:13:14Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ab141ba5574d0e025cd8",
+      "name": "Yle Vega Huvudstadsregionen",
+      "country": "FI",
+      "subdivision": "Uusimaa",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "news",
+        "public"
+      ],
+      "tags": [
+        "local news",
+        "news",
+        "public radio"
+      ],
+      "homepage": "https://arenan.yle.fi/poddar/program/yle-vega?_c=radio-vega-huvudstadsregionen",
+      "favicon": "https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-vega_vtc.png",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:04:04Z",
+      "streams": [
+        {
+          "id": "aws_2be8b4d753dc55d6decf",
+          "stationId": "awb_ab141ba5574d0e025cd8",
+          "name": "Yle Vega Huvudstadsregionen",
+          "country": "FI",
+          "url": "https://yleradiolive5.akamaized.net/hls/live/20000878/ylevega/master.m3u8",
+          "codec": "aac",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "154554e8-708c-4656-816d-4cd79e8572fc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:13:14Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_190ac81e7fc1576ce101",
+      "name": "Yle Vega Österbotten (HLS)",
+      "country": "FI",
+      "subdivision": "Pohjanmaa",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "news",
+        "public"
+      ],
+      "tags": [
+        "local news",
+        "news",
+        "public radio"
+      ],
+      "homepage": "https://arenan.yle.fi/poddar/program/yle-vega?_c=radio-vega-osterbotten",
+      "favicon": "https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-vega_vtc.png",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:04:26Z",
+      "streams": [
+        {
+          "id": "aws_4f65f6dad6de7ec66f89",
+          "stationId": "awb_190ac81e7fc1576ce101",
+          "name": "Yle Vega Österbotten (HLS)",
+          "country": "FI",
+          "url": "https://yleradiolive5.akamaized.net/hls/live/20000897/ylevega-osterbotten/master.m3u8",
+          "codec": "aac",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b8a678f7-4640-4bc2-806e-83948bfd0636"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:13:14Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b0642360348e6e05bb49",
+      "name": "Yle Vega Östnyland (HLS)",
+      "country": "FI",
+      "subdivision": "Uusimaa",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "news",
+        "public"
+      ],
+      "tags": [
+        "local news",
+        "news",
+        "public radio"
+      ],
+      "homepage": "https://arenan.yle.fi/poddar/program/yle-vega?_c=radio-vega-ostnyland",
+      "favicon": "https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-vega_vtc.png",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:04:27Z",
+      "streams": [
+        {
+          "id": "aws_a6acbec24d1977f21011",
+          "stationId": "awb_b0642360348e6e05bb49",
+          "name": "Yle Vega Östnyland (HLS)",
+          "country": "FI",
+          "url": "https://yleradiolive5.akamaized.net/hls/live/20000895/ylevega-ostnyland/master.m3u8",
+          "codec": "aac",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "dc73935d-2eaf-4b57-8ba4-f190f9a0c863"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:13:14Z"
+        }
+      ]
+    },
+    {
       "id": "awb_e13eb04115058c7cd802",
       "name": "Yle Vega Västnyland",
       "country": "FI",
@@ -552,6 +817,50 @@
       ]
     },
     {
+      "id": "awb_d65b07086bebd9515c62",
+      "name": "Yle Vega Västnyland (HLS)",
+      "country": "FI",
+      "subdivision": "Uusimaa",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "news",
+        "public"
+      ],
+      "tags": [
+        "local news",
+        "news",
+        "public radio"
+      ],
+      "homepage": "https://arenan.yle.fi/poddar/program/yle-vega?_c=radio-vega-vastnyland",
+      "favicon": "https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-vega_vtc.png",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:04:27Z",
+      "streams": [
+        {
+          "id": "aws_07dcd7682fa032d058d9",
+          "stationId": "awb_d65b07086bebd9515c62",
+          "name": "Yle Vega Västnyland (HLS)",
+          "country": "FI",
+          "url": "https://yleradiolive5.akamaized.net/hls/live/20000896/ylevega-vastnyland/master.m3u8",
+          "codec": "aac",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c76efe7f-9538-4931-8874-3345a1c393b3"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:13:14Z"
+        }
+      ]
+    },
+    {
       "id": "awb_424cb43b15e956f43dad",
       "name": "YLE X3M",
       "country": "FI",
@@ -584,7 +893,52 @@
             "f8682eca-5a74-4385-ba72-5cde13e8ce98"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T21:29:53Z"
+          "lastCheckedAt": "2026-12-31T05:12:00Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d56796b9b361c49a1060",
+      "name": "Yle X3M (HLS)",
+      "country": "FI",
+      "subdivision": null,
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "pop",
+        "public"
+      ],
+      "tags": [
+        "hits",
+        "pop",
+        "public radio",
+        "youth"
+      ],
+      "homepage": "https://arenan.yle.fi/poddar/program/yle-x3m",
+      "favicon": "https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-x3m_vtc.png",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:04:24Z",
+      "streams": [
+        {
+          "id": "aws_57ca16c6784a0a1b63d7",
+          "stationId": "awb_d56796b9b361c49a1060",
+          "name": "Yle X3M (HLS)",
+          "country": "FI",
+          "url": "https://yleradiolive5.akamaized.net/hls/live/20000877/ylex3m/master.m3u8",
+          "codec": "aac",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "caa1dc56-17b1-413c-9ad1-48485c552e94"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:13:14Z"
         }
       ]
     },
@@ -629,7 +983,7 @@
             "5c649d71-179d-4c04-8a29-bd6b458bbe66"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:36:39Z"
+          "lastCheckedAt": "2026-12-31T10:39:29Z"
         }
       ]
     },
@@ -721,7 +1075,7 @@
             "SE:bandit-classic-rock"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:50:02Z"
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
         }
       ]
     },
@@ -764,7 +1118,7 @@
             "SE:bandit-irock"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:42:34Z"
+          "lastCheckedAt": "2026-12-31T00:05:42Z"
         }
       ]
     },
@@ -805,7 +1159,7 @@
             "a9fc150a-579c-44b9-b8c1-6f0e972be3d2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T17:43:34Z"
+          "lastCheckedAt": "2026-12-31T02:38:35Z"
         }
       ]
     },
@@ -852,7 +1206,7 @@
             "168e0796-3b97-479c-949d-b1871ef07379"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:14:40Z"
+          "lastCheckedAt": "2026-12-30T23:04:53Z"
         }
       ]
     },
@@ -889,7 +1243,7 @@
             "6d7581db-57fa-4b05-81ea-437a66c82981"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:10:11Z"
+          "lastCheckedAt": "2026-12-30T23:24:57Z"
         }
       ]
     },
@@ -1005,7 +1359,7 @@
             "daef257f-eb1a-11e8-a471-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:37:47Z"
+          "lastCheckedAt": "2026-12-30T21:41:57Z"
         },
         {
           "id": "aws_425db48c47c078006a7c",
@@ -1024,7 +1378,7 @@
             "fe4b3646-7164-11e8-83fa-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:03:30Z"
+          "lastCheckedAt": "2026-12-30T23:24:57Z"
         }
       ]
     },
@@ -1068,7 +1422,7 @@
             "b8f2ef5c-eaac-499c-b006-6a2fd276efb1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:25:23Z"
+          "lastCheckedAt": "2026-12-30T23:19:54Z"
         }
       ]
     },
@@ -1237,7 +1591,7 @@
             "SE:dansbandsradio-se"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:12:23Z"
+          "lastCheckedAt": "2026-12-31T03:55:54Z"
         },
         {
           "id": "aws_5a72116b4cbed7128587",
@@ -1256,7 +1610,7 @@
             "c99af35a-939a-4619-8280-1cc1da2e9945"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T18:42:17Z"
+          "lastCheckedAt": "2026-12-31T05:22:07Z"
         }
       ]
     },
@@ -1298,7 +1652,7 @@
             "e0e2a64e-3ec4-4da4-8aec-a4aa7b502163"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:36:05Z"
+          "lastCheckedAt": "2026-12-31T09:02:09Z"
         }
       ]
     },
@@ -1372,7 +1726,7 @@
             "71f377fc-3c53-4881-a53d-2a3e25ff030f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T19:16:16Z"
+          "lastCheckedAt": "2026-12-31T01:07:03Z"
         },
         {
           "id": "aws_7a7ffe462c4ffd75b6b9",
@@ -1391,7 +1745,7 @@
             "7ca8f95e-a67b-4d07-9712-e829e70ff7f3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:38:00Z"
+          "lastCheckedAt": "2026-12-31T08:00:32Z"
         },
         {
           "id": "aws_589c31899b2d2fa7c93c",
@@ -1451,7 +1805,7 @@
             "010c6b6f-5d5a-4426-9dba-e1125c945d4f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:42:24Z"
+          "lastCheckedAt": "2026-12-31T03:55:54Z"
         }
       ]
     },
@@ -1495,7 +1849,7 @@
             "SE:go-country"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:38:15Z"
+          "lastCheckedAt": "2026-12-31T04:51:15Z"
         }
       ]
     },
@@ -1682,7 +2036,7 @@
             "SE:guldkanalen-80-tal"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:58:50Z"
+          "lastCheckedAt": "2026-12-31T02:02:58Z"
         }
       ]
     },
@@ -1725,7 +2079,7 @@
             "a6a09847-6e2e-4076-9b30-773023caf2e7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T21:25:39Z"
+          "lastCheckedAt": "2026-12-31T03:30:27Z"
         }
       ]
     },
@@ -1805,7 +2159,7 @@
             "961d9ecf-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:46:20Z"
+          "lastCheckedAt": "2026-12-31T05:27:10Z"
         }
       ]
     },
@@ -1846,7 +2200,7 @@
             "9642aad0-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T17:47:28Z"
+          "lastCheckedAt": "2026-12-31T09:33:00Z"
         }
       ]
     },
@@ -1920,7 +2274,7 @@
             "f334270f-0a63-4c84-832e-a5291f2b4612"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:38:58Z"
+          "lastCheckedAt": "2026-12-31T09:33:00Z"
         }
       ]
     },
@@ -2001,7 +2355,7 @@
         "techno",
         "trance"
       ],
-      "homepage": "https://hitcity.se/",
+      "homepage": "https://hitcity.se/live",
       "favicon": "https://hitcity.se/HITCITY_logga.png",
       "type": null,
       "sourceCount": 3,
@@ -2050,6 +2404,49 @@
       ]
     },
     {
+      "id": "awb_19895693e091cddfc9bd",
+      "name": "HitNet Radio",
+      "country": "SE",
+      "subdivision": null,
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "dance",
+        "hits",
+        "pop"
+      ],
+      "homepage": "https://hitnetradio.se/",
+      "favicon": "https://hitnetradio.se/apple-touch-icon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:45:11Z",
+      "streams": [
+        {
+          "id": "aws_110b7a2b343330d9894f",
+          "stationId": "awb_19895693e091cddfc9bd",
+          "name": "HitNet Radio",
+          "country": "SE",
+          "url": "https://stream.hitnetradio.se/hd",
+          "codec": "aac+",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3689a444-9116-45c7-a864-5024b1e23afe"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    },
+    {
       "id": "awb_ae960fdcc2bee0c817c5",
       "name": "Hoganas Narradio",
       "country": "SE",
@@ -2082,7 +2479,7 @@
             "35731b59-2f66-460c-9af1-c59bc56aa932"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:48:09Z"
+          "lastCheckedAt": "2026-12-31T04:56:30Z"
         }
       ]
     },
@@ -2214,6 +2611,49 @@
       ]
     },
     {
+      "id": "awb_dc9e23cf98e1fb3e4270",
+      "name": "Kanon FM 98,6",
+      "country": "SE",
+      "subdivision": "Kalmar län [SE-08]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "oldies"
+      ],
+      "tags": [
+        "kalmar",
+        "local radio",
+        "oldies"
+      ],
+      "homepage": "https://www.kanonfm.com/",
+      "favicon": "https://www.kanonfm.com/wp-content/uploads/2025/01/cropped-kanon-fm-986-2023.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:44:57Z",
+      "streams": [
+        {
+          "id": "aws_ba6d52e59ce4fe72829c",
+          "stationId": "awb_dc9e23cf98e1fb3e4270",
+          "name": "Kanon FM 98,6",
+          "country": "SE",
+          "url": "http://stream.kanonfm.com:8000/live",
+          "codec": "mp3",
+          "bitrate": 256,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1c3d08c3-0615-45b2-ad92-f341a334cd25"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    },
+    {
       "id": "awb_3d6a6751eb95f62e6945",
       "name": "LeonFM",
       "country": "SE",
@@ -2246,7 +2686,7 @@
             "1c40385e-062b-43a1-b889-d488ca1fae5f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T21:13:43Z"
+          "lastCheckedAt": "2026-12-30T21:11:18Z"
         }
       ]
     },
@@ -2320,7 +2760,7 @@
             "96434319-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:20:06Z"
+          "lastCheckedAt": "2026-12-31T10:49:48Z"
         }
       ]
     },
@@ -2436,7 +2876,7 @@
             "aa8cf633-d5b5-4ff8-a45e-9d85f8e80ef7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T21:57:51Z"
+          "lastCheckedAt": "2026-12-31T06:33:51Z"
         }
       ]
     },
@@ -2477,7 +2917,7 @@
             "5df76756-534f-4af9-879c-268dce9b9b80"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:08:31Z"
+          "lastCheckedAt": "2026-12-30T22:12:46Z"
         },
         {
           "id": "aws_a10ec27d8e091d93eb01",
@@ -2498,7 +2938,51 @@
             "SE:mix-megapol-104-3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:37:32Z"
+          "lastCheckedAt": "2026-12-31T06:38:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f1f517e3159e33aa568f",
+      "name": "Mix Megapol Göteborg 107,3",
+      "country": "SE",
+      "subdivision": "Västra Götalands län [SE-14]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "bauer",
+        "göteborg",
+        "hits",
+        "pop"
+      ],
+      "homepage": "https://radioplay.se/mixmegapol",
+      "favicon": "https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/451.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:44:49Z",
+      "streams": [
+        {
+          "id": "aws_9c4ec15c35c7855dad91",
+          "stationId": "awb_f1f517e3159e33aa568f",
+          "name": "Mix Megapol Göteborg 107,3",
+          "country": "SE",
+          "url": "https://live-bauerse-fm.sharp-stream.com/mixmegapolgbg_instream_se_mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ff0580ab-3038-470b-943f-105a69a98bad"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
         }
       ]
     },
@@ -2609,7 +3093,7 @@
             "3a0f7edb-73ca-47af-95c4-788d9fe47187"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:20:06Z"
+          "lastCheckedAt": "2026-12-31T09:38:13Z"
         }
       ]
     },
@@ -2646,7 +3130,7 @@
             "5dfe2bf3-0d7b-4df3-a3e3-ce7c465cf115"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:46:13Z"
+          "lastCheckedAt": "2026-12-31T00:00:45Z"
         }
       ]
     },
@@ -2683,7 +3167,7 @@
             "c070a63f-f61d-4b5e-a9b5-43de29731689"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:41:49Z"
+          "lastCheckedAt": "2026-12-31T02:08:06Z"
         }
       ]
     },
@@ -2805,7 +3289,7 @@
             "SE:p4-kalmar"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:40:45Z"
+          "lastCheckedAt": "2026-12-31T06:33:51Z"
         }
       ]
     },
@@ -2957,7 +3441,7 @@
             "8dd59031-c352-45e9-b55c-48694992ea2b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:26:18Z"
+          "lastCheckedAt": "2026-12-31T02:54:41Z"
         }
       ]
     },
@@ -3076,7 +3560,7 @@
             "9642b0c2-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:04:51Z"
+          "lastCheckedAt": "2026-12-31T06:44:06Z"
         }
       ]
     },
@@ -3113,7 +3597,7 @@
             "951ff77e-5932-4426-8f53-7a29dbf7712e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:12:07Z"
+          "lastCheckedAt": "2026-12-31T04:36:07Z"
         }
       ]
     },
@@ -3154,7 +3638,7 @@
             "ccfd647b-93da-4275-aa8f-0c39f56feac5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:14:30Z"
+          "lastCheckedAt": "2026-12-30T23:29:59Z"
         }
       ]
     },
@@ -3191,7 +3675,7 @@
             "361b808c-6fa8-4123-9275-41da0c461472"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:42:23Z"
+          "lastCheckedAt": "2026-12-30T21:26:37Z"
         }
       ]
     },
@@ -3233,7 +3717,7 @@
             "SE:power-club"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:00:28Z"
+          "lastCheckedAt": "2026-12-30T21:16:18Z"
         }
       ]
     },
@@ -3271,6 +3755,46 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T00:54:43Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_cf6f56d2d40f9d6b413d",
+      "name": "Puls FM Varberg",
+      "country": "SE",
+      "subdivision": "Hallands län [SE-13]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [],
+      "tags": [
+        "local radio",
+        "varberg"
+      ],
+      "homepage": "https://pulsfm.se/puls-fm-varberg/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:44:59Z",
+      "streams": [
+        {
+          "id": "aws_e7f60bef4dc1b94625e2",
+          "stationId": "awb_cf6f56d2d40f9d6b413d",
+          "name": "Puls FM Varberg",
+          "country": "SE",
+          "url": "https://pulsfmvbg.radioca.st/stream",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6a283393-2ce6-4a8a-b556-853b052d9f97"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
         }
       ]
     },
@@ -3440,6 +3964,49 @@
       ]
     },
     {
+      "id": "awb_4514445a95c1c3deb30b",
+      "name": "Radio Avesta",
+      "country": "SE",
+      "subdivision": "Dalarnas län [SE-20]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "community"
+      ],
+      "tags": [
+        "avesta",
+        "community radio",
+        "local radio"
+      ],
+      "homepage": "https://radioavesta.se/",
+      "favicon": "https://radioavesta.se/radioavesta_logo.jpg",
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:44:52Z",
+      "streams": [
+        {
+          "id": "aws_722683e8e4b663753811",
+          "stationId": "awb_4514445a95c1c3deb30b",
+          "name": "Radio Avesta",
+          "country": "SE",
+          "url": "https://stream.radioavesta.se/;stream.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "54493f98-c5ee-42a9-9696-ee781680c0da"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    },
+    {
       "id": "awb_1eb57915336e214dfa85",
       "name": "Radio Bohuslan",
       "country": "SE",
@@ -3472,7 +4039,7 @@
             "8600e813-1776-4fdd-a78b-3f5902851fde"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:47:58Z"
+          "lastCheckedAt": "2026-12-30T22:17:46Z"
         }
       ]
     },
@@ -3602,7 +4169,7 @@
             "07c57467-3ccb-465a-b8ec-f04a757e0db8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:35:50Z"
+          "lastCheckedAt": "2026-12-30T22:12:46Z"
         }
       ]
     },
@@ -3750,7 +4317,7 @@
             "6a5742e9-f735-4d0f-90ef-a779aef1558d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:10:53Z"
+          "lastCheckedAt": "2026-12-30T21:47:06Z"
         }
       ]
     },
@@ -3787,7 +4354,50 @@
             "8fc3f3dc-e521-4955-b945-042743e4d79c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:30:57Z"
+          "lastCheckedAt": "2026-12-31T06:44:06Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_a8b67c673eddceac16ca",
+      "name": "Radio Halmstad",
+      "country": "SE",
+      "subdivision": "Hallands län [SE-13]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "halmstad",
+        "local radio",
+        "news"
+      ],
+      "homepage": "https://radiohalmstad.se/",
+      "favicon": "https://radiohalmstad.se/wp-content/uploads/2022/12/cropped-icon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:44:54Z",
+      "streams": [
+        {
+          "id": "aws_fbcb40297f6cc9f489f6",
+          "stationId": "awb_a8b67c673eddceac16ca",
+          "name": "Radio Halmstad",
+          "country": "SE",
+          "url": "https://s26.myradiostream.com:23322/listen.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d6ff2749-7570-4813-87e1-052712a94390"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
         }
       ]
     },
@@ -3849,7 +4459,7 @@
             "c8904795-b56f-4abc-afac-476169325741"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:11:04Z"
+          "lastCheckedAt": "2026-12-31T04:41:10Z"
         }
       ]
     },
@@ -3890,7 +4500,7 @@
             "141a5e90-663f-4ee1-8a4c-2b6bc3e6f759"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T14:46:25Z"
+          "lastCheckedAt": "2026-12-30T20:44:53Z"
         }
       ]
     },
@@ -3932,6 +4542,49 @@
       ]
     },
     {
+      "id": "awb_131f7081b840b84c73c8",
+      "name": "Radio Kinnekulle",
+      "country": "SE",
+      "subdivision": "Västra Götalands län [SE-14]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "community"
+      ],
+      "tags": [
+        "community radio",
+        "götene",
+        "local radio"
+      ],
+      "homepage": "https://radiokinnekulle.se/",
+      "favicon": "https://impro.usercontent.one/appid/oneComWsb/domain/radiokinnekulle.se/media/radiokinnekulle.se/onewebmedia/RK-logga%202020.001.png",
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:44:56Z",
+      "streams": [
+        {
+          "id": "aws_271f516e7f5fd9bfedb3",
+          "stationId": "awb_131f7081b840b84c73c8",
+          "name": "Radio Kinnekulle",
+          "country": "SE",
+          "url": "https://radio.fnf.nu/radiokinnekulle.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "76763963-99ff-4d0b-8704-370038298e02"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    },
+    {
       "id": "awb_4149c63bb70ecff590c8",
       "name": "Radio Krokom",
       "country": "SE",
@@ -3964,7 +4617,7 @@
             "6bff59ef-7892-4fb5-b206-442b600e61e0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T21:25:39Z"
+          "lastCheckedAt": "2026-12-31T00:10:47Z"
         }
       ]
     },
@@ -4014,7 +4667,7 @@
             "3c9f18c4-2d3a-4cc0-ae29-bbb1de69984c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:20:40Z"
+          "lastCheckedAt": "2026-12-31T08:05:45Z"
         }
       ]
     },
@@ -4053,7 +4706,7 @@
             "cbb1ff88-3568-4627-9bc6-ecf79e74489b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T14:46:24Z"
+          "lastCheckedAt": "2026-12-30T18:53:09Z"
         }
       ]
     },
@@ -4090,7 +4743,7 @@
             "b0cbc8a3-47d0-43a0-9e56-157000c43764"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:13:57Z"
+          "lastCheckedAt": "2026-12-30T23:24:57Z"
         }
       ]
     },
@@ -4537,7 +5190,50 @@
             "962afe61-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:52:24Z"
+          "lastCheckedAt": "2026-12-31T05:11:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_a48e577f28fd7437dd91",
+      "name": "Radio Strömsund",
+      "country": "SE",
+      "subdivision": "Jämtlands län [SE-23]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "community"
+      ],
+      "tags": [
+        "community radio",
+        "local radio",
+        "strömsund"
+      ],
+      "homepage": "https://www.radiostromsund.se/",
+      "favicon": "https://www.radiostromsund.se/Bilder/logo.png",
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:44:53Z",
+      "streams": [
+        {
+          "id": "aws_5be2811909e5d0b21057",
+          "stationId": "awb_a48e577f28fd7437dd91",
+          "name": "Radio Strömsund",
+          "country": "SE",
+          "url": "https://stream.radiostromsund.se/stream",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "18eee935-d142-4c4b-919f-c0cc7be4b14e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
         }
       ]
     },
@@ -4575,6 +5271,49 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T02:38:58Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_9a26587d89ebcb527584",
+      "name": "Radio Trollhättan",
+      "country": "SE",
+      "subdivision": "Västra Götalands län [SE-14]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "community"
+      ],
+      "tags": [
+        "community radio",
+        "local radio",
+        "trollhättan"
+      ],
+      "homepage": "https://radiotrollhattan.se/",
+      "favicon": null,
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:45:02Z",
+      "streams": [
+        {
+          "id": "aws_d2e410fcedab9c981b20",
+          "stationId": "awb_9a26587d89ebcb527584",
+          "name": "Radio Trollhättan",
+          "country": "SE",
+          "url": "https://radio.fnf.nu/radiotrollhattan.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "9e2027f0-ceac-4438-b015-96f9cf4c9968"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
         }
       ]
     },
@@ -4617,7 +5356,50 @@
             "2e16a698-2fe8-47eb-8b1d-74fa2bcc9f10"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:54:46Z"
+          "lastCheckedAt": "2026-12-31T07:40:06Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_004f0c0122e21ddd6474",
+      "name": "Radio Vara",
+      "country": "SE",
+      "subdivision": "Västra Götalands län [SE-14]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "community"
+      ],
+      "tags": [
+        "community radio",
+        "local radio",
+        "vara"
+      ],
+      "homepage": "https://www.radiovara.se/",
+      "favicon": null,
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:45:00Z",
+      "streams": [
+        {
+          "id": "aws_d04a7d1455c75e62d529",
+          "stationId": "awb_004f0c0122e21ddd6474",
+          "name": "Radio Vara",
+          "country": "SE",
+          "url": "https://radio.fnf.nu/radiovara.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b902814b-fa03-4830-8560-9a34a4dbd9dc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
         }
       ]
     },
@@ -4656,7 +5438,7 @@
             "db324b97-3cb3-4169-af00-add89065ab46"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T14:46:26Z"
+          "lastCheckedAt": "2026-12-30T21:52:15Z"
         }
       ]
     },
@@ -4806,7 +5588,7 @@
             "6e8fa474-1f24-465c-92c8-1c33bc0478fe"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:15:59Z"
+          "lastCheckedAt": "2026-12-31T06:38:55Z"
         }
       ]
     },
@@ -4888,6 +5670,90 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T02:56:23Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ec7c455b798200d6b421",
+      "name": "Radiosol Sollefteå",
+      "country": "SE",
+      "subdivision": "Västernorrlands län [SE-22]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [],
+      "tags": [
+        "local radio",
+        "sollefteå"
+      ],
+      "homepage": "https://www.radiosol.se/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:45:03Z",
+      "streams": [
+        {
+          "id": "aws_96fc5d0df71844d16e83",
+          "stationId": "awb_ec7c455b798200d6b421",
+          "name": "Radiosol Sollefteå",
+          "country": "SE",
+          "url": "http://live.radiosol.se:8000/;stream.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e6b48638-8c91-4cf9-8aa3-8db286a73704"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_0e3e103b627eec212020",
+      "name": "Relax FM 92,0",
+      "country": "SE",
+      "subdivision": "Skåne län [SE-12]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "adult contemporary",
+        "easy listening",
+        "malmö",
+        "soft pop"
+      ],
+      "homepage": "https://www.madmenmedia.se/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:44:50Z",
+      "streams": [
+        {
+          "id": "aws_f01ca614ddb166fc7a17",
+          "stationId": "awb_0e3e103b627eec212020",
+          "name": "Relax FM 92,0",
+          "country": "SE",
+          "url": "https://stream.madmenmedia.se/relax",
+          "codec": "aac+",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f578079f-c593-4610-9b7e-0725cd442b7b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
         }
       ]
     },
@@ -4975,7 +5841,7 @@
             "SE:replay-news-svenska"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:04:50Z"
+          "lastCheckedAt": "2026-12-31T04:06:00Z"
         }
       ]
     },
@@ -5016,7 +5882,7 @@
             "9dfc95c8-c5f5-440f-b427-4599e601bc4f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:11:49Z"
+          "lastCheckedAt": "2026-12-31T09:22:54Z"
         }
       ]
     },
@@ -5142,7 +6008,7 @@
             "a72d9bd0-86b9-4450-8958-c53688e1e956"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T21:33:34Z"
+          "lastCheckedAt": "2026-12-31T08:16:02Z"
         },
         {
           "id": "aws_60e375c558d18997928a",
@@ -5204,7 +6070,7 @@
             "3f589db8-fb66-4d2a-b4d9-03a8bece9b7e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:14:06Z"
+          "lastCheckedAt": "2026-12-31T07:14:40Z"
         }
       ]
     },
@@ -5282,7 +6148,7 @@
             "1b8a62db-a999-458f-9378-7d2d128232e2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:20:41Z"
+          "lastCheckedAt": "2026-12-31T09:22:54Z"
         }
       ]
     },
@@ -5324,7 +6190,7 @@
             "c9537f7a-03d2-4e52-9765-45b84d15b3bf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:54:22Z"
+          "lastCheckedAt": "2026-12-30T23:45:20Z"
         }
       ]
     },
@@ -5415,7 +6281,7 @@
             "0d11fc90-1129-4b76-b42d-98fe127c9317"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:13:24Z"
+          "lastCheckedAt": "2026-12-31T09:22:54Z"
         }
       ]
     },
@@ -5493,7 +6359,7 @@
             "7cceedf8-11de-4827-8da4-ec15c9e1d048"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:41:11Z"
+          "lastCheckedAt": "2026-12-31T01:42:32Z"
         }
       ]
     },
@@ -5534,7 +6400,7 @@
             "fa0f560a-e7f4-4918-b02d-d61a740b075e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:56:45Z"
+          "lastCheckedAt": "2026-12-31T04:00:56Z"
         }
       ]
     },
@@ -5861,7 +6727,7 @@
             "ce877b75-fbb5-4b67-a39c-707e59ab38cc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:54:17Z"
+          "lastCheckedAt": "2026-12-31T03:35:29Z"
         },
         {
           "id": "aws_b279fc340cd2e457bcb8",
@@ -6003,7 +6869,7 @@
             "20aee753-cef5-11e8-a54a-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T18:15:52Z"
+          "lastCheckedAt": "2026-12-30T22:54:44Z"
         }
       ]
     },
@@ -6040,7 +6906,7 @@
             "b667d92a-e0a3-4b84-aba6-1f455cc5e592"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:17:05Z"
+          "lastCheckedAt": "2026-12-31T05:01:35Z"
         }
       ]
     },
@@ -6120,7 +6986,7 @@
             "ffbfb78e-23a7-4367-88e1-ca16ad1a1f55"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T14:46:24Z"
+          "lastCheckedAt": "2026-12-30T19:13:29Z"
         }
       ]
     },
@@ -6215,18 +7081,29 @@
       "languages": [
         "sv"
       ],
-      "categories": [],
-      "tags": [],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "ekot",
+        "news",
+        "public radio",
+        "sr",
+        "sveriges radio",
+        "talk"
+      ],
       "homepage": "https://sverigesradio.se/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-08-24",
+      "favicon": "https://static-cdn.sr.se/images/4540/688b8291-4a77-489a-8223-0d496cbd0ff5.jpg?preset=api-default-square",
+      "type": "public",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-31T01:44:47Z",
       "streams": [
         {
           "id": "aws_6d50050a9519a3cb00ad",
           "stationId": "awb_96c917dc93d3519d3264",
-          "name": "Sveriges Radio - Ekot sänder direkt",
+          "name": "Sveriges Radio Ekot sänder direkt",
           "country": "SE",
           "url": "https://live1.sr.se/ekotdirekt-aac-320",
           "codec": "aac",
@@ -6234,13 +7111,15 @@
           "protocol": "https",
           "hls": false,
           "sources": [
+            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "SE:sveriges-radio-ekot-sander-direkt"
+            "SE:sveriges-radio-ekot-sander-direkt",
+            "abaea836-d4fe-4298-874c-1f8f57568729"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-08-24"
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
         }
       ]
     },
@@ -6307,7 +7186,7 @@
             "SE:sveriges-radio-p1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:22:03Z"
+          "lastCheckedAt": "2026-12-31T05:22:07Z"
         },
         {
           "id": "aws_742ccd6f81c900bd8c40",
@@ -6326,7 +7205,7 @@
             "1e6e8797-ca3e-41d2-881b-56fa455f3ee1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:37:36Z"
+          "lastCheckedAt": "2026-12-31T10:54:57Z"
         },
         {
           "id": "aws_5344dedac18985ea6ea1",
@@ -6414,7 +7293,7 @@
             "af0682ee-3a81-40d6-b474-70e3f2ce5468"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:48:08Z"
+          "lastCheckedAt": "2026-12-31T09:33:05Z"
         }
       ]
     },
@@ -6459,7 +7338,7 @@
             "SE:sveriges-radio-p2-sprak-och-musik"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:45:00Z"
+          "lastCheckedAt": "2026-12-31T02:18:16Z"
         }
       ]
     },
@@ -6504,7 +7383,7 @@
             "SE:sveriges-radio-p3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T21:52:53Z"
+          "lastCheckedAt": "2026-12-31T01:01:55Z"
         },
         {
           "id": "aws_cf82bd2183289f75c499",
@@ -6523,7 +7402,7 @@
             "01a0db86-1f60-4473-9601-1de61587b255"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:22:25Z"
+          "lastCheckedAt": "2026-12-31T09:07:17Z"
         }
       ]
     },
@@ -6570,7 +7449,7 @@
             "SE:sveriges-radio-p3-din-gata"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:33:14Z"
+          "lastCheckedAt": "2026-12-30T22:12:46Z"
         }
       ]
     },
@@ -6669,7 +7548,7 @@
             "79d17f42-620e-437d-b7e6-ed1c1d26c670"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:58:38Z"
+          "lastCheckedAt": "2026-12-31T01:01:55Z"
         }
       ]
     },
@@ -6765,18 +7644,27 @@
       "languages": [
         "sv"
       ],
-      "categories": [],
-      "tags": [],
+      "categories": [
+        "public"
+      ],
+      "tags": [
+        "multilingual",
+        "p6",
+        "public radio",
+        "sr",
+        "sveriges radio",
+        "world music"
+      ],
       "homepage": "https://sverigesradio.se/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-08-24",
+      "favicon": "https://static-cdn.sr.se/images/166/36d8e8d4-68bc-4de9-b69c-63e2faa43eee.jpg?preset=api-default-square",
+      "type": "public",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-31T01:44:44Z",
       "streams": [
         {
           "id": "aws_e53909481dc169591e0e",
           "stationId": "awb_8a7a0069739324c51fd2",
-          "name": "Sveriges Radio - P6",
+          "name": "Sveriges Radio P6",
           "country": "SE",
           "url": "https://live1.sr.se/p6-aac-320",
           "codec": "aac",
@@ -6784,13 +7672,61 @@
           "protocol": "https",
           "hls": false,
           "sources": [
+            "radio-browser",
             "verified-radio-streams"
           ],
           "sourceIds": [
-            "SE:sveriges-radio-p6"
+            "SE:sveriges-radio-p6",
+            "f6758645-63c7-4799-af80-8b26a6dce339"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-08-24"
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d2cd3cf262c6decb94c7",
+      "name": "Sveriges Radio Finska",
+      "country": "SE",
+      "subdivision": null,
+      "languages": [
+        "fi",
+        "sv"
+      ],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "news",
+        "public radio",
+        "talk"
+      ],
+      "homepage": "https://www.sverigesradio.se/finska",
+      "favicon": "https://static-cdn.sr.se/images/226/adbad6dc-0609-4bd8-845a-6dec501eec11.jpg?preset=api-default-square",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:04:38Z",
+      "streams": [
+        {
+          "id": "aws_566ce8bc3caad5a251b1",
+          "stationId": "awb_d2cd3cf262c6decb94c7",
+          "name": "Sveriges Radio Finska",
+          "country": "SE",
+          "url": "https://ljud1-cdn.sr.se/lc/finska.m3u8",
+          "codec": "aac",
+          "bitrate": 37,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "703061d5-44ba-41e8-94a1-cf0542b38275"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:13:14Z"
         }
       ]
     },
@@ -6836,7 +7772,7 @@
             "SE:sveriges-radio-p1-2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T19:22:19Z"
+          "lastCheckedAt": "2026-12-31T06:33:51Z"
         }
       ]
     },
@@ -6863,7 +7799,7 @@
           "country": "SE",
           "url": "https://live1.sr.se/p2-aac-320",
           "codec": "aac",
-          "bitrate": 328,
+          "bitrate": 304,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -6873,7 +7809,7 @@
             "cae2195c-81d3-44de-874d-2bc6fe51afd5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:49:12Z"
+          "lastCheckedAt": "2026-12-30T10:58:26Z"
         }
       ]
     },
@@ -6967,7 +7903,7 @@
             "fc34869b-77f3-4483-87ad-813361bbbfd0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:28:29Z"
+          "lastCheckedAt": "2026-12-31T10:29:14Z"
         }
       ]
     },
@@ -7054,6 +7990,102 @@
       ]
     },
     {
+      "id": "awb_7fd02c1290fdf0327b4a",
+      "name": "Sveriges Radio P4 Göteborg",
+      "country": "SE",
+      "subdivision": "Västra Götalands län [SE-14]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "news",
+        "public"
+      ],
+      "tags": [
+        "göteborg",
+        "local news",
+        "news",
+        "p4",
+        "public radio",
+        "sr",
+        "sveriges radio"
+      ],
+      "homepage": "https://www.sverigesradio.se/nyheter/p4-goteborg",
+      "favicon": "https://static-cdn.sr.se/images/212/2bbff638-3464-4214-a7ba-9c1057cc116d.jpg?preset=api-default-square",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:44:34Z",
+      "streams": [
+        {
+          "id": "aws_6e3575a62521c746fcc7",
+          "stationId": "awb_7fd02c1290fdf0327b4a",
+          "name": "Sveriges Radio P4 Göteborg",
+          "country": "SE",
+          "url": "https://live1.sr.se/p4gbg-aac-320",
+          "codec": "aac",
+          "bitrate": 296,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e1201210-6840-4f90-88bf-de73457fa934"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d026537453aec238513e",
+      "name": "Sveriges Radio P4 Gotland",
+      "country": "SE",
+      "subdivision": "Gotlands län [SE-09]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "news",
+        "public"
+      ],
+      "tags": [
+        "gotland",
+        "local news",
+        "news",
+        "p4",
+        "public radio",
+        "sr",
+        "sveriges radio"
+      ],
+      "homepage": "https://www.sverigesradio.se/nyheter/p4-gotland",
+      "favicon": "https://static-cdn.sr.se/images/205/54ac17b7-08a7-4a84-bd1a-ed0915e9f3d2.jpg?preset=api-default-square",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:44:43Z",
+      "streams": [
+        {
+          "id": "aws_dce307c9dd9a2d7daa85",
+          "stationId": "awb_d026537453aec238513e",
+          "name": "Sveriges Radio P4 Gotland",
+          "country": "SE",
+          "url": "https://live1.sr.se/p4gotl-aac-320",
+          "codec": "aac",
+          "bitrate": 312,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "06edb122-6619-4e18-8be0-661d82b4f907"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    },
+    {
       "id": "awb_7719a8d0e740fa121eba",
       "name": "Sveriges Radio P4 Jönköping",
       "country": "SE",
@@ -7091,7 +8123,7 @@
             "a9ae5ea4-eb6b-48d9-bee2-1b5237bde6a6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:31:10Z"
+          "lastCheckedAt": "2026-12-30T12:24:03Z"
         }
       ]
     },
@@ -7132,7 +8164,199 @@
             "SE:sveriges-radio-p4-malmohus"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:01:59Z"
+          "lastCheckedAt": "2026-12-31T06:08:17Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_24b0acf40710d130762e",
+      "name": "Sveriges Radio P4 Örebro",
+      "country": "SE",
+      "subdivision": "Örebro län [SE-18]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "news",
+        "public"
+      ],
+      "tags": [
+        "local news",
+        "news",
+        "p4",
+        "public radio",
+        "sr",
+        "sveriges radio",
+        "örebro"
+      ],
+      "homepage": "https://www.sverigesradio.se/nyheter/p4-orebro",
+      "favicon": "https://static-cdn.sr.se/images/221/7f948535-c7b7-4ee0-9ac2-1af3ee7eeccc.jpg?preset=api-default-square",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:44:37Z",
+      "streams": [
+        {
+          "id": "aws_29ec6a979c4a2c045768",
+          "stationId": "awb_24b0acf40710d130762e",
+          "name": "Sveriges Radio P4 Örebro",
+          "country": "SE",
+          "url": "https://live1.sr.se/p4oreb-aac-320",
+          "codec": "aac",
+          "bitrate": 312,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "045134c2-cbb1-4821-9b34-591ec9336a42"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_83ce7bab50ac3d88e014",
+      "name": "Sveriges Radio P4 Östergötland",
+      "country": "SE",
+      "subdivision": "Östergötlands län [SE-05]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "news",
+        "public"
+      ],
+      "tags": [
+        "local news",
+        "news",
+        "p4",
+        "public radio",
+        "sr",
+        "sveriges radio",
+        "östergötland"
+      ],
+      "homepage": "https://www.sverigesradio.se/nyheter/p4-ostergotland",
+      "favicon": "https://static-cdn.sr.se/images/222/4b47c890-d0ab-42ef-a011-9e0540be8ff0.jpg?preset=api-default-square",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:44:36Z",
+      "streams": [
+        {
+          "id": "aws_72ac3074a9ff331f07aa",
+          "stationId": "awb_83ce7bab50ac3d88e014",
+          "name": "Sveriges Radio P4 Östergötland",
+          "country": "SE",
+          "url": "https://live1.sr.se/p4ostg-aac-320",
+          "codec": "aac",
+          "bitrate": 312,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7d165ab1-70a9-44a5-87f5-aa4408c521f6"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_66d9a41f2cd17bc8d1cf",
+      "name": "Sveriges Radio P4 Skaraborg",
+      "country": "SE",
+      "subdivision": "Västra Götalands län [SE-14]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "news",
+        "public"
+      ],
+      "tags": [
+        "local news",
+        "news",
+        "p4",
+        "public radio",
+        "skaraborg",
+        "sr",
+        "sveriges radio"
+      ],
+      "homepage": "https://www.sverigesradio.se/nyheter/p4-skaraborg",
+      "favicon": "https://static-cdn.sr.se/images/208/a78b1009-7795-4f73-9ff0-49cf725ddec0.jpg?preset=api-default-square",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:44:41Z",
+      "streams": [
+        {
+          "id": "aws_ec43ca22ceae0323c9b4",
+          "stationId": "awb_66d9a41f2cd17bc8d1cf",
+          "name": "Sveriges Radio P4 Skaraborg",
+          "country": "SE",
+          "url": "https://live1.sr.se/p4skbg-aac-320",
+          "codec": "aac",
+          "bitrate": 312,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d3f1acfd-562e-4b1d-8b1f-876404907584"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6872a75bc040880b9a80",
+      "name": "Sveriges Radio P4 Sörmland",
+      "country": "SE",
+      "subdivision": "Södermanlands län [SE-04]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "news",
+        "public"
+      ],
+      "tags": [
+        "local news",
+        "news",
+        "p4",
+        "public radio",
+        "sr",
+        "sveriges radio",
+        "sörmland"
+      ],
+      "homepage": "https://www.sverigesradio.se/nyheter/p4-sormland",
+      "favicon": "https://static-cdn.sr.se/images/202/96186ca9-b91c-4518-9edb-1122b4253730.jpg?preset=api-default-square",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:44:39Z",
+      "streams": [
+        {
+          "id": "aws_d5c27a96e141b939ae38",
+          "stationId": "awb_6872a75bc040880b9a80",
+          "name": "Sveriges Radio P4 Sörmland",
+          "country": "SE",
+          "url": "https://live1.sr.se/p4sorm-aac-320",
+          "codec": "aac",
+          "bitrate": 288,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ddd2821f-fc73-459b-b52e-43a9e73a8761"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
         }
       ]
     },
@@ -7171,7 +8395,7 @@
             "ac551e97-29fe-4eb2-979f-7438ad647d15"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:52:24Z"
+          "lastCheckedAt": "2026-12-31T05:32:18Z"
         }
       ]
     },
@@ -7198,7 +8422,7 @@
           "country": "SE",
           "url": "https://live1.sr.se/p4sth-mp3-96",
           "codec": "mp3",
-          "bitrate": 172,
+          "bitrate": 156,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -7208,7 +8432,7 @@
             "6053b56a-42dc-4b1c-a13d-386540feeaad"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:42:13Z"
+          "lastCheckedAt": "2026-12-31T07:19:40Z"
         }
       ]
     },
@@ -7247,7 +8471,93 @@
             "612cfe3c-17a2-4b00-9a91-aee4dfbaa5ec"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T14:46:24Z"
+          "lastCheckedAt": "2026-12-30T19:26:39Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_59e81e333da32d57b583",
+      "name": "Sveriges Radio Sápmi (Sameradion)",
+      "country": "SE",
+      "subdivision": null,
+      "languages": [
+        "se",
+        "sv"
+      ],
+      "categories": [
+        "news",
+        "public"
+      ],
+      "tags": [
+        "news",
+        "public radio",
+        "sameradion",
+        "sami",
+        "sr",
+        "sveriges radio",
+        "sápmi"
+      ],
+      "homepage": "https://www.sverigesradio.se/sameradion",
+      "favicon": "https://static-cdn.sr.se/images/224/d069fd81-53e8-499c-afd3-6d58fe567e51.jpg?preset=api-default-square",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:44:46Z",
+      "streams": [
+        {
+          "id": "aws_646da7c29db49e4aa166",
+          "stationId": "awb_59e81e333da32d57b583",
+          "name": "Sveriges Radio Sápmi (Sameradion)",
+          "country": "SE",
+          "url": "https://live1.sr.se/sameradion-aac-320",
+          "codec": "aac",
+          "bitrate": 312,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "cf22784a-031a-45d0-8b06-55980a5002fe"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_fe8457dc855d012643d3",
+      "name": "Sveriges Radion P4 Norbotten",
+      "country": "SE",
+      "subdivision": "Norrbottens län [SE-25]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://www.sverigesradio.se/nyheter/p4-norrbotten",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T14:16:31Z",
+      "streams": [
+        {
+          "id": "aws_eea6283336baeef1faa3",
+          "stationId": "awb_fe8457dc855d012643d3",
+          "name": "Sveriges Radion P4 Norbotten",
+          "country": "SE",
+          "url": "https://sverigesradio.se/topsy/direkt/srapi/209.mp3",
+          "codec": "mp3",
+          "bitrate": 144,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "728fd35f-7bdb-485d-9808-cd2a415d725c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T14:22:09Z"
         }
       ]
     },
@@ -7362,7 +8672,7 @@
             "93796aa3-298f-47cf-837b-0fb8d863a7cd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:05:00Z"
+          "lastCheckedAt": "2026-12-31T10:34:22Z"
         }
       ]
     },
@@ -7456,6 +8766,173 @@
       ]
     },
     {
+      "id": "awb_e4c18ad09b8c60aa8319",
+      "name": "Treby Country",
+      "country": "SE",
+      "subdivision": "Västra Götalands län [SE-14]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "country"
+      ],
+      "tags": [
+        "country",
+        "radio treby"
+      ],
+      "homepage": "https://www.radiotreby.se/country/",
+      "favicon": "https://www.radiotreby.se/country/apple-touch-icon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:45:08Z",
+      "streams": [
+        {
+          "id": "aws_91d3d9ab94bc8a39d97e",
+          "stationId": "awb_e4c18ad09b8c60aa8319",
+          "name": "Treby Country",
+          "country": "SE",
+          "url": "https://streaming.943.se/country",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0829fe9a-02d3-4f28-935e-fbe027be5c6d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b08fd639b8e674697845",
+      "name": "Treby Dansband",
+      "country": "SE",
+      "subdivision": "Västra Götalands län [SE-14]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [],
+      "tags": [
+        "dansband",
+        "radio treby"
+      ],
+      "homepage": "https://www.radiotreby.se/dansband/",
+      "favicon": "https://www.radiotreby.se/dansband/apple-touch-icon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:45:06Z",
+      "streams": [
+        {
+          "id": "aws_a54932d5060e702a8f24",
+          "stationId": "awb_b08fd639b8e674697845",
+          "name": "Treby Dansband",
+          "country": "SE",
+          "url": "https://streaming.943.se/db",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "9f756467-5422-4c5a-a867-b949b0209ce8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_285c7cdd967021b69ff8",
+      "name": "Treby Retro",
+      "country": "SE",
+      "subdivision": "Västra Götalands län [SE-14]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "oldies"
+      ],
+      "tags": [
+        "oldies",
+        "radio treby",
+        "retro"
+      ],
+      "homepage": "https://www.radiotreby.se/retro/",
+      "favicon": "https://www.radiotreby.se/retro/apple-touch-icon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:45:09Z",
+      "streams": [
+        {
+          "id": "aws_c093bff925383ed52d57",
+          "stationId": "awb_285c7cdd967021b69ff8",
+          "name": "Treby Retro",
+          "country": "SE",
+          "url": "https://streaming.943.se/retro",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6b442966-cd03-4308-8d2e-8807bc0f9a73"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_757e6d252e46137c0c64",
+      "name": "Treby Rock",
+      "country": "SE",
+      "subdivision": "Västra Götalands län [SE-14]",
+      "languages": [
+        "sv"
+      ],
+      "categories": [
+        "rock"
+      ],
+      "tags": [
+        "radio treby",
+        "rock"
+      ],
+      "homepage": "https://www.radiotreby.se/rock/",
+      "favicon": "https://www.radiotreby.se/rock/apple-touch-icon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:45:05Z",
+      "streams": [
+        {
+          "id": "aws_0e7033ac2f42869fd916",
+          "stationId": "awb_757e6d252e46137c0c64",
+          "name": "Treby Rock",
+          "country": "SE",
+          "url": "https://streaming.943.se/rockby",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ef876c67-11b7-48f2-96e2-1c7b18d9cc5d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    },
+    {
       "id": "awb_c0d9f6367e542c509f23",
       "name": "Trucknet",
       "country": "SE",
@@ -7525,7 +9002,7 @@
             "521e872a-90a8-4c82-a547-4326b30ee4b3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:09:30Z"
+          "lastCheckedAt": "2026-12-30T23:09:51Z"
         }
       ]
     },
@@ -7564,7 +9041,7 @@
             "56fcf934-18bd-4736-b7e8-7c3cea66d643"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T14:46:26Z"
+          "lastCheckedAt": "2026-12-30T22:54:33Z"
         }
       ]
     },
@@ -7603,7 +9080,7 @@
             "4cbdee82-5c7a-48f9-baf9-d00dc1941ad6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T14:46:24Z"
+          "lastCheckedAt": "2026-12-30T18:32:55Z"
         }
       ]
     },
@@ -7688,7 +9165,7 @@
             "SE:wolf-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:54:05Z"
+          "lastCheckedAt": "2026-12-31T10:29:14Z"
         }
       ]
     },
@@ -7746,83 +9223,7 @@
             "fe7677ae-c00f-46f8-a8e2-53202159f348"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:15:27Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_ae4bd8befd4fca07c09d",
-      "name": "SoundBox Hashnix",
-      "country": "US",
-      "subdivision": null,
-      "languages": [
-        "de",
-        "en",
-        "es",
-        "gsw",
-        "hi",
-        "ja",
-        "ml",
-        "ru",
-        "sv",
-        "ta",
-        "zh"
-      ],
-      "categories": [
-        "classical",
-        "community",
-        "electronic",
-        "jazz",
-        "pop",
-        "talk"
-      ],
-      "tags": [
-        "\"bob\"",
-        "classical",
-        "community radio",
-        "dance",
-        "dancehall",
-        "danseband",
-        "electronic",
-        "federal way",
-        "federated",
-        "indie",
-        "jazz",
-        "libertarian",
-        "most popular",
-        "no1",
-        "non-commercial",
-        "pop",
-        "radio comunitaria",
-        "social",
-        "soundbox",
-        "talk",
-        "variety"
-      ],
-      "homepage": "https://soundbox.hashnix.club/",
-      "favicon": "https://soundbox.hashnix.club/logo-ai2.png",
-      "type": "community",
-      "sourceCount": 1,
-      "updatedAt": "2026-12-24T13:53:33Z",
-      "streams": [
-        {
-          "id": "aws_5e05dbdfb4d21cce831d",
-          "stationId": "awb_ae4bd8befd4fca07c09d",
-          "name": "SoundBox Hashnix",
-          "country": "US",
-          "url": "https://soundbox.hashnix.club/radio.mp3",
-          "codec": "mp3",
-          "bitrate": 0,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "2413513c-48e3-43e6-a981-39a31d56f43f"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:18:05Z"
+          "lastCheckedAt": "2026-12-31T09:38:13Z"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "code": "kk",
-  "stationCount": 38,
+  "stationCount": 61,
   "stations": [
     {
       "id": "awb_45d7891f6356fff4f000",
@@ -198,7 +198,7 @@
             "ab941cdb-4901-47fc-b935-21dabe3a1995"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T19:21:40Z"
+          "lastCheckedAt": "2026-12-31T10:29:14Z"
         },
         {
           "id": "aws_87d27f6448ec33a2b9c8",
@@ -217,7 +217,7 @@
             "56cd172e-faa3-44d2-9f4d-a235c5ff8d1a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:58:50Z"
+          "lastCheckedAt": "2026-12-30T11:21:59Z"
         }
       ]
     },
@@ -265,7 +265,94 @@
             "KZ:beu"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:55:16Z"
+          "lastCheckedAt": "2026-12-31T10:44:38Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_92e8510bef1e790ae613",
+      "name": "1bol FM",
+      "country": "KZ",
+      "subdivision": null,
+      "languages": [
+        "kk"
+      ],
+      "categories": [
+        "sports",
+        "talk"
+      ],
+      "tags": [
+        "sports",
+        "talk"
+      ],
+      "homepage": "https://1bol.kz/",
+      "favicon": "https://1bol.kz/android-icon-512x512.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:23Z",
+      "streams": [
+        {
+          "id": "aws_dbcfa822a0fb27fef493",
+          "stationId": "awb_92e8510bef1e790ae613",
+          "name": "1bol FM",
+          "country": "KZ",
+          "url": "https://live.arnextech.kz/radio/1bol.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2c2f65d5-f441-410c-9ff2-fd44d4482250"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_5b531440ed2925b44349",
+      "name": "ALQA радиосы",
+      "country": "KZ",
+      "subdivision": null,
+      "languages": [
+        "kk"
+      ],
+      "categories": [
+        "religious",
+        "talk"
+      ],
+      "tags": [
+        "islam",
+        "religious",
+        "talk"
+      ],
+      "homepage": "https://alqaradio.kz/kk",
+      "favicon": "https://alqaradio.kz/static/icon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:25Z",
+      "streams": [
+        {
+          "id": "aws_0e154f15c15a105f50bb",
+          "stationId": "awb_5b531440ed2925b44349",
+          "name": "ALQA радиосы",
+          "country": "KZ",
+          "url": "https://alqaradio.kz/api/broadcast",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8c12d9a5-cb04-4d68-9e9c-f93aafc488d4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
         }
       ]
     },
@@ -309,7 +396,7 @@
             "dd1745e2-b8ee-46fb-b82b-2aae118e7ff4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:07:17Z"
+          "lastCheckedAt": "2026-12-31T04:31:06Z"
         }
       ]
     },
@@ -347,7 +434,390 @@
             "e5b9eb79-1569-4cda-b86d-605750ec707a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:40:23Z"
+          "lastCheckedAt": "2026-12-30T21:52:15Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_03700669235045beb72d",
+      "name": "Avtoradio Kazakhstan",
+      "country": "KZ",
+      "subdivision": null,
+      "languages": [
+        "kk",
+        "ru"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "hits",
+        "pop"
+      ],
+      "homepage": "https://avtoradio.kz/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T18:50:46Z",
+      "streams": [
+        {
+          "id": "aws_115417783b003b455f49",
+          "stationId": "awb_03700669235045beb72d",
+          "name": "Avtoradio Kazakhstan",
+          "country": "KZ",
+          "url": "http://178.88.167.62:8080/AVTORADIO_192",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6e28deee-d60e-4d87-88e9-937576397d13"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T18:58:11Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4c341244dabae392e204",
+      "name": "Chingizkhan FM",
+      "country": "KZ",
+      "subdivision": null,
+      "languages": [
+        "kk",
+        "ru"
+      ],
+      "categories": [
+        "talk"
+      ],
+      "tags": [
+        "culture",
+        "history",
+        "talk"
+      ],
+      "homepage": "https://chingizkhan.kz/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:25Z",
+      "streams": [
+        {
+          "id": "aws_080bb7f99d90e09ec183",
+          "stationId": "awb_4c341244dabae392e204",
+          "name": "Chingizkhan FM",
+          "country": "KZ",
+          "url": "https://chingizkhan.kz/proxy.php",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "98b474cf-8882-4f2a-9f9f-610e876aeee7"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_385e290ed7aa84e78647",
+      "name": "Darhan Radio - Balapan",
+      "country": "KZ",
+      "subdivision": "Almaty",
+      "languages": [
+        "kk"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "tags": [
+        "children"
+      ],
+      "homepage": "https://darhanradio.com/arnalar/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/darhan-balapan.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:34Z",
+      "streams": [
+        {
+          "id": "aws_43dc243486072b7f6e81",
+          "stationId": "awb_385e290ed7aa84e78647",
+          "name": "Darhan Radio - Balapan",
+          "country": "KZ",
+          "url": "https://stream.darhanradio.com/balapan",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2a348c8e-2ee9-4894-aaba-3aed31c8e5a5"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_73e928d240c24507f4d5",
+      "name": "Darhan Radio - Küy Waves",
+      "country": "KZ",
+      "subdivision": "Almaty",
+      "languages": [
+        "kk"
+      ],
+      "categories": [
+        "folk"
+      ],
+      "tags": [
+        "folk",
+        "instrumental",
+        "kazakh music",
+        "traditional"
+      ],
+      "homepage": "https://darhanradio.com/arnalar/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/darhan-kuy-waves.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:32Z",
+      "streams": [
+        {
+          "id": "aws_7d15af4edcedbb18591a",
+          "stationId": "awb_73e928d240c24507f4d5",
+          "name": "Darhan Radio - Küy Waves",
+          "country": "KZ",
+          "url": "https://stream.darhanradio.com/kuy-waves",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "18efaeba-bedc-4344-bbcf-df0c435b454f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_de3c7a12847e7cc8faa9",
+      "name": "Darhan Radio - Mahabbat FM",
+      "country": "KZ",
+      "subdivision": "Almaty",
+      "languages": [
+        "kk"
+      ],
+      "categories": [],
+      "tags": [
+        "kazakh music",
+        "love songs",
+        "romantic"
+      ],
+      "homepage": "https://darhanradio.com/arnalar/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/darhan-mahabbat-fm.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:28Z",
+      "streams": [
+        {
+          "id": "aws_006809b9a42124e8dc67",
+          "stationId": "awb_de3c7a12847e7cc8faa9",
+          "name": "Darhan Radio - Mahabbat FM",
+          "country": "KZ",
+          "url": "https://stream.darhanradio.com/mahhabat-fm",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "52fd8120-50dc-4881-a318-74fb236aed24"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_0c4c6be35ac81bc8c1ff",
+      "name": "Darhan Radio - Q-pop",
+      "country": "KZ",
+      "subdivision": "Almaty",
+      "languages": [
+        "kk"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "kazakh pop",
+        "pop",
+        "q-pop"
+      ],
+      "homepage": "https://darhanradio.com/arnalar/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/darhan-q-pop.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:28Z",
+      "streams": [
+        {
+          "id": "aws_2b915ae122e92c29e988",
+          "stationId": "awb_0c4c6be35ac81bc8c1ff",
+          "name": "Darhan Radio - Q-pop",
+          "country": "KZ",
+          "url": "https://stream.darhanradio.com/q-pop",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "55c596d6-396d-40ae-a58c-c03d5a98a7d7"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_1c4cf9978da5725af3a4",
+      "name": "Darhan Radio - Retro Archive",
+      "country": "KZ",
+      "subdivision": "Almaty",
+      "languages": [
+        "kk"
+      ],
+      "categories": [
+        "oldies"
+      ],
+      "tags": [
+        "kazakh music",
+        "oldies",
+        "retro"
+      ],
+      "homepage": "https://darhanradio.com/arnalar/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/darhan-retro-archive.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:30Z",
+      "streams": [
+        {
+          "id": "aws_60f66363b6e1542829c4",
+          "stationId": "awb_1c4cf9978da5725af3a4",
+          "name": "Darhan Radio - Retro Archive",
+          "country": "KZ",
+          "url": "https://stream.darhanradio.com/retro-archive",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4a0fd46a-7093-46f3-870b-fabd25311940"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4f1f901ff8fecc259ec3",
+      "name": "Darhan Radio - Toi Drive",
+      "country": "KZ",
+      "subdivision": "Almaty",
+      "languages": [
+        "kk"
+      ],
+      "categories": [],
+      "tags": [
+        "dance",
+        "kazakh music",
+        "party"
+      ],
+      "homepage": "https://darhanradio.com/arnalar/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/darhan-toi-drive.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:28Z",
+      "streams": [
+        {
+          "id": "aws_f36e4b65624d7118820d",
+          "stationId": "awb_4f1f901ff8fecc259ec3",
+          "name": "Darhan Radio - Toi Drive",
+          "country": "KZ",
+          "url": "https://stream.darhanradio.com/toi-drive",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "dca02a52-849f-4450-92d2-704271a9ae6d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6042f87cfedddd3a4c96",
+      "name": "Darhan Radio - Urban QZ",
+      "country": "KZ",
+      "subdivision": "Almaty",
+      "languages": [
+        "kk"
+      ],
+      "categories": [
+        "hip-hop"
+      ],
+      "tags": [
+        "hip hop",
+        "kazakh music",
+        "urban"
+      ],
+      "homepage": "https://darhanradio.com/arnalar/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/darhan-urban-qz.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:32Z",
+      "streams": [
+        {
+          "id": "aws_2ea63cb75e7ce4428ebb",
+          "stationId": "awb_6042f87cfedddd3a4c96",
+          "name": "Darhan Radio - Urban QZ",
+          "country": "KZ",
+          "url": "https://stream.darhanradio.com/urban-qz",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2018bb53-275c-4659-9a0a-77191b8f704c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
         }
       ]
     },
@@ -385,7 +855,94 @@
             "39e527e4-49c5-4174-9c0d-cf4993920501"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:19:17Z"
+          "lastCheckedAt": "2026-12-31T02:23:23Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c8de5bb67b680c160b43",
+      "name": "HIT FM Qazaqstan (Европа Плюс Казахстан)",
+      "country": "KZ",
+      "subdivision": null,
+      "languages": [
+        "kk",
+        "ru"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "hits",
+        "pop",
+        "top 40"
+      ],
+      "homepage": "https://www.instagram.com/hitfm.kz/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-qazaqstan.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:19Z",
+      "streams": [
+        {
+          "id": "aws_11cc3d25a78e7f2f52ab",
+          "stationId": "awb_c8de5bb67b680c160b43",
+          "name": "HIT FM Qazaqstan (Европа Плюс Казахстан)",
+          "country": "KZ",
+          "url": "https://hitfmreg.hostingradio.ru/qazaqstan.hitfm128.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7f1f97b2-e45d-4408-a096-42dde804fed8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f92033cb9a0766452277",
+      "name": "Jibek Joly Radio 101.4",
+      "country": "KZ",
+      "subdivision": "Astana",
+      "languages": [
+        "kk",
+        "ru"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "kazakh music",
+        "pop"
+      ],
+      "homepage": "https://jjfm.kz/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/jibek-joly-radio.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:22Z",
+      "streams": [
+        {
+          "id": "aws_2d64211b9b262455fac3",
+          "stationId": "awb_f92033cb9a0766452277",
+          "name": "Jibek Joly Radio 101.4",
+          "country": "KZ",
+          "url": "https://stream.qazcdn.net/ex6r514/D0Ik7bYj/index.m3u8",
+          "codec": "aac",
+          "bitrate": 200,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "142a7736-f80b-4674-bcc6-d7d3d88a8c0f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
         }
       ]
     },
@@ -461,6 +1018,113 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T04:35:50Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_1f9f2bd12f51f27da2ba",
+      "name": "Love Radio Kazakhstan",
+      "country": "KZ",
+      "subdivision": null,
+      "languages": [
+        "kk",
+        "ru"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "dance",
+        "hits",
+        "pop"
+      ],
+      "homepage": "https://loveradio.kz/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/love-radio-kz.png",
+      "type": null,
+      "sourceCount": 2,
+      "updatedAt": "2026-12-31T04:24:35Z",
+      "streams": [
+        {
+          "id": "aws_14d70462c5b9c0437d56",
+          "stationId": "awb_1f9f2bd12f51f27da2ba",
+          "name": "Love Radio (Kazakhstan)",
+          "country": "KZ",
+          "url": "http://stream.gakku.kz:8000/love128.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e9cfa373-4f6b-49a1-a7fe-5bbad0e14e34"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
+        },
+        {
+          "id": "aws_dba048b179c7843df5cc",
+          "stationId": "awb_1f9f2bd12f51f27da2ba",
+          "name": "Love Radio Kazakhstan",
+          "country": "KZ",
+          "url": "https://stream.gakku.tv:8443/love128.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "75437893-9527-4de8-902e-c04f08af2dfc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T21:57:25Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_5ebc3647dc16cdf523aa",
+      "name": "Mustafin FM",
+      "country": "KZ",
+      "subdivision": "Almaty",
+      "languages": [
+        "kk",
+        "ru"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "2000s",
+        "hits",
+        "pop"
+      ],
+      "homepage": "https://mustafin.fm/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/mustafin-fm.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:22Z",
+      "streams": [
+        {
+          "id": "aws_c0a2c7d521b6dbcb2b42",
+          "stationId": "awb_5ebc3647dc16cdf523aa",
+          "name": "Mustafin FM",
+          "country": "KZ",
+          "url": "https://mustafin.fm/stream",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "90b1e4ed-f8d0-4ed1-ba9d-71b3a14f1577"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
         }
       ]
     },
@@ -547,6 +1211,50 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T07:29:19Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_0c7dccab918ec8106642",
+      "name": "Orda FM",
+      "country": "KZ",
+      "subdivision": null,
+      "languages": [
+        "kk",
+        "ru"
+      ],
+      "categories": [
+        "news",
+        "pop"
+      ],
+      "tags": [
+        "news",
+        "pop"
+      ],
+      "homepage": "https://orda.fm/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/orda-fm.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:21Z",
+      "streams": [
+        {
+          "id": "aws_95ac57048ef96788d8f4",
+          "stationId": "awb_0c7dccab918ec8106642",
+          "name": "Orda FM",
+          "country": "KZ",
+          "url": "https://live.arnextech.kz/radio/orda.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0ee27086-3bda-4812-8d73-ef541c76b334"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
         }
       ]
     },
@@ -758,7 +1466,7 @@
             "9279155f-6e35-4435-a32e-3433d34ff8e6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:36:12Z"
+          "lastCheckedAt": "2026-12-31T05:57:58Z"
         }
       ]
     },
@@ -801,7 +1509,7 @@
             "12605daa-5785-44dc-bc3d-084bb4e0e872"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:44:00Z"
+          "lastCheckedAt": "2026-12-31T07:14:40Z"
         }
       ]
     },
@@ -883,6 +1591,48 @@
       ]
     },
     {
+      "id": "awb_8c1370c2a562bacd4816",
+      "name": "Tengri FM",
+      "country": "KZ",
+      "subdivision": null,
+      "languages": [
+        "kk",
+        "ru"
+      ],
+      "categories": [
+        "rock"
+      ],
+      "tags": [
+        "rock"
+      ],
+      "homepage": "http://tengrifm.kz/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/tengri-fm.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:37Z",
+      "streams": [
+        {
+          "id": "aws_d5443225405894e093c6",
+          "stationId": "awb_8c1370c2a562bacd4816",
+          "name": "Tengri FM",
+          "country": "KZ",
+          "url": "https://live.tn.kz/tengrifm",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5f612760-a04e-4f7a-b763-8ebabc14d770"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
+        }
+      ]
+    },
+    {
       "id": "awb_96b5b482878262c536ef",
       "name": "Zhulduz Radio",
       "country": "KZ",
@@ -922,7 +1672,7 @@
             "a0d11402-f9cd-487a-904f-cabc86924a8c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:14:40Z"
+          "lastCheckedAt": "2026-12-30T22:59:45Z"
         }
       ]
     },
@@ -960,7 +1710,7 @@
             "6753dc9f-2923-4c41-bf15-00d1cf854771"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:31:34Z"
+          "lastCheckedAt": "2026-12-31T00:41:24Z"
         }
       ]
     },
@@ -1006,7 +1756,7 @@
             "KZ:vashe"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:04:12Z"
+          "lastCheckedAt": "2026-12-31T01:42:32Z"
         }
       ]
     },
@@ -1048,7 +1798,7 @@
             "KZ:fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:20:06Z"
+          "lastCheckedAt": "2026-12-31T01:12:05Z"
         }
       ]
     },
@@ -1142,7 +1892,7 @@
             "KZ:mix"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:04:56Z"
+          "lastCheckedAt": "2026-12-30T22:33:05Z"
         }
       ]
     },
@@ -1193,7 +1943,93 @@
             "KZ:rock"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:14:46Z"
+          "lastCheckedAt": "2026-12-30T22:49:40Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_3d51a410260cdb43953c",
+      "name": "Жетісу радиосы 107.2",
+      "country": "KZ",
+      "subdivision": "Zhetisū oblysy",
+      "languages": [
+        "kk",
+        "ru"
+      ],
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "kazakh music",
+        "local radio",
+        "news"
+      ],
+      "homepage": "https://zhetysutv.kz/radio-kz/",
+      "favicon": "https://zhetysutv.kz/wp-content/uploads/fbrfg/apple-touch-icon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:23Z",
+      "streams": [
+        {
+          "id": "aws_f2382df58b8eb0076d2c",
+          "stationId": "awb_3d51a410260cdb43953c",
+          "name": "Жетісу радиосы 107.2",
+          "country": "KZ",
+          "url": "https://s0.radioheart.ru:8000/RH61383",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d3e94b8b-4731-4f4b-8191-4b0cf124d807"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_482eeaefb873a4654be5",
+      "name": "Жұлдыз FM",
+      "country": "KZ",
+      "subdivision": null,
+      "languages": [
+        "kk"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "kazakh music",
+        "pop"
+      ],
+      "homepage": "http://zhuldyzfm.kz/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/zhuldyz-fm.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:37Z",
+      "streams": [
+        {
+          "id": "aws_687342dc7b5e89b0068a",
+          "stationId": "awb_482eeaefb873a4654be5",
+          "name": "Жұлдыз FM",
+          "country": "KZ",
+          "url": "https://live.tn.kz/zhulduz",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "043f291f-115b-4a2f-b2b2-428c6c59fde2"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
         }
       ]
     },
@@ -1236,7 +2072,7 @@
             "dbcb9ca8-5c14-4fd4-977a-04bfe3c6ba4c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:36:22Z"
+          "lastCheckedAt": "2026-12-31T00:05:46Z"
         }
       ]
     },
@@ -1312,7 +2148,7 @@
             "616573f5-571b-479a-8c38-32d21ca06745"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:43:46Z"
+          "lastCheckedAt": "2026-12-31T07:19:44Z"
         }
       ]
     },
@@ -1355,6 +2191,50 @@
       ]
     },
     {
+      "id": "awb_83f2fd9158e56ee49ff4",
+      "name": "Радио Алау 100.7",
+      "country": "KZ",
+      "subdivision": "Kostanajskaja oblast'",
+      "languages": [
+        "kk",
+        "ru"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "hits",
+        "local radio",
+        "pop"
+      ],
+      "homepage": "https://alau.kz/radio/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/radio-alau.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:23Z",
+      "streams": [
+        {
+          "id": "aws_6b8e84c62f7390e651b7",
+          "stationId": "awb_83f2fd9158e56ee49ff4",
+          "name": "Радио Алау 100.7",
+          "country": "KZ",
+          "url": "https://usa16.fastcast4u.com/proxy/radal/stream",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5456b1b6-6d2d-4f35-97be-12aaadf99d70"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
+        }
+      ]
+    },
+    {
       "id": "awb_160961dc09720da1c194",
       "name": "Радио Дача",
       "country": "KZ",
@@ -1393,6 +2273,51 @@
       ]
     },
     {
+      "id": "awb_5ef3d5904b253d2dfd40",
+      "name": "Радио Дача (Казахстан)",
+      "country": "KZ",
+      "subdivision": null,
+      "languages": [
+        "kk",
+        "ru"
+      ],
+      "categories": [
+        "oldies",
+        "pop"
+      ],
+      "tags": [
+        "oldies",
+        "pop",
+        "russian pop"
+      ],
+      "homepage": "https://dachafm.kz/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/radio-dacha-kz.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:35Z",
+      "streams": [
+        {
+          "id": "aws_d0b6b2ebff18b6b17b4d",
+          "stationId": "awb_5ef3d5904b253d2dfd40",
+          "name": "Радио Дача (Казахстан)",
+          "country": "KZ",
+          "url": "http://stream.gakku.kz:8000/dacha",
+          "codec": "aac+",
+          "bitrate": 192,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "189eef02-8f17-40d1-b3ee-0fdc61872e3e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
+        }
+      ]
+    },
+    {
       "id": "awb_53ee2d7664f7d5f89776",
       "name": "Радио КН",
       "country": "KZ",
@@ -1426,7 +2351,7 @@
             "2e6a360a-f107-492f-83a0-96e1b9ea4963"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:15:27Z"
+          "lastCheckedAt": "2026-12-31T04:26:07Z"
         }
       ]
     },
@@ -1474,6 +2399,50 @@
       ]
     },
     {
+      "id": "awb_e97c027f3cc281039ec4",
+      "name": "Радио Тандем 104.7",
+      "country": "KZ",
+      "subdivision": "Aktjubinskaja oblast'",
+      "languages": [
+        "kk",
+        "ru"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "hits",
+        "local radio",
+        "pop"
+      ],
+      "homepage": "https://tandem.fm/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/radio-tandem.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:27Z",
+      "streams": [
+        {
+          "id": "aws_a14c8c475f9e4477ee08",
+          "stationId": "awb_e97c027f3cc281039ec4",
+          "name": "Радио Тандем 104.7",
+          "country": "KZ",
+          "url": "https://a13.asurahosting.com/listen/tandem_104.7_fm/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "df7ca277-5bac-45a9-8be4-8a93032c27c1"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
+        }
+      ]
+    },
+    {
       "id": "awb_eaf86c0528406aea4f7c",
       "name": "Ретро FM Казахстан",
       "country": "KZ",
@@ -1507,7 +2476,7 @@
             "7e7fcdd3-2113-407a-944a-f176308d1d21"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T18:10:45Z"
+          "lastCheckedAt": "2026-12-30T21:21:28Z"
         }
       ]
     },
@@ -1545,7 +2514,7 @@
             "3f0e10ed-9019-4873-bff4-41bdc9887b41"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:10:40Z"
+          "lastCheckedAt": "2026-12-31T09:53:38Z"
         }
       ]
     },
@@ -1584,6 +2553,48 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-29T23:53:24Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_7ba0e1d1ef59f2094cd8",
+      "name": "Той Думан",
+      "country": "KZ",
+      "subdivision": null,
+      "languages": [
+        "kk"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "kazakh music",
+        "pop"
+      ],
+      "homepage": "https://toiduman.kz/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/toi-duman.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:24:35Z",
+      "streams": [
+        {
+          "id": "aws_c4877846be1457bf1266",
+          "stationId": "awb_7ba0e1d1ef59f2094cd8",
+          "name": "Той Думан",
+          "country": "KZ",
+          "url": "http://stream.gakku.kz:8000/live.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0b7fbcf4-596a-4e44-a6f1-60baf243c8fe"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:31:02Z"
         }
       ]
     }

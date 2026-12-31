@@ -1,7 +1,7 @@
 {
   "code": "GL",
   "stationCount": 7,
-  "streamCount": 7,
+  "streamCount": 8,
   "stations": [
     {
       "id": "awb_04078853d02c6c937f52",
@@ -118,15 +118,22 @@
       "id": "awb_cd7da0fedfdf6380b087",
       "name": "Nanoq FM",
       "country": "GL",
-      "subdivision": null,
-      "languages": [],
+      "subdivision": "Kommuneqarfik Sermersooq",
+      "languages": [
+        "da",
+        "kl"
+      ],
       "categories": [],
-      "tags": [],
+      "tags": [
+        "bingo",
+        "local music",
+        "local radio"
+      ],
       "homepage": "https://nanoqmedia.gl/da/radio/",
       "favicon": "https://nanoqmedia.gl/apple-touch-icon.png",
       "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-14T22:54:03Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-31T02:24:28Z",
       "streams": [
         {
           "id": "aws_6ae32599eacebf3f6d76",
@@ -145,7 +152,26 @@
             "efd96088-62e3-4df5-a962-b9595ee7b6c9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:20:21Z"
+          "lastCheckedAt": "2026-12-30T20:39:52Z"
+        },
+        {
+          "id": "aws_070327eff04ad4f61602",
+          "stationId": "awb_cd7da0fedfdf6380b087",
+          "name": "Nanoq FM",
+          "country": "GL",
+          "url": "https://getnanoq.retro-radio.dk/Nanoq-TX-1",
+          "codec": "mp3",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6f8cd75b-b97f-481b-a194-9fec9deaee29"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
         }
       ]
     },

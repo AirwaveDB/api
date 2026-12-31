@@ -1,8 +1,45 @@
 {
   "code": "JE",
-  "stationCount": 2,
-  "streamCount": 2,
+  "stationCount": 3,
+  "streamCount": 3,
   "stations": [
+    {
+      "id": "awb_334ee49219f71d607546",
+      "name": "Bailiwick Radio",
+      "country": "JE",
+      "subdivision": null,
+      "languages": [
+        "en"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://www.bailiwickexpress.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T23:16:13Z",
+      "streams": [
+        {
+          "id": "aws_c54899d9dc5b269eafd2",
+          "stationId": "awb_334ee49219f71d607546",
+          "name": "Bailiwick Radio",
+          "country": "JE",
+          "url": "https://stream.aiir.com/ogyopoc5aryuv",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a3178f8c-c67a-479e-a91b-877c0265658e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T23:19:58Z"
+        }
+      ]
+    },
     {
       "id": "awb_3566ac08a6b707809c43",
       "name": "Channel 103",
@@ -40,7 +77,7 @@
             "42280119-54e3-48d4-ab57-05f766075827"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T19:43:13Z"
+          "lastCheckedAt": "2026-12-31T08:16:02Z"
         }
       ]
     },
@@ -80,7 +117,7 @@
             "781ab069-19e6-49dc-b676-d600051fb442"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:53:18Z"
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
         }
       ]
     }

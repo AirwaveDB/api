@@ -1,7 +1,7 @@
 {
   "code": "IS",
-  "stationCount": 41,
-  "streamCount": 41,
+  "stationCount": 54,
+  "streamCount": 59,
   "stations": [
     {
       "id": "awb_4a3744801f27c8cd3e5a",
@@ -36,7 +36,7 @@
             "d40aeae8-f055-4dde-b488-0c935067e5a4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:56:31Z"
+          "lastCheckedAt": "2026-12-30T20:44:53Z"
         }
       ]
     },
@@ -66,7 +66,7 @@
           "country": "IS",
           "url": "http://icecast.365net.is:8000/orb80s.aac",
           "codec": "aac+",
-          "bitrate": 131,
+          "bitrate": 129,
           "protocol": "http",
           "hls": false,
           "sources": [
@@ -76,7 +76,7 @@
             "961e9f13-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:19:10Z"
+          "lastCheckedAt": "2026-12-30T21:41:57Z"
         }
       ]
     },
@@ -142,7 +142,7 @@
           "country": "IS",
           "url": "https://icecast.visir.is/orb80s.aac",
           "codec": "aac+",
-          "bitrate": 131,
+          "bitrate": 129,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -152,7 +152,46 @@
             "a097072d-85eb-41a3-80ff-1775bb648457"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:07:07Z"
+          "lastCheckedAt": "2026-12-31T10:34:22Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_83669b310a03e19b4c1a",
+      "name": "80s Bylgjan",
+      "country": "IS",
+      "subdivision": "Höfuðborgarsvæði",
+      "languages": [
+        "is"
+      ],
+      "categories": [],
+      "tags": [
+        "1980s"
+      ],
+      "homepage": "https://vefutvarp.visir.is/80s/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/80s-bylgjan.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:30:41Z",
+      "streams": [
+        {
+          "id": "aws_5f0decc77352f1ab61eb",
+          "stationId": "awb_83669b310a03e19b4c1a",
+          "name": "80s Bylgjan",
+          "country": "IS",
+          "url": "https://live.visir.is/hls-radio/80s/playlist.m3u8",
+          "codec": "aac",
+          "bitrate": 152,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b2253320-4848-4495-9b2c-2b0192ba22da"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
         }
       ]
     },
@@ -226,7 +265,46 @@
             "ca3c392a-584a-4a71-b828-bfbe5b8e2d3b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:26:18Z"
+          "lastCheckedAt": "2026-12-31T08:57:01Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_aee92d309c202b1eb8a2",
+      "name": "Apparatið",
+      "country": "IS",
+      "subdivision": "Höfuðborgarsvæði",
+      "languages": [
+        "is"
+      ],
+      "categories": [],
+      "tags": [
+        "alternative"
+      ],
+      "homepage": "https://www.spilarinn.is/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/apparatid.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:30:38Z",
+      "streams": [
+        {
+          "id": "aws_179151db0051ec581e0a",
+          "stationId": "awb_aee92d309c202b1eb8a2",
+          "name": "Apparatið",
+          "country": "IS",
+          "url": "https://icecast.visir.is/orbApparatid.aac",
+          "codec": "aac+",
+          "bitrate": 129,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f6c2c42e-f1d3-4802-9de0-55cebef2133a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
         }
       ]
     },
@@ -270,6 +348,51 @@
       ]
     },
     {
+      "id": "awb_e5d5c0142c1024166b1c",
+      "name": "Bylgjan",
+      "country": "IS",
+      "subdivision": "Höfuðborgarsvæði",
+      "languages": [
+        "is"
+      ],
+      "categories": [
+        "news",
+        "pop",
+        "talk"
+      ],
+      "tags": [
+        "news",
+        "pop",
+        "talk"
+      ],
+      "homepage": "https://bylgjan.visir.is/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/bylgjan.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:30:28Z",
+      "streams": [
+        {
+          "id": "aws_05585ec9f3af798a47a3",
+          "stationId": "awb_e5d5c0142c1024166b1c",
+          "name": "Bylgjan",
+          "country": "IS",
+          "url": "https://icecast.visir.is/orbbylgjan.aac",
+          "codec": "aac+",
+          "bitrate": 129,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a1913a8a-21a2-41f1-87d7-70db2eb54654"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
+        }
+      ]
+    },
+    {
       "id": "awb_b3a99401b0293525112f",
       "name": "Bylgjan 98.9 Reykjavik",
       "country": "IS",
@@ -302,7 +425,7 @@
           "country": "IS",
           "url": "http://icecast.365net.is:8000/orbbylgjan.aac",
           "codec": "aac+",
-          "bitrate": 131,
+          "bitrate": 129,
           "protocol": "http",
           "hls": false,
           "sources": [
@@ -312,7 +435,7 @@
             "961d3ec2-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T19:51:19Z"
+          "lastCheckedAt": "2026-12-31T03:40:42Z"
         }
       ]
     },
@@ -320,7 +443,7 @@
       "id": "awb_8fd231d7cf21d9155b20",
       "name": "Country Bylgjan",
       "country": "IS",
-      "subdivision": null,
+      "subdivision": "Höfuðborgarsvæði",
       "languages": [
         "is"
       ],
@@ -333,8 +456,8 @@
       "homepage": "https://vefutvarp.visir.is/country/",
       "favicon": "https://www.visir.is/mi/cio/ad84742b-46c3-44e2-8ba5-9b1755e65677.png",
       "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T08:02:56Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-31T00:30:39Z",
       "streams": [
         {
           "id": "aws_8f326c94e7a4c65b5704",
@@ -354,6 +477,25 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T07:22:03Z"
+        },
+        {
+          "id": "aws_340361b92653d0e05913",
+          "stationId": "awb_8fd231d7cf21d9155b20",
+          "name": "Country Bylgjan",
+          "country": "IS",
+          "url": "https://icecast.visir.is/orbFmExtra.aac",
+          "codec": "aac+",
+          "bitrate": 129,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f0c5f552-e8f1-46b5-aa21-0103ce8af743"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
         }
       ]
     },
@@ -390,7 +532,7 @@
             "IS:flashback-60s"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:51:56Z"
+          "lastCheckedAt": "2026-12-31T01:37:29Z"
         }
       ]
     },
@@ -543,6 +685,49 @@
       ]
     },
     {
+      "id": "awb_335620a028e426b3f109",
+      "name": "FM Trölli",
+      "country": "IS",
+      "subdivision": "Norðurland eystra",
+      "languages": [
+        "is"
+      ],
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "adult contemporary",
+        "local radio",
+        "news"
+      ],
+      "homepage": "https://fmtrolli.is/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/fm-trolli.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:30:36Z",
+      "streams": [
+        {
+          "id": "aws_9d50d631dd64d0001059",
+          "stationId": "awb_335620a028e426b3f109",
+          "name": "FM Trölli",
+          "country": "IS",
+          "url": "https://hb.trolli.is/;",
+          "codec": "mp3",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a4712983-6214-4175-ba01-17457f1cd09f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
+        }
+      ]
+    },
+    {
       "id": "awb_7743cbfe15f3e4d94397",
       "name": "FM Xtra",
       "country": "IS",
@@ -580,6 +765,48 @@
       ]
     },
     {
+      "id": "awb_442dd229678377d51178",
+      "name": "FM957",
+      "country": "IS",
+      "subdivision": "Höfuðborgarsvæði",
+      "languages": [
+        "is"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "pop",
+        "top 40"
+      ],
+      "homepage": "https://fm957.visir.is/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/fm957.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:30:44Z",
+      "streams": [
+        {
+          "id": "aws_d10ec08f3a85a40d1272",
+          "stationId": "awb_442dd229678377d51178",
+          "name": "FM957",
+          "country": "IS",
+          "url": "https://icecast.visir.is/orbFm957.aac",
+          "codec": "aac+",
+          "bitrate": 129,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "1fea621e-ac17-4aa7-9a19-3cffd07469ae"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
+        }
+      ]
+    },
+    {
       "id": "awb_7617b9535e010ed6b350",
       "name": "FM957",
       "country": "IS",
@@ -602,7 +829,7 @@
           "country": "IS",
           "url": "https://live.visir.is/hls-radio/fm957/playlist.m3u8",
           "codec": "aac",
-          "bitrate": 151,
+          "bitrate": 152,
           "protocol": "https",
           "hls": true,
           "sources": [
@@ -612,7 +839,7 @@
             "2d508523-5f16-4b6d-be58-e2302828f1c8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:55:59Z"
+          "lastCheckedAt": "2026-12-31T05:12:00Z"
         }
       ]
     },
@@ -658,6 +885,50 @@
       ]
     },
     {
+      "id": "awb_4fd207db848d5305629c",
+      "name": "Gull Bylgjan",
+      "country": "IS",
+      "subdivision": "Höfuðborgarsvæði",
+      "languages": [
+        "is"
+      ],
+      "categories": [
+        "oldies"
+      ],
+      "tags": [
+        "1960s",
+        "1970s",
+        "1980s",
+        "oldies"
+      ],
+      "homepage": "https://vefutvarp.visir.is/gullbylgjan/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/gull-bylgjan.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:30:35Z",
+      "streams": [
+        {
+          "id": "aws_33b326076378e5733e8d",
+          "stationId": "awb_4fd207db848d5305629c",
+          "name": "Gull Bylgjan",
+          "country": "IS",
+          "url": "https://icecast.visir.is/orbGullBylgjan.aac",
+          "codec": "aac+",
+          "bitrate": 129,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e830d6a9-a679-453f-9b28-0fb5717f9fda"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
+        }
+      ]
+    },
+    {
       "id": "awb_5659336e80015b697954",
       "name": "Gull Bylgjan 90.9 Reykjavik",
       "country": "IS",
@@ -686,7 +957,7 @@
           "country": "IS",
           "url": "http://icecast.365net.is:8000/orbGullBylgjan.aac",
           "codec": "aac+",
-          "bitrate": 130,
+          "bitrate": 129,
           "protocol": "http",
           "hls": false,
           "sources": [
@@ -696,7 +967,46 @@
             "961a98e2-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:36:27Z"
+          "lastCheckedAt": "2026-12-31T10:49:48Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_81ed558649c4f04edd0a",
+      "name": "Íslenska Bylgjan",
+      "country": "IS",
+      "subdivision": "Höfuðborgarsvæði",
+      "languages": [
+        "is"
+      ],
+      "categories": [],
+      "tags": [
+        "icelandic music"
+      ],
+      "homepage": "https://vefutvarp.visir.is/islenska/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/islenska-bylgjan.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:30:45Z",
+      "streams": [
+        {
+          "id": "aws_ccdf9fd538c717a36c0b",
+          "stationId": "awb_81ed558649c4f04edd0a",
+          "name": "Íslenska Bylgjan",
+          "country": "IS",
+          "url": "https://live.visir.is/hls-radio/islenska/playlist.m3u8",
+          "codec": "aac",
+          "bitrate": 152,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "341777cb-c5ef-4fc7-8a97-b4ed9c670739"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
         }
       ]
     },
@@ -723,7 +1033,7 @@
           "country": "IS",
           "url": "https://live.visir.is/hls-radio/fmx/playlist.m3u8",
           "codec": "aac",
-          "bitrate": 150,
+          "bitrate": 151,
           "protocol": "https",
           "hls": true,
           "sources": [
@@ -733,7 +1043,7 @@
             "93da3cd7-349d-4dee-8bdf-078f65eebe28"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:05:38Z"
+          "lastCheckedAt": "2026-12-31T10:39:29Z"
         }
       ]
     },
@@ -812,6 +1122,90 @@
       ]
     },
     {
+      "id": "awb_2ffd4212401606c1ebbe",
+      "name": "KissFM Xtra",
+      "country": "IS",
+      "subdivision": "Höfuðborgarsvæði",
+      "languages": [
+        "is"
+      ],
+      "categories": [
+        "electronic",
+        "hip-hop"
+      ],
+      "tags": [
+        "deep house",
+        "drum and bass",
+        "hip hop",
+        "techno"
+      ],
+      "homepage": "https://www.spilarinn.is/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/kissfm-xtra.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:30:27Z",
+      "streams": [
+        {
+          "id": "aws_0804f461ce824dd7298a",
+          "stationId": "awb_2ffd4212401606c1ebbe",
+          "name": "KissFM Xtra",
+          "country": "IS",
+          "url": "https://ice-11.spilarinn.is/fmxtra",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "83017bb5-92f8-4e13-9586-f5e2bc1c1dc2"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4087c8386aa6263fb06a",
+      "name": "Létt Bylgjan",
+      "country": "IS",
+      "subdivision": "Höfuðborgarsvæði",
+      "languages": [
+        "is"
+      ],
+      "categories": [],
+      "tags": [
+        "easy listening"
+      ],
+      "homepage": "https://vefutvarp.visir.is/lettbylgjan/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/lett-bylgjan.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:30:42Z",
+      "streams": [
+        {
+          "id": "aws_5a8c16488f9ab3dd124d",
+          "stationId": "awb_4087c8386aa6263fb06a",
+          "name": "Létt Bylgjan",
+          "country": "IS",
+          "url": "https://live.visir.is/hls-radio/lettbylgjan/playlist.m3u8",
+          "codec": "aac",
+          "bitrate": 109,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "947eb657-addf-4ef9-8ce2-664ae091e4dd"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
+        }
+      ]
+    },
+    {
       "id": "awb_9d246823d715a24fc1e7",
       "name": "Létt Bylgjan",
       "country": "IS",
@@ -874,7 +1268,7 @@
           "country": "IS",
           "url": "https://icecast.visir.is/orbLettBylgjan.aac",
           "codec": "aac+",
-          "bitrate": 98,
+          "bitrate": 97,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -884,7 +1278,49 @@
             "251f4b4e-575f-484a-8bab-47e3135d2e5c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:13:57Z"
+          "lastCheckedAt": "2026-12-31T01:32:32Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f9a83f3d174395f6bcb5",
+      "name": "Lindin",
+      "country": "IS",
+      "subdivision": "Höfuðborgarsvæði",
+      "languages": [
+        "is"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "christian",
+        "religious"
+      ],
+      "homepage": "https://lindin.is/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/lindin.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:30:22Z",
+      "streams": [
+        {
+          "id": "aws_49fb93ebd913221520a2",
+          "stationId": "awb_f9a83f3d174395f6bcb5",
+          "name": "Lindin",
+          "country": "IS",
+          "url": "https://ice-11.spilarinn.is/zlindin",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6ff3dbae-eeb7-4eba-93f0-4de1ac39a065"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
         }
       ]
     },
@@ -1004,7 +1440,7 @@
             "af6b8259-8e68-48fe-9ee9-5060cba3e1bb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T14:46:24Z"
+          "lastCheckedAt": "2026-12-30T20:09:27Z"
         }
       ]
     },
@@ -1115,7 +1551,7 @@
             "c7162b90-39e6-45c8-ac30-4901a48f5dc2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T16:54:41Z"
+          "lastCheckedAt": "2026-12-31T07:55:23Z"
         }
       ]
     },
@@ -1162,7 +1598,7 @@
             "IS:retro"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:46:12Z"
+          "lastCheckedAt": "2026-12-31T00:41:20Z"
         }
       ]
     },
@@ -1206,14 +1642,25 @@
       "name": "Rúv Rás 1",
       "country": "IS",
       "subdivision": "Reykjavíkurborg",
-      "languages": [],
-      "categories": [],
-      "tags": [],
+      "languages": [
+        "is"
+      ],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "culture",
+        "news",
+        "public radio",
+        "talk"
+      ],
       "homepage": "https://www.ruv.is/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-12-13T10:42:33Z",
+      "favicon": "https://www.celsoazevedo.com/files/2026/ruv-ras-1.png",
+      "type": "public",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-31T00:30:30Z",
       "streams": [
         {
           "id": "aws_4970aae6f797052868ea",
@@ -1233,6 +1680,25 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T05:03:30Z"
+        },
+        {
+          "id": "aws_e8ac3d9abbaa705b7b69",
+          "stationId": "awb_e6c948d444eefed4b11d",
+          "name": "RÚV Rás 1",
+          "country": "IS",
+          "url": "https://ice-11.spilarinn.is/truv1",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b0a87484-5152-47e8-8f66-44d5576a7dfa"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
         }
       ]
     },
@@ -1240,20 +1706,24 @@
       "id": "awb_7deb5ec6121962d02290",
       "name": "RÚV Rás 2",
       "country": "IS",
-      "subdivision": null,
-      "languages": [],
+      "subdivision": "Höfuðborgarsvæði",
+      "languages": [
+        "is"
+      ],
       "categories": [
-        "news"
+        "news",
+        "public"
       ],
       "tags": [
         "culture",
-        "news"
+        "news",
+        "public radio"
       ],
       "homepage": "https://www.ruv.is/ras2",
       "favicon": "https://ruv.is/favicon-32x32.png",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-06-12T23:23:02Z",
+      "type": "public",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-31T00:30:31Z",
       "streams": [
         {
           "id": "aws_893d42bd7898fcab9d77",
@@ -1273,6 +1743,68 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T05:08:49Z"
+        },
+        {
+          "id": "aws_18e8456071a3a4534cf5",
+          "stationId": "awb_7deb5ec6121962d02290",
+          "name": "RÚV Rás 2",
+          "country": "IS",
+          "url": "https://ice-11.spilarinn.is/truv2",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e2f92cd6-992d-42a7-b76a-70fa89965535"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6840247fab560204e3bb",
+      "name": "RÚV Rondó",
+      "country": "IS",
+      "subdivision": "Höfuðborgarsvæði",
+      "languages": [
+        "is"
+      ],
+      "categories": [
+        "classical",
+        "public"
+      ],
+      "tags": [
+        "classical",
+        "public radio"
+      ],
+      "homepage": "https://www.ruv.is/utvarp",
+      "favicon": "https://www.celsoazevedo.com/files/2026/ruv-rondo.png",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:30:47Z",
+      "streams": [
+        {
+          "id": "aws_e71f343ef5dd082da944",
+          "stationId": "awb_6840247fab560204e3bb",
+          "name": "RÚV Rondó",
+          "country": "IS",
+          "url": "https://ice-11.spilarinn.is/xrondo",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "01581bec-35ae-4b1d-a6b2-7a04fda04f9b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
         }
       ]
     },
@@ -1314,6 +1846,52 @@
       ]
     },
     {
+      "id": "awb_d9cf99464a0c3941320c",
+      "name": "Samstöðin",
+      "country": "IS",
+      "subdivision": "Höfuðborgarsvæði",
+      "languages": [
+        "is"
+      ],
+      "categories": [
+        "community",
+        "news",
+        "talk"
+      ],
+      "tags": [
+        "community radio",
+        "news",
+        "politics",
+        "talk"
+      ],
+      "homepage": "https://samstodin.is/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/samstodin.png",
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:30:25Z",
+      "streams": [
+        {
+          "id": "aws_bee81297c147549ec0f6",
+          "stationId": "awb_d9cf99464a0c3941320c",
+          "name": "Samstöðin",
+          "country": "IS",
+          "url": "https://ice-11.spilarinn.is/samstodin",
+          "codec": "mp3",
+          "bitrate": 152,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d8ba8ab6-da21-403b-aa8d-1a6664b5d71d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
+        }
+      ]
+    },
+    {
       "id": "awb_f5bc95c9e169ed236014",
       "name": "Seyðisfjörður Community Radio",
       "country": "IS",
@@ -1344,7 +1922,47 @@
             "26312cb9-40de-4fa8-bb23-20a742e94d7b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:32:58Z"
+          "lastCheckedAt": "2026-12-31T06:49:14Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f28102b33364e7fd0f5d",
+      "name": "Suðurland FM",
+      "country": "IS",
+      "subdivision": "Suðurland",
+      "languages": [
+        "is"
+      ],
+      "categories": [],
+      "tags": [
+        "easy listening",
+        "local radio"
+      ],
+      "homepage": "https://www.sudurlandfm.is/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/sudurland-fm.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:30:24Z",
+      "streams": [
+        {
+          "id": "aws_32ffeb61d827c19a90e5",
+          "stationId": "awb_f28102b33364e7fd0f5d",
+          "name": "Suðurland FM",
+          "country": "IS",
+          "url": "https://ice-11.spilarinn.is/tsudurlandfm",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "48b6c4b3-262b-46dd-968d-25af73d3559f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
         }
       ]
     },
@@ -1387,7 +2005,7 @@
             "9624075b-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:22:03Z"
+          "lastCheckedAt": "2026-12-31T08:31:23Z"
         }
       ]
     },
@@ -1395,7 +2013,7 @@
       "id": "awb_5ad86e21e449cd17421b",
       "name": "Útvarp Boðun",
       "country": "IS",
-      "subdivision": null,
+      "subdivision": "Höfuðborgarsvæði",
       "languages": [
         "is"
       ],
@@ -1403,13 +2021,14 @@
         "religious"
       ],
       "tags": [
-        "christian"
+        "christian",
+        "religious"
       ],
       "homepage": "https://bodun.is/",
-      "favicon": null,
+      "favicon": "https://www.celsoazevedo.com/files/2026/utvarp-bodun.png",
       "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-12-01T13:18:11Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-31T00:30:49Z",
       "streams": [
         {
           "id": "aws_61e457fd08640f6a88f1",
@@ -1429,6 +2048,25 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T09:35:57Z"
+        },
+        {
+          "id": "aws_6357b8ccb057c72e2323",
+          "stationId": "awb_5ad86e21e449cd17421b",
+          "name": "Útvarp Boðun",
+          "country": "IS",
+          "url": "https://ice-11.spilarinn.is/tbodun",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "3ddf483e-2230-4bd5-8345-a173b06c07fd"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
         }
       ]
     },
@@ -1474,7 +2112,7 @@
             "IS:utvarp-saga"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:57:02Z"
+          "lastCheckedAt": "2026-12-31T06:03:06Z"
         }
       ]
     },
@@ -1568,7 +2206,7 @@
       "id": "awb_abd7d1fd79f0032a9189",
       "name": "X977",
       "country": "IS",
-      "subdivision": null,
+      "subdivision": "Höfuðborgarsvæði",
       "languages": [
         "is"
       ],
@@ -1580,10 +2218,10 @@
         "rock"
       ],
       "homepage": "http://x977.visir.is/",
-      "favicon": null,
+      "favicon": "https://www.celsoazevedo.com/files/2026/x977.png",
       "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-12-13T13:39:02Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-31T00:30:33Z",
       "streams": [
         {
           "id": "aws_41fa4fb53dabb5fdbc84",
@@ -1603,6 +2241,25 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-29T23:15:09Z"
+        },
+        {
+          "id": "aws_e410b0faa1a953f87c63",
+          "stationId": "awb_abd7d1fd79f0032a9189",
+          "name": "X977",
+          "country": "IS",
+          "url": "https://icecast.visir.is/orbXid.aac",
+          "codec": "aac+",
+          "bitrate": 129,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "44cbc984-96c7-49e6-acf1-962655522409"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
         }
       ]
     }

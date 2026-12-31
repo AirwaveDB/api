@@ -1,7 +1,50 @@
 {
   "code": "ps",
-  "stationCount": 1,
+  "stationCount": 2,
   "stations": [
+    {
+      "id": "awb_b1e37f40216bae9ec3f1",
+      "name": "Salam Watandar",
+      "country": "AF",
+      "subdivision": null,
+      "languages": [
+        "prs",
+        "ps"
+      ],
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "culture",
+        "news"
+      ],
+      "homepage": "https://swn.af/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T18:08:06Z",
+      "streams": [
+        {
+          "id": "aws_7be1e380fa83c2a8659f",
+          "stationId": "awb_b1e37f40216bae9ec3f1",
+          "name": "Salam Watandar",
+          "country": "AF",
+          "url": "http://s10.myradiostream.com:12238/stream",
+          "codec": "aac+",
+          "bitrate": 48,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d9379867-5445-463c-8765-a8efa7cdcbe4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T18:17:49Z"
+        }
+      ]
+    },
     {
       "id": "awb_a537a91446e94e6ed55e",
       "name": "Translation of the Quran in Pashto",
@@ -43,7 +86,7 @@
             "6f0667ee-3744-4ed3-be43-6c0286b2e237"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:36:34Z"
+          "lastCheckedAt": "2026-12-31T06:13:20Z"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "code": "ro",
-  "stationCount": 433,
+  "stationCount": 455,
   "stations": [
     {
       "id": "awb_c8d75318f4d57a1be98c",
@@ -44,7 +44,7 @@
             "8863977c-6c4c-4398-9eab-8da32f93fc0a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:27:21Z"
+          "lastCheckedAt": "2026-12-30T21:26:37Z"
         }
       ]
     },
@@ -90,7 +90,7 @@
             "8c814c3f-c173-41fa-ac52-eefbb7a7cb64"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:03:30Z"
+          "lastCheckedAt": "2026-12-31T10:49:48Z"
         }
       ]
     },
@@ -162,7 +162,7 @@
             "edafa6ca-e7e7-4132-8bb6-e1f906ba69ec"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:28:32Z"
+          "lastCheckedAt": "2026-12-30T23:55:37Z"
         }
       ]
     },
@@ -330,7 +330,7 @@
             "607d536a-2540-4613-aff9-730c98a0f94f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:13:53Z"
+          "lastCheckedAt": "2026-12-30T21:16:18Z"
         }
       ]
     },
@@ -495,7 +495,51 @@
             "8a880290-9fcf-11e8-a767-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:53:24Z"
+          "lastCheckedAt": "2026-12-30T22:54:44Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_7a97e43a3692c49291a6",
+      "name": "Aquarelle FM 90.7",
+      "country": "MD",
+      "subdivision": "Chișinău",
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "1980s",
+        "1990s",
+        "hits",
+        "pop"
+      ],
+      "homepage": "https://www.aquarellefm.md/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/aquarelle-fm.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:25:25Z",
+      "streams": [
+        {
+          "id": "aws_46f8a393418421e0de0c",
+          "stationId": "awb_7a97e43a3692c49291a6",
+          "name": "Aquarelle FM 90.7",
+          "country": "MD",
+          "url": "https://www.radio.md/stream/aquarellefm",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "35241973-c5f6-4eb5-a4a2-183865164fa6"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
         }
       ]
     },
@@ -533,7 +577,7 @@
             "7b3fa232-5f07-4582-af53-8f171e9aac2e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:11:49Z"
+          "lastCheckedAt": "2026-12-31T03:20:13Z"
         }
       ]
     },
@@ -581,7 +625,104 @@
             "b8cc0b5b-8425-4735-bdcc-c72c7935c84d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T21:52:28Z"
+          "lastCheckedAt": "2026-12-31T10:08:46Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b391cf93339bf1ff77ca",
+      "name": "Dance FM Moldova (256 kbps)",
+      "country": "MD",
+      "subdivision": "Chișinău",
+      "languages": [
+        "ro",
+        "ru"
+      ],
+      "categories": [
+        "electronic",
+        "pop"
+      ],
+      "tags": [
+        "dance",
+        "electronic",
+        "house",
+        "pop"
+      ],
+      "homepage": "https://dancefm.md/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/dance-fm-moldova.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:25:17Z",
+      "streams": [
+        {
+          "id": "aws_d377cda1d76cd248d6d9",
+          "stationId": "awb_b391cf93339bf1ff77ca",
+          "name": "Dance FM Moldova (256 kbps)",
+          "country": "MD",
+          "url": "https://stream.mmgmoldova.md:8443/dfm",
+          "codec": "aac",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c71e23bf-f2af-432c-ae23-985c704b7e00"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_16a1a3e9101c475ee062",
+      "name": "DANCE FOR LIFE RADIO",
+      "country": "MD",
+      "subdivision": "Bălți",
+      "languages": [
+        "en",
+        "ro",
+        "ru"
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "tags": [
+        "afro house",
+        "dance",
+        "deep house",
+        "electronic",
+        "eurodance",
+        "melodic house",
+        "progressive house",
+        "techno",
+        "trance"
+      ],
+      "homepage": "https://dflradio.com/",
+      "favicon": "https://dflradio.com/ios/icon-192.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T11:34:23Z",
+      "streams": [
+        {
+          "id": "aws_cdca2cc384bd186cdf1b",
+          "stationId": "awb_16a1a3e9101c475ee062",
+          "name": "DANCE FOR LIFE RADIO",
+          "country": "MD",
+          "url": "https://radio.dflradio.com/listen/dflradio/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a49969a0-8d3a-4694-9371-80c3a4e30cfd"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T11:44:17Z"
         }
       ]
     },
@@ -618,45 +759,48 @@
             "978c9832-a05e-11e8-a9f3-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:19:10Z"
+          "lastCheckedAt": "2026-12-31T06:08:17Z"
         }
       ]
     },
     {
-      "id": "awb_b0cf8f6a7d556c277ee4",
-      "name": "Europa Plus Moldova",
+      "id": "awb_075364ac52e4dd47cc81",
+      "name": "HIT FM Carla's Dreams",
       "country": "MD",
-      "subdivision": null,
+      "subdivision": "Chișinău",
       "languages": [
-        "ro",
-        "ru"
+        "ro"
       ],
-      "categories": [],
-      "tags": [],
-      "homepage": null,
-      "favicon": "https://ui-avatars.com/api/?name=Europa+Plus+Moldova&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "pop"
+      ],
+      "homepage": "https://hitfm.md/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-carlas-dreams.jpg",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-25T19:56:37Z",
+      "updatedAt": "2026-12-31T02:24:21Z",
       "streams": [
         {
-          "id": "aws_91f5072ed9bebebbe795",
-          "stationId": "awb_b0cf8f6a7d556c277ee4",
-          "name": "Europa Plus Moldova",
+          "id": "aws_97d36ce4156bd45e1dae",
+          "stationId": "awb_075364ac52e4dd47cc81",
+          "name": "HIT FM Carla's Dreams",
           "country": "MD",
-          "url": "http://217.26.167.180:8081/broadwave.mp3",
-          "codec": "mp3",
-          "bitrate": 0,
-          "protocol": "http",
+          "url": "https://radio3.dixi.md/listen/carlas_dreams/carlas_dreams.aac",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
           "hls": false,
           "sources": [
             "radio-browser"
           ],
           "sourceIds": [
-            "a0a7036a-521c-44d4-bb9b-7ca219d5f361"
+            "1aff227d-c54a-4b69-b45c-14ef3725bb50"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:14:06Z"
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
         }
       ]
     },
@@ -751,7 +895,91 @@
             "MD:hit-fm-eurovision-hits"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:15:07Z"
+          "lastCheckedAt": "2026-12-31T07:14:40Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_cf9d62f9a658b7cbfb72",
+      "name": "HIT FM Inna",
+      "country": "MD",
+      "subdivision": "Chișinău",
+      "languages": [
+        "en",
+        "ro"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "dance",
+        "pop"
+      ],
+      "homepage": "https://hitfm.md/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-inna.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:24:24Z",
+      "streams": [
+        {
+          "id": "aws_88a155ef2c95630863e5",
+          "stationId": "awb_cf9d62f9a658b7cbfb72",
+          "name": "HIT FM Inna",
+          "country": "MD",
+          "url": "https://radio3.dixi.md/listen/hit_fm_inna_playlists/Inna_playlsit.aac",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "acf2145d-5449-4c0f-983e-7e6c55da1286"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_db472313f6cd9111647d",
+      "name": "HIT FM Irina Rimes",
+      "country": "MD",
+      "subdivision": "Chișinău",
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "pop"
+      ],
+      "homepage": "https://hitfm.md/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-irina-rimes.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:24:25Z",
+      "streams": [
+        {
+          "id": "aws_a4d2511d187a1e7958c5",
+          "stationId": "awb_db472313f6cd9111647d",
+          "name": "HIT FM Irina Rimes",
+          "country": "MD",
+          "url": "https://radio4.dixi.md/listen/hit_fm_irina/irina_rimes.acc",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "bb2863aa-cdf1-47a7-8655-cd7e56411c91"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
         }
       ]
     },
@@ -847,7 +1075,7 @@
             "MD:jurnal-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:00:08Z"
+          "lastCheckedAt": "2026-12-31T05:11:55Z"
         }
       ]
     },
@@ -933,7 +1161,7 @@
             "960ef757-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:25:26Z"
+          "lastCheckedAt": "2026-12-31T04:31:06Z"
         }
       ]
     },
@@ -1014,6 +1242,47 @@
       ]
     },
     {
+      "id": "awb_513f44089cd731dfc3bd",
+      "name": "Loznik Muzică Populară",
+      "country": "MD",
+      "subdivision": null,
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "folk"
+      ],
+      "tags": [
+        "folk"
+      ],
+      "homepage": "https://loznik.club/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/loznik-muzica-populara.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:25:08Z",
+      "streams": [
+        {
+          "id": "aws_3198b946485cb4c6f9e0",
+          "stationId": "awb_513f44089cd731dfc3bd",
+          "name": "Loznik Muzică Populară",
+          "country": "MD",
+          "url": "https://sdn-1.loznik.club:8010/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "23acf6c5-f341-46e3-baf1-0bf167ccb1c9"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
+        }
+      ]
+    },
+    {
       "id": "awb_f8f147aa9d8f655cd8b1",
       "name": "Master Class FM",
       "country": "MD",
@@ -1047,7 +1316,7 @@
             "24476277-9bab-42dc-bb19-f1e715d5e2f8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:58:24Z"
+          "lastCheckedAt": "2026-12-30T21:52:15Z"
         }
       ]
     },
@@ -1139,6 +1408,135 @@
       ]
     },
     {
+      "id": "awb_2be87341e7b92a6abd0f",
+      "name": "PRO DJ Radio (Moldova)",
+      "country": "MD",
+      "subdivision": null,
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "electronic",
+        "pop"
+      ],
+      "tags": [
+        "dance",
+        "house",
+        "pop"
+      ],
+      "homepage": "https://www.prodjradio.net/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/pro-dj-radio-moldova.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:25:22Z",
+      "streams": [
+        {
+          "id": "aws_9c6f0072db15b639f988",
+          "stationId": "awb_2be87341e7b92a6abd0f",
+          "name": "PRO DJ Radio (Moldova)",
+          "country": "MD",
+          "url": "https://live.prodjradio.net/320",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "40383e04-c1c0-4002-955b-f54ea457c446"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_82915402c5387b791cc0",
+      "name": "PRO DJ Radio (Moldova) FLAC",
+      "country": "MD",
+      "subdivision": null,
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "electronic",
+        "pop"
+      ],
+      "tags": [
+        "dance",
+        "house",
+        "pop"
+      ],
+      "homepage": "https://www.prodjradio.net/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/pro-dj-radio-moldova.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:25:26Z",
+      "streams": [
+        {
+          "id": "aws_068cab0a0da03f02459d",
+          "stationId": "awb_82915402c5387b791cc0",
+          "name": "PRO DJ Radio (Moldova) FLAC",
+          "country": "MD",
+          "url": "https://live.prodjradio.net/flac",
+          "codec": "ogg",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d7806f26-78da-4208-b1e2-3a09ad132939"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_a9f86654ae3e285b21cb",
+      "name": "Radio 7 Moldova",
+      "country": "MD",
+      "subdivision": "Chișinău",
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "pop"
+      ],
+      "homepage": "https://radio7.md/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/radio-7-moldova.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:25:21Z",
+      "streams": [
+        {
+          "id": "aws_3f485d503bd7afc1e727",
+          "stationId": "awb_a9f86654ae3e285b21cb",
+          "name": "Radio 7 Moldova",
+          "country": "MD",
+          "url": "https://stream-radio7.stagegridsystems.com/stream/mountr7.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "afef7160-dec8-4ec6-8c03-efe4f55f296c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
+        }
+      ]
+    },
+    {
       "id": "awb_4c56128c6bd60231486f",
       "name": "Radio Ai Noștri",
       "country": "MD",
@@ -1179,7 +1577,51 @@
             "MD:radio-ai-nostri"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:25:37Z"
+          "lastCheckedAt": "2026-12-31T10:08:46Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_c1f01ca38e53498140d0",
+      "name": "Radio Bomba (Moldova)",
+      "country": "MD",
+      "subdivision": "Chișinău",
+      "languages": [
+        "ro",
+        "ru"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "dance",
+        "hits",
+        "pop"
+      ],
+      "homepage": "https://radio.bomba.md/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/radio-bomba-moldova.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:24:56Z",
+      "streams": [
+        {
+          "id": "aws_deb099261154e4adc739",
+          "stationId": "awb_c1f01ca38e53498140d0",
+          "name": "Radio Bomba (Moldova)",
+          "country": "MD",
+          "url": "https://c42.radioboss.fm:8062/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "502c0a7c-f9eb-43fc-825b-d5f0097c3ecb"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
         }
       ]
     },
@@ -1270,7 +1712,7 @@
             "f9aa87c1-a788-4c69-b9df-1c0beb36d293"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T21:48:40Z"
+          "lastCheckedAt": "2026-12-31T01:12:00Z"
         }
       ]
     },
@@ -1309,6 +1751,48 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-29T23:10:06Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6aebdf875fb0fb2cb3e8",
+      "name": "Radio Micul Samaritean",
+      "country": "MD",
+      "subdivision": "Chișinău",
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "christian",
+        "religious"
+      ],
+      "homepage": "https://www.miculsamaritean.com/",
+      "favicon": "https://cdn.prod.website-files.com/644ace91c2af7875460d59a2/644ae6a6c50f7e2f54840ca6_63cbcf528de9f28541328879_5d015be32bca93ba0977cf8a_Webp.net-resizeimage__2_-removebg-preview.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:25:01Z",
+      "streams": [
+        {
+          "id": "aws_3ed97306621267abbaa7",
+          "stationId": "awb_6aebdf875fb0fb2cb3e8",
+          "name": "Radio Micul Samaritean",
+          "country": "MD",
+          "url": "https://online.miculsamaritean.com:8000/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "73c1d8c3-5a77-437f-9871-61d5e58d9bd8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
         }
       ]
     },
@@ -1353,7 +1837,7 @@
             "5170a1f4-d481-4ff0-b13d-b267efb87fb7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:35:50Z"
+          "lastCheckedAt": "2026-12-31T08:15:57Z"
         },
         {
           "id": "aws_b27730f16672a3fc1e64",
@@ -1509,7 +1993,50 @@
             "d7014431-ab51-48c2-9899-2fdc47f01224"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T19:11:08Z"
+          "lastCheckedAt": "2026-12-31T01:27:22Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6bfadc2d780ba4e234f6",
+      "name": "Radio Moldova Tineret (320 kbps)",
+      "country": "MD",
+      "subdivision": "Chișinău",
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "news",
+        "pop"
+      ],
+      "tags": [
+        "news",
+        "pop"
+      ],
+      "homepage": "https://radiomoldova.md/tineret",
+      "favicon": "https://www.celsoazevedo.com/files/2026/radio-moldova-tineret.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:25:19Z",
+      "streams": [
+        {
+          "id": "aws_86984dd24ede09f1aca1",
+          "stationId": "awb_6bfadc2d780ba4e234f6",
+          "name": "Radio Moldova Tineret (320 kbps)",
+          "country": "MD",
+          "url": "http://radiolive.trm.md:8000/RC-Tineret",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7bad2bb0-be0b-41bd-b0bb-14e421e3919a"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
         }
       ]
     },
@@ -1677,7 +2204,53 @@
             "92b99738-5c8f-4450-9f19-c8f0ca235559"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:13:57Z"
+          "lastCheckedAt": "2026-12-31T09:27:57Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ab800fb4b386bb216558",
+      "name": "Radio Record Moldova (192 kbps)",
+      "country": "MD",
+      "subdivision": "Chișinău",
+      "languages": [
+        "ro",
+        "ru"
+      ],
+      "categories": [
+        "electronic",
+        "pop"
+      ],
+      "tags": [
+        "dance",
+        "electronic",
+        "house",
+        "top 40"
+      ],
+      "homepage": "https://radiorecord.md/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/radio-record-moldova.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:25:18Z",
+      "streams": [
+        {
+          "id": "aws_603b66e24475934ebead",
+          "stationId": "awb_ab800fb4b386bb216558",
+          "name": "Radio Record Moldova (192 kbps)",
+          "country": "MD",
+          "url": "https://air.radiorecord.md/recordmdhd",
+          "codec": "aac",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "59c3fd38-c1ae-4f5b-ae6f-30abb0589d9e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
         }
       ]
     },
@@ -1758,7 +2331,7 @@
             "a0f05b13-78ec-4c77-8076-9cb35b5045e9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:38:09Z"
+          "lastCheckedAt": "2026-12-31T03:35:34Z"
         }
       ]
     },
@@ -1796,7 +2369,7 @@
             "4d732469-00de-40b1-90bb-9321a49c3169"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:35:53Z"
+          "lastCheckedAt": "2026-12-31T00:00:41Z"
         }
       ]
     },
@@ -1925,7 +2498,136 @@
             "MD:radio-roks-moldova"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:17:25Z"
+          "lastCheckedAt": "2026-12-31T01:06:58Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_9241fa43d1bc377ded9f",
+      "name": "Radio Studentus 99.0 FM",
+      "country": "MD",
+      "subdivision": "Chișinău",
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "hits",
+        "pop",
+        "top 40"
+      ],
+      "homepage": "https://radio.studentus.md/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/radio-studentus.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:25:23Z",
+      "streams": [
+        {
+          "id": "aws_9b3df4e62bbcf6393a0d",
+          "stationId": "awb_9241fa43d1bc377ded9f",
+          "name": "Radio Studentus 99.0 FM",
+          "country": "MD",
+          "url": "https://rlive.studentus.md/live",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "bf1c4a52-8ec2-4841-b6c4-bf89fad7cc06"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_91fc5116de8c107802fc",
+      "name": "Radio Vocea Speranței (Moldova)",
+      "country": "MD",
+      "subdivision": "Chișinău",
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "adventist",
+        "christian",
+        "religious"
+      ],
+      "homepage": "https://rvs.md/",
+      "favicon": "https://rvs.md/wp-content/uploads/2023/05/vocea_s_icon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:25:00Z",
+      "streams": [
+        {
+          "id": "aws_1892fa9915237dd9a58b",
+          "stationId": "awb_91fc5116de8c107802fc",
+          "name": "Radio Vocea Speranței (Moldova)",
+          "country": "MD",
+          "url": "https://air.rvs.md:8443/rvsmoldova",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "037b6981-1e18-44d1-8b12-955ac45c0fc5"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_98534d875e35f9e5ae2c",
+      "name": "Radio Vocea Speranței (Moldova) (320 kbps)",
+      "country": "MD",
+      "subdivision": "Chișinău",
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "adventist",
+        "christian",
+        "religious"
+      ],
+      "homepage": "https://rvs.md/",
+      "favicon": "https://rvs.md/wp-content/uploads/2023/05/vocea_s_icon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:25:28Z",
+      "streams": [
+        {
+          "id": "aws_b4ba83eb10b3e980575a",
+          "stationId": "awb_98534d875e35f9e5ae2c",
+          "name": "Radio Vocea Speranței (Moldova) (320 kbps)",
+          "country": "MD",
+          "url": "https://air.rvs.md:8443/rvs_mp3",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "07120834-32df-4fc5-a9fd-1b3bae10ed6b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
         }
       ]
     },
@@ -1972,7 +2674,7 @@
             "MD:radio-zum-1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:25:54Z"
+          "lastCheckedAt": "2026-12-30T20:50:02Z"
         }
       ]
     },
@@ -2018,7 +2720,7 @@
             "ad013d77-cdf0-42b0-ae73-a5c12347237b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:04:01Z"
+          "lastCheckedAt": "2026-12-30T23:19:54Z"
         }
       ]
     },
@@ -2064,7 +2766,7 @@
             "MD:radio-zum4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:14:06Z"
+          "lastCheckedAt": "2026-12-31T09:07:17Z"
         }
       ]
     },
@@ -2107,6 +2809,47 @@
       ]
     },
     {
+      "id": "awb_8ea63e4db3a28a4a16f2",
+      "name": "RECORD 00'S",
+      "country": "MD",
+      "subdivision": "Chișinău",
+      "languages": [
+        "ro",
+        "ru"
+      ],
+      "categories": [],
+      "tags": [
+        "2000s",
+        "dance"
+      ],
+      "homepage": "https://radiorecord.md/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/radio-record-moldova.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:25:11Z",
+      "streams": [
+        {
+          "id": "aws_ae928273600cdbeff806",
+          "stationId": "awb_8ea63e4db3a28a4a16f2",
+          "name": "RECORD 00'S",
+          "country": "MD",
+          "url": "https://air.radiorecord.md/2000.aacp",
+          "codec": "aac",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "abd9b711-73e9-49b8-bda0-457f80648ece"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
+        }
+      ]
+    },
+    {
       "id": "awb_f3e55b7553638a453e10",
       "name": "RECORD 80'S",
       "country": "MD",
@@ -2140,7 +2883,7 @@
             "001595fb-1fc9-428d-8d1b-2d02146778dc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:25:23Z"
+          "lastCheckedAt": "2026-12-31T07:14:40Z"
         }
       ]
     },
@@ -2304,7 +3047,7 @@
             "c63563c8-edc3-4bb5-9962-63375bb4d6ad"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:32:19Z"
+          "lastCheckedAt": "2026-12-30T20:34:44Z"
         }
       ]
     },
@@ -2501,7 +3244,7 @@
             "99e72877-1318-4375-8c4a-ddbdafe0e53c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:42:55Z"
+          "lastCheckedAt": "2026-12-31T09:27:53Z"
         }
       ]
     },
@@ -2588,7 +3331,7 @@
             "f0ca8aff-861f-497c-a1d1-4a82bb4471ac"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:45:45Z"
+          "lastCheckedAt": "2026-12-31T02:03:02Z"
         }
       ]
     },
@@ -2646,7 +3389,7 @@
             "d3d46ce1-6c76-40e3-9133-b646f4b9b1f6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:43:47Z"
+          "lastCheckedAt": "2026-12-31T06:13:25Z"
         }
       ]
     },
@@ -2732,7 +3475,7 @@
             "6b640433-b72e-4eae-aa2d-f1ee19a9374d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:05:47Z"
+          "lastCheckedAt": "2026-12-31T04:46:16Z"
         }
       ]
     },
@@ -2855,7 +3598,7 @@
             "add3a8cc-0653-435f-9d24-2381f2f77390"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:26:17Z"
+          "lastCheckedAt": "2026-12-31T05:32:22Z"
         }
       ]
     },
@@ -2946,7 +3689,7 @@
             "293d21ea-edc2-464e-8d80-0cb160878cec"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:05:08Z"
+          "lastCheckedAt": "2026-12-31T01:47:38Z"
         }
       ]
     },
@@ -2986,7 +3729,7 @@
             "960e8eb0-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:34:02Z"
+          "lastCheckedAt": "2026-12-31T05:17:00Z"
         },
         {
           "id": "aws_7ce1b796cbc167932b3a",
@@ -3050,7 +3793,7 @@
             "RO:aripi-spre-cer-popular"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:36:30Z"
+          "lastCheckedAt": "2026-12-30T21:52:15Z"
         }
       ]
     },
@@ -3132,7 +3875,7 @@
             "cf3d7568-c023-432b-a408-aedc77c1b9a8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:31:43Z"
+          "lastCheckedAt": "2026-12-30T20:19:39Z"
         }
       ]
     },
@@ -3169,7 +3912,7 @@
             "d6e2a04e-e495-4f64-9679-2f9f8e66ce32"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:31:43Z"
+          "lastCheckedAt": "2026-12-31T07:09:35Z"
         }
       ]
     },
@@ -3268,7 +4011,7 @@
             "a3bf114c-c001-4c43-9665-1748d3df0938"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:50:35Z"
+          "lastCheckedAt": "2026-12-31T06:18:33Z"
         }
       ]
     },
@@ -3435,6 +4178,48 @@
       ]
     },
     {
+      "id": "awb_e541d18659053921118d",
+      "name": "City FM Sibiu",
+      "country": "RO",
+      "subdivision": null,
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "dance",
+        "top 40"
+      ],
+      "homepage": "https://city-fm.ro/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:18:52Z",
+      "streams": [
+        {
+          "id": "aws_70ff7c9b2f452c4838ef",
+          "stationId": "awb_e541d18659053921118d",
+          "name": "City FM Sibiu",
+          "country": "RO",
+          "url": "http://mediasfm.eushells.ro:8082/;stream.nsv",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "aa17e484-8af5-4d9b-bf2a-f096f7518817"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:26:06Z"
+        }
+      ]
+    },
+    {
       "id": "awb_23622a898468e200c203",
       "name": "City Rádió",
       "country": "RO",
@@ -3512,7 +4297,7 @@
             "5ccb8965-888a-440e-8892-21b4656dbac7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:29:10Z"
+          "lastCheckedAt": "2026-12-31T08:46:41Z"
         }
       ]
     },
@@ -3557,7 +4342,7 @@
             "214f3da4-7795-491e-b5e7-91a18b18d089"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:57:22Z"
+          "lastCheckedAt": "2026-12-31T10:49:48Z"
         }
       ]
     },
@@ -3606,7 +4391,7 @@
             "RO:cozy-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:31:43Z"
+          "lastCheckedAt": "2026-12-31T06:03:06Z"
         }
       ]
     },
@@ -3655,7 +4440,7 @@
             "RO:cross-one-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:14:05Z"
+          "lastCheckedAt": "2026-12-30T22:07:45Z"
         }
       ]
     },
@@ -3694,7 +4479,7 @@
             "da7c8174-3e94-4fa7-966a-cf9907a4b0d1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:31:02Z"
+          "lastCheckedAt": "2026-12-31T05:11:55Z"
         }
       ]
     },
@@ -3733,7 +4518,7 @@
             "960e6f4f-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:42:01Z"
+          "lastCheckedAt": "2026-12-31T05:47:46Z"
         }
       ]
     },
@@ -3898,7 +4683,7 @@
             "84780997-2781-48f2-a816-8044288fbb34"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:33:41Z"
+          "lastCheckedAt": "2026-12-31T04:41:10Z"
         }
       ]
     },
@@ -3935,7 +4720,7 @@
             "a4f3cb9d-5a47-418b-a30d-a2d56b720242"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:56:58Z"
+          "lastCheckedAt": "2026-12-31T11:05:06Z"
         }
       ]
     },
@@ -4065,7 +4850,7 @@
             "RO:dj-radio-romania"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:07:09Z"
+          "lastCheckedAt": "2026-12-31T06:03:06Z"
         }
       ]
     },
@@ -4223,7 +5008,7 @@
             "e20147c1-6652-41f2-b8eb-23a13067df92"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:10:37Z"
+          "lastCheckedAt": "2026-12-31T05:12:00Z"
         }
       ]
     },
@@ -4271,7 +5056,7 @@
             "RO:enjoy-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:31:23Z"
+          "lastCheckedAt": "2026-12-31T10:34:17Z"
         }
       ]
     },
@@ -4308,7 +5093,7 @@
             "6d3fb571-67c8-4a37-9ecc-aefbe6018588"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:38:53Z"
+          "lastCheckedAt": "2026-12-31T09:27:53Z"
         }
       ]
     },
@@ -4397,7 +5182,7 @@
             "cc4b0cff-9485-401c-842d-b610387780e8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:16:47Z"
+          "lastCheckedAt": "2026-12-31T07:35:00Z"
         }
       ]
     },
@@ -4555,7 +5340,7 @@
             "01099254-9e92-43a6-90e0-abe51bedcb34"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T14:51:24Z"
+          "lastCheckedAt": "2026-12-31T10:54:57Z"
         }
       ]
     },
@@ -4599,6 +5384,48 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T04:40:57Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_5ae64d7db6d83fd2f9d4",
+      "name": "EV Smart Radio",
+      "country": "RO",
+      "subdivision": "Satu Mare",
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "dance",
+        "pop"
+      ],
+      "homepage": "https://evsmartupgrade.ro/radio/",
+      "favicon": "https://evsmartupgrade.ro/radio/assets/ev-smart-radio-logo-electric.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T08:05:05Z",
+      "streams": [
+        {
+          "id": "aws_859964f779009f75dad1",
+          "stationId": "awb_5ae64d7db6d83fd2f9d4",
+          "name": "EV Smart Radio",
+          "country": "RO",
+          "url": "https://sonic2-rbx.cloud-center.ro:8022/stream",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "098f055e-4d4e-4771-a9cb-9261fd22d56e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T08:10:55Z"
         }
       ]
     },
@@ -4648,7 +5475,7 @@
             "RO:eveniment-fm-sibiu-103-2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:16:59Z"
+          "lastCheckedAt": "2026-12-31T03:45:48Z"
         }
       ]
     },
@@ -4858,7 +5685,7 @@
             "222698e2-3b3e-4a44-a7a6-48a50c2689d5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:28:57Z"
+          "lastCheckedAt": "2026-12-31T03:55:54Z"
         }
       ]
     },
@@ -4938,7 +5765,7 @@
             "b9e50bc5-5de1-4b28-ada0-4ca094d13434"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:23:46Z"
+          "lastCheckedAt": "2026-12-30T21:16:18Z"
         }
       ]
     },
@@ -4985,7 +5812,7 @@
             "5bf1b4f7-7469-4ded-bfe5-b9f9cc7bad1a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:53:41Z"
+          "lastCheckedAt": "2026-12-30T22:02:36Z"
         }
       ]
     },
@@ -5031,7 +5858,7 @@
             "ea974436-a1db-4928-88c8-4b37b5fb44de"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:50:35Z"
+          "lastCheckedAt": "2026-12-31T04:31:06Z"
         }
       ]
     },
@@ -5161,7 +5988,7 @@
             "77444b43-7e7a-4026-8f17-71d6b5a19d25"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:04:33Z"
+          "lastCheckedAt": "2026-12-30T18:05:13Z"
         }
       ]
     },
@@ -5246,7 +6073,7 @@
             "c67d443c-73d3-4985-bde4-7542f328d174"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:14:06Z"
+          "lastCheckedAt": "2026-12-31T05:32:22Z"
         }
       ]
     },
@@ -5297,7 +6124,7 @@
             "RO:getarum-radio"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T15:55:30Z"
+          "lastCheckedAt": "2026-12-31T10:49:48Z"
         }
       ]
     },
@@ -5511,7 +6338,7 @@
             "d0ec5977-79b2-4423-b348-3bbdc11b9533"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:02:56Z"
+          "lastCheckedAt": "2026-12-30T22:33:05Z"
         }
       ]
     },
@@ -5548,7 +6375,7 @@
             "bdcc383b-77ff-4de7-ba3c-a85bf268ca62"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:16:11Z"
+          "lastCheckedAt": "2026-12-31T01:27:22Z"
         }
       ]
     },
@@ -5589,7 +6416,7 @@
             "b2e0db8e-c82c-417d-a78d-f23dc86125fd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:19:44Z"
+          "lastCheckedAt": "2026-12-31T07:14:40Z"
         }
       ]
     },
@@ -5667,7 +6494,7 @@
             "a0f4d2c1-b39a-4062-8c71-26482548900c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:33:06Z"
+          "lastCheckedAt": "2026-12-31T04:56:30Z"
         },
         {
           "id": "aws_43d7958adc071e8d3b98",
@@ -5766,7 +6593,7 @@
             "52e0e97e-307e-4654-9b06-13a20e1a72b8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:03:04Z"
+          "lastCheckedAt": "2026-12-30T21:57:25Z"
         }
       ]
     },
@@ -5809,7 +6636,7 @@
             "RO:kiss-fm-ro"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T21:41:22Z"
+          "lastCheckedAt": "2026-12-30T20:56:14Z"
         }
       ]
     },
@@ -5896,7 +6723,7 @@
             "ac374ffc-407d-4448-af2d-193a2c708430"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:48:24Z"
+          "lastCheckedAt": "2026-12-31T01:01:55Z"
         }
       ]
     },
@@ -5933,7 +6760,7 @@
             "eac07293-c67d-11e8-a498-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:09:22Z"
+          "lastCheckedAt": "2026-12-31T09:38:13Z"
         }
       ]
     },
@@ -6019,7 +6846,7 @@
             "b1769b54-d186-455c-b71f-0c339f8f004f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:05:08Z"
+          "lastCheckedAt": "2026-12-31T06:08:17Z"
         },
         {
           "id": "aws_9e84a7396b6cfed6f4b2",
@@ -6038,7 +6865,7 @@
             "2f26ddb0-70e5-49b4-b328-c03e6d5dfbfd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:04:33Z"
+          "lastCheckedAt": "2026-12-31T08:21:04Z"
         }
       ]
     },
@@ -6128,7 +6955,7 @@
             "c8cc96b1-918a-4a4f-8e0e-573f253196b0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:03:18Z"
+          "lastCheckedAt": "2026-12-30T21:21:28Z"
         }
       ]
     },
@@ -6202,7 +7029,7 @@
             "1881f753-bd73-48da-b371-fdbbb0851f2e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:15:11Z"
+          "lastCheckedAt": "2026-12-31T06:59:27Z"
         }
       ]
     },
@@ -6282,7 +7109,7 @@
             "29fb0aed-5f0c-4ea0-8bc0-14f456594a75"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:13:57Z"
+          "lastCheckedAt": "2026-12-30T21:31:47Z"
         }
       ]
     },
@@ -6325,7 +7152,7 @@
             "da2706a1-8aa7-46f4-907f-aee51b56dfad"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:41:00Z"
+          "lastCheckedAt": "2026-12-31T10:34:22Z"
         }
       ]
     },
@@ -6647,7 +7474,7 @@
             "c1064460-1b20-4fae-ac1e-74a142be0c18"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:25:13Z"
+          "lastCheckedAt": "2026-12-31T08:41:38Z"
         }
       ]
     },
@@ -6737,7 +7564,7 @@
             "RO:magic-fm-relax"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:49:34Z"
+          "lastCheckedAt": "2026-12-31T05:37:29Z"
         }
       ]
     },
@@ -6788,7 +7615,7 @@
             "b1d47504-a08b-464b-b054-f404b1cb7d60"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:15:36Z"
+          "lastCheckedAt": "2026-12-31T06:28:48Z"
         }
       ]
     },
@@ -6882,7 +7709,7 @@
             "8dd99b1c-7e9f-4ea6-a93a-daaa30ce9d17"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:52:24Z"
+          "lastCheckedAt": "2026-12-31T02:23:23Z"
         }
       ]
     },
@@ -6919,7 +7746,7 @@
             "a978503d-dc53-4a7d-97c7-f0b39c098e3f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T19:05:46Z"
+          "lastCheckedAt": "2026-12-31T06:03:11Z"
         }
       ]
     },
@@ -6969,7 +7796,7 @@
             "47af7c0a-97f5-431e-bb6d-330245e5eba8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:25:33Z"
+          "lastCheckedAt": "2026-12-31T03:20:13Z"
         }
       ]
     },
@@ -7065,7 +7892,7 @@
             "ddf95c3e-ff2f-48e3-b219-fc066d98aa5b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:20:21Z"
+          "lastCheckedAt": "2026-12-31T00:15:52Z"
         },
         {
           "id": "aws_43124a2e533665cf9451",
@@ -7085,6 +7912,48 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T03:13:01Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_883841aef73ea31c83ff",
+      "name": "MDI FM",
+      "country": "RO",
+      "subdivision": null,
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "hits",
+        "pop"
+      ],
+      "homepage": "http://www.mdifm.ro/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T20:15:25Z",
+      "streams": [
+        {
+          "id": "aws_6500cf937f6a0d315030",
+          "stationId": "awb_883841aef73ea31c83ff",
+          "name": "MDI FM",
+          "country": "RO",
+          "url": "http://82.208.164.88:8000/",
+          "codec": "aac+",
+          "bitrate": 192,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "50e31a44-5177-4c14-9c43-05347a1d40ee"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T20:24:41Z"
         }
       ]
     },
@@ -7195,7 +8064,7 @@
             "6e9f5013-2fa4-45cb-bba6-bbd11ee7bc10"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:20:21Z"
+          "lastCheckedAt": "2026-12-30T22:22:56Z"
         }
       ]
     },
@@ -7244,6 +8113,43 @@
       ]
     },
     {
+      "id": "awb_9fd1a09c0c7415300397",
+      "name": "Multimedia Pui",
+      "country": "RO",
+      "subdivision": null,
+      "languages": [
+        "ro"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://laut.fm/multimedia-pui",
+      "favicon": "https://assets.laut.fm/99dd914d0d1eee6f0ce561ad17062473?t=_120x120",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:19:02Z",
+      "streams": [
+        {
+          "id": "aws_bb697e5c5f762b9cbb8a",
+          "stationId": "awb_9fd1a09c0c7415300397",
+          "name": "Multimedia Pui",
+          "country": "RO",
+          "url": "https://multimedia-pui.stream.laut.fm/multimedia-pui",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "93194ab8-44d0-4d99-a606-91b23180253c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:28:25Z"
+        }
+      ]
+    },
+    {
       "id": "awb_cb5dd5e838b502b51faa",
       "name": "Napoca Fm - Spirit of Cluj",
       "country": "RO",
@@ -7281,7 +8187,7 @@
             "a04dd614-c7a3-43f9-b934-b5a91aa819fe"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:31:02Z"
+          "lastCheckedAt": "2026-12-31T02:43:41Z"
         }
       ]
     },
@@ -7538,7 +8444,7 @@
             "59af56d9-a860-4586-b429-d2f4702f97ec"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:08:38Z"
+          "lastCheckedAt": "2026-12-31T11:09:35Z"
         }
       ]
     },
@@ -7585,7 +8491,7 @@
             "aff729f6-ba46-4396-ba9b-7e12b40f6e5a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:14:24Z"
+          "lastCheckedAt": "2026-12-31T00:41:24Z"
         }
       ]
     },
@@ -7749,7 +8655,7 @@
             "05bb3f17-57ea-47da-9820-de06b680c121"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T14:51:17Z"
+          "lastCheckedAt": "2026-12-31T02:13:46Z"
         }
       ]
     },
@@ -7820,7 +8726,7 @@
             "6d4f60a9-fafa-474a-8917-8999fd1db5b5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:51:13Z"
+          "lastCheckedAt": "2026-12-31T09:07:17Z"
         }
       ]
     },
@@ -8034,7 +8940,7 @@
             "3dd781e5-ce39-41bc-9dc8-a4fbc4a5ee95"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:16:20Z"
+          "lastCheckedAt": "2026-12-30T20:34:44Z"
         }
       ]
     },
@@ -8117,7 +9023,7 @@
             "09cdfd93-18f1-490c-925f-6446d1273ac2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:52:40Z"
+          "lastCheckedAt": "2026-12-30T22:39:26Z"
         }
       ]
     },
@@ -8165,7 +9071,7 @@
             "86d99530-3989-445b-8581-40afe2389412"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:13:57Z"
+          "lastCheckedAt": "2026-12-30T21:52:15Z"
         }
       ]
     },
@@ -8202,7 +9108,7 @@
             "bb10b90a-74a3-473f-b97f-b5dcac2d4f9a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:55:27Z"
+          "lastCheckedAt": "2026-12-31T07:14:40Z"
         }
       ]
     },
@@ -8292,7 +9198,7 @@
             "e8181709-3362-4e5b-9c22-b0797c2f2331"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:52:40Z"
+          "lastCheckedAt": "2026-12-31T08:00:32Z"
         },
         {
           "id": "aws_96704e4829760dc7bd49",
@@ -8311,7 +9217,7 @@
             "3340862a-169e-4dd8-bc81-fa75c20d2e81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:49:23Z"
+          "lastCheckedAt": "2026-12-31T06:13:25Z"
         }
       ]
     },
@@ -8395,7 +9301,7 @@
             "9be4202e-f256-11e8-a471-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:38:01Z"
+          "lastCheckedAt": "2026-12-31T06:59:27Z"
         }
       ]
     },
@@ -8432,7 +9338,7 @@
             "a0ea7c44-f141-484d-a6e2-84e129af7a8e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T21:41:40Z"
+          "lastCheckedAt": "2026-12-31T01:42:32Z"
         }
       ]
     },
@@ -8472,7 +9378,7 @@
             "894da335-b8d2-4ac3-a992-fb958f0a57a1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:45:59Z"
+          "lastCheckedAt": "2026-12-31T06:13:25Z"
         }
       ]
     },
@@ -8561,7 +9467,7 @@
             "eeea589d-ceef-4cd6-9911-818abba99471"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:45:59Z"
+          "lastCheckedAt": "2026-12-30T13:15:57Z"
         }
       ]
     },
@@ -8603,7 +9509,7 @@
             "986e161b-381e-4288-9b82-2fb8f57bae71"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:27:12Z"
+          "lastCheckedAt": "2026-12-31T09:53:33Z"
         }
       ]
     },
@@ -8677,7 +9583,7 @@
             "e715f9f7-aff5-48a3-83b8-33071f778609"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:38:04Z"
+          "lastCheckedAt": "2026-12-31T02:08:06Z"
         }
       ]
     },
@@ -8717,7 +9623,7 @@
             "961a0e1c-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T16:56:47Z"
+          "lastCheckedAt": "2026-12-30T20:50:02Z"
         }
       ]
     },
@@ -8899,7 +9805,7 @@
             "6af82449-cfa6-4777-a31f-76b72f535829"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:12:40Z"
+          "lastCheckedAt": "2026-12-31T04:46:16Z"
         }
       ]
     },
@@ -9061,7 +9967,7 @@
             "f70468f3-7a6a-4562-9e35-d04ac0a73b70"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:38:51Z"
+          "lastCheckedAt": "2026-12-31T01:01:51Z"
         }
       ]
     },
@@ -9147,7 +10053,7 @@
             "0acff5ae-5356-4261-96cb-8d9c196b9721"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:36:23Z"
+          "lastCheckedAt": "2026-12-31T06:59:27Z"
         }
       ]
     },
@@ -9188,7 +10094,7 @@
             "RO:radio-bella-eomania"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:42:34Z"
+          "lastCheckedAt": "2026-12-31T01:17:11Z"
         }
       ]
     },
@@ -9415,7 +10321,7 @@
             "c027625d-2691-4f28-a277-d34e485aa8fe"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:20:51Z"
+          "lastCheckedAt": "2026-12-31T02:43:41Z"
         }
       ]
     },
@@ -9519,7 +10425,7 @@
             "96523f02-cbd3-48bd-aabb-76fc651d840a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:18:17Z"
+          "lastCheckedAt": "2026-12-31T05:37:29Z"
         }
       ]
     },
@@ -9600,7 +10506,7 @@
             "960e70d8-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:38:05Z"
+          "lastCheckedAt": "2026-12-31T02:48:44Z"
         }
       ]
     },
@@ -9637,7 +10543,7 @@
             "923bb3f3-4264-482b-a1e9-7df4b8b94862"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:08:58Z"
+          "lastCheckedAt": "2026-12-31T10:34:17Z"
         }
       ]
     },
@@ -9862,7 +10768,7 @@
             "d153a666-dc9d-4942-8efc-6c1b51135f15"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:39:15Z"
+          "lastCheckedAt": "2026-12-31T02:23:23Z"
         }
       ]
     },
@@ -10012,7 +10918,7 @@
             "b849bf99-8991-4f0a-93ac-500346e19b6b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:14:40Z"
+          "lastCheckedAt": "2026-12-30T21:21:28Z"
         }
       ]
     },
@@ -10049,7 +10955,7 @@
             "cc7e99a6-d4e9-430e-a902-3a1ba9b10067"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:53:52Z"
+          "lastCheckedAt": "2026-12-30T20:56:14Z"
         }
       ]
     },
@@ -10090,7 +10996,7 @@
             "6ba1775f-8a54-40cc-9783-c7e73333fa1d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T18:26:10Z"
+          "lastCheckedAt": "2026-12-30T23:29:59Z"
         }
       ]
     },
@@ -10209,7 +11115,7 @@
             "d4638262-14ed-43cd-8d86-29b82e1ec045"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:00:01Z"
+          "lastCheckedAt": "2026-12-31T01:07:03Z"
         }
       ]
     },
@@ -10246,7 +11152,7 @@
             "19bbfe54-4fe9-4956-9e1d-10b33023be80"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:38:05Z"
+          "lastCheckedAt": "2026-12-30T22:39:26Z"
         }
       ]
     },
@@ -10378,7 +11284,7 @@
             "1977d753-4544-4d7b-8fd0-3ec75820ef16"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:09:22Z"
+          "lastCheckedAt": "2026-12-31T06:49:14Z"
         }
       ]
     },
@@ -10503,7 +11409,7 @@
             "95c31414-f02d-4653-9d35-bf013fdc75f7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:23:58Z"
+          "lastCheckedAt": "2026-12-30T23:45:24Z"
         }
       ]
     },
@@ -10707,7 +11613,7 @@
             "dd992c1f-50f0-417b-af12-ccb886a9d399"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:03:24Z"
+          "lastCheckedAt": "2026-12-31T05:22:07Z"
         }
       ]
     },
@@ -10777,7 +11683,7 @@
             "57143c59-a283-4a4a-b07b-efe4553ed46d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:28:43Z"
+          "lastCheckedAt": "2026-12-31T06:33:56Z"
         }
       ]
     },
@@ -10907,7 +11813,7 @@
             "RO:radio-eco-natura"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T21:17:05Z"
+          "lastCheckedAt": "2026-12-31T03:20:13Z"
         }
       ]
     },
@@ -11078,7 +11984,7 @@
             "9f9c3af7-c066-484e-9dc6-42bf21fe0b0e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:15:03Z"
+          "lastCheckedAt": "2026-12-30T23:04:53Z"
         }
       ]
     },
@@ -11115,7 +12021,7 @@
             "de752842-4dc7-463c-bdb6-aa5fdd069cca"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:13:57Z"
+          "lastCheckedAt": "2026-12-31T10:34:22Z"
         }
       ]
     },
@@ -11302,7 +12208,7 @@
             "4965b921-4b80-45c0-9372-52b9c7b8b38d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:00:31Z"
+          "lastCheckedAt": "2026-12-31T02:33:35Z"
         }
       ]
     },
@@ -11339,7 +12245,7 @@
             "3437fe0d-3beb-4bd9-a180-009948585b68"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:06:42Z"
+          "lastCheckedAt": "2026-12-30T10:58:26Z"
         }
       ]
     },
@@ -11435,7 +12341,7 @@
             "bb12ddb1-eca4-48b0-bf98-9083820ea4b4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:57:33Z"
+          "lastCheckedAt": "2026-12-31T05:47:46Z"
         }
       ]
     },
@@ -11472,7 +12378,7 @@
             "14e82d54-2393-4511-921a-3a1d0508ff8a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:26:32Z"
+          "lastCheckedAt": "2026-12-30T20:56:14Z"
         }
       ]
     },
@@ -11523,7 +12429,7 @@
             "RO:radio-folclor"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:44:41Z"
+          "lastCheckedAt": "2026-12-30T23:55:37Z"
         }
       ]
     },
@@ -11622,7 +12528,7 @@
             "RO:radio-folclor-muntenia"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:44:41Z"
+          "lastCheckedAt": "2026-12-30T21:57:25Z"
         }
       ]
     },
@@ -11713,7 +12619,7 @@
             "3d828a51-02ad-4592-a127-6553eb6ada0e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:57:31Z"
+          "lastCheckedAt": "2026-12-30T21:06:18Z"
         }
       ]
     },
@@ -11765,7 +12671,7 @@
             "42a77f04-1c19-45ab-b213-8afad789502c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:20:21Z"
+          "lastCheckedAt": "2026-12-31T09:38:13Z"
         }
       ]
     },
@@ -11795,7 +12701,7 @@
         "top-hits"
       ],
       "homepage": "https://www.radiogaga.ro/",
-      "favicon": "https://www.radiogaga.ro/favicon.ico",
+      "favicon": "https://cdn.radiogaga.ro/sounder-child/images/GaGa_Logo-MS.svg",
       "type": null,
       "sourceCount": 3,
       "updatedAt": "2026-12-13T16:59:02Z",
@@ -12006,7 +12912,7 @@
             "a174f47e-9c36-4c84-9f89-0fa063644a21"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:25:10Z"
+          "lastCheckedAt": "2026-12-31T01:22:15Z"
         },
         {
           "id": "aws_2949bd742337908a5a9f",
@@ -12125,7 +13031,7 @@
             "RO:radio-greenstone"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:07:06Z"
+          "lastCheckedAt": "2026-12-31T03:40:42Z"
         }
       ]
     },
@@ -12172,7 +13078,7 @@
             "c2747117-d729-4566-a914-1d3ad6cefe6c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:08:49Z"
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
         },
         {
           "id": "aws_036b9e9a4517412c537d",
@@ -12345,7 +13251,7 @@
             "ca3c37fc-b2c9-4131-bed7-c14ef1f63e64"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:59:45Z"
+          "lastCheckedAt": "2026-12-31T00:15:48Z"
         }
       ]
     },
@@ -12554,7 +13460,7 @@
             "fc1353fe-5f61-485a-812d-912dfa241d49"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:12:47Z"
+          "lastCheckedAt": "2026-12-30T21:11:18Z"
         }
       ]
     },
@@ -12647,7 +13553,7 @@
             "901dd847-925d-4720-8e18-809d50ffa6d8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:52:24Z"
+          "lastCheckedAt": "2026-12-31T02:02:58Z"
         }
       ]
     },
@@ -12797,7 +13703,7 @@
             "d76ccc53-b2c8-4c42-b9a1-a0ccd0e813cd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:20:06Z"
+          "lastCheckedAt": "2026-12-31T01:22:15Z"
         }
       ]
     },
@@ -12878,7 +13784,7 @@
             "8ee0a50f-7043-477a-b859-7c10fbb2da7d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:31:40Z"
+          "lastCheckedAt": "2026-12-31T06:49:14Z"
         }
       ]
     },
@@ -13125,7 +14031,7 @@
             "RO:radio-marketescu-reggae-trip-hop"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:15:11Z"
+          "lastCheckedAt": "2026-12-30T20:50:02Z"
         }
       ]
     },
@@ -13407,7 +14313,7 @@
             "bb69d366-3de6-4e66-a1a6-3f50ff7fdc29"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:05:00Z"
+          "lastCheckedAt": "2026-12-31T02:23:23Z"
         }
       ]
     },
@@ -13444,7 +14350,7 @@
             "fab8979f-a08c-11e9-a787-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:55:19Z"
+          "lastCheckedAt": "2026-12-31T08:51:56Z"
         }
       ]
     },
@@ -13527,7 +14433,7 @@
             "086fd683-21cd-4932-a872-3c745bb8d66e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:18:05Z"
+          "lastCheckedAt": "2026-12-31T08:10:55Z"
         }
       ]
     },
@@ -13564,7 +14470,7 @@
             "ec0436e4-119f-476a-b1ea-4168b3238744"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:08:16Z"
+          "lastCheckedAt": "2026-12-30T21:57:25Z"
         }
       ]
     },
@@ -13638,7 +14544,7 @@
             "a29e35c6-9826-4c71-9c9a-4491fd8ed32b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:14:05Z"
+          "lastCheckedAt": "2026-12-31T09:53:38Z"
         }
       ]
     },
@@ -13717,7 +14623,7 @@
             "4a191f02-c41a-47bb-bede-a2071ba04eaf"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:52:24Z"
+          "lastCheckedAt": "2026-12-31T06:03:06Z"
         }
       ]
     },
@@ -13799,7 +14705,7 @@
             "f731a850-3e41-4fd5-9c12-73f9e214779e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T18:10:45Z"
+          "lastCheckedAt": "2026-12-31T08:41:38Z"
         }
       ]
     },
@@ -13836,7 +14742,7 @@
             "75c7ae3e-216d-4b52-8afb-11c094f0c492"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:48:08Z"
+          "lastCheckedAt": "2026-12-31T03:50:48Z"
         }
       ]
     },
@@ -13998,7 +14904,7 @@
             "ac8fd250-e4d9-4da6-bd08-2e4e8c6e36a5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:10:37Z"
+          "lastCheckedAt": "2026-12-31T07:50:20Z"
         }
       ]
     },
@@ -14270,7 +15176,7 @@
             "493608af-f335-443a-b629-a8ec29cc6447"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:05:08Z"
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
         }
       ]
     },
@@ -14321,7 +15227,7 @@
       ],
       "categories": [],
       "tags": [],
-      "homepage": "https://www.radioresita.ro/",
+      "homepage": "http://www.radioresita.ro/radio-online",
       "favicon": "https://www.radioresita.ro/wp-content/themes/radioresita/images/favicons/favicon-96x96.png",
       "type": null,
       "sourceCount": 2,
@@ -14363,7 +15269,7 @@
             "1fcb7eba-725a-41f1-a817-9ec3f728dfc9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:45:34Z"
+          "lastCheckedAt": "2026-12-31T10:44:38Z"
         }
       ]
     },
@@ -14411,7 +15317,7 @@
             "abbd2e0a-edb9-471b-85b5-44745b87e38a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:35:17Z"
+          "lastCheckedAt": "2026-12-31T08:51:56Z"
         }
       ]
     },
@@ -14457,7 +15363,7 @@
             "9ea4b2d1-ea90-4923-a64d-85f70b91a508"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:00:08Z"
+          "lastCheckedAt": "2026-12-31T00:15:48Z"
         }
       ]
     },
@@ -14541,7 +15447,7 @@
             "f609e408-3295-460c-b878-ddb0451703eb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:42:00Z"
+          "lastCheckedAt": "2026-12-31T01:27:26Z"
         }
       ]
     },
@@ -14814,7 +15720,7 @@
             "9644d860-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:04:53Z"
+          "lastCheckedAt": "2026-12-31T01:37:33Z"
         }
       ]
     },
@@ -14899,7 +15805,7 @@
             "9617c8bf-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:08:38Z"
+          "lastCheckedAt": "2026-12-31T01:52:50Z"
         },
         {
           "id": "aws_4d47339cc023a340536b",
@@ -15078,7 +15984,7 @@
             "4458fb1e-fbf4-42f7-9742-27646a5c431b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:10:37Z"
+          "lastCheckedAt": "2026-12-31T00:31:12Z"
         }
       ]
     },
@@ -15163,7 +16069,7 @@
             "07aa77b3-5a03-11ea-be63-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:40:20Z"
+          "lastCheckedAt": "2026-12-31T03:15:06Z"
         }
       ]
     },
@@ -15202,7 +16108,7 @@
             "24139e55-a9d3-4c97-9516-1589a73ab29a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:13:12Z"
+          "lastCheckedAt": "2026-12-31T09:38:13Z"
         }
       ]
     },
@@ -15250,7 +16156,7 @@
             "87955d42-aa9a-4bb2-b69d-0fa92f09b33c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:36:30Z"
+          "lastCheckedAt": "2026-12-30T22:39:14Z"
         }
       ]
     },
@@ -15287,7 +16193,7 @@
             "00acf494-7db2-4a51-aec7-1e19346cb86e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:52:24Z"
+          "lastCheckedAt": "2026-12-31T08:46:46Z"
         }
       ]
     },
@@ -15370,7 +16276,7 @@
             "8b5b1c60-90de-42c9-a442-e03bb06a82ca"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T18:05:32Z"
+          "lastCheckedAt": "2026-12-31T03:55:54Z"
         }
       ]
     },
@@ -15475,7 +16381,7 @@
             "3de4353c-823c-4b28-90e9-9865a5fd3034"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:14:06Z"
+          "lastCheckedAt": "2026-12-31T01:27:22Z"
         }
       ]
     },
@@ -15516,7 +16422,7 @@
             "ce499bdd-8db2-4715-beac-13c4c4b91956"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:48:11Z"
+          "lastCheckedAt": "2026-12-31T08:51:56Z"
         }
       ]
     },
@@ -15553,7 +16459,7 @@
             "8f0316c4-28c6-4240-b434-a10a60b6a951"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:02:25Z"
+          "lastCheckedAt": "2026-12-31T02:43:41Z"
         }
       ]
     },
@@ -15643,7 +16549,7 @@
             "0e6fed56-9174-4ea0-b681-8c6c14feb2e7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:49:34Z"
+          "lastCheckedAt": "2026-12-30T22:22:56Z"
         }
       ]
     },
@@ -15683,7 +16589,7 @@
             "960eeb85-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:40:48Z"
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
         }
       ]
     },
@@ -15916,7 +16822,7 @@
             "c89b4546-9e9d-48fd-ba8b-f5188636f0eb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:06:42Z"
+          "lastCheckedAt": "2026-12-31T04:51:20Z"
         },
         {
           "id": "aws_3cb09d8297937aef1a7d",
@@ -16024,7 +16930,7 @@
             "6a5682f3-bbfe-4294-a818-a03f016ad3dd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:03:12Z"
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
         }
       ]
     },
@@ -16061,7 +16967,7 @@
             "d69b252c-137a-49b5-b7f1-e75acf5acdfd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:16:47Z"
+          "lastCheckedAt": "2026-12-31T07:55:23Z"
         }
       ]
     },
@@ -16098,7 +17004,7 @@
             "c8cbb571-a6fc-11e9-a787-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:41:50Z"
+          "lastCheckedAt": "2026-12-31T03:15:06Z"
         }
       ]
     },
@@ -16144,7 +17050,7 @@
             "c711c527-99a4-44d6-b277-22cff4c90e96"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:03:41Z"
+          "lastCheckedAt": "2026-12-31T08:31:23Z"
         }
       ]
     },
@@ -16238,7 +17144,7 @@
             "dccc2a60-30c2-482f-a3c7-f01b15682c11"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:49:34Z"
+          "lastCheckedAt": "2026-12-31T05:12:00Z"
         }
       ]
     },
@@ -16358,7 +17264,7 @@
             "26fb8b20-e4ba-4cc8-8769-ca84e2e2f9ad"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:11:49Z"
+          "lastCheckedAt": "2026-12-31T00:46:28Z"
         }
       ]
     },
@@ -16395,7 +17301,7 @@
             "d784d873-5574-490d-b28d-d2626aa97b7d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T14:51:22Z"
+          "lastCheckedAt": "2026-12-31T09:02:09Z"
         }
       ]
     },
@@ -16438,7 +17344,7 @@
             "6cffc945-b7c2-4237-b76b-ce9255e3e53c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:01:13Z"
+          "lastCheckedAt": "2026-12-31T10:49:48Z"
         }
       ]
     },
@@ -16518,7 +17424,7 @@
             "3b46af11-d749-457b-99b8-b0e77571ed70"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:52:23Z"
+          "lastCheckedAt": "2026-12-30T23:40:11Z"
         }
       ]
     },
@@ -16592,7 +17498,7 @@
             "da5c869c-56b5-44b0-b05b-804a5bffa26b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T19:03:00Z"
+          "lastCheckedAt": "2026-12-31T09:02:09Z"
         }
       ]
     },
@@ -16629,7 +17535,7 @@
             "1e51074c-9f93-4818-91a5-07a602d793c0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:26:30Z"
+          "lastCheckedAt": "2026-12-31T04:51:20Z"
         }
       ]
     },
@@ -16672,7 +17578,7 @@
             "fc4acb67-5bd5-4924-8175-d9c14680caa2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:42:37Z"
+          "lastCheckedAt": "2026-12-31T10:39:29Z"
         },
         {
           "id": "aws_0037bcd693b67a5c82c0",
@@ -16691,7 +17597,7 @@
             "46c503e5-2c46-48a2-a03f-90e5f1faa531"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:59:32Z"
+          "lastCheckedAt": "2026-12-30T11:27:46Z"
         }
       ]
     },
@@ -16730,7 +17636,7 @@
             "f252c6f2-8e88-40ca-aacb-f2d73541f0f6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:47:30Z"
+          "lastCheckedAt": "2026-12-30T23:19:58Z"
         }
       ]
     },
@@ -16919,7 +17825,7 @@
             "d32b3044-11c5-40c6-886a-ea577cad111d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:38:09Z"
+          "lastCheckedAt": "2026-12-30T21:11:18Z"
         }
       ]
     },
@@ -16996,7 +17902,7 @@
             "d1569522-39f9-4e73-8133-1a6a51f95665"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:13:12Z"
+          "lastCheckedAt": "2026-12-31T02:54:37Z"
         }
       ]
     },
@@ -17039,7 +17945,7 @@
             "96ef1854-1ffd-49f2-a264-a1fdba7ecf0a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:52:29Z"
+          "lastCheckedAt": "2026-12-31T03:30:23Z"
         }
       ]
     },
@@ -17162,7 +18068,7 @@
             "99aeda75-e4b6-4b49-9395-cf6784adf024"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T21:52:28Z"
+          "lastCheckedAt": "2026-12-30T10:58:26Z"
         }
       ]
     },
@@ -17199,7 +18105,7 @@
             "de8b74bd-3602-48d5-a456-c5ceb1e40a8c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:04:48Z"
+          "lastCheckedAt": "2026-12-31T00:36:23Z"
         }
       ]
     },
@@ -17283,7 +18189,7 @@
             "98724e8a-4b01-4646-a555-5ef580170097"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T14:46:24Z"
+          "lastCheckedAt": "2026-12-30T13:30:41Z"
         }
       ]
     },
@@ -17324,7 +18230,7 @@
             "a97e2a53-0d1f-42c5-a0cc-4bb2ecd5e6d1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:42:01Z"
+          "lastCheckedAt": "2026-12-31T02:54:42Z"
         }
       ]
     },
@@ -17371,7 +18277,7 @@
             "6d1e1d4c-a321-11e9-a787-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:42:34Z"
+          "lastCheckedAt": "2026-12-31T02:48:44Z"
         }
       ]
     },
@@ -17408,7 +18314,7 @@
             "2317b9e2-ea75-440f-b027-f689183d4205"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:22:49Z"
+          "lastCheckedAt": "2026-12-31T05:06:50Z"
         }
       ]
     },
@@ -17450,7 +18356,7 @@
             "d9cc1562-74eb-4bb9-9bd8-74fc9a62aab0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T14:46:24Z"
+          "lastCheckedAt": "2026-12-30T12:48:47Z"
         }
       ]
     },
@@ -17620,7 +18526,7 @@
             "RO:rockfm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:13:57Z"
+          "lastCheckedAt": "2026-12-31T07:09:35Z"
         }
       ]
     },
@@ -17668,7 +18574,7 @@
             "RO:rockradio-ro"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:18:49Z"
+          "lastCheckedAt": "2026-12-31T04:46:16Z"
         }
       ]
     },
@@ -17771,6 +18677,49 @@
       ]
     },
     {
+      "id": "awb_22d1c44ec17b32fb274f",
+      "name": "Romantic FM",
+      "country": "RO",
+      "subdivision": null,
+      "languages": [
+        "ro"
+      ],
+      "categories": [
+        "oldies"
+      ],
+      "tags": [
+        "ballads",
+        "easy listening",
+        "oldies"
+      ],
+      "homepage": "https://romanticfm.ro/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T23:10:19Z",
+      "streams": [
+        {
+          "id": "aws_bf72ad3976505dc309b9",
+          "stationId": "awb_22d1c44ec17b32fb274f",
+          "name": "Romantic FM",
+          "country": "RO",
+          "url": "http://zuicast.digitalag.ro:9420/romanticfm",
+          "codec": "aac+",
+          "bitrate": 56,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "717751ba-19bf-4edf-a300-b9c97c89c397"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T23:19:54Z"
+        }
+      ]
+    },
+    {
       "id": "awb_65fa5cae981c82b229ef",
       "name": "Romantic Radio",
       "country": "RO",
@@ -17816,7 +18765,7 @@
             "849f0b1c-3f34-4005-9114-ecabb8c46503"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:34:12Z"
+          "lastCheckedAt": "2026-12-31T06:08:12Z"
         }
       ]
     },
@@ -17916,7 +18865,7 @@
             "10079369-ff61-45fa-8f8e-c01c36aca5ab"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:11:04Z"
+          "lastCheckedAt": "2026-12-31T05:37:29Z"
         }
       ]
     },
@@ -18044,7 +18993,7 @@
             "72dfce09-cc5f-4ce6-8aaf-e631d9e50e77"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:19:22Z"
+          "lastCheckedAt": "2026-12-31T06:33:56Z"
         }
       ]
     },
@@ -18321,7 +19270,7 @@
             "418406e9-3d0b-4314-8b45-810606a9ab2c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:45:00Z"
+          "lastCheckedAt": "2026-12-31T02:23:23Z"
         }
       ]
     },
@@ -18368,7 +19317,7 @@
             "RO:urban-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:43:58Z"
+          "lastCheckedAt": "2026-12-31T08:21:09Z"
         }
       ]
     },
@@ -18450,7 +19399,7 @@
             "2ca6109c-5474-4e05-8856-122fee2c48b1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:55:59Z"
+          "lastCheckedAt": "2026-12-31T00:56:49Z"
         }
       ]
     },
@@ -18495,7 +19444,7 @@
             "e08ec510-071a-4a54-97bc-71863a67bce1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:57:31Z"
+          "lastCheckedAt": "2026-12-31T08:16:02Z"
         }
       ]
     },
@@ -18548,7 +19497,7 @@
             "961acccd-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:03:18Z"
+          "lastCheckedAt": "2026-12-31T01:42:32Z"
         },
         {
           "id": "aws_67908bf7e96e10427c72",
@@ -18569,7 +19518,7 @@
             "RO:virgin-radio-romania"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:46:33Z"
+          "lastCheckedAt": "2026-12-31T07:50:20Z"
         }
       ]
     },
@@ -18765,7 +19714,7 @@
             "9502566c-6dc3-41e6-8efd-fb19c6757e0d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:40:32Z"
+          "lastCheckedAt": "2026-12-31T00:41:20Z"
         }
       ]
     },

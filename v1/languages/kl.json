@@ -1,6 +1,6 @@
 {
   "code": "kl",
-  "stationCount": 2,
+  "stationCount": 3,
   "stations": [
     {
       "id": "awb_288a68665e88f46b1295",
@@ -43,7 +43,68 @@
             "3a9dcc21-c638-488e-ba54-9c72febbfef7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:05:20Z"
+          "lastCheckedAt": "2026-12-31T08:46:46Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_cd7da0fedfdf6380b087",
+      "name": "Nanoq FM",
+      "country": "GL",
+      "subdivision": "Kommuneqarfik Sermersooq",
+      "languages": [
+        "da",
+        "kl"
+      ],
+      "categories": [],
+      "tags": [
+        "bingo",
+        "local music",
+        "local radio"
+      ],
+      "homepage": "https://nanoqmedia.gl/da/radio/",
+      "favicon": "https://nanoqmedia.gl/apple-touch-icon.png",
+      "type": null,
+      "sourceCount": 2,
+      "updatedAt": "2026-12-31T02:24:28Z",
+      "streams": [
+        {
+          "id": "aws_6ae32599eacebf3f6d76",
+          "stationId": "awb_cd7da0fedfdf6380b087",
+          "name": "Nanoq FM",
+          "country": "GL",
+          "url": "http://getnanoq.retro-radio.dk/Nanoq-TX-1",
+          "codec": "mp3",
+          "bitrate": 256,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "efd96088-62e3-4df5-a962-b9595ee7b6c9"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T20:39:52Z"
+        },
+        {
+          "id": "aws_070327eff04ad4f61602",
+          "stationId": "awb_cd7da0fedfdf6380b087",
+          "name": "Nanoq FM",
+          "country": "GL",
+          "url": "https://getnanoq.retro-radio.dk/Nanoq-TX-1",
+          "codec": "mp3",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6f8cd75b-b97f-481b-a194-9fec9deaee29"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:33:30Z"
         }
       ]
     },

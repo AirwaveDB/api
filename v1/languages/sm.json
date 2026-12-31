@@ -1,6 +1,6 @@
 {
   "code": "sm",
-  "stationCount": 6,
+  "stationCount": 7,
   "stations": [
     {
       "id": "awb_aee7fde8b7e7da1824e1",
@@ -134,7 +134,7 @@
             "68ee9815-a0c9-446f-834c-f91ae8572b23"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T17:49:22Z"
+          "lastCheckedAt": "2026-12-31T03:45:48Z"
         }
       ]
     },
@@ -232,7 +232,53 @@
             "fd69151b-93ad-46cd-9169-796732061ffb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:41:42Z"
+          "lastCheckedAt": "2026-12-31T11:05:06Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_1d951aefe82199e3563d",
+      "name": "Radio Samoa 1593 AM",
+      "country": "NZ",
+      "subdivision": "Auckland",
+      "languages": [
+        "sm"
+      ],
+      "categories": [
+        "community",
+        "news",
+        "talk"
+      ],
+      "tags": [
+        "community radio",
+        "news",
+        "samoan",
+        "talk"
+      ],
+      "homepage": "https://radiosamoa.co.nz/",
+      "favicon": null,
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T03:07:42Z",
+      "streams": [
+        {
+          "id": "aws_a2a97622c0c4765c35d6",
+          "stationId": "awb_1d951aefe82199e3563d",
+          "name": "Radio Samoa 1593 AM",
+          "country": "NZ",
+          "url": "https://radiosamoa.stream.broadcast.co.nz:8000/rsamoa48k",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e228dae5-a6c4-4da2-8268-2d75713d0289"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T03:15:01Z"
         }
       ]
     },

@@ -1,7 +1,49 @@
 {
   "code": "si",
-  "stationCount": 38,
+  "stationCount": 64,
   "stations": [
+    {
+      "id": "awb_1ac850d2cd2eb7822b2f",
+      "name": "Jesus Coming FM Sinhala",
+      "country": "IN",
+      "subdivision": null,
+      "languages": [
+        "si"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "christian",
+        "religious"
+      ],
+      "homepage": "http://jesuscomingfm.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T19:18:52Z",
+      "streams": [
+        {
+          "id": "aws_3518cfd68e11cd8d728c",
+          "stationId": "awb_1ac850d2cd2eb7822b2f",
+          "name": "Jesus Coming FM Sinhala",
+          "country": "IN",
+          "url": "http://live.jesuscomingfm.com:8224/voiceofwilderness.world",
+          "codec": "mp3",
+          "bitrate": 64,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a877b943-43b3-4b6f-ac98-676687e132fb"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T19:28:40Z"
+        }
+      ]
+    },
     {
       "id": "awb_0200a03954cafb4dc8f1",
       "name": "Translation of the Quran in Sinhalese",
@@ -121,7 +163,91 @@
             "feec3d12-d9ab-4a5a-baca-89a1ecc6fce0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T14:46:24Z"
+          "lastCheckedAt": "2026-12-30T15:53:52Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_7d2ff8a6684505c6c05b",
+      "name": "Daham Gagana",
+      "country": "LK",
+      "subdivision": null,
+      "languages": [
+        "si"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "buddhist",
+        "religious"
+      ],
+      "homepage": "https://dahamgagana.lk/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:58Z",
+      "streams": [
+        {
+          "id": "aws_3e0246ded8ea0772fc3f",
+          "stationId": "awb_7d2ff8a6684505c6c05b",
+          "name": "Daham Gagana",
+          "country": "LK",
+          "url": "https://cp12.serverse.com/proxy/fdcpgwaf?mp=/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4dbf0022-cc67-4d47-b07c-5be79c99a3bf"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_50144a0c2cb28f63cd3d",
+      "name": "Damsaba Guwan Handa",
+      "country": "LK",
+      "subdivision": null,
+      "languages": [
+        "si"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "buddhist",
+        "religious"
+      ],
+      "homepage": "https://www.waharaka.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:57Z",
+      "streams": [
+        {
+          "id": "aws_891579724b110a2046e2",
+          "stationId": "awb_50144a0c2cb28f63cd3d",
+          "name": "Damsaba Guwan Handa",
+          "country": "LK",
+          "url": "http://s6.voscast.com:8112/;",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2625cd98-968f-4eed-ad8a-6a6d39342366"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
         }
       ]
     },
@@ -230,7 +356,7 @@
             "82304aaa-b6d5-4607-85ad-ff45aebf6ab1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:43:58Z"
+          "lastCheckedAt": "2026-12-31T03:50:48Z"
         }
       ]
     },
@@ -276,6 +402,45 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-29T23:25:42Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_63226e3da939455dc28e",
+      "name": "FM Heart",
+      "country": "LK",
+      "subdivision": "Colombo",
+      "languages": [
+        "si"
+      ],
+      "categories": [],
+      "tags": [
+        "sinhala"
+      ],
+      "homepage": "https://fmheart.lk/",
+      "favicon": "https://fmheart.lk/logo/fm-icon.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:34Z",
+      "streams": [
+        {
+          "id": "aws_f55d12018741faa8e6ab",
+          "stationId": "awb_63226e3da939455dc28e",
+          "name": "FM Heart",
+          "country": "LK",
+          "url": "https://cast3.my-control-panel.com/proxy/fmheartn/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4819423e-5bb0-45bf-8170-d0952cbc64fd"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
         }
       ]
     },
@@ -351,7 +516,49 @@
             "a2c810c5-a1b7-4c18-bf86-2e04902353ff"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:25:36Z"
+          "lastCheckedAt": "2026-12-31T00:00:45Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6ddf7caaf0b385f3e10d",
+      "name": "HelaDiwa Radio",
+      "country": "LK",
+      "subdivision": "Kandy",
+      "languages": [
+        "si"
+      ],
+      "categories": [
+        "oldies"
+      ],
+      "tags": [
+        "oldies",
+        "sinhala"
+      ],
+      "homepage": "https://www.radiovbn.com/our-channels/heladiwa-radio",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:36Z",
+      "streams": [
+        {
+          "id": "aws_c26260700381105b02fe",
+          "stationId": "awb_6ddf7caaf0b385f3e10d",
+          "name": "HelaDiwa Radio",
+          "country": "LK",
+          "url": "https://ec6.yesstreaming.net:1090/stream",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "9fa4aae0-c47f-44a8-b160-c0967f9670f4"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
         }
       ]
     },
@@ -395,7 +602,7 @@
             "b742fcc1-7118-4241-8650-8cf9f8ad8a59"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:09:14Z"
+          "lastCheckedAt": "2026-12-31T08:36:31Z"
         },
         {
           "id": "aws_b8d012c606b90b973383",
@@ -416,7 +623,46 @@
             "LK:hiru-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:28:19Z"
+          "lastCheckedAt": "2026-12-31T09:53:38Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_04566b83a1b3e65781ba",
+      "name": "Isura Radio",
+      "country": "LK",
+      "subdivision": "Colombo",
+      "languages": [
+        "si"
+      ],
+      "categories": [],
+      "tags": [
+        "sinhala"
+      ],
+      "homepage": "https://isuraradio.lk/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:55Z",
+      "streams": [
+        {
+          "id": "aws_d3d0806e65f93b706ce6",
+          "stationId": "awb_04566b83a1b3e65781ba",
+          "name": "Isura Radio",
+          "country": "LK",
+          "url": "https://centova32.instainternet.com/proxy/hbmedian?mp=/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6efb3616-ba5a-45c2-9eec-6041f4a44391"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
         }
       ]
     },
@@ -456,7 +702,7 @@
             "eec9aee1-4bd0-4ad7-8c75-add44bc92ef7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:49:08Z"
+          "lastCheckedAt": "2026-12-30T20:44:53Z"
         }
       ]
     },
@@ -488,8 +734,8 @@
           "name": "Kothmale FM",
           "country": "LK",
           "url": "https://s11.myradiostream.com:25116/listen.mp3",
-          "codec": "aac+",
-          "bitrate": 128,
+          "codec": "mp3",
+          "bitrate": 192,
           "protocol": "https",
           "hls": false,
           "sources": [
@@ -501,7 +747,47 @@
             "LK:kothmale-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:32:55Z"
+          "lastCheckedAt": "2026-12-31T08:36:31Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_7e9b42cf2b371d00d53b",
+      "name": "Krushi Radio",
+      "country": "LK",
+      "subdivision": null,
+      "languages": [
+        "si"
+      ],
+      "categories": [],
+      "tags": [
+        "agriculture",
+        "education"
+      ],
+      "homepage": "https://krushiradio.lk/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:51Z",
+      "streams": [
+        {
+          "id": "aws_dab6f5e5d4f9b5c599c0",
+          "stationId": "awb_7e9b42cf2b371d00d53b",
+          "name": "Krushi Radio",
+          "country": "LK",
+          "url": "https://radioserver.krushiradio.lk:8000/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d5567b83-ddbc-4167-9092-f59e9d028cb7"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
         }
       ]
     },
@@ -561,13 +847,14 @@
       ],
       "categories": [],
       "tags": [
-        "entertainment"
+        "entertainment",
+        "sinhala"
       ],
       "homepage": "https://www.laksara.com/",
-      "favicon": null,
+      "favicon": "https://www.laksara.com/wp-content/uploads/2020/01/laksaralogo.jpg",
       "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-12-25T18:04:32Z",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-31T04:48:42Z",
       "streams": [
         {
           "id": "aws_811cfd9c6cdd0762e943",
@@ -586,7 +873,144 @@
             "a1b16b8a-9f50-420d-bd98-6a3029dc9571"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:32:40Z"
+          "lastCheckedAt": "2026-12-30T23:09:51Z"
+        },
+        {
+          "id": "aws_33141da6acde60ca17eb",
+          "stationId": "awb_183b52686ac86522809c",
+          "name": "Laksara",
+          "country": "LK",
+          "url": "https://dc2.serverse.com:8046/stream",
+          "codec": "aac",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "bb35c5d9-df78-4595-be92-1ecae2187acc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_12b7a4824d498da2703e",
+      "name": "LiveFM",
+      "country": "LK",
+      "subdivision": "Colombo",
+      "languages": [
+        "si"
+      ],
+      "categories": [],
+      "tags": [
+        "live music",
+        "sinhala"
+      ],
+      "homepage": "https://radiotrn.com/livefm",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:25Z",
+      "streams": [
+        {
+          "id": "aws_e9e38f8df30b98bb468d",
+          "stationId": "awb_12b7a4824d498da2703e",
+          "name": "LiveFM",
+          "country": "LK",
+          "url": "https://cp11.serverse.com/proxy/livefm/stream",
+          "codec": "aac",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6301cd36-56d9-4daa-ab05-a003347d88d1"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ccf1d7b3103fb6820475",
+      "name": "Mahima Radio",
+      "country": "LK",
+      "subdivision": null,
+      "languages": [
+        "si"
+      ],
+      "categories": [],
+      "tags": [
+        "sinhala"
+      ],
+      "homepage": "https://www.mahima.lk/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:49:05Z",
+      "streams": [
+        {
+          "id": "aws_0a252612a6846e2182ee",
+          "stationId": "awb_ccf1d7b3103fb6820475",
+          "name": "Mahima Radio",
+          "country": "LK",
+          "url": "https://mahimaradio.radioca.st/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d65aa0df-3f90-4c6a-91a6-565e56c55beb"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_3a86419c4bf197368129",
+      "name": "MDN Radio Sri Lanka",
+      "country": "LK",
+      "subdivision": "Ratnapura",
+      "languages": [
+        "si"
+      ],
+      "categories": [],
+      "tags": [
+        "sinhala"
+      ],
+      "homepage": "https://mdnradio.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:49Z",
+      "streams": [
+        {
+          "id": "aws_5d5aeed6c846a3e78536",
+          "stationId": "awb_3a86419c4bf197368129",
+          "name": "MDN Radio Sri Lanka",
+          "country": "LK",
+          "url": "https://eu2.fastcast4u.com/proxy/mapere00?mp=/1",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "297bb18d-945a-444d-9f33-8144eb165861"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
         }
       ]
     },
@@ -623,7 +1047,7 @@
             "7ef92e60-e037-11e8-a9cc-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:16:03Z"
+          "lastCheckedAt": "2026-12-30T21:16:18Z"
         }
       ]
     },
@@ -674,6 +1098,115 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T06:59:45Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_19768c3bde2d2594cce2",
+      "name": "Radio Kalutara",
+      "country": "LK",
+      "subdivision": "Kalutara",
+      "languages": [
+        "si"
+      ],
+      "categories": [
+        "community"
+      ],
+      "tags": [
+        "community"
+      ],
+      "homepage": "https://www.radiokalutara.lk/",
+      "favicon": "https://radiokalutara.lk/img/radiokalutara.png",
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:49:10Z",
+      "streams": [
+        {
+          "id": "aws_bf9dfc8e539deb65335d",
+          "stationId": "awb_19768c3bde2d2594cce2",
+          "name": "Radio Kalutara",
+          "country": "LK",
+          "url": "https://eu8.fastcast4u.com/proxy/radiokalutara/stream",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "68c78850-6d08-4e8b-a572-5901bd8ff05b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_55265b1c0dd9fb3aa2cf",
+      "name": "Radio Plus Evergreen",
+      "country": "LK",
+      "subdivision": "Colombo",
+      "languages": [
+        "si"
+      ],
+      "categories": [
+        "oldies"
+      ],
+      "tags": [
+        "1960s",
+        "1970s",
+        "1990s",
+        "2000s",
+        "evergreen",
+        "oldies",
+        "original music",
+        "sinhala",
+        "sinhala songs"
+      ],
+      "homepage": "https://radioplus.lk/",
+      "favicon": "https://radioplus.lk/wp-content/uploads/2025/12/logo.png",
+      "type": null,
+      "sourceCount": 2,
+      "updatedAt": "2026-12-31T04:49:06Z",
+      "streams": [
+        {
+          "id": "aws_ae0e45ad8704ad6f83f2",
+          "stationId": "awb_55265b1c0dd9fb3aa2cf",
+          "name": "Radio Plus Evergreen",
+          "country": "LK",
+          "url": "https://altair.streamerr.co:8072/evergreenlive",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "537192f9-61be-4b6d-a81b-602712d436a2"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T20:56:14Z"
+        },
+        {
+          "id": "aws_2469208a39e3ef07c045",
+          "stationId": "awb_55265b1c0dd9fb3aa2cf",
+          "name": "Radio Plus Evergreen",
+          "country": "LK",
+          "url": "https://altair.streamerr.co/stream/8072",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "38fe022d-8752-4f1b-8d45-86fa66c4b681"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
         }
       ]
     },
@@ -868,7 +1401,7 @@
             "7f53b549-0764-4f17-9d5c-5a941202b8b2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:45:00Z"
+          "lastCheckedAt": "2026-12-30T23:14:53Z"
         }
       ]
     },
@@ -910,7 +1443,7 @@
             "425e8c93-790d-4100-9868-f107923af220"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:28:43Z"
+          "lastCheckedAt": "2026-12-31T00:41:20Z"
         }
       ]
     },
@@ -952,7 +1485,7 @@
             "c9e115dd-2da0-4a5d-9576-f54727de5ae1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:18:37Z"
+          "lastCheckedAt": "2026-12-31T09:12:24Z"
         }
       ]
     },
@@ -997,7 +1530,7 @@
             "c9fb32cf-618b-433b-8abe-964617d3d989"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:45:00Z"
+          "lastCheckedAt": "2026-12-31T09:38:13Z"
         }
       ]
     },
@@ -1041,6 +1574,211 @@
       ]
     },
     {
+      "id": "awb_f34322edbee3b35ba69a",
+      "name": "Rasa FM",
+      "country": "LK",
+      "subdivision": null,
+      "languages": [
+        "si"
+      ],
+      "categories": [
+        "oldies"
+      ],
+      "tags": [
+        "oldies",
+        "sinhala"
+      ],
+      "homepage": "https://www.radiotrd.com.lk/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:44Z",
+      "streams": [
+        {
+          "id": "aws_62848fe2b6b643119999",
+          "stationId": "awb_f34322edbee3b35ba69a",
+          "name": "Rasa FM",
+          "country": "LK",
+          "url": "https://sonic01.instainternet.com/8084/stream",
+          "codec": "aac+",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d310aa0e-7e51-456f-8e3e-0d8d16144652"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_58f1ad821e4487262165",
+      "name": "Rhythm FM",
+      "country": "LK",
+      "subdivision": "Colombo",
+      "languages": [
+        "si"
+      ],
+      "categories": [
+        "news",
+        "pop"
+      ],
+      "tags": [
+        "news",
+        "pop"
+      ],
+      "homepage": "https://rhythmfm.lk/",
+      "favicon": "https://rhythmfm.lk/wp-content/uploads/2024/05/apple-touch-icon-1.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:40Z",
+      "streams": [
+        {
+          "id": "aws_8cf95caeb35355a51682",
+          "stationId": "awb_58f1ad821e4487262165",
+          "name": "Rhythm FM",
+          "country": "LK",
+          "url": "https://dc02.onlineradio.voaplus.com/rhythmfm",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2a29a9de-354f-4b82-a828-1e6e86c3a714"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_3a5a3c41b5ed8a9cc085",
+      "name": "Ridma Radio",
+      "country": "LK",
+      "subdivision": null,
+      "languages": [
+        "si"
+      ],
+      "categories": [],
+      "tags": [
+        "sinhala"
+      ],
+      "homepage": "https://www.radiotrd.com.lk/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:46Z",
+      "streams": [
+        {
+          "id": "aws_cd6fc2bd5ef162bed184",
+          "stationId": "awb_3a5a3c41b5ed8a9cc085",
+          "name": "Ridma Radio",
+          "country": "LK",
+          "url": "https://usa3.fastcast4u.com/proxy/cbn1012?mp=/1",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "fd024837-9512-48fc-816f-e14b7cae9813"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_0ed1cacdd26937c8d00b",
+      "name": "Sabaragamuwa Radio",
+      "country": "LK",
+      "subdivision": "Ratnapura",
+      "languages": [
+        "si"
+      ],
+      "categories": [],
+      "tags": [
+        "sinhala"
+      ],
+      "homepage": "https://sites.google.com/view/radiosabaragamuwa/home-page",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:53Z",
+      "streams": [
+        {
+          "id": "aws_2592b565bcea1b085dc2",
+          "stationId": "awb_0ed1cacdd26937c8d00b",
+          "name": "Sabaragamuwa Radio",
+          "country": "LK",
+          "url": "https://centova32.instainternet.com/proxy/ddtradio?mp=/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8224c09d-fad9-410b-90f8-1cb3f22f1de6"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_1f22acbd4f384d2a5429",
+      "name": "Seth FM",
+      "country": "LK",
+      "subdivision": null,
+      "languages": [
+        "si"
+      ],
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "news",
+        "sinhala"
+      ],
+      "homepage": "http://sethfm.lk/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:29Z",
+      "streams": [
+        {
+          "id": "aws_a8352d1f5178fc197d1c",
+          "stationId": "awb_1f22acbd4f384d2a5429",
+          "name": "Seth FM",
+          "country": "LK",
+          "url": "https://listen.radioking.com/radio/384487/stream/435781",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c409a86a-7cf1-4f54-9042-e7eed617d0d2"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
+        }
+      ]
+    },
+    {
       "id": "awb_62559fdda5b4a037b1e5",
       "name": "Shaa FM",
       "country": "LK",
@@ -1076,6 +1814,48 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T09:58:50Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_564f5ecdfe8df3dedb75",
+      "name": "Shree FM 100.0",
+      "country": "LK",
+      "subdivision": "Colombo",
+      "languages": [
+        "si"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "hits",
+        "sinhala"
+      ],
+      "homepage": "https://www.shreefm.lk/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:49:08Z",
+      "streams": [
+        {
+          "id": "aws_330eb6014ddbf8a9ff82",
+          "stationId": "awb_564f5ecdfe8df3dedb75",
+          "name": "Shree FM 100.0",
+          "country": "LK",
+          "url": "https://a3.asurahosting.com/listen/shreefm/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "aca16082-dd50-4af6-9904-1751c724c15c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
         }
       ]
     },
@@ -1118,6 +1898,87 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-29T23:53:24Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_490e09e975a73315bde4",
+      "name": "Sirilaka Radio",
+      "country": "LK",
+      "subdivision": null,
+      "languages": [
+        "si"
+      ],
+      "categories": [],
+      "tags": [
+        "sinhala"
+      ],
+      "homepage": "https://www.sirilakaradio.lk/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:43Z",
+      "streams": [
+        {
+          "id": "aws_33634cd4f7a0b9dcd348",
+          "stationId": "awb_490e09e975a73315bde4",
+          "name": "Sirilaka Radio",
+          "country": "LK",
+          "url": "https://servidor16.brlogic.com:7084/live",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "9de65dcc-db0d-4b76-a797-2760804dfe4c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_46d7020e1af31b89b8e8",
+      "name": "Sitha FM",
+      "country": "LK",
+      "subdivision": null,
+      "languages": [
+        "si"
+      ],
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "news",
+        "variety"
+      ],
+      "homepage": "https://sithafm.lk/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T19:45:46Z",
+      "streams": [
+        {
+          "id": "aws_3a92bc6d393a590a72f3",
+          "stationId": "awb_46d7020e1af31b89b8e8",
+          "name": "Sitha FM",
+          "country": "LK",
+          "url": "http://shaincast.caster.fm:48148/listen.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5977e191-2b87-4aa4-92d0-c3afc714afbd"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T19:54:11Z"
         }
       ]
     },
@@ -1193,7 +2054,7 @@
             "dd004019-7ef3-4f39-af16-2f6a7ccde6b8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:20:21Z"
+          "lastCheckedAt": "2026-12-30T20:44:53Z"
         }
       ]
     },
@@ -1313,7 +2174,7 @@
             "1520dbc4-e000-11e8-a9cc-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:35:05Z"
+          "lastCheckedAt": "2026-12-31T00:36:18Z"
         }
       ]
     },
@@ -1354,6 +2215,87 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T09:47:07Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b21cac4f90928b4a3ef3",
+      "name": "Surasa Radio",
+      "country": "LK",
+      "subdivision": null,
+      "languages": [
+        "si"
+      ],
+      "categories": [],
+      "tags": [
+        "sinhala"
+      ],
+      "homepage": "https://surasa.online/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:54Z",
+      "streams": [
+        {
+          "id": "aws_bdc90b28cfbabd74b022",
+          "stationId": "awb_b21cac4f90928b4a3ef3",
+          "name": "Surasa Radio",
+          "country": "LK",
+          "url": "http://surasa.top/radio/8000/;",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "383823f5-6245-4da0-a80f-b658fb396936"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_5b8edf1e1bd509698f64",
+      "name": "Tharu FM",
+      "country": "LK",
+      "subdivision": null,
+      "languages": [
+        "si"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "hits",
+        "sinhala"
+      ],
+      "homepage": "https://tharufm.blogspot.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:32Z",
+      "streams": [
+        {
+          "id": "aws_b89103acb923489d6a01",
+          "stationId": "awb_5b8edf1e1bd509698f64",
+          "name": "Tharu FM",
+          "country": "LK",
+          "url": "https://stream.starfm.lk:12265/stream",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "056d78f3-3faa-4535-b170-40005a349599"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
         }
       ]
     },
@@ -1434,7 +2376,131 @@
             "9c28c3be-22c7-484b-9c5f-253fbd47fe3c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:15:11Z"
+          "lastCheckedAt": "2026-12-31T07:29:52Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ff2f1f7eac90b34c3557",
+      "name": "Vibe Radio",
+      "country": "LK",
+      "subdivision": null,
+      "languages": [
+        "si"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "hits",
+        "sinhala"
+      ],
+      "homepage": "https://viberadio.lk/",
+      "favicon": "https://viberadio.lk/wp-content/uploads/2024/08/cropped-vibe-fav-192x192.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:50Z",
+      "streams": [
+        {
+          "id": "aws_94e33d2db720ce0c2ac5",
+          "stationId": "awb_ff2f1f7eac90b34c3557",
+          "name": "Vibe Radio",
+          "country": "LK",
+          "url": "https://centova32.instainternet.com/proxy/viberadio1?mp=/1",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "0d301b02-5381-46c3-b8e0-1b7356c80ba8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_504f6762f78c9e359e3c",
+      "name": "WIDE Radio",
+      "country": "LK",
+      "subdivision": "Kandy",
+      "languages": [
+        "si"
+      ],
+      "categories": [],
+      "tags": [
+        "1990s",
+        "retro"
+      ],
+      "homepage": "https://www.radiovbn.com/our-channels/wide-radio",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:38Z",
+      "streams": [
+        {
+          "id": "aws_40bf696bc36392c6ac99",
+          "stationId": "awb_504f6762f78c9e359e3c",
+          "name": "WIDE Radio",
+          "country": "LK",
+          "url": "https://ec6.yesstreaming.net:1850/stream",
+          "codec": "aac",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7011e2f5-52b6-4089-adfc-90c719b41ff3"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_55b0c03edf6623e961e1",
+      "name": "WoW Radio",
+      "country": "LK",
+      "subdivision": "Colombo",
+      "languages": [
+        "si"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "hits",
+        "sinhala"
+      ],
+      "homepage": "https://radiotrn.com/wowradio",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:48:24Z",
+      "streams": [
+        {
+          "id": "aws_7fe3c774a281778b09a7",
+          "stationId": "awb_55b0c03edf6623e961e1",
+          "name": "WoW Radio",
+          "country": "LK",
+          "url": "https://cp11.radiotrn.com/listen/wowradio/live",
+          "codec": "aac",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5f0ad1c3-537a-4b0d-8488-e7347ea15dcd"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
         }
       ]
     },
@@ -1476,7 +2542,7 @@
             "c0519ec6-e033-11e8-a9cc-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:31:00Z"
+          "lastCheckedAt": "2026-12-31T06:18:33Z"
         }
       ]
     },
@@ -1564,7 +2630,46 @@
             "b376776c-fc46-40e9-9124-2643bb6f596b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:30:57Z"
+          "lastCheckedAt": "2026-12-31T09:38:13Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_33fc7bfc4a254fc42a0d",
+      "name": "Zain Online FM",
+      "country": "LK",
+      "subdivision": null,
+      "languages": [
+        "si"
+      ],
+      "categories": [],
+      "tags": [
+        "sinhala"
+      ],
+      "homepage": "https://zainonlinefm.blogspot.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T04:49:02Z",
+      "streams": [
+        {
+          "id": "aws_01300915ad0a1030d306",
+          "stationId": "awb_33fc7bfc4a254fc42a0d",
+          "name": "Zain Online FM",
+          "country": "LK",
+          "url": "https://stream.zeno.fm/kregdewc5nhvv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "48a08ddf-4193-4d59-acef-dcfb06fd963f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T04:56:25Z"
         }
       ]
     },
@@ -1621,7 +2726,7 @@
             "2337938b-b05e-4731-adb8-f4094dfea8b8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T21:23:56Z"
+          "lastCheckedAt": "2026-12-31T08:41:38Z"
         }
       ]
     },
@@ -1678,7 +2783,7 @@
             "cf7b2774-993b-4fa2-8003-0265a6af9e2a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:31:00Z"
+          "lastCheckedAt": "2026-12-31T02:48:44Z"
         }
       ]
     },
@@ -1721,7 +2826,7 @@
             "da6a2534-3c92-4e7c-b1a2-39bcf7292827"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:28:43Z"
+          "lastCheckedAt": "2026-12-31T06:03:06Z"
         }
       ]
     }

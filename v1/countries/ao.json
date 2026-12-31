@@ -1,7 +1,7 @@
 {
   "code": "AO",
-  "stationCount": 67,
-  "streamCount": 68,
+  "stationCount": 80,
+  "streamCount": 81,
   "stations": [
     {
       "id": "awb_075980f1c27d26815b02",
@@ -77,7 +77,7 @@
             "20bbd0c4-a63d-4a8c-a7aa-e963297c5c12"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:38:00Z"
+          "lastCheckedAt": "2026-12-31T02:02:58Z"
         }
       ]
     },
@@ -114,7 +114,7 @@
             "b0e6dd00-5909-4b82-aa43-9355f2ab05e0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:38:01Z"
+          "lastCheckedAt": "2026-12-30T21:06:18Z"
         }
       ]
     },
@@ -313,7 +313,7 @@
             "c9c29bf6-3f0b-4478-8604-3f3c47076cc6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:36:23Z"
+          "lastCheckedAt": "2026-12-31T03:55:54Z"
         }
       ]
     },
@@ -516,7 +516,7 @@
             "acdbff23-ca29-4cb2-8b17-c7660cc9393c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T14:46:24Z"
+          "lastCheckedAt": "2026-12-30T20:44:53Z"
         }
       ]
     },
@@ -606,7 +606,139 @@
             "8ee84f80-d3a5-4269-8599-b2e24d4fd5f9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:34:02Z"
+          "lastCheckedAt": "2026-12-31T07:40:10Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_3b5821c700ae0bd296d9",
+      "name": "Rádio Bié (RNA)",
+      "country": "AO",
+      "subdivision": "Bié",
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "news",
+        "public radio",
+        "talk"
+      ],
+      "homepage": "https://rna.ao/rna.ao/radiochanels/radio-bie/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/rna-radio-bie.png",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:20:23Z",
+      "streams": [
+        {
+          "id": "aws_e0fc357d39a88384471b",
+          "stationId": "awb_3b5821c700ae0bd296d9",
+          "name": "Rádio Bié (RNA)",
+          "country": "AO",
+          "url": "https://paineldj.com.br:20139/stream",
+          "codec": "aac+",
+          "bitrate": 48,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6e57f004-41b0-42e6-8583-b524966aebac"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:26:06Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_2062c63ed50cd4933edd",
+      "name": "Rádio Cacuaco (RNA)",
+      "country": "AO",
+      "subdivision": "Luanda",
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "news",
+        "public radio",
+        "talk"
+      ],
+      "homepage": "https://rna.ao/rna.ao/radiochanels/radio-cacuaco/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/rna-radio-cacuaco.png",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:20:27Z",
+      "streams": [
+        {
+          "id": "aws_8b494c490ac02786dcad",
+          "stationId": "awb_2062c63ed50cd4933edd",
+          "name": "Rádio Cacuaco (RNA)",
+          "country": "AO",
+          "url": "https://paineldj5.com.br:20090/stream",
+          "codec": "aac",
+          "bitrate": 48,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c46c828d-aafa-492b-99da-bbe631bfc3b3"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:26:06Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d6bd21271ac842306006",
+      "name": "Rádio Casa de Jesus",
+      "country": "AO",
+      "subdivision": null,
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "christian",
+        "religious"
+      ],
+      "homepage": "https://zeno.fm/radio/rcj-radio-casa-de-jesus/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/radio-casa-de-jesus.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:05:29Z",
+      "streams": [
+        {
+          "id": "aws_25762d8bb3d06113be63",
+          "stationId": "awb_d6bd21271ac842306006",
+          "name": "Rádio Casa de Jesus",
+          "country": "AO",
+          "url": "https://stream.zeno.fm/gibozbrrhkfuv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "834b830e-9f0d-4f47-9be8-a77ae440b78d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:12:00Z"
         }
       ]
     },
@@ -694,7 +826,48 @@
             "a610e425-be6e-4a5e-b479-eb83db3aec7a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:28:43Z"
+          "lastCheckedAt": "2026-12-31T02:38:35Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d4bc815c92ac1e083da5",
+      "name": "Rádio Cuango",
+      "country": "AO",
+      "subdivision": "Lunda-Norte",
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "community"
+      ],
+      "tags": [
+        "community radio"
+      ],
+      "homepage": "https://zeno.fm/radio/radio-cuango/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/radio-cuango.jpg",
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:05:21Z",
+      "streams": [
+        {
+          "id": "aws_1364d8552daf3f925de1",
+          "stationId": "awb_d4bc815c92ac1e083da5",
+          "name": "Rádio Cuango",
+          "country": "AO",
+          "url": "https://stream.zeno.fm/bllehaq0njlvv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "535d5849-4c1c-48c3-8fb8-12396351f60f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:12:00Z"
         }
       ]
     },
@@ -737,7 +910,7 @@
             "8e397ce2-4607-4f67-b576-7cc7e5ccfeb5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:15:36Z"
+          "lastCheckedAt": "2026-12-31T10:49:48Z"
         }
       ]
     },
@@ -781,6 +954,51 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T06:36:33Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_f15dedb4219e4ac3609f",
+      "name": "Rádio Cunene (RNA)",
+      "country": "AO",
+      "subdivision": "Cunene",
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "news",
+        "public radio",
+        "talk"
+      ],
+      "homepage": "https://rna.ao/rna.ao/radiochanels/radio-cunene/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/rna-radio-cunene.png",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:20:24Z",
+      "streams": [
+        {
+          "id": "aws_d8a90bb800959f54be44",
+          "stationId": "awb_f15dedb4219e4ac3609f",
+          "name": "Rádio Cunene (RNA)",
+          "country": "AO",
+          "url": "https://paineldj.com.br:20141/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5c376890-d5b6-4a42-9386-2c418872f267"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:26:06Z"
         }
       ]
     },
@@ -956,7 +1174,7 @@
             "c9902e2c-88ce-4a87-9b45-0bed984a6430"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:40:48Z"
+          "lastCheckedAt": "2026-12-31T05:22:07Z"
         }
       ]
     },
@@ -1082,7 +1300,97 @@
             "e7ceeac8-342a-4096-82d1-173f10af95c9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:36:33Z"
+          "lastCheckedAt": "2026-12-31T08:26:12Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_0fea70564d1c569d8656",
+      "name": "Rádio Huambo (RNA)",
+      "country": "AO",
+      "subdivision": "Huambo",
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "news",
+        "public radio",
+        "talk"
+      ],
+      "homepage": "https://rna.ao/rna.ao/radiochanels/radio-huambo/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/rna-radio-huambo.png",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:20:20Z",
+      "streams": [
+        {
+          "id": "aws_689fed884d259cbf1969",
+          "stationId": "awb_0fea70564d1c569d8656",
+          "name": "Rádio Huambo (RNA)",
+          "country": "AO",
+          "url": "https://paineldj.com.br:20142/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "16e846e1-992d-4c07-b280-b17c473c635e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:26:06Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ec1c545e2b9777ffe45f",
+      "name": "Rádio Huíla (RNA)",
+      "country": "AO",
+      "subdivision": "Huíla",
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "news",
+        "public radio",
+        "talk"
+      ],
+      "homepage": "https://rna.ao/rna.ao/radiochanels/radio-huila/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/rna-radio-huila.png",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:20:22Z",
+      "streams": [
+        {
+          "id": "aws_15a0c0d433a555132df8",
+          "stationId": "awb_ec1c545e2b9777ffe45f",
+          "name": "Rádio Huíla (RNA)",
+          "country": "AO",
+          "url": "https://paineldj.com.br:20143/stream",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f6b09079-3f63-4ec4-b986-b67e1a52fb11"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:26:06Z"
         }
       ]
     },
@@ -1126,6 +1434,49 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T04:40:57Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_5180f5ad55114f5c57f8",
+      "name": "Rádio Impacto de Fé (IPFL)",
+      "country": "AO",
+      "subdivision": null,
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "christian",
+        "gospel",
+        "religious"
+      ],
+      "homepage": "https://zeno.fm/radio/radio-ipfl-online/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/radio-impacto-de-fe.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:05:23Z",
+      "streams": [
+        {
+          "id": "aws_1b5cc8fccba1c4815b5a",
+          "stationId": "awb_5180f5ad55114f5c57f8",
+          "name": "Rádio Impacto de Fé (IPFL)",
+          "country": "AO",
+          "url": "https://stream.zeno.fm/obkxhyyy6bgtv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "943220be-1735-4dd2-b6fa-88c0598d66d1"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:12:00Z"
         }
       ]
     },
@@ -1385,7 +1736,7 @@
             "AO:radio-kuia-bue"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:26:05Z"
+          "lastCheckedAt": "2026-12-31T05:47:46Z"
         }
       ]
     },
@@ -1431,7 +1782,49 @@
             "910195ae-c5d3-4e6d-b075-c2453bf85ba8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:51:13Z"
+          "lastCheckedAt": "2026-12-31T09:17:29Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_b9f6fc3fd6b8ca50018c",
+      "name": "Rádio Lazer",
+      "country": "AO",
+      "subdivision": null,
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "entertainment",
+        "news"
+      ],
+      "homepage": "https://radio-lazer.blogspot.com/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/radio-lazer.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:05:25Z",
+      "streams": [
+        {
+          "id": "aws_1226bf025c63f9fb241d",
+          "stationId": "awb_b9f6fc3fd6b8ca50018c",
+          "name": "Rádio Lazer",
+          "country": "AO",
+          "url": "https://stream.zeno.fm/h180isv1gjetv",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4b14aa59-540c-4a35-a7ad-4fb90062f7d1"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:12:00Z"
         }
       ]
     },
@@ -1554,7 +1947,7 @@
             "ef5342db-4336-4042-8bbb-b1babf712209"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:54:05Z"
+          "lastCheckedAt": "2026-12-31T04:31:06Z"
         }
       ]
     },
@@ -1643,7 +2036,7 @@
             "890c1e26-9c41-4383-ae8d-854242fa45d6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:01:25Z"
+          "lastCheckedAt": "2026-12-31T03:45:48Z"
         }
       ]
     },
@@ -1686,7 +2079,7 @@
             "c62a836d-07d4-466f-9361-f9ce9a43a50a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:47:30Z"
+          "lastCheckedAt": "2026-12-31T09:58:42Z"
         }
       ]
     },
@@ -1781,10 +2174,10 @@
       ]
     },
     {
-      "id": "awb_f493cf066425875f15f5",
-      "name": "Rádio Mais Huíla",
+      "id": "awb_488b07f739572e3b5610",
+      "name": "Rádio Mais Luanda 99.1 FM",
       "country": "AO",
-      "subdivision": "Huíla",
+      "subdivision": "Luanda",
       "languages": [
         "pt"
       ],
@@ -1796,18 +2189,18 @@
         "news",
         "talk"
       ],
-      "homepage": "https://radiomais.ao/",
-      "favicon": null,
+      "homepage": "https://radiomais.ao/luanda/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/radio-mais-luanda.png",
       "type": null,
       "sourceCount": 1,
-      "updatedAt": "2026-12-12T00:20:29Z",
+      "updatedAt": "2026-12-31T00:20:29Z",
       "streams": [
         {
-          "id": "aws_7f9fdb9f7f133fb324a2",
-          "stationId": "awb_f493cf066425875f15f5",
-          "name": "Rádio Mais Huíla",
+          "id": "aws_b115020195e7cd5b8f38",
+          "stationId": "awb_488b07f739572e3b5610",
+          "name": "Rádio Mais Luanda 99.1 FM",
           "country": "AO",
-          "url": "https://radios.justweb.pt/8048/stream",
+          "url": "https://radios2.justweb.pt/8024/stream",
           "codec": "mp3",
           "bitrate": 128,
           "protocol": "https",
@@ -1816,10 +2209,10 @@
             "radio-browser"
           ],
           "sourceIds": [
-            "c6975ff0-662c-43b4-b27a-40bb3d19a802"
+            "149ac53c-6ec4-4d23-89cf-8d471fc83414"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:55:19Z"
+          "lastCheckedAt": "2026-12-31T00:26:06Z"
         }
       ]
     },
@@ -1864,7 +2257,7 @@
             "fe2450f5-206d-40ea-8865-23d3af389e2d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:40:57Z"
+          "lastCheckedAt": "2026-12-31T07:50:20Z"
         }
       ]
     },
@@ -1907,7 +2300,7 @@
             "0a808a43-8a6b-4342-8cae-662714f7bcab"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T19:54:22Z"
+          "lastCheckedAt": "2026-12-31T10:13:56Z"
         }
       ]
     },
@@ -1994,7 +2387,7 @@
             "05f8eeee-3ecc-4959-bc13-9bb5499756ba"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:58:24Z"
+          "lastCheckedAt": "2026-12-31T11:09:35Z"
         }
       ]
     },
@@ -2127,7 +2520,7 @@
             "c5b1954b-b351-49a4-b621-1ca5528dce4c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:05:08Z"
+          "lastCheckedAt": "2026-12-31T08:51:56Z"
         }
       ]
     },
@@ -2255,7 +2648,7 @@
             "7c398a00-9331-42c9-9087-66eb94c7403d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:12:48Z"
+          "lastCheckedAt": "2026-12-31T08:41:38Z"
         }
       ]
     },
@@ -2298,7 +2691,7 @@
             "a38adf4e-1106-4d9f-83d2-0405a17b9f80"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:40:20Z"
+          "lastCheckedAt": "2026-12-31T03:15:06Z"
         }
       ]
     },
@@ -2383,6 +2776,47 @@
       ]
     },
     {
+      "id": "awb_0f614d5d8b7248ab2524",
+      "name": "Rádio Relato",
+      "country": "AO",
+      "subdivision": null,
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "tags": [
+        "sports"
+      ],
+      "homepage": "https://zeno.fm/radio/radio-relato/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/radio-relato.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:05:26Z",
+      "streams": [
+        {
+          "id": "aws_7b499b6256c6a66dce90",
+          "stationId": "awb_0f614d5d8b7248ab2524",
+          "name": "Rádio Relato",
+          "country": "AO",
+          "url": "https://stream.zeno.fm/p59skzm8fd0uv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "98d34ec9-2b81-4df7-8371-6f966dc5bde5"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:12:00Z"
+        }
+      ]
+    },
+    {
       "id": "awb_e67157cbf94335f5d9a8",
       "name": "Rádio Romântica",
       "country": "AO",
@@ -2417,7 +2851,7 @@
             "020497f0-24ed-47cf-9ec3-a72edc4151cb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:48:08Z"
+          "lastCheckedAt": "2026-12-31T03:40:42Z"
         }
       ]
     },
@@ -2505,7 +2939,7 @@
             "3387a857-4b13-4956-b40a-1627a162a371"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:00:21Z"
+          "lastCheckedAt": "2026-12-31T10:19:05Z"
         }
       ]
     },
@@ -2593,6 +3027,95 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T00:09:48Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_09605ba8bd24e5bbc6bf",
+      "name": "Rádio TV7 Angola",
+      "country": "AO",
+      "subdivision": null,
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "news",
+        "religious"
+      ],
+      "tags": [
+        "christian",
+        "education",
+        "news"
+      ],
+      "homepage": "https://zeno.fm/radio/radio-tv7-angola-qdvx/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/radio-tv7-angola.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:05:28Z",
+      "streams": [
+        {
+          "id": "aws_4e890fc9fc01ec983815",
+          "stationId": "awb_09605ba8bd24e5bbc6bf",
+          "name": "Rádio TV7 Angola",
+          "country": "AO",
+          "url": "https://stream.zeno.fm/m6mauajw2ghtv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "6bf449ff-7f63-4c28-843a-8793e114553b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:12:00Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_14bd931d22702c206a13",
+      "name": "Rádio Uíge (RNA)",
+      "country": "AO",
+      "subdivision": "Uíge",
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "news",
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "news",
+        "public radio",
+        "talk"
+      ],
+      "homepage": "https://rna.ao/rna.ao/radiochanels/radio-uige/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/rna-radio-uige.png",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:20:26Z",
+      "streams": [
+        {
+          "id": "aws_eb0c9d25edb92137fd44",
+          "stationId": "awb_14bd931d22702c206a13",
+          "name": "Rádio Uíge (RNA)",
+          "country": "AO",
+          "url": "https://paineldj6.com.br:20119/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "27fce90d-38c9-40d7-a855-bc082a5b54f6"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:26:06Z"
         }
       ]
     },
@@ -2842,6 +3365,48 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T10:53:18Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_902f08782616c195302b",
+      "name": "Web Rádio 2 de Maio",
+      "country": "AO",
+      "subdivision": "Huambo",
+      "languages": [
+        "pt"
+      ],
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "education",
+        "news"
+      ],
+      "homepage": "https://zeno.fm/radio/web-radio-2-de-maio/",
+      "favicon": "https://www.celsoazevedo.com/files/2026/web-radio-2-de-maio.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:05:31Z",
+      "streams": [
+        {
+          "id": "aws_733c303987a01004dc26",
+          "stationId": "awb_902f08782616c195302b",
+          "name": "Web Rádio 2 de Maio",
+          "country": "AO",
+          "url": "https://stream.zeno.fm/nthnrj4b6lcuv",
+          "codec": "mp3",
+          "bitrate": 80,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "42541633-5db7-45e4-859c-c5aaf0888c38"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:12:00Z"
         }
       ]
     },

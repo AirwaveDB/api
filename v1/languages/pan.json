@@ -1,7 +1,7 @@
 {
   "code": "pan",
   "canonicalCode": "pa",
-  "stationCount": 14,
+  "stationCount": 18,
   "stations": [
     {
       "id": "awb_9ba15c51a8ec9dbfb169",
@@ -58,7 +58,137 @@
             "022ee200-6337-418d-b497-530fb365191e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:44:12Z"
+          "lastCheckedAt": "2026-12-31T06:33:56Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6ec47bd9577d37f9db2e",
+      "name": "Radio Haanji 1674 AM",
+      "country": "AU",
+      "subdivision": null,
+      "languages": [
+        "hi",
+        "pa"
+      ],
+      "categories": [
+        "news",
+        "talk"
+      ],
+      "tags": [
+        "bhangra",
+        "bollywood",
+        "news",
+        "talk"
+      ],
+      "homepage": "https://www.haanji.com.au/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T18:13:43Z",
+      "streams": [
+        {
+          "id": "aws_da388e4fbf6e4f1d951e",
+          "stationId": "awb_6ec47bd9577d37f9db2e",
+          "name": "Radio Haanji 1674 AM",
+          "country": "AU",
+          "url": "https://cast1.my-control-panel.com/proxy/haanji_mel/stream",
+          "codec": "mp3",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "431b685b-d17e-4b68-acdd-4aa834c4bb6e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T18:22:49Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_a501b13dbf583c3f8874",
+      "name": "Big AM 820 CHAM",
+      "country": "CA",
+      "subdivision": null,
+      "languages": [
+        "pa"
+      ],
+      "categories": [],
+      "tags": [
+        "bollywood",
+        "multicultural"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T17:50:43Z",
+      "streams": [
+        {
+          "id": "aws_e497646238ac33359a3f",
+          "stationId": "awb_a501b13dbf583c3f8874",
+          "name": "Big AM 820 CHAM",
+          "country": "CA",
+          "url": "https://ice25.securenetsystems.net/CHAM",
+          "codec": "aac+",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "64f9ad4f-17a6-4704-8a2c-324c9004d4c1"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T17:57:24Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_8b09b81b9a76cfef259d",
+      "name": "Connect FM 91.5 (CJCN-FM)",
+      "country": "CA",
+      "subdivision": null,
+      "languages": [
+        "pa"
+      ],
+      "categories": [
+        "talk"
+      ],
+      "tags": [
+        "bollywood",
+        "ethnic",
+        "multicultural",
+        "talk"
+      ],
+      "homepage": "https://connectfm.ca/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T19:03:59Z",
+      "streams": [
+        {
+          "id": "aws_bda245110fa299a0eaed",
+          "stationId": "awb_8b09b81b9a76cfef259d",
+          "name": "Connect FM 91.5 (CJCN-FM)",
+          "country": "CA",
+          "url": "https://n09.rcs.revma.com/ygxn9vgennruv",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "96c2d2a9-a770-47e0-9cb1-7c11403cc0c9"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T19:13:24Z"
         }
       ]
     },
@@ -104,7 +234,49 @@
             "094f5bfd-ca4f-4439-ae95-0359b17a811a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T17:17:44Z"
+          "lastCheckedAt": "2026-12-31T07:41:34Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_7b198d09b83c58882823",
+      "name": "Desi Radio",
+      "country": "GB",
+      "subdivision": null,
+      "languages": [
+        "pa"
+      ],
+      "categories": [
+        "community"
+      ],
+      "tags": [
+        "bhangra",
+        "community radio"
+      ],
+      "homepage": "https://desiradio.org.uk/",
+      "favicon": null,
+      "type": "community",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T18:18:28Z",
+      "streams": [
+        {
+          "id": "aws_f079c68989607992f7b9",
+          "stationId": "awb_7b198d09b83c58882823",
+          "name": "Desi Radio",
+          "country": "GB",
+          "url": "http://desi.canstream.co.uk:8001/live.mp3",
+          "codec": "mp3",
+          "bitrate": 64,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "5cd5d3db-474b-406c-aced-10ad92b6d6ca"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T18:27:50Z"
         }
       ]
     },
@@ -150,7 +322,7 @@
             "e48389c7-4008-44ee-96c0-7f9d278a3322"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T17:53:45Z"
+          "lastCheckedAt": "2026-12-31T07:15:02Z"
         }
       ]
     },
@@ -197,7 +369,7 @@
             "4ef98fbe-f676-4a5c-989d-d94d5db1af78"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:13:57Z"
+          "lastCheckedAt": "2026-12-31T07:41:34Z"
         }
       ]
     },
@@ -243,7 +415,7 @@
             "33e2c550-38de-43ed-b438-cc64bd27d459"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:16:14Z"
+          "lastCheckedAt": "2026-12-31T07:41:34Z"
         }
       ]
     },
@@ -284,7 +456,7 @@
             "ddbdcaf4-b4cb-4fd4-8b80-19118e5178ea"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:34:02Z"
+          "lastCheckedAt": "2026-12-31T08:41:38Z"
         }
       ]
     },
@@ -332,7 +504,7 @@
             "3fba760a-dd5e-4b6b-8762-aedde5fa6c94"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:41:51Z"
+          "lastCheckedAt": "2026-12-31T07:15:02Z"
         }
       ]
     },

@@ -1,0 +1,99 @@
+{
+  "code": "se",
+  "stationCount": 2,
+  "stations": [
+    {
+      "id": "awb_b0f61e444f81230737e8",
+      "name": "Yle Sámi Radio (HLS)",
+      "country": "FI",
+      "subdivision": null,
+      "languages": [
+        "fi",
+        "se"
+      ],
+      "categories": [
+        "news",
+        "public"
+      ],
+      "tags": [
+        "news",
+        "public radio"
+      ],
+      "homepage": "https://areena.yle.fi/podcastit/ohjelmat/30-698",
+      "favicon": "https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-sami-radio_vtc.png",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T02:04:25Z",
+      "streams": [
+        {
+          "id": "aws_6cb9f1685dda16c47593",
+          "stationId": "awb_b0f61e444f81230737e8",
+          "name": "Yle Sámi Radio (HLS)",
+          "country": "FI",
+          "url": "https://yleradiolive5.akamaized.net/hls/live/20000899/ylesami/master.m3u8",
+          "codec": "aac",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": true,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f51891d5-665a-43cb-ba39-b127f0ea85ff"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T02:13:14Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_59e81e333da32d57b583",
+      "name": "Sveriges Radio Sápmi (Sameradion)",
+      "country": "SE",
+      "subdivision": null,
+      "languages": [
+        "se",
+        "sv"
+      ],
+      "categories": [
+        "news",
+        "public"
+      ],
+      "tags": [
+        "news",
+        "public radio",
+        "sameradion",
+        "sami",
+        "sr",
+        "sveriges radio",
+        "sápmi"
+      ],
+      "homepage": "https://www.sverigesradio.se/sameradion",
+      "favicon": "https://static-cdn.sr.se/images/224/d069fd81-53e8-499c-afd3-6d58fe567e51.jpg?preset=api-default-square",
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T01:44:46Z",
+      "streams": [
+        {
+          "id": "aws_646da7c29db49e4aa166",
+          "stationId": "awb_59e81e333da32d57b583",
+          "name": "Sveriges Radio Sápmi (Sameradion)",
+          "country": "SE",
+          "url": "https://live1.sr.se/sameradion-aac-320",
+          "codec": "aac",
+          "bitrate": 312,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "cf22784a-031a-45d0-8b06-55980a5002fe"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T01:57:55Z"
+        }
+      ]
+    }
+  ]
+}

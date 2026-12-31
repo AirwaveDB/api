@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-30T11:53:08.061Z",
+  "generatedAt": "2026-12-31T12:18:53.180Z",
   "schemaVersion": 1,
-  "stationCount": 69229,
-  "streamCount": 72435,
-  "countryCount": 232,
-  "languageCount": 163,
+  "stationCount": 81211,
+  "streamCount": 84591,
+  "countryCount": 236,
+  "languageCount": 183,
   "categoryCount": 25,
-  "databaseGeneratedAt": "2026-12-30T09:21:51.409Z",
-  "streamsGeneratedAt": "2026-12-30T10:54:09.366Z",
+  "databaseGeneratedAt": "2026-12-31T09:27:43.523Z",
+  "streamsGeneratedAt": "2026-12-31T11:12:49.727Z",
   "databaseSchemaVersion": 1,
   "streamsSchemaVersion": 1,
   "sourceSnapshots": {
     "database": {
-      "commit": "ab6b29f8be1e74d1b6209c1d1a7d5fc218919497",
-      "generatedAt": "2026-12-30T09:21:51.409Z",
+      "commit": "9aa46898a02314fd81354e496047dc12bdfd8a52",
+      "generatedAt": "2026-12-31T09:27:43.523Z",
       "schemaVersion": 1
     },
     "streams": {
-      "commit": "764391cb97676b3413b15237505d3cdebcdf8311",
-      "generatedAt": "2026-12-30T10:54:09.366Z",
+      "commit": "d8601e2df289c3e1d133829931f43786792720c6",
+      "generatedAt": "2026-12-31T11:12:49.727Z",
       "schemaVersion": 1,
-      "databaseGeneratedAt": "2026-12-30T09:21:51.409Z",
+      "databaseGeneratedAt": "2026-12-31T09:27:43.523Z",
       "idStrategy": "source-provenance-v1"
     }
   },
   "quality": {
     "database": {
-      "withHomepage": 60210,
-      "withFavicon": 41720,
-      "withLanguage": 49817,
-      "withCategory": 28795,
+      "withHomepage": 70908,
+      "withFavicon": 49826,
+      "withLanguage": 59112,
+      "withCategory": 36908,
       "unknownCountry": 1005,
-      "withType": 2907,
-      "normalizedLanguageValues": 728
+      "withType": 3453,
+      "normalizedLanguageValues": 730
     },
     "streams": {
-      "withCodec": 72435,
-      "withBitrate": 61577,
-      "hls": 5164,
-      "sourceCheckOk": 72435,
+      "withCodec": 84591,
+      "withBitrate": 73437,
+      "hls": 5340,
+      "sourceCheckOk": 84591,
       "unknownCountry": 1114,
-      "identityReused": 71984,
-      "identityNew": 451
+      "identityReused": 72376,
+      "identityNew": 12215
     }
   },
   "routes": {
@@ -50,5 +50,5 @@
     "category": "/v1/categories/:id",
     "language": "/v1/languages/:code"
   },
-  "languageAliasCount": 96
+  "languageAliasCount": 97
 }

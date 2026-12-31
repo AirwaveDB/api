@@ -1,6 +1,6 @@
 {
   "code": "ki",
-  "stationCount": 1,
+  "stationCount": 3,
   "stations": [
     {
       "id": "awb_b117bdb3d8b5bed6c697",
@@ -42,6 +42,92 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T02:56:23Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_175877edf7e0483f27b9",
+      "name": "Kayu FM 91.0",
+      "country": "KE",
+      "subdivision": null,
+      "languages": [
+        "ki"
+      ],
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "news",
+        "variety"
+      ],
+      "homepage": "https://kayufm.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T00:00:32Z",
+      "streams": [
+        {
+          "id": "aws_ab377b9c4a0ac8e65567",
+          "stationId": "awb_175877edf7e0483f27b9",
+          "name": "Kayu FM 91.0",
+          "country": "KE",
+          "url": "https://stream.radiojar.com/v3ny5z2mftuvv",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "48ee4523-c9bf-4087-845d-ddbff44fe2d0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T00:10:47Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_973bf7df6fec45bdfc2a",
+      "name": "KBC Coro FM 99.5",
+      "country": "KE",
+      "subdivision": null,
+      "languages": [
+        "ki"
+      ],
+      "categories": [
+        "public",
+        "talk"
+      ],
+      "tags": [
+        "public radio",
+        "talk",
+        "variety"
+      ],
+      "homepage": "https://www.kbc.co.ke/radio/",
+      "favicon": null,
+      "type": "public",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T17:55:04Z",
+      "streams": [
+        {
+          "id": "aws_ddb4db8ea0c8e3dc31f1",
+          "stationId": "awb_973bf7df6fec45bdfc2a",
+          "name": "KBC Coro FM 99.5",
+          "country": "KE",
+          "url": "https://stream.zeno.fm/xv5375hfkbruv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8ba25d6e-2265-41a4-98a8-277b4d1612b1"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-30T18:02:35Z"
         }
       ]
     }
