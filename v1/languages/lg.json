@@ -1,6 +1,6 @@
 {
   "code": "lg",
-  "stationCount": 2,
+  "stationCount": 4,
   "stations": [
     {
       "id": "awb_b6e72ad35ed50f63c2bb",
@@ -88,6 +88,92 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-12-30T18:22:45Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d43b4de78c63c0a1d992",
+      "name": "Muzupa Christian Radio",
+      "country": "US",
+      "subdivision": null,
+      "languages": [
+        "lg"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "christian"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T19:56:47Z",
+      "streams": [
+        {
+          "id": "aws_2c0c6ba55b4e55ced6be",
+          "stationId": "awb_d43b4de78c63c0a1d992",
+          "name": "Muzupa Christian Radio",
+          "country": "US",
+          "url": "https://s2.radio.co/s4aec696d6/listen",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "01a2cdad-29ff-72ac-9369-46f7a89b7499"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T20:08:13Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_584728bf905461b62bff",
+      "name": "Radio Munansi",
+      "country": "US",
+      "subdivision": null,
+      "languages": [
+        "en",
+        "lg"
+      ],
+      "categories": [
+        "news",
+        "pop"
+      ],
+      "tags": [
+        "entertainment",
+        "news",
+        "pop"
+      ],
+      "homepage": "http://radiomunansi.com/",
+      "favicon": "https://archive.org/download/radiostationlogos/USA/radio-munansi.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T20:40:16Z",
+      "streams": [
+        {
+          "id": "aws_ed62e88ff1a97ed03066",
+          "stationId": "awb_584728bf905461b62bff",
+          "name": "Radio Munansi",
+          "country": "US",
+          "url": "https://s4.radio.co/s09d3bb5ff/listen",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "01a2cdd4-f7ad-7781-919a-b5df253e1337"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T20:53:58Z"
         }
       ]
     }

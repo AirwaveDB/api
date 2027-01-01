@@ -1,6 +1,6 @@
 {
   "code": "bs",
-  "stationCount": 134,
+  "stationCount": 153,
   "stations": [
     {
       "id": "awb_10c649d209e2d5524894",
@@ -39,7 +39,7 @@
             "aee03e20-def5-4bfc-b029-d05bd9f0e2d5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:38:58Z"
+          "lastCheckedAt": "2027-01-01T04:13:21Z"
         }
       ]
     },
@@ -78,7 +78,7 @@
             "BA:antena-radio-jelah-tesanj"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T23:55:42Z"
+          "lastCheckedAt": "2027-01-01T09:11:05Z"
         }
       ]
     },
@@ -115,7 +115,7 @@
             "dece59bb-c6d2-4582-8d28-60b76141ef66"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:40:20Z"
+          "lastCheckedAt": "2027-01-01T06:15:35Z"
         }
       ]
     },
@@ -152,7 +152,7 @@
             "7b1b984d-4ee2-42cb-b7ad-143d8837bea4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:59:32Z"
+          "lastCheckedAt": "2027-01-01T07:00:06Z"
         }
       ]
     },
@@ -201,7 +201,7 @@
             "ce2b6ae2-7650-461a-8324-a36a39631bd7"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:02:58Z"
+          "lastCheckedAt": "2027-01-01T10:28:03Z"
         }
       ]
     },
@@ -233,7 +233,7 @@
           "name": "BH Radio 1",
           "country": "BA",
           "url": "https://webtvstream.bhtelecom.ba/bh_radio1.m3u8",
-          "codec": "aac,h.264",
+          "codec": "unknown",
           "bitrate": 128,
           "protocol": "https",
           "hls": true,
@@ -244,7 +244,7 @@
             "99db57d2-fae1-4cd9-a9cd-a361274123be"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:16:11Z"
+          "lastCheckedAt": "2027-01-01T02:16:41Z"
         }
       ]
     },
@@ -285,7 +285,81 @@
             "ac933246-63e5-4e80-bd6e-b6f03f5cf07e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T23:29:59Z"
+          "lastCheckedAt": "2027-01-01T08:02:59Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_8b6eb12ea0aa79a2947d",
+      "name": "Buka Radio",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:19:14Z",
+      "streams": [
+        {
+          "id": "aws_2ad7a261b8f2b03c3223",
+          "stationId": "awb_8b6eb12ea0aa79a2947d",
+          "name": "Buka Radio",
+          "country": "BA",
+          "url": "https://mojstream.eu:8160/;",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "f6683126-8c40-4593-9897-66f481be8991"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:38:38Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_50e27fbf413d0b82e39a",
+      "name": "Danger Zone BL",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://dangerzonebl.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:19:15Z",
+      "streams": [
+        {
+          "id": "aws_5d5ff34f045d95d3fa21",
+          "stationId": "awb_50e27fbf413d0b82e39a",
+          "name": "Danger Zone BL",
+          "country": "BA",
+          "url": "https://thestream.dangerzonebl.com/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e00fb655-8ace-4cff-8a69-2ab718b1ae19"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:48:35Z"
         }
       ]
     },
@@ -326,7 +400,126 @@
             "37c40862-550e-4476-9b2b-e0fdbedd0a0a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T02:28:29Z"
+          "lastCheckedAt": "2026-12-31T23:07:16Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_811074fcb5496f2a8472",
+      "name": "DIV Radio FM 98.9",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:19:15Z",
+      "streams": [
+        {
+          "id": "aws_7c6caa4d8fa8c85ff01d",
+          "stationId": "awb_811074fcb5496f2a8472",
+          "name": "DIV Radio FM 98.9",
+          "country": "BA",
+          "url": "https://eliot.vestreams.com/8002/stream",
+          "codec": "aac+",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "8cd36cc9-7dec-439f-bfaf-cb985fe39075"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:48:35Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ad81c8d5aed8ebebc712",
+      "name": "Drukčiji Radio",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [
+        "news",
+        "pop",
+        "talk"
+      ],
+      "tags": [
+        "news",
+        "pop",
+        "talk"
+      ],
+      "homepage": "https://drukciji.ba/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:19:15Z",
+      "streams": [
+        {
+          "id": "aws_682df3515cb89a16fb46",
+          "stationId": "awb_ad81c8d5aed8ebebc712",
+          "name": "Drukčiji Radio",
+          "country": "BA",
+          "url": "http://158.69.119.6:8131/stream",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c539fb90-7d96-4985-9b59-ff1f61e799c1"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:32:33Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_fe512974e8b79d6e721d",
+      "name": "Dub Radio",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "http://www.rtv-kd.com/",
+      "favicon": "https://archive.org/download/radiostationlogos/Bosnia-and-Herzegovina/dub-radio.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:13:32Z",
+      "streams": [
+        {
+          "id": "aws_758cddfca36751d752ff",
+          "stationId": "awb_fe512974e8b79d6e721d",
+          "name": "Dub Radio",
+          "country": "BA",
+          "url": "https://s1.mojstream.eu:8162/;",
+          "codec": "aac+",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "10eb7997-6f5e-459d-81d0-b03b46ed94a0"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:22:11Z"
         }
       ]
     },
@@ -363,7 +556,7 @@
             "097b746e-cc96-4432-99f2-9d33b0a5137c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T01:17:11Z"
+          "lastCheckedAt": "2027-01-01T05:21:33Z"
         }
       ]
     },
@@ -404,7 +597,54 @@
             "0bcb012b-0a28-48fa-857f-2e5b35ff483d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T09:48:31Z"
+          "lastCheckedAt": "2027-01-01T10:25:18Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_e32cf7ac161875f9f6ee",
+      "name": "HIT FM Sarajevo",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [
+        "electronic",
+        "pop",
+        "rock"
+      ],
+      "tags": [
+        "dance",
+        "electronic",
+        "pop",
+        "rock",
+        "techno"
+      ],
+      "homepage": "https://hitfm.ba/",
+      "favicon": "https://archive.org/download/radiostationlogos/Bosnia-and-Herzegovina/hit-fm-sarajevo.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:13:34Z",
+      "streams": [
+        {
+          "id": "aws_ce2d4a563548cbdee0b0",
+          "stationId": "awb_e32cf7ac161875f9f6ee",
+          "name": "HIT FM Sarajevo",
+          "country": "BA",
+          "url": "https://slusaj.off.ba:8010/hit",
+          "codec": "mp3",
+          "bitrate": 320,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7ecf6298-f490-4bea-9997-7cb812997b50"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:38:28Z"
         }
       ]
     },
@@ -447,7 +687,7 @@
             "6445ddb7-c238-11e8-aaf2-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T05:32:18Z"
+          "lastCheckedAt": "2027-01-01T10:41:20Z"
         }
       ]
     },
@@ -484,7 +724,7 @@
             "56b21d29-9b9a-4a1e-a452-6cd816776079"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T07:09:31Z"
+          "lastCheckedAt": "2027-01-01T05:59:12Z"
         }
       ]
     },
@@ -521,7 +761,7 @@
             "2a8b101d-e5e1-46c5-a4b5-54320b25e5b8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T01:42:32Z"
+          "lastCheckedAt": "2027-01-01T09:34:50Z"
         }
       ]
     },
@@ -568,7 +808,7 @@
             "1b52f3a0-2920-4f17-a549-73c85713385f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:56:58Z"
+          "lastCheckedAt": "2027-01-01T06:17:08Z"
         }
       ]
     },
@@ -611,7 +851,7 @@
             "dae342d7-42ae-43bb-90ff-43450af4523f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:09:48Z"
+          "lastCheckedAt": "2027-01-01T07:02:55Z"
         },
         {
           "id": "aws_31b4abff9dc5b45eea1d",
@@ -630,7 +870,7 @@
             "090ac8e3-e46a-4e45-ba7f-6cc578e62137"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:40:48Z"
+          "lastCheckedAt": "2027-01-01T09:40:56Z"
         }
       ]
     },
@@ -667,7 +907,7 @@
             "c0105a63-b8ae-475b-a153-a0406e139ef8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:21:18Z"
+          "lastCheckedAt": "2027-01-01T02:43:56Z"
         }
       ]
     },
@@ -704,7 +944,7 @@
             "8774cb71-f2ac-4e37-a02a-e15da844eff2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T21:04:31Z"
+          "lastCheckedAt": "2027-01-01T10:44:42Z"
         }
       ]
     },
@@ -745,7 +985,7 @@
             "ad01d96d-134b-4b24-879c-affdaef84042"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:25:42Z"
+          "lastCheckedAt": "2027-01-01T00:44:00Z"
         }
       ]
     },
@@ -786,7 +1026,49 @@
             "1e49b15f-e785-433d-b4ac-dbde79fc80a3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T06:23:36Z"
+          "lastCheckedAt": "2027-01-01T09:54:43Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_8b238fb4da715bfe109c",
+      "name": "Kupreški Radio",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "pop",
+        "top 40"
+      ],
+      "homepage": "http://www.kupreskiradio.com/",
+      "favicon": "https://archive.org/download/radiostationlogos/Bosnia-and-Herzegovina/kupreski-radio.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:13:33Z",
+      "streams": [
+        {
+          "id": "aws_54109f0cbdce41d66214",
+          "stationId": "awb_8b238fb4da715bfe109c",
+          "name": "Kupreški Radio",
+          "country": "BA",
+          "url": "https://ec2s.crolive.com.hr:1225/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a005278a-d57b-4c6e-abf7-8e5dbb7fd84f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:43:27Z"
         }
       ]
     },
@@ -827,7 +1109,7 @@
             "89b2f22a-73fc-4870-85f3-1ce18ba449a0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T10:44:38Z"
+          "lastCheckedAt": "2027-01-01T08:25:12Z"
         }
       ]
     },
@@ -864,7 +1146,7 @@
             "e62438ca-ab93-4cc7-8f58-277126e6dbed"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:45:59Z"
+          "lastCheckedAt": "2027-01-01T04:45:36Z"
         }
       ]
     },
@@ -905,7 +1187,7 @@
             "3f4a9548-a73e-452d-8413-18443dc9b99c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:28:43Z"
+          "lastCheckedAt": "2027-01-01T04:45:24Z"
         }
       ]
     },
@@ -948,7 +1230,7 @@
             "713c836b-96a1-484c-a8b2-df3d588388c1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T06:13:25Z"
+          "lastCheckedAt": "2027-01-01T05:15:54Z"
         }
       ]
     },
@@ -985,7 +1267,7 @@
             "84694019-cfef-4e72-a5aa-dbdc8cedffbe"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:22:42Z"
+          "lastCheckedAt": "2027-01-01T08:49:33Z"
         }
       ]
     },
@@ -1022,7 +1304,7 @@
             "a3774158-97cf-4627-953b-06cd334028fd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:54:54Z"
+          "lastCheckedAt": "2027-01-01T10:56:25Z"
         }
       ]
     },
@@ -1061,7 +1343,7 @@
             "961d8f65-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:00:08Z"
+          "lastCheckedAt": "2027-01-01T01:01:56Z"
         }
       ]
     },
@@ -1102,7 +1384,7 @@
             "576f699f-d469-48dc-b085-55c5b1e6aa21"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T08:00:37Z"
+          "lastCheckedAt": "2026-12-31T15:56:34Z"
         }
       ]
     },
@@ -1139,7 +1421,7 @@
             "57b2875b-29e0-4745-a225-2122e8a752e9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T09:33:05Z"
+          "lastCheckedAt": "2027-01-01T03:22:38Z"
         }
       ]
     },
@@ -1180,48 +1462,7 @@
             "14076436-33c5-47ac-8604-8d7870c3292c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:05:00Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_5010b326ec8741a91cdd",
-      "name": "Orlovo Polje",
-      "country": "BA",
-      "subdivision": null,
-      "languages": [
-        "bs",
-        "hr",
-        "sr"
-      ],
-      "categories": [],
-      "tags": [
-        "bosnia-and-herzegovina"
-      ],
-      "homepage": null,
-      "favicon": "https://ui-avatars.com/api/?name=Orlovo+Polje&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-12-25T22:30:55Z",
-      "streams": [
-        {
-          "id": "aws_deb95ce583052055183a",
-          "stationId": "awb_5010b326ec8741a91cdd",
-          "name": "Orlovo Polje",
-          "country": "BA",
-          "url": "http://solid24.streamupsolutions.com:8005/stream",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "http",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "64c801a3-1942-4b72-8e75-e2cfc8149f42"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:28:43Z"
+          "lastCheckedAt": "2027-01-01T02:05:33Z"
         }
       ]
     },
@@ -1262,7 +1503,7 @@
             "9d94073e-60a2-4b65-9951-adc75ffc9c6f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:34:01Z"
+          "lastCheckedAt": "2027-01-01T00:39:26Z"
         }
       ]
     },
@@ -1299,7 +1540,7 @@
             "c8b11c6d-89fd-419a-9d2e-8d4050590706"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T21:06:18Z"
+          "lastCheckedAt": "2026-12-31T23:39:01Z"
         }
       ]
     },
@@ -1344,7 +1585,7 @@
             "62554646-0c98-4f06-b0a8-bba6baac1e32"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T16:49:30Z"
+          "lastCheckedAt": "2027-01-01T01:48:23Z"
         }
       ]
     },
@@ -1381,7 +1622,7 @@
             "253708f4-de52-410d-b3c4-50f9b99c1fe1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T02:48:44Z"
+          "lastCheckedAt": "2027-01-01T05:28:04Z"
         }
       ]
     },
@@ -1460,7 +1701,7 @@
             "b0094504-b26c-49ab-8ae1-c0477dd4b661"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T06:33:56Z"
+          "lastCheckedAt": "2027-01-01T03:32:35Z"
         }
       ]
     },
@@ -1497,7 +1738,7 @@
             "852d9181-8264-40b4-b8f5-8c3567c50e16"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:24:19Z"
+          "lastCheckedAt": "2027-01-01T04:26:54Z"
         }
       ]
     },
@@ -1534,7 +1775,7 @@
             "256ae503-ec6f-4d0d-b2f2-2d7e59d83932"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T00:05:46Z"
+          "lastCheckedAt": "2027-01-01T11:13:16Z"
         }
       ]
     },
@@ -1571,7 +1812,7 @@
             "56cd4a69-e582-431c-b0f8-c3ef1d32fa50"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T20:44:53Z"
+          "lastCheckedAt": "2027-01-01T01:44:08Z"
         }
       ]
     },
@@ -1612,7 +1853,7 @@
             "80b02152-e2ff-467a-bf4a-a20af39ea155"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T00:24:54Z"
+          "lastCheckedAt": "2026-12-31T19:32:07Z"
         }
       ]
     },
@@ -1654,7 +1895,7 @@
             "7f98e991-c514-4227-bbfb-70f6343ad75e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T04:46:16Z"
+          "lastCheckedAt": "2027-01-01T00:39:26Z"
         }
       ]
     },
@@ -1699,7 +1940,7 @@
             "d90ff06b-2ad0-43d8-a3ab-c81768a1bdaa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T07:40:10Z"
+          "lastCheckedAt": "2027-01-01T09:43:13Z"
         }
       ]
     },
@@ -1736,7 +1977,7 @@
             "18a26d7f-d0ff-489b-b326-fcd7e15ec0c4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:20:06Z"
+          "lastCheckedAt": "2027-01-01T10:19:17Z"
         }
       ]
     },
@@ -1773,7 +2014,7 @@
             "b3abd1ea-ded6-41d9-9a19-ecf420bdae31"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T03:15:06Z"
+          "lastCheckedAt": "2027-01-01T06:39:14Z"
         }
       ]
     },
@@ -1816,7 +2057,7 @@
             "961228f3-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T02:33:30Z"
+          "lastCheckedAt": "2027-01-01T10:36:25Z"
         }
       ]
     },
@@ -1857,7 +2098,7 @@
             "961d91a2-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T03:25:16Z"
+          "lastCheckedAt": "2026-12-31T18:00:08Z"
         }
       ]
     },
@@ -1898,7 +2139,7 @@
             "d258ac1d-6dff-4915-a14c-a0b78309cbe4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T22:39:31Z"
+          "lastCheckedAt": "2027-01-01T04:47:00Z"
         }
       ]
     },
@@ -1935,7 +2176,48 @@
             "ef3eedbb-d60f-4f15-9f18-d875dc8f136e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:06:36Z"
+          "lastCheckedAt": "2027-01-01T02:21:50Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_7c6524876dfb53f55da7",
+      "name": "Radio Bosanska Posavina",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [
+        "folk"
+      ],
+      "tags": [
+        "folk"
+      ],
+      "homepage": "https://radio-bosanska-posavina.at/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:19:15Z",
+      "streams": [
+        {
+          "id": "aws_5d47b457930932757f50",
+          "stationId": "awb_7c6524876dfb53f55da7",
+          "name": "Radio Bosanska Posavina",
+          "country": "BA",
+          "url": "https://media.radioexs.com/stream/radiobosanskaposavina",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "65e59344-baa7-4f98-9fd2-baf8a687e918"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:48:35Z"
         }
       ]
     },
@@ -1974,7 +2256,7 @@
             "BA:radio-bosanski-brod"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:45:09Z"
+          "lastCheckedAt": "2027-01-01T07:45:53Z"
         }
       ]
     },
@@ -2011,7 +2293,7 @@
             "79ac9cd5-2d2f-4016-a51a-160c4dad360a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T21:11:18Z"
+          "lastCheckedAt": "2027-01-01T04:48:38Z"
         }
       ]
     },
@@ -2052,7 +2334,7 @@
             "b813c53b-c1d0-4daf-9071-66e5eead0c85"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:30:57Z"
+          "lastCheckedAt": "2027-01-01T08:31:00Z"
         }
       ]
     },
@@ -2091,7 +2373,7 @@
             "d28f2bbc-64c2-4f0d-b65c-d9e7dff80ac2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T05:37:29Z"
+          "lastCheckedAt": "2027-01-01T07:39:35Z"
         }
       ]
     },
@@ -2140,7 +2422,7 @@
             "BA:radio-busovaca"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T19:54:22Z"
+          "lastCheckedAt": "2026-12-31T20:33:23Z"
         }
       ]
     },
@@ -2181,7 +2463,7 @@
             "e9499b2e-ea50-4f22-8209-6b73f4460408"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:23:30Z"
+          "lastCheckedAt": "2027-01-01T10:56:26Z"
         }
       ]
     },
@@ -2196,7 +2478,7 @@
       "categories": [],
       "tags": [],
       "homepage": "https://radio-capljina.com/",
-      "favicon": "https://rpc.visici.com/wp-content/uploads/2023/01/radio-capljina-box2-bijela.png",
+      "favicon": "https://radio-capljina.com/wp-content/uploads/2023/01/radio-capljina-box2-bijela.png",
       "type": null,
       "sourceCount": 2,
       "updatedAt": "2026-12-24T10:16:36Z",
@@ -2218,7 +2500,7 @@
             "cd358fa7-6aea-446e-95f9-7a3af24910e0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:07:17Z"
+          "lastCheckedAt": "2027-01-01T08:08:44Z"
         },
         {
           "id": "aws_af8f8454e312da6a26db",
@@ -2237,7 +2519,7 @@
             "c39d1a7e-038e-432c-b0b6-7bcfc047538d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:26:30Z"
+          "lastCheckedAt": "2027-01-01T10:29:51Z"
         }
       ]
     },
@@ -2274,7 +2556,7 @@
             "08a07369-bda2-463c-94c2-36fae4e4c2ac"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T21:52:15Z"
+          "lastCheckedAt": "2027-01-01T02:09:20Z"
         }
       ]
     },
@@ -2315,7 +2597,7 @@
             "a4d8b962-8488-4908-9e32-5cceac8b36af"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:53:52Z"
+          "lastCheckedAt": "2027-01-01T08:54:23Z"
         }
       ]
     },
@@ -2352,7 +2634,7 @@
             "86ea5de0-4701-4901-bb00-f329507b404b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:37:48Z"
+          "lastCheckedAt": "2027-01-01T05:40:00Z"
         }
       ]
     },
@@ -2389,7 +2671,7 @@
             "6d9bcd3f-075d-4f61-b3bf-2db0bb01e3fc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T22:12:46Z"
+          "lastCheckedAt": "2027-01-01T09:29:06Z"
         }
       ]
     },
@@ -2428,7 +2710,7 @@
             "961d9331-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:19:48Z"
+          "lastCheckedAt": "2027-01-01T00:29:11Z"
         }
       ]
     },
@@ -2465,7 +2747,48 @@
             "c6233833-5674-4277-b346-a73ad0aa1841"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:38:01Z"
+          "lastCheckedAt": "2027-01-01T07:39:35Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_152d38966e414f379b09",
+      "name": "Radio Galac",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [
+        "folk"
+      ],
+      "tags": [
+        "folk"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:19:15Z",
+      "streams": [
+        {
+          "id": "aws_388a785c11dcfd78cbdd",
+          "stationId": "awb_152d38966e414f379b09",
+          "name": "Radio Galac",
+          "country": "BA",
+          "url": "http://stream1.srvnetplus.com:8030/RadioGALAC",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a71f9bc6-45c8-47a0-9ee8-5285f1ab88e7"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:38:38Z"
         }
       ]
     },
@@ -2510,7 +2833,7 @@
             "BA:radio-glas-drine"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T00:41:20Z"
+          "lastCheckedAt": "2027-01-01T06:58:24Z"
         }
       ]
     },
@@ -2547,7 +2870,7 @@
             "c0c055c6-210a-4e59-aa6b-295436f89347"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T06:59:27Z"
+          "lastCheckedAt": "2027-01-01T02:32:18Z"
         }
       ]
     },
@@ -2559,14 +2882,47 @@
       "languages": [
         "bs"
       ],
-      "categories": [],
-      "tags": [],
+      "categories": [
+        "community",
+        "folk",
+        "news",
+        "pop",
+        "sports",
+        "talk"
+      ],
+      "tags": [
+        "community",
+        "folk",
+        "news",
+        "pop",
+        "sports",
+        "talk"
+      ],
       "homepage": "https://radiogracanica.ba/",
       "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-15T06:03:28Z",
+      "type": "community",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-31T16:19:15Z",
       "streams": [
+        {
+          "id": "aws_c30272c8cd218b755a82",
+          "stationId": "awb_0c2b6f4c97d05792ceeb",
+          "name": "Radio Gračanica",
+          "country": "BA",
+          "url": "https://radiogracanica.wtvnet.net:9443/stream",
+          "codec": "mp3",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "7b49175e-6b8a-4dd4-b775-d0b80aa75fd8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:38:38Z"
+        },
         {
           "id": "aws_bd7badec97f4983ba2c5",
           "stationId": "awb_0c2b6f4c97d05792ceeb",
@@ -2584,7 +2940,7 @@
             "dae70c55-0666-45e4-ac43-fb8ff438afba"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T21:31:47Z"
+          "lastCheckedAt": "2027-01-01T07:28:43Z"
         }
       ]
     },
@@ -2621,7 +2977,50 @@
             "a852ebc9-ae89-43f4-b1bc-e346e801ac45"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T19:05:46Z"
+          "lastCheckedAt": "2027-01-01T03:27:23Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_0fdc39eb88cab3a19c6b",
+      "name": "Radio Hercegovina",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [
+        "pop",
+        "rock"
+      ],
+      "tags": [
+        "pop",
+        "rock"
+      ],
+      "homepage": "http://www.radiohercegovina.com/",
+      "favicon": "https://archive.org/download/radiostationlogos/Bosnia-and-Herzegovina/radio-hercegovina.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:13:34Z",
+      "streams": [
+        {
+          "id": "aws_620a3f05c51060a32656",
+          "stationId": "awb_0fdc39eb88cab3a19c6b",
+          "name": "Radio Hercegovina",
+          "country": "BA",
+          "url": "https://stream.zeno.fm/zbvhpce44hhvv",
+          "codec": "mp3",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ab296a7c-a47b-4f20-b37f-f1a9993a3160"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:38:38Z"
         }
       ]
     },
@@ -2658,7 +3057,7 @@
             "529200e4-4945-492a-9f37-b57f65174bcd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T10:29:10Z"
+          "lastCheckedAt": "2027-01-01T06:40:07Z"
         }
       ]
     },
@@ -2787,7 +3186,7 @@
             "6eff3da1-3b39-4b6b-b904-8c7a019c2812"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T03:55:54Z"
+          "lastCheckedAt": "2027-01-01T04:22:46Z"
         }
       ]
     },
@@ -2824,7 +3223,7 @@
             "33f25513-5120-4a20-9f1c-dbaa26e0b9cc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T03:30:23Z"
+          "lastCheckedAt": "2027-01-01T09:17:01Z"
         }
       ]
     },
@@ -2861,7 +3260,7 @@
             "536e2b7c-7415-4021-a31d-183e283a2558"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T21:52:28Z"
+          "lastCheckedAt": "2027-01-01T01:42:11Z"
         }
       ]
     },
@@ -2898,7 +3297,7 @@
             "5484cd9f-57c7-4d42-a3e9-9e6a026fe4bb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:49:23Z"
+          "lastCheckedAt": "2027-01-01T08:25:12Z"
         }
       ]
     },
@@ -2939,7 +3338,7 @@
             "dcca3b7c-99c6-4d6b-9826-2670a3d8d596"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T04:41:10Z"
+          "lastCheckedAt": "2027-01-01T06:24:59Z"
         }
       ]
     },
@@ -2978,7 +3377,7 @@
             "BA:radio-ljubuski"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:39:13Z"
+          "lastCheckedAt": "2027-01-01T09:13:20Z"
         }
       ]
     },
@@ -3015,7 +3414,7 @@
             "b3a1daea-b4e0-4d47-b16a-81c3b468a92f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T01:12:00Z"
+          "lastCheckedAt": "2027-01-01T09:52:33Z"
         }
       ]
     },
@@ -3057,7 +3456,7 @@
             "BA:radio-m-plus"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T09:58:42Z"
+          "lastCheckedAt": "2027-01-01T07:38:30Z"
         }
       ]
     },
@@ -3094,7 +3493,7 @@
             "0474ae26-b53f-4ee8-b812-882d6cbb2a7c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:33:32Z"
+          "lastCheckedAt": "2027-01-01T10:21:01Z"
         }
       ]
     },
@@ -3135,7 +3534,7 @@
             "755b5dba-a80d-4fc2-9458-1ea6302c2626"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:09:48Z"
+          "lastCheckedAt": "2027-01-01T00:13:51Z"
         }
       ]
     },
@@ -3177,7 +3576,7 @@
             "058490c3-5a29-11e9-a622-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T04:36:07Z"
+          "lastCheckedAt": "2026-12-31T23:32:59Z"
         }
       ]
     },
@@ -3218,7 +3617,7 @@
             "961d9543-0601-11e8-ae97-52543be04c81"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:25:45Z"
+          "lastCheckedAt": "2027-01-01T08:25:45Z"
         }
       ]
     },
@@ -3260,7 +3659,7 @@
             "BA:radio-miljacka"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T23:55:37Z"
+          "lastCheckedAt": "2027-01-01T09:14:53Z"
         }
       ]
     },
@@ -3323,8 +3722,8 @@
           "name": "Radio Olovo",
           "country": "BA",
           "url": "http://sonicpanel.vmakerhost.com:8038/stream",
-          "codec": "aac+",
-          "bitrate": 64,
+          "codec": "mp3",
+          "bitrate": 24,
           "protocol": "http",
           "hls": false,
           "sources": [
@@ -3334,7 +3733,44 @@
             "58265cf7-b41d-4308-b0f9-25c6d8c367fa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T03:15:01Z"
+          "lastCheckedAt": "2027-01-01T03:24:43Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_0da6f8438082b4e40911",
+      "name": "Radio Orašje",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "http://www.radioorasje.com/",
+      "favicon": "https://archive.org/download/radiostationlogos/Bosnia-and-Herzegovina/radio-orasje.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:13:34Z",
+      "streams": [
+        {
+          "id": "aws_eecd87806c49e88dd148",
+          "stationId": "awb_0da6f8438082b4e40911",
+          "name": "Radio Orašje",
+          "country": "BA",
+          "url": "https://stream.leftor.com/proxy/radioora2/stream",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "fd701382-1700-41c2-898b-90b5887e6599"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:38:38Z"
         }
       ]
     },
@@ -3380,7 +3816,7 @@
             "ba798dfd-f293-4247-ab35-a3bed05c5ede"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T10:04:12Z"
+          "lastCheckedAt": "2027-01-01T10:08:13Z"
         }
       ]
     },
@@ -3417,7 +3853,51 @@
             "1557aeb4-37b3-47af-b4d8-9a442297134d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T10:49:48Z"
+          "lastCheckedAt": "2027-01-01T02:13:23Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_bb83dddf7c8b7faea6ea",
+      "name": "Radio Psihijatrija",
+      "country": "BA",
+      "subdivision": "Brčko distrikt",
+      "languages": [
+        "bs"
+      ],
+      "categories": [
+        "folk"
+      ],
+      "tags": [
+        "folk music",
+        "narodna muzika",
+        "sevdah",
+        "zabavna - narodna"
+      ],
+      "homepage": "https://www.radio-psihijatrija.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T17:43:58Z",
+      "streams": [
+        {
+          "id": "aws_3472cd71c9c788542ab0",
+          "stationId": "awb_bb83dddf7c8b7faea6ea",
+          "name": "Radio Psihijatrija",
+          "country": "BA",
+          "url": "https://a13.asurahosting.com/listen/radio_psihijatrija/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 0,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a41c922b-d24b-4611-bbc0-d2b25c51577f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T17:50:04Z"
         }
       ]
     },
@@ -3454,7 +3934,7 @@
             "52249342-ea22-47f0-82ce-e118cad324f2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:33:47Z"
+          "lastCheckedAt": "2027-01-01T06:03:45Z"
         }
       ]
     },
@@ -3493,7 +3973,49 @@
             "cf682d35-486d-4378-9f24-d371e23d1112"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:05:00Z"
+          "lastCheckedAt": "2027-01-01T05:17:17Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_2b0eda70d0d646a7dda1",
+      "name": "Radio S BiH",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "hits",
+        "pop"
+      ],
+      "homepage": "https://www.radios.rs/",
+      "favicon": "https://archive.org/download/radiostationlogos/Bosnia-and-Herzegovina/radio-s-bih.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:13:34Z",
+      "streams": [
+        {
+          "id": "aws_8282f3556c30d1805b0b",
+          "stationId": "awb_2b0eda70d0d646a7dda1",
+          "name": "Radio S BiH",
+          "country": "BA",
+          "url": "https://stream.radios.rs:9034/;",
+          "codec": "aac+",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ade03742-3e42-4588-9abc-0a39ba87046e"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:32:39Z"
         }
       ]
     },
@@ -3534,7 +4056,7 @@
             "71657d7b-ce21-4735-8902-8d34b33f6cc3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:55:59Z"
+          "lastCheckedAt": "2027-01-01T05:57:00Z"
         }
       ]
     },
@@ -3571,7 +4093,7 @@
             "6f80ae50-c91e-495f-8a44-e825078bfd1c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:00:08Z"
+          "lastCheckedAt": "2027-01-01T08:16:34Z"
         }
       ]
     },
@@ -3614,7 +4136,7 @@
             "862898ae-b5fd-4bfb-b123-455a9fb221fe"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T01:42:32Z"
+          "lastCheckedAt": "2027-01-01T07:56:44Z"
         }
       ]
     },
@@ -3658,7 +4180,7 @@
             "BA:radio-sehara"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:04:36Z"
+          "lastCheckedAt": "2027-01-01T08:20:42Z"
         }
       ]
     },
@@ -3695,7 +4217,7 @@
             "541067fe-723f-4e66-834a-7e1589dffca5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:46:41Z"
+          "lastCheckedAt": "2026-12-31T20:38:31Z"
         }
       ]
     },
@@ -3736,7 +4258,7 @@
             "7e851dc2-d382-48e4-b048-80bd123fc5f2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T02:38:40Z"
+          "lastCheckedAt": "2027-01-01T05:13:18Z"
         }
       ]
     },
@@ -3779,7 +4301,7 @@
             "3352c127-e31e-4c77-868d-148478dc633e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T03:40:42Z"
+          "lastCheckedAt": "2027-01-01T10:47:50Z"
         }
       ]
     },
@@ -3825,7 +4347,7 @@
             "BA:radio-studio-m"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:52:24Z"
+          "lastCheckedAt": "2027-01-01T03:55:59Z"
         }
       ]
     },
@@ -3862,7 +4384,7 @@
             "e656bc8c-d013-46d4-ac39-14bd0c295d52"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T05:17:00Z"
+          "lastCheckedAt": "2027-01-01T06:30:00Z"
         }
       ]
     },
@@ -3903,7 +4425,7 @@
             "7f1674bf-460e-4a73-ab82-6064a591ecb0"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T22:02:36Z"
+          "lastCheckedAt": "2027-01-01T04:15:51Z"
         }
       ]
     },
@@ -3940,7 +4462,7 @@
             "2f0491fa-02b3-4ed9-83ab-4f12a5e89b0a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T08:36:31Z"
+          "lastCheckedAt": "2027-01-01T08:59:44Z"
         },
         {
           "id": "aws_2c2cc531b03b2add9898",
@@ -3959,7 +4481,7 @@
             "2548bc19-6f98-401a-ae25-fe38bdb1a7c5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:01:25Z"
+          "lastCheckedAt": "2027-01-01T05:37:50Z"
         }
       ]
     },
@@ -4040,7 +4562,7 @@
             "48c3aef1-25f7-417b-ba15-7b1e38362032"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T08:41:38Z"
+          "lastCheckedAt": "2027-01-01T09:17:01Z"
         }
       ]
     },
@@ -4079,44 +4601,7 @@
             "BA:radio-usk-1"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:38:01Z"
-        }
-      ]
-    },
-    {
-      "id": "awb_2172e65b90f53bc81605",
-      "name": "Radio USK 2",
-      "country": "BA",
-      "subdivision": null,
-      "languages": [
-        "bs"
-      ],
-      "categories": [],
-      "tags": [],
-      "homepage": "https://www.rtvusk.ba/",
-      "favicon": null,
-      "type": null,
-      "sourceCount": 1,
-      "updatedAt": "2026-01-19T17:09:05Z",
-      "streams": [
-        {
-          "id": "aws_d639605d8724bafb0d37",
-          "stationId": "awb_2172e65b90f53bc81605",
-          "name": "Radio USK 2",
-          "country": "BA",
-          "url": "https://radiousk2.radioca.st/;",
-          "codec": "mp3",
-          "bitrate": 128,
-          "protocol": "https",
-          "hls": false,
-          "sources": [
-            "radio-browser"
-          ],
-          "sourceIds": [
-            "835f042c-d7ef-4cd0-91ab-f6a4cc6be4bd"
-          ],
-          "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:16:59Z"
+          "lastCheckedAt": "2027-01-01T07:39:35Z"
         }
       ]
     },
@@ -4153,7 +4638,7 @@
             "af183f50-a1ed-402b-a35a-5cf3f166bbd3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:56:58Z"
+          "lastCheckedAt": "2027-01-01T01:49:15Z"
         }
       ]
     },
@@ -4190,7 +4675,7 @@
             "1304bee8-bacf-4eb0-9839-306d1473040f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T05:27:15Z"
+          "lastCheckedAt": "2027-01-01T06:30:30Z"
         }
       ]
     },
@@ -4227,7 +4712,7 @@
             "45ae78d9-f03e-4eac-a17a-6416491edad9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T23:19:54Z"
+          "lastCheckedAt": "2027-01-01T08:49:33Z"
         }
       ]
     },
@@ -4270,7 +4755,7 @@
             "ab2407e4-450c-4d94-9c94-ec891f9c88d9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T23:40:11Z"
+          "lastCheckedAt": "2026-12-31T17:19:09Z"
         }
       ]
     },
@@ -4316,7 +4801,7 @@
             "1189ee8a-4fc1-4e49-b50e-60a2c27da0ca"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T23:09:51Z"
+          "lastCheckedAt": "2027-01-01T07:07:14Z"
         },
         {
           "id": "aws_7bd3ea608f1f81e6c9e7",
@@ -4372,7 +4857,7 @@
             "8abede59-7462-4562-b9fb-ab809527e145"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:13:30Z"
+          "lastCheckedAt": "2027-01-01T03:33:46Z"
         }
       ]
     },
@@ -4409,7 +4894,7 @@
             "97610b24-1312-4038-a71b-d28d4478221d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T01:42:32Z"
+          "lastCheckedAt": "2026-12-31T21:04:38Z"
         }
       ]
     },
@@ -4450,7 +4935,44 @@
             "a14cd22c-f92e-4844-8e2e-d714aecc0f49"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T05:21:17Z"
+          "lastCheckedAt": "2027-01-01T06:24:59Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_4b00209ea1640260ac16",
+      "name": "Radio Žepče FM 88.2",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://zepce.live/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:19:15Z",
+      "streams": [
+        {
+          "id": "aws_63445060281938f93e9a",
+          "stationId": "awb_4b00209ea1640260ac16",
+          "name": "Radio Žepče FM 88.2",
+          "country": "BA",
+          "url": "http://sonicpanel.vmakerhost.com:8042/;",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "9d509f8e-65ff-4a10-9a0c-bd4b338febf9"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:43:32Z"
         }
       ]
     },
@@ -4487,7 +5009,7 @@
             "6062cb3e-e27e-4505-bfdd-e6e7d756db7f"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:05:08Z"
+          "lastCheckedAt": "2027-01-01T09:04:46Z"
         }
       ]
     },
@@ -4530,7 +5052,7 @@
             "c0c8ab11-ee88-47f1-b1d1-448c79185c55"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:03:04Z"
+          "lastCheckedAt": "2027-01-01T03:20:49Z"
         }
       ]
     },
@@ -4571,7 +5093,7 @@
             "c5962e0c-d1c9-41e6-ae01-1627f3f1f85e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T04:24:19Z"
+          "lastCheckedAt": "2027-01-01T04:26:53Z"
         }
       ]
     },
@@ -4612,7 +5134,56 @@
             "b230efa9-6ef3-497d-81ca-0815427d23ff"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T02:48:44Z"
+          "lastCheckedAt": "2027-01-01T02:31:01Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d59d6147a78bd83d1524",
+      "name": "RTV Puls Brčko",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [
+        "folk",
+        "news",
+        "pop",
+        "talk"
+      ],
+      "tags": [
+        "culture",
+        "entertainment",
+        "folk",
+        "news",
+        "pop",
+        "talk"
+      ],
+      "homepage": "https://rtvpulsbrcko.ba/",
+      "favicon": "https://archive.org/download/radiostationlogos/Bosnia-and-Herzegovina/rtv-puls-brcko.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:13:32Z",
+      "streams": [
+        {
+          "id": "aws_87219db4958d4e8f7d4a",
+          "stationId": "awb_d59d6147a78bd83d1524",
+          "name": "RTV Puls Brčko",
+          "country": "BA",
+          "url": "https://a8.asurahosting.com:6730/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "ae62c86e-d2c5-4255-8beb-774bc25b5fdc"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:22:11Z"
         }
       ]
     },
@@ -4653,7 +5224,7 @@
             "420c1bdc-6730-463f-a217-3963ab3ec877"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T11:05:06Z"
+          "lastCheckedAt": "2027-01-01T08:02:21Z"
         }
       ]
     },
@@ -4694,7 +5265,7 @@
             "f4c03196-f0eb-4cca-907e-b2f981e5f8f5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T03:25:16Z"
+          "lastCheckedAt": "2027-01-01T01:47:16Z"
         }
       ]
     },
@@ -4731,7 +5302,44 @@
             "83472775-fa52-4632-899b-f0ebe2acf002"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:32:54Z"
+          "lastCheckedAt": "2027-01-01T03:02:08Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_5f9ce65deaa0e1da7429",
+      "name": "Šik Radio FM 107.2",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:19:15Z",
+      "streams": [
+        {
+          "id": "aws_7c09a3fc07d66792ce50",
+          "stationId": "awb_5f9ce65deaa0e1da7429",
+          "name": "Šik Radio FM 107.2",
+          "country": "BA",
+          "url": "https://eliot.vestreams.com:8018/stream",
+          "codec": "aac+",
+          "bitrate": 36,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "d3a08878-8df2-4c25-af69-db91bc043d8d"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:38:29Z"
         }
       ]
     },
@@ -4772,7 +5380,7 @@
             "431024ae-1f64-4478-b43d-82da7466f371"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T11:05:54Z"
+          "lastCheckedAt": "2027-01-01T09:40:56Z"
         }
       ]
     },
@@ -4814,7 +5422,7 @@
             "4aa287d0-a765-431a-87ee-e5247a0702f3"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T21:36:47Z"
+          "lastCheckedAt": "2026-12-31T15:46:10Z"
         }
       ]
     },
@@ -4857,7 +5465,44 @@
             "0115bf0e-6c79-4c9b-a811-ebc7b55d842e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:27:27Z"
+          "lastCheckedAt": "2027-01-01T04:15:51Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_7ddd9d1b40b40c600249",
+      "name": "TNT Radio 101.2",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:19:15Z",
+      "streams": [
+        {
+          "id": "aws_637a7e94d16d93033490",
+          "stationId": "awb_7ddd9d1b40b40c600249",
+          "name": "TNT Radio 101.2",
+          "country": "BA",
+          "url": "https://server1.tnt.ba/proxy/tntsa?mp=/stream1",
+          "codec": "aac+",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "956cf7c2-4e96-42fe-bd57-35eb9e8c7db5"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:43:27Z"
         }
       ]
     },
@@ -4902,7 +5547,51 @@
             "13c480d8-9c52-483e-a583-cfef7f4fb081"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T23:09:51Z"
+          "lastCheckedAt": "2026-12-31T17:49:56Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_ac1857b426e61359ca86",
+      "name": "TOP Radio",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [
+        "folk",
+        "pop"
+      ],
+      "tags": [
+        "1990s",
+        "folk",
+        "pop"
+      ],
+      "homepage": "https://www.topradio.ba/",
+      "favicon": "https://archive.org/download/radiostationlogos/Bosnia-and-Herzegovina/top-radio.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:13:32Z",
+      "streams": [
+        {
+          "id": "aws_d784cafdc2cd121c24e1",
+          "stationId": "awb_ac1857b426e61359ca86",
+          "name": "TOP Radio",
+          "country": "BA",
+          "url": "https://stream.leftor.com/proxy/b2radio/stream/;stream.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "dd0f81fb-7494-4c96-bd29-9d51076d4453"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:48:35Z"
         }
       ]
     },
@@ -4987,7 +5676,7 @@
             "e17c4dc1-42ff-4466-9925-bab2408cecac"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T23:58:24Z"
+          "lastCheckedAt": "2027-01-01T04:41:37Z"
         }
       ]
     },
@@ -5034,7 +5723,44 @@
             "da529110-27d4-4c92-88ac-9bb2babc69f6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T20:44:53Z"
+          "lastCheckedAt": "2027-01-01T08:08:33Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_50739cc0badbb3d0e728",
+      "name": "ZOS Radio",
+      "country": "BA",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": "http://zosradio.ba/",
+      "favicon": "https://archive.org/download/radiostationlogos/Bosnia-and-Herzegovina/zos-radio.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:13:34Z",
+      "streams": [
+        {
+          "id": "aws_672d0dcbf85d24661136",
+          "stationId": "awb_50739cc0badbb3d0e728",
+          "name": "ZOS Radio",
+          "country": "BA",
+          "url": "https://uzivo.zosradio.ba/1",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "07e5d1c8-e0b7-4c30-9451-c127c80eeb92"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:38:38Z"
         }
       ]
     },
@@ -5073,7 +5799,7 @@
             "CZ:radio-slobodna-evropa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T09:53:38Z"
+          "lastCheckedAt": "2027-01-01T04:58:40Z"
         }
       ]
     },
@@ -5110,7 +5836,7 @@
             "3c8e3b57-8604-439e-af99-ec72640f4ddc"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:54:29Z"
+          "lastCheckedAt": "2027-01-01T02:49:43Z"
         }
       ]
     },
@@ -5150,7 +5876,7 @@
             "8357fa72-6ea2-44ec-9145-47c95e232a22"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:54:05Z"
+          "lastCheckedAt": "2027-01-01T07:30:27Z"
         }
       ]
     },
@@ -5233,7 +5959,7 @@
             "a510bb64-c030-4adc-9b86-ec0374585e74"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T05:57:58Z"
+          "lastCheckedAt": "2027-01-01T09:22:09Z"
         }
       ]
     },
@@ -5274,7 +6000,7 @@
             "7ace76fa-d18b-4f18-82f8-73694a86b2aa"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T22:59:45Z"
+          "lastCheckedAt": "2027-01-01T06:35:19Z"
         }
       ]
     },
@@ -5318,7 +6044,7 @@
             "SE:radio-gbg-sevdah"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T07:34:00Z"
+          "lastCheckedAt": "2027-01-01T04:33:26Z"
         }
       ]
     },
@@ -5402,7 +6128,89 @@
             "414582d1-7144-4379-8d64-b6363d9118bb"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:15:36Z"
+          "lastCheckedAt": "2027-01-01T05:55:22Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_e80ff13253b38ad7944a",
+      "name": "Plus Radio - Klinci",
+      "country": "US",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "tags": [
+        "children"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T19:56:51Z",
+      "streams": [
+        {
+          "id": "aws_b31c977128802fe14357",
+          "stationId": "awb_e80ff13253b38ad7944a",
+          "name": "Plus Radio - Klinci",
+          "country": "US",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R3150576_SC",
+          "codec": "aac+",
+          "bitrate": 80,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "01a2cdad-3a05-723d-96f6-b76bba00ee21"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T20:04:58Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_cfa69ca089cdae95415b",
+      "name": "Plus Radio - Narodna",
+      "country": "US",
+      "subdivision": null,
+      "languages": [
+        "bs"
+      ],
+      "categories": [
+        "folk"
+      ],
+      "tags": [
+        "folk"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T19:56:52Z",
+      "streams": [
+        {
+          "id": "aws_e3ed6b0821a77faaaadd",
+          "stationId": "awb_cfa69ca089cdae95415b",
+          "name": "Plus Radio - Narodna",
+          "country": "US",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R2603075_SC",
+          "codec": "aac+",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "01a2cdad-3d8b-77cd-b197-05c15401784c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T20:08:13Z"
         }
       ]
     },

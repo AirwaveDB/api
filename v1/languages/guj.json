@@ -1,7 +1,7 @@
 {
   "code": "guj",
   "canonicalCode": "gu",
-  "stationCount": 8,
+  "stationCount": 11,
   "stations": [
     {
       "id": "awb_c541c65ca27c3e70343d",
@@ -46,7 +46,7 @@
             "39fc311d-99b5-4894-9766-e00e030e91b2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T10:34:17Z"
+          "lastCheckedAt": "2026-12-31T18:00:08Z"
         }
       ]
     },
@@ -93,7 +93,7 @@
             "10c9adda-e5d9-4c07-8a9d-7aedd3a87dfd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T09:33:31Z"
+          "lastCheckedAt": "2027-01-01T05:09:16Z"
         }
       ]
     },
@@ -140,7 +140,7 @@
             "289f1365-e8ae-4bf6-95bf-dabf3ba7062b"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T02:38:35Z"
+          "lastCheckedAt": "2027-01-01T10:52:54Z"
         }
       ]
     },
@@ -183,7 +183,7 @@
             "603c2d86-c02a-47d9-9c1c-06cd1f1d748d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:38:09Z"
+          "lastCheckedAt": "2026-12-31T22:36:39Z"
         }
       ]
     },
@@ -230,7 +230,7 @@
             "9dfd7e54-2f02-46a0-ada6-0f5987014fe9"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T10:49:48Z"
+          "lastCheckedAt": "2027-01-01T10:41:09Z"
         }
       ]
     },
@@ -277,7 +277,7 @@
             "bbd76d60-2b5e-48e0-949a-4128570839e6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T10:34:17Z"
+          "lastCheckedAt": "2027-01-01T04:33:26Z"
         }
       ]
     },
@@ -316,7 +316,129 @@
             "d68668bd-1bfc-421e-a8a9-8c8a01663825"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T16:49:30Z"
+          "lastCheckedAt": "2027-01-01T07:47:16Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_46691df6f7fc8f5d621e",
+      "name": "Junagadh Janvani 91.2 FM",
+      "country": "IN",
+      "subdivision": null,
+      "languages": [
+        "gu"
+      ],
+      "categories": [],
+      "tags": [],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:21:11Z",
+      "streams": [
+        {
+          "id": "aws_4bc9f3ba02392e842d6e",
+          "stationId": "awb_46691df6f7fc8f5d621e",
+          "name": "Junagadh Janvani 91.2 FM",
+          "country": "IN",
+          "url": "https://radio.urmic.org/listen/janvani/junagadh_janvani.mp3",
+          "codec": "mp3",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2759cfcd-367d-4b0d-b1ed-b84d354b959b"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:38:29Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_eb0f529c5562b9dd689b",
+      "name": "Rangilo Gujarat FM Radio",
+      "country": "IN",
+      "subdivision": null,
+      "languages": [
+        "gu"
+      ],
+      "categories": [
+        "news",
+        "talk"
+      ],
+      "tags": [
+        "gujarati",
+        "news",
+        "talk"
+      ],
+      "homepage": "http://www.rangilogujarat.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:21:17Z",
+      "streams": [
+        {
+          "id": "aws_d3f0d78de0ae81452eec",
+          "stationId": "awb_eb0f529c5562b9dd689b",
+          "name": "Rangilo Gujarat FM Radio",
+          "country": "IN",
+          "url": "https://s9.voscast.com:7403/stream",
+          "codec": "aac",
+          "bitrate": 96,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "4fa0b480-e57d-463f-bd2b-ab0b72a57e2c"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:48:35Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_609535a24982fd766efa",
+      "name": "Swaminarayan Kirtan",
+      "country": "IN",
+      "subdivision": null,
+      "languages": [
+        "gu"
+      ],
+      "categories": [],
+      "tags": [
+        "devotional",
+        "hindu",
+        "kirtan"
+      ],
+      "homepage": "https://music.swaminarayan.in/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:21:19Z",
+      "streams": [
+        {
+          "id": "aws_32ccab66a504c209a716",
+          "stationId": "awb_609535a24982fd766efa",
+          "name": "Swaminarayan Kirtan",
+          "country": "IN",
+          "url": "https://radio.nnd.media/listen/swaminarayan_kirtan/Kirtan.mp3",
+          "codec": "mp3",
+          "bitrate": 256,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "c20f80d6-eb42-404d-953e-05f1ff27dfa7"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:43:32Z"
         }
       ]
     },
@@ -363,7 +485,7 @@
             "adc9604a-1b50-4299-9802-734ae5ed7803"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T21:36:47Z"
+          "lastCheckedAt": "2026-12-31T19:11:33Z"
         }
       ]
     }

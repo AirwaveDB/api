@@ -1,6 +1,6 @@
 {
   "code": "ha",
-  "stationCount": 8,
+  "stationCount": 16,
   "stations": [
     {
       "id": "awb_d833bfbe206df962a118",
@@ -39,7 +39,56 @@
             "0ecb9927-dd0e-4300-bce9-0b01b37630c2"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T08:26:12Z"
+          "lastCheckedAt": "2027-01-01T08:02:32Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_10a6965ab447eaafc0ed",
+      "name": "RAANOD Radio",
+      "country": "GH",
+      "subdivision": null,
+      "languages": [
+        "en",
+        "ha",
+        "tw"
+      ],
+      "categories": [
+        "news",
+        "sports",
+        "talk"
+      ],
+      "tags": [
+        "entertainment",
+        "news",
+        "politics",
+        "sports",
+        "talk"
+      ],
+      "homepage": "http://www.raanod.com/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:20:42Z",
+      "streams": [
+        {
+          "id": "aws_e56b82b0f278ef840e34",
+          "stationId": "awb_10a6965ab447eaafc0ed",
+          "name": "RAANOD Radio",
+          "country": "GH",
+          "url": "https://stream.zeno.fm/e25tqnhy8xduv",
+          "codec": "aac",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "a9fecbcf-b615-4810-9021-4074c09b0fcb"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:48:35Z"
         }
       ]
     },
@@ -131,7 +180,261 @@
             "NG:1radio-international"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:07:17Z"
+          "lastCheckedAt": "2027-01-01T08:08:44Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_dbf8a3e98699309a043f",
+      "name": "Abokiya Nishadi Radio",
+      "country": "NG",
+      "subdivision": "Kano",
+      "languages": [
+        "ha"
+      ],
+      "categories": [],
+      "tags": [
+        "entertainment",
+        "hausa",
+        "nishadi"
+      ],
+      "homepage": "https://abokiyarnishadi.com/",
+      "favicon": "https://abokiyarnishadi.com/storage/branding/logo.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2027-01-01T00:08:36Z",
+      "streams": [
+        {
+          "id": "aws_465046e0b503cbae9dce",
+          "stationId": "awb_dbf8a3e98699309a043f",
+          "name": "Abokiya Nishadi Radio",
+          "country": "NG",
+          "url": "https://radio.abokiyarnishadi.com/listen/abokiyar-nishadi/radio.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "01a2ce93-b61f-7004-88b8-c9b6fff4a6da"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2027-01-01T00:18:55Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_2fd01108512152a0c8ff",
+      "name": "Alsiyada - Hausa",
+      "country": "NG",
+      "subdivision": null,
+      "languages": [
+        "ha"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "tags": [
+        "islamic"
+      ],
+      "homepage": "https://sheikhibrahimsaleh.com/ar",
+      "favicon": "https://archive.org/download/radiostationlogos/Nigeria/alsiyada-hausa.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:15:48Z",
+      "streams": [
+        {
+          "id": "aws_aad7b86623066213b9ac",
+          "stationId": "awb_2fd01108512152a0c8ff",
+          "name": "Alsiyada - Hausa",
+          "country": "NG",
+          "url": "https://tijaniyyah.asuscomm.com:8000/stream/9/",
+          "codec": "mp3",
+          "bitrate": 32,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "54dc7a1e-b274-4cf0-9cde-7671de39e0c1"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:38:38Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_0de04cec11d9db2b62fa",
+      "name": "Arewa Radio",
+      "country": "NG",
+      "subdivision": null,
+      "languages": [
+        "ha"
+      ],
+      "categories": [
+        "talk"
+      ],
+      "tags": [
+        "entertainment",
+        "talk"
+      ],
+      "homepage": "https://www.arewaradio.com/",
+      "favicon": "https://archive.org/download/radiostationlogos/Nigeria/arewa-radio.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:15:42Z",
+      "streams": [
+        {
+          "id": "aws_864b7b1f763f9b1ff655",
+          "stationId": "awb_0de04cec11d9db2b62fa",
+          "name": "Arewa Radio",
+          "country": "NG",
+          "url": "https://arewa931-atunwadigital.streamguys1.com/arewa931",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "bc023fe5-9932-46b2-8f7a-11c2bff62500"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:53:44Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d4f96f14598fd3dcc3ac",
+      "name": "Dala FM 88.5 Kano",
+      "country": "NG",
+      "subdivision": null,
+      "languages": [
+        "ha"
+      ],
+      "categories": [
+        "news",
+        "pop",
+        "talk"
+      ],
+      "tags": [
+        "dance",
+        "news",
+        "pop",
+        "talk"
+      ],
+      "homepage": "http://www.dalafmkano.com/",
+      "favicon": "https://archive.org/download/radiostationlogos/Nigeria/dala-fm-88-5-kano.jpg",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:15:40Z",
+      "streams": [
+        {
+          "id": "aws_16f7a45ca4260bcff299",
+          "stationId": "awb_d4f96f14598fd3dcc3ac",
+          "name": "Dala FM 88.5 Kano",
+          "country": "NG",
+          "url": "https://stream.zeno.fm/9zdvuszaanzuv",
+          "codec": "mp3",
+          "bitrate": 112,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "e2fa6330-9155-43df-b6f0-906639d61dd2"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:38:26Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_50b4b2436068a3f58ebf",
+      "name": "Freedom Radio Kano",
+      "country": "NG",
+      "subdivision": null,
+      "languages": [
+        "ha"
+      ],
+      "categories": [
+        "news",
+        "pop",
+        "talk"
+      ],
+      "tags": [
+        "news",
+        "pop",
+        "talk"
+      ],
+      "homepage": "http://freedomradionig.com/",
+      "favicon": "https://archive.org/download/radiostationlogos/Nigeria/freedom-radio-kano.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:15:42Z",
+      "streams": [
+        {
+          "id": "aws_543df27acb5b1bb2f9d4",
+          "stationId": "awb_50b4b2436068a3f58ebf",
+          "name": "Freedom Radio Kano",
+          "country": "NG",
+          "url": "https://stream.zeno.fm/t8bhnmek8mzuv",
+          "codec": "mp3",
+          "bitrate": 32,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "b659353c-083d-4bcc-8b24-1bb29f690588"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:32:33Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_d4e0e5a6acb274820cf5",
+      "name": "Jarida Radio",
+      "country": "NG",
+      "subdivision": null,
+      "languages": [
+        "ha"
+      ],
+      "categories": [],
+      "tags": [
+        "entertainment"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:22:10Z",
+      "streams": [
+        {
+          "id": "aws_a18cbc67c8895f81ac5c",
+          "stationId": "awb_d4e0e5a6acb274820cf5",
+          "name": "Jarida Radio",
+          "country": "NG",
+          "url": "https://servidor13-1.brlogic.com:7024/live",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "bea931bf-45a0-4fe3-997b-34e553badb57"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:53:44Z"
         }
       ]
     },
@@ -182,7 +485,7 @@
             "6ac45ba4-971d-4ff5-9616-eb1426f79d7a"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T02:59:45Z"
+          "lastCheckedAt": "2026-12-31T22:21:19Z"
         }
       ]
     },
@@ -223,7 +526,50 @@
             "2315c733-c205-4237-ba68-f2c481f8e944"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T06:18:33Z"
+          "lastCheckedAt": "2026-12-31T22:46:54Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_732063702e753a2c16f5",
+      "name": "Shamuwa Global 88.7 FM",
+      "country": "NG",
+      "subdivision": null,
+      "languages": [
+        "en",
+        "ha"
+      ],
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "entertainment",
+        "news"
+      ],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:22:21Z",
+      "streams": [
+        {
+          "id": "aws_f6317fd9a798507ab74d",
+          "stationId": "awb_732063702e753a2c16f5",
+          "name": "Shamuwa Global 88.7 FM",
+          "country": "NG",
+          "url": "https://stream.zeno.fm/c1zee0y885rtv",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2d10e007-bf82-40d9-ad2a-9272e1391588"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:53:44Z"
         }
       ]
     },
@@ -269,7 +615,7 @@
             "NG:usaku-fm-90-5"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T09:53:32Z"
+          "lastCheckedAt": "2027-01-01T06:19:52Z"
         }
       ]
     },
@@ -321,7 +667,7 @@
             "8b337071-093a-4bd3-8495-bca0dfd52d6e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T02:33:35Z"
+          "lastCheckedAt": "2027-01-01T09:11:05Z"
         }
       ]
     },
@@ -362,7 +708,7 @@
             "be93cc58-ba04-4eee-b456-5d5103fc54d8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T09:17:45Z"
+          "lastCheckedAt": "2027-01-01T04:58:40Z"
         }
       ]
     }

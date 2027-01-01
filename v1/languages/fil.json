@@ -1,6 +1,6 @@
 {
   "code": "fil",
-  "stationCount": 9,
+  "stationCount": 10,
   "stations": [
     {
       "id": "awb_6778722fea1e5a7c5a11",
@@ -37,7 +37,7 @@
             "c9dfe9cd-4c7d-498f-9668-eaecc10f4bdd"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T22:59:45Z"
+          "lastCheckedAt": "2027-01-01T01:13:14Z"
         }
       ]
     },
@@ -78,7 +78,7 @@
             "50c768a1-36dd-4f0e-8ce9-8ab1c956a99c"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:13:29Z"
+          "lastCheckedAt": "2027-01-01T04:13:20Z"
         },
         {
           "id": "aws_b0ff63ccf0ac25aaf051",
@@ -97,7 +97,7 @@
             "309ff603-acd8-4419-a641-b3e95c6600a4"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T10:54:57Z"
+          "lastCheckedAt": "2027-01-01T07:34:06Z"
         }
       ]
     },
@@ -149,7 +149,7 @@
             "PH:palawan-wave-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T20:39:52Z"
+          "lastCheckedAt": "2027-01-01T10:52:54Z"
         }
       ]
     },
@@ -189,7 +189,7 @@
             "PH:radyo-natin-argao"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T08:59:45Z"
+          "lastCheckedAt": "2027-01-01T03:08:33Z"
         }
       ]
     },
@@ -241,7 +241,7 @@
             "PH:radyo-natin-bonpen"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:14:40Z"
+          "lastCheckedAt": "2027-01-01T07:25:05Z"
         }
       ]
     },
@@ -281,7 +281,7 @@
             "PH:radyo-natin-buhi"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T02:38:58Z"
+          "lastCheckedAt": "2027-01-01T04:52:32Z"
         }
       ]
     },
@@ -319,7 +319,7 @@
             "c8d96ffc-fff8-4cff-a682-be465cb6dbb6"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T03:13:01Z"
+          "lastCheckedAt": "2027-01-01T03:27:41Z"
         },
         {
           "id": "aws_4de3e67a97a1602d617b",
@@ -340,7 +340,7 @@
             "PH:radyo-natin-cdo"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:54:29Z"
+          "lastCheckedAt": "2027-01-01T09:26:06Z"
         }
       ]
     },
@@ -391,7 +391,7 @@
             "PH:radyo-natin-iba"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T20:37:14Z"
+          "lastCheckedAt": "2027-01-01T00:46:58Z"
         }
       ]
     },
@@ -443,7 +443,55 @@
             "a50fcb90-1eff-4ccc-92c2-ce4355bbfa03"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T05:57:58Z"
+          "lastCheckedAt": "2027-01-01T04:52:32Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_10b64acd244849cfbbac",
+      "name": "Radyo Natin Virac",
+      "country": "PH",
+      "subdivision": null,
+      "languages": [
+        "en",
+        "fil"
+      ],
+      "categories": [
+        "news",
+        "talk"
+      ],
+      "tags": [
+        "catanduanes",
+        "filipino",
+        "news",
+        "pinoy",
+        "tagalog",
+        "talk"
+      ],
+      "homepage": "https://radyonatinfm.com/virac",
+      "favicon": "https://radyonatinfm.com/wp-content/uploads/2024/05/Nationwide.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:25:54Z",
+      "streams": [
+        {
+          "id": "aws_2b259882800e21195470",
+          "stationId": "awb_10b64acd244849cfbbac",
+          "name": "Radyo Natin Virac",
+          "country": "PH",
+          "url": "https://tx.radyonatinfm.com:8000/virac",
+          "codec": "aac",
+          "bitrate": 64,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "15a185d8-cce5-479d-a723-352b3f8408fb"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:53:44Z"
         }
       ]
     }

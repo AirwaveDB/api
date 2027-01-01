@@ -1,7 +1,7 @@
 {
   "code": "KG",
-  "stationCount": 13,
-  "streamCount": 14,
+  "stationCount": 16,
+  "streamCount": 17,
   "stations": [
     {
       "id": "awb_57a56cef8649ef2c7d9f",
@@ -37,6 +37,41 @@
           ],
           "lastCheckOk": true,
           "lastCheckedAt": "2026-08-23"
+        }
+      ]
+    },
+    {
+      "id": "awb_de6cee56800f62165b16",
+      "name": "Aura FM",
+      "country": "KG",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": null,
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:21:19Z",
+      "streams": [
+        {
+          "id": "aws_d0ae3a6f7b742140ebe3",
+          "stationId": "awb_de6cee56800f62165b16",
+          "name": "Aura FM",
+          "country": "KG",
+          "url": "https://cdn.radioplayer.kg:8443/new64",
+          "codec": "aac",
+          "bitrate": 56,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "24af435e-ca7c-492c-9234-1a30b6101b8f"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:38:27Z"
         }
       ]
     },
@@ -82,7 +117,7 @@
             "33ecd479-837a-4e5b-bf3a-1d9d00f53e0d"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:42:34Z"
+          "lastCheckedAt": "2027-01-01T01:44:52Z"
         },
         {
           "id": "aws_0c25bd12f7588d46aa48",
@@ -149,7 +184,7 @@
             "KG:coldstar-online-radio-low-quality"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T00:09:48Z"
+          "lastCheckedAt": "2027-01-01T06:24:19Z"
         }
       ]
     },
@@ -191,7 +226,7 @@
             "9d81788e-5a14-40c9-95e0-b358a3552c5e"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T01:06:42Z"
+          "lastCheckedAt": "2027-01-01T05:59:12Z"
         }
       ]
     },
@@ -228,7 +263,46 @@
             "c187a0be-b365-4b29-ac68-0ec1d6037b14"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T21:11:18Z"
+          "lastCheckedAt": "2027-01-01T01:18:26Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_23486ff57d6304619ca8",
+      "name": "iRadio",
+      "country": "KG",
+      "subdivision": null,
+      "languages": [],
+      "categories": [
+        "pop"
+      ],
+      "tags": [
+        "pop"
+      ],
+      "homepage": "http://iradio.kg/",
+      "favicon": null,
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:21:19Z",
+      "streams": [
+        {
+          "id": "aws_7b5f26e77a7ba58983d6",
+          "stationId": "awb_23486ff57d6304619ca8",
+          "name": "iRadio",
+          "country": "KG",
+          "url": "http://212.112.123.200:8000/stream.ogg",
+          "codec": "mp3",
+          "bitrate": 128,
+          "protocol": "http",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "936cbe85-b29f-4b73-8a7d-7db18775a463"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:53:44Z"
         }
       ]
     },
@@ -381,7 +455,7 @@
             "43f5812f-3431-4e82-b58f-ddd17d83a9b8"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T07:14:40Z"
+          "lastCheckedAt": "2027-01-01T01:08:35Z"
         }
       ]
     },
@@ -418,7 +492,7 @@
             "KG:kyrgyzstan-obondoru"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-30T06:31:02Z"
+          "lastCheckedAt": "2027-01-01T06:34:00Z"
         }
       ]
     },
@@ -494,7 +568,42 @@
             "KG:fm-radio-tumar-fm"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-31T00:46:28Z"
+          "lastCheckedAt": "2027-01-01T02:27:01Z"
+        }
+      ]
+    },
+    {
+      "id": "awb_6c9d658af3c1961e7bf0",
+      "name": "Ретро FM Кыргызстан 104.5",
+      "country": "KG",
+      "subdivision": null,
+      "languages": [],
+      "categories": [],
+      "tags": [],
+      "homepage": "https://retrofm.kg/",
+      "favicon": "https://archive.org/download/radiostationlogos/Kyrgyzstan/retro-fm-kyrgyzstan-104-5.png",
+      "type": null,
+      "sourceCount": 1,
+      "updatedAt": "2026-12-31T16:15:15Z",
+      "streams": [
+        {
+          "id": "aws_9cb35f277a6a409e69bb",
+          "stationId": "awb_6c9d658af3c1961e7bf0",
+          "name": "Ретро FM Кыргызстан 104.5",
+          "country": "KG",
+          "url": "https://cdn.radioplayer.kg:8443/retro192",
+          "codec": "mp3",
+          "bitrate": 160,
+          "protocol": "https",
+          "hls": false,
+          "sources": [
+            "radio-browser"
+          ],
+          "sourceIds": [
+            "2b1eacd5-9a48-493a-809e-8472164fb1c8"
+          ],
+          "lastCheckOk": true,
+          "lastCheckedAt": "2026-12-31T16:32:33Z"
         }
       ]
     },
@@ -531,7 +640,7 @@
             "f73925ef-f89f-4959-a924-0b0f37e74e12"
           ],
           "lastCheckOk": true,
-          "lastCheckedAt": "2026-12-29T22:31:10Z"
+          "lastCheckedAt": "2026-12-31T22:36:39Z"
         }
       ]
     }
